@@ -1,0 +1,75 @@
+{
+  "chapter": "skirmishes-22.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "quote": "melancholy ardour",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A passionate appreciation with a sorrowful tone. Nietzsche asks why beauty should evoke this particular intensity in Schopenhauer."
+    },
+    {
+      "id": "n02",
+      "quote": "momentary emancipation",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A temporary release from the pressure of personal desires. Compare Genealogy III §6 and its image of Ixion’s wheel stopping."
+    },
+    {
+      "id": "n03",
+      "quote": "burning core of the will",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Schopenhauer’s description of sexuality as an especially powerful expression of the drive toward continued life."
+    },
+    {
+      "id": "n04",
+      "quote": "procreative instinct",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The drive to reproduce."
+    },
+    {
+      "id": "n05",
+      "quote": "divine Plato",
+      "anchor": "p1",
+      "placement": "page",
+      "type": "context",
+      "confidence": "certain",
+      "spoiler": false,
+      "title": "Plato · Symposium 206b–209e",
+      "note": "Diotima describes love as a desire to give birth in beauty, whether through bodily generation or through the creation of thoughts, poetry and institutions.\n\nNietzsche emphasizes the continuity between physical and intellectual creation to challenge Schopenhauer’s account of beauty as relief from desire."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Nietzsche · German text",
+      "url": "https://www.nietzschesource.org/eKGWB/GD"
+    },
+    {
+      "label": "Ludovici · 1911 translation",
+      "url": "https://www.gutenberg.org/files/52263/52263-h/52263-h.htm#SKIRMISHES_IN_A_WAR_WITH_THE_AGE"
+    },
+    {
+      "label": "Nietzsche’s Aesthetics",
+      "url": "https://plato.stanford.edu/entries/nietzsche-aesthetics/"
+    },
+    {
+      "label": "Genealogy · III §6",
+      "url": "#/b/genealogy/c/essay-3-06.json"
+    }
+  ]
+}

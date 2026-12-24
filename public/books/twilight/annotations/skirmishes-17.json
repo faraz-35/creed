@@ -1,0 +1,36 @@
+{
+  "chapter": "skirmishes-17.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "quote": "excruciating",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Extremely painful."
+    },
+    {
+      "id": "n02",
+      "quote": "formidable antagonism",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A challenge powerful enough to test the person’s capacities. Nietzsche imagines the most difficult encounter with life as a reason to honor it."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Nietzsche · German text",
+      "url": "https://www.nietzschesource.org/eKGWB/GD"
+    },
+    {
+      "label": "Ludovici · 1911 translation",
+      "url": "https://www.gutenberg.org/files/52263/52263-h/52263-h.htm#SKIRMISHES_IN_A_WAR_WITH_THE_AGE"
+    }
+  ]
+}

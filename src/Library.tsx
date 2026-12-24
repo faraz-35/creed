@@ -15,7 +15,7 @@ export default function Library({ catalog }: { catalog: Catalog }) {
                 {b.translator ? ` · ${b.translator}` : ""}
               </div>
               <div className="library-book-meta">
-                {b.annotated} of {b.chapters} chapters annotated
+                {b.annotated} of {b.chapters} {b.unit ?? "chapters"} annotated
               </div>
             </a>
           ))}

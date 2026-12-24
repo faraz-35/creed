@@ -1,0 +1,36 @@
+{
+  "chapter": "maxims-40.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "quote": "shoulder to the wheel",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A proverbial expression for putting effort into a shared task. It recalls the fable of the wagoner who asks Hercules for help before trying to free his own cart."
+    },
+    {
+      "id": "n02",
+      "quote": "turns aside",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The third question distinguishes active participation, observation and deliberate avoidance."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Nietzsche · German text",
+      "url": "https://www.nietzschesource.org/eKGWB/GD"
+    },
+    {
+      "label": "Ludovici · 1911 translation",
+      "url": "https://www.gutenberg.org/files/52263/52263-h/52263-h.htm#MAXIMS_AND_MISSILES"
+    }
+  ]
+}

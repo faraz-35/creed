@@ -1,0 +1,101 @@
+{
+  "chapter": "errors-06.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "quote": "Rubric",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A heading or category under which things are grouped."
+    },
+    {
+      "id": "n02",
+      "quote": "hysterical women",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A period medical label. Nietzsche invokes witchcraft accusations as an example of a supernatural explanation imposed on distress. His own retrospective diagnosis is speculative."
+    },
+    {
+      "id": "n03",
+      "quote": "sinfulness",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Compare Genealogy III §16. An uncomfortable physical state is interpreted as evidence of moral wrongdoing."
+    },
+    {
+      "id": "n04",
+      "quote": "The World as Will and Idea",
+      "anchor": "p1",
+      "placement": "page",
+      "type": "context",
+      "confidence": "certain",
+      "spoiler": false,
+      "title": "Schopenhauer on suffering",
+      "note": "The title is an older translation of The World as Will and Representation. The reference is to volume II, chapter 46, on the vanity and suffering of life.\n\nSchopenhauer connects the suffering of existence with the character of the will. Nietzsche takes this as an example of interpreting pain as deserved punishment."
+    },
+    {
+      "id": "n05",
+      "quote": "happy issue",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A successful outcome."
+    },
+    {
+      "id": "n06",
+      "quote": "Pascal",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Blaise Pascal (1623–1662), French mathematician and Christian thinker. Nietzsche invokes him as someone whose underlying disposition could outweigh the pleasure of success."
+    },
+    {
+      "id": "n07",
+      "quote": "faith, love and hope",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The three virtues listed in 1 Corinthians 13:13. Nietzsche treats them here as interpretations of a prior feeling of strength."
+    },
+    {
+      "id": "n08",
+      "quote": "false dialect",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A misleading language for describing bodily states. Calling a feeling a reward for virtue gives it a particular moral explanation."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Nietzsche · German text",
+      "url": "https://www.nietzschesource.org/eKGWB/GD"
+    },
+    {
+      "label": "Ludovici · 1911 translation",
+      "url": "https://www.gutenberg.org/files/52263/52263-h/52263-h.htm#THE_FOUR_GREAT_ERRORS"
+    },
+    {
+      "label": "Genealogy · III §16",
+      "url": "#/b/genealogy/c/essay-3-16.json"
+    }
+  ]
+}

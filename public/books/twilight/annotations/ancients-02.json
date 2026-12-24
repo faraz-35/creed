@@ -1,0 +1,128 @@
+{
+  "chapter": "ancients-02.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "quote": "pell-mell",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "In a confused or disorderly mixture."
+    },
+    {
+      "id": "n02",
+      "quote": "satura Menippea",
+      "anchor": "p1",
+      "placement": "page",
+      "type": "context",
+      "confidence": "certain",
+      "spoiler": false,
+      "title": "Menippean satire",
+      "note": "A mixed literary form named after Menippus, a Cynic writer of the third century BCE. It combines philosophical satire with varied registers and often mixes prose and verse.\n\nNietzsche compares Plato’s mixture of styles to this form as a criticism of the dialogue."
+    },
+    {
+      "id": "n03",
+      "quote": "Fontenelle",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Bernard Le Bovier de Fontenelle (1657–1757), French writer known for witty philosophical dialogues, including Conversations on the Plurality of Worlds."
+    },
+    {
+      "id": "n04",
+      "quote": "Hellenes",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Greeks."
+    },
+    {
+      "id": "n05",
+      "quote": "superior bunkum",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "High-flown nonsense. Nietzsche’s deliberately dismissive name for Platonic idealism."
+    },
+    {
+      "id": "n06",
+      "quote": "among the Egyptians",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Ancient biographies report that Plato traveled to Egypt. Nietzsche’s suggestion of contact with Jewish teachers there is speculative."
+    },
+    {
+      "id": "n07",
+      "quote": "Thucydides",
+      "anchor": "p1",
+      "placement": "page",
+      "type": "context",
+      "confidence": "certain",
+      "spoiler": false,
+      "title": "Thucydides and the Peloponnesian War",
+      "note": "The Greek historian chronicled the war between Athens and Sparta. His account of the encounter between Athens and Melos in Book V puts arguments about justice alongside calculations of power.\n\nNietzsche values the historian’s attention to motives, conflicting interests and the limits of moral explanations."
+    },
+    {
+      "id": "n08",
+      "quote": "Machiavelli’s principe",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Italian for The Prince, Niccolò Machiavelli’s sixteenth-century study of how rulers acquire and maintain power. Chapter XV emphasizes the actual conduct of people over imagined ideals."
+    },
+    {
+      "id": "n09",
+      "quote": "stripling",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A youth or young man."
+    },
+    {
+      "id": "n10",
+      "quote": "Sophists",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Teachers and intellectuals in fifth-century BCE Greece associated with rhetoric, argument and the study of human conventions. Nietzsche calls their approach realism, a selective characterization."
+    },
+    {
+      "id": "n11",
+      "quote": "positivism",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Here a disciplined attention to actual events and their conditions. Nietzsche uses a modern term to describe an ancient historian."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Nietzsche · German text",
+      "url": "https://www.nietzschesource.org/eKGWB/GD"
+    },
+    {
+      "label": "Ludovici · 1911 translation",
+      "url": "https://www.gutenberg.org/files/52263/52263-h/52263-h.htm#THINGS_I_OWE_TO_THE_ANCIENTS"
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "chapter": "germans-03.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "quote": "profundity",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Depth of understanding."
+    },
+    {
+      "id": "n02",
+      "quote": "pathos",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Here the emotional seriousness and passion with which people pursue ideas."
+    },
+    {
+      "id": "n03",
+      "quote": "seventeen years",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Counting back from 1888 points to 1871, when Nietzsche was a young professor of classical philology at Basel."
+    },
+    {
+      "id": "n04",
+      "quote": "de-intellectualising",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The paradox that specialized scholarly training can narrow a person’s interests and weaken independent judgment."
+    },
+    {
+      "id": "n05",
+      "quote": "forcing houses",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Heated buildings for making plants grow out of season. Nietzsche imagines universities rapidly producing specialists at the expense of broader development."
+    },
+    {
+      "id": "n06",
+      "quote": "Flat-land of Europe",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A geographical metaphor for intellectual shallowness."
+    },
+    {
+      "id": "n07",
+      "quote": "the kind of seriousness",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The book’s playful tone is presented as a recovery from the difficult work of revaluation described in the preface."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Nietzsche · German text",
+      "url": "https://www.nietzschesource.org/eKGWB/GD"
+    },
+    {
+      "label": "Ludovici · 1911 translation",
+      "url": "https://www.gutenberg.org/files/52263/52263-h/52263-h.htm#THINGS_THE_GERMANS_LACK"
+    }
+  ]
+}

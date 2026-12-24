@@ -1,0 +1,46 @@
+{
+  "chapter": "skirmishes-31.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "quote": "Julius Cæsar",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The Roman general and statesman. Plutarch’s Life of Caesar, chapter 17, describes his use of arduous campaigning to counter bodily weakness."
+    },
+    {
+      "id": "n02",
+      "quote": "sojourns",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Periods spent staying somewhere temporarily."
+    },
+    {
+      "id": "n03",
+      "quote": "subtle machines",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "An image of exceptional minds as delicate mechanisms operated under high pressure. Nietzsche presents hardship as a counterweight to vulnerability."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Nietzsche · German text",
+      "url": "https://www.nietzschesource.org/eKGWB/GD"
+    },
+    {
+      "label": "Ludovici · 1911 translation",
+      "url": "https://www.gutenberg.org/files/52263/52263-h/52263-h.htm#SKIRMISHES_IN_A_WAR_WITH_THE_AGE"
+    }
+  ]
+}

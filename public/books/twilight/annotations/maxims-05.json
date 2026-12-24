@@ -1,0 +1,36 @@
+{
+  "chapter": "maxims-05.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "quote": "blind to many things",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A deliberate choice about what deserves attention. The limit is imposed by judgment, rather than by lack of information."
+    },
+    {
+      "id": "n02",
+      "quote": "sets bounds",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Places limits."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Nietzsche · German text",
+      "url": "https://www.nietzschesource.org/eKGWB/GD"
+    },
+    {
+      "label": "Ludovici · 1911 translation",
+      "url": "https://www.gutenberg.org/files/52263/52263-h/52263-h.htm#MAXIMS_AND_MISSILES"
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "chapter": "maxims-12.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "quote": "wherefore",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The reason or purpose for which something exists."
+    },
+    {
+      "id": "n02",
+      "quote": "the Englishman",
+      "anchor": "p1",
+      "placement": "page",
+      "type": "context",
+      "confidence": "certain",
+      "spoiler": false,
+      "title": "English utilitarianism",
+      "note": "Nietzsche targets a tradition associated with Jeremy Bentham and John Stuart Mill that gives happiness a central role in evaluating conduct.\n\nThe sentence is a national caricature. The opening contrast concerns having a purpose and finding a way to endure the conditions of pursuing it."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Nietzsche · German text",
+      "url": "https://www.nietzschesource.org/eKGWB/GD"
+    },
+    {
+      "label": "Ludovici · 1911 translation",
+      "url": "https://www.gutenberg.org/files/52263/52263-h/52263-h.htm#MAXIMS_AND_MISSILES"
+    },
+    {
+      "label": "History of Utilitarianism",
+      "url": "https://plato.stanford.edu/entries/utilitarianism-history/"
+    }
+  ]
+}

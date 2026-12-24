@@ -1,0 +1,101 @@
+{
+  "chapter": "morality-01.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "quote": "spiritualise",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "To give a passion a more complex and deliberate form. Nietzsche’s examples in §3 are love and the productive use of rivalry."
+    },
+    {
+      "id": "n02",
+      "quote": "moral-mongers",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A disparaging term for people who trade in moral advice."
+    },
+    {
+      "id": "n03",
+      "quote": "il faut tuer les passions",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "foreign",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "French for “One must kill the passions.”"
+    },
+    {
+      "id": "n04",
+      "quote": "if thy eye offend thee",
+      "anchor": "p1",
+      "placement": "page",
+      "type": "context",
+      "confidence": "certain",
+      "spoiler": false,
+      "title": "Matthew 5:27–30",
+      "note": "In the Sermon on the Mount Jesus warns against looking at someone with lust and uses the image of removing an offending eye. Offend here means cause someone to stumble into sin.\n\nNietzsche treats the image as an example of removing the source of temptation. The passage is often understood as rhetorical exaggeration about the seriousness of wrongdoing."
+    },
+    {
+      "id": "n05",
+      "quote": "obviate",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Prevent or remove a difficulty."
+    },
+    {
+      "id": "n06",
+      "quote": "poor in spirit",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The first Beatitude, Matthew 5:3. Nietzsche polemically contrasts it with intellectual independence."
+    },
+    {
+      "id": "n07",
+      "quote": "excision",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Surgical removal. The dental comparison makes prevention by destruction sound absurd."
+    },
+    {
+      "id": "n08",
+      "quote": "extirpation",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Uprooting or eliminating something completely."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Nietzsche · German text",
+      "url": "https://www.nietzschesource.org/eKGWB/GD"
+    },
+    {
+      "label": "Ludovici · 1911 translation",
+      "url": "https://www.gutenberg.org/files/52263/52263-h/52263-h.htm#MORALITY_AS_THE_ENEMY_OF_NATURE"
+    },
+    {
+      "label": "Matthew 5",
+      "url": "https://bible.usccb.org/bible/matthew/5"
+    }
+  ]
+}

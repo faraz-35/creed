@@ -1,0 +1,97 @@
+{
+  "chapter": "errors-01.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "quote": "confound the effect with the cause",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Mistaking a consequence for what produced it. Nietzsche’s example is a person who attributes long life to habits that may themselves result from an unusual constitution."
+    },
+    {
+      "id": "n02",
+      "quote": "canonised",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Declared sacred or officially authorized."
+    },
+    {
+      "id": "n03",
+      "quote": "promulgators",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "People who publicly announce or establish laws."
+    },
+    {
+      "id": "n04",
+      "quote": "Cornaro",
+      "anchor": "p1",
+      "placement": "page",
+      "type": "context",
+      "confidence": "certain",
+      "spoiler": false,
+      "title": "Luigi Cornaro and the sober life",
+      "note": "The Venetian writer Luigi Cornaro (c. 1467–1566) promoted moderation in food and drink in his Discourses on the Sober Life. He presented his own longevity as evidence for his regimen.\n\nNietzsche proposes that the ability to live on little food and the long life shared a prior cause. This is a philosophical example of causal reversal. His claims about metabolism and the effects of Cornaro’s diet are speculative."
+    },
+    {
+      "id": "n05",
+      "quote": "molecular change",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A period expression for processes of bodily metabolism."
+    },
+    {
+      "id": "n06",
+      "quote": "carp",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The fish is a comic image of a creature with slow bodily processes. Nietzsche is mocking the universal prescription of one diet."
+    },
+    {
+      "id": "n07",
+      "quote": "go to the dogs",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Decline badly or come to ruin."
+    },
+    {
+      "id": "n08",
+      "quote": "Crede experto",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "foreign",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Latin for “Believe someone who has experience.” Nietzsche jokingly offers himself as the experienced witness."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Nietzsche · German text",
+      "url": "https://www.nietzschesource.org/eKGWB/GD"
+    },
+    {
+      "label": "Ludovici · 1911 translation",
+      "url": "https://www.gutenberg.org/files/52263/52263-h/52263-h.htm#THE_FOUR_GREAT_ERRORS"
+    }
+  ]
+}

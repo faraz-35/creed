@@ -1,0 +1,112 @@
+{
+  "chapter": "reason-05.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "quote": "motion of the sun",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The Sun appears to move across the sky. The visible motion can invite a mistaken inference about what is moving. Nietzsche compares this with the apparent evidence supplied by grammar."
+    },
+    {
+      "id": "n02",
+      "quote": "fetichism",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "An older spelling of fetishism. Here it means treating a human construction as if it had independent power."
+    },
+    {
+      "id": "n03",
+      "quote": "the doer and his deed",
+      "anchor": "p1",
+      "placement": "page",
+      "type": "context",
+      "confidence": "certain",
+      "spoiler": false,
+      "title": "The subject behind the verb",
+      "note": "In Genealogy I §13 Nietzsche uses the example of lightning flashing. Grammar makes it easy to imagine lightning as an agent separate from the flash.\n\nHere he extends that suspicion to the idea of an enduring self behind thoughts and actions, and to the idea of a stable thing behind changing properties."
+    },
+    {
+      "id": "n04",
+      "quote": "actuates",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Sets something in motion."
+    },
+    {
+      "id": "n05",
+      "quote": "only a word.[1]",
+      "anchor": "p1",
+      "placement": "page",
+      "type": "context",
+      "confidence": "certain",
+      "spoiler": false,
+      "title": "Ludovici on free will",
+      "note": "The translator’s footnote distinguishes a Christian conception of free choice from an internal force that determines behavior. Nietzsche’s immediate target is the idea that a conscious act of willing supplies a complete causal explanation.\n\nThe Four Great Errors §§3 and 7 return to the question."
+    },
+    {
+      "id": "n06",
+      "quote": "categories of reason",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Basic concepts used to organize experience, such as unity, substance and causality. Nietzsche asks why they seem so certain even when experience changes continually."
+    },
+    {
+      "id": "n07",
+      "quote": "lived in a higher world",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "likely",
+      "spoiler": false,
+      "note": "The Greek example recalls Plato’s theory of recollection in the Meno and Phaedo, where learning can involve recovering knowledge acquired before birth."
+    },
+    {
+      "id": "n08",
+      "quote": "Democritus",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "An ancient Greek atomist. Nietzsche sees the notion of an indivisible and permanent atom as carrying forward a feature of Eleatic Being despite the atomists’ account of motion."
+    },
+    {
+      "id": "n09",
+      "quote": "believe in grammar",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The sentence structure that suggests a doer behind every deed can encourage belief in a supreme agent behind the world."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Nietzsche · German text",
+      "url": "https://www.nietzschesource.org/eKGWB/GD"
+    },
+    {
+      "label": "Ludovici · 1911 translation",
+      "url": "https://www.gutenberg.org/files/52263/52263-h/52263-h.htm#REASON_IN_PHILOSOPHY"
+    },
+    {
+      "label": "Democritus",
+      "url": "https://plato.stanford.edu/entries/democritus/"
+    }
+  ]
+}

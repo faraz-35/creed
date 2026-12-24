@@ -1,0 +1,36 @@
+{
+  "chapter": "maxims-30.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "quote": "docs too much",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A printing error for does too much."
+    },
+    {
+      "id": "n02",
+      "quote": "second error",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The first excess provokes an overcorrection. The second mistake therefore has the opposite direction."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Nietzsche · German text",
+      "url": "https://www.nietzschesource.org/eKGWB/GD"
+    },
+    {
+      "label": "Ludovici · 1911 translation",
+      "url": "https://www.gutenberg.org/files/52263/52263-h/52263-h.htm#MAXIMS_AND_MISSILES"
+    }
+  ]
+}

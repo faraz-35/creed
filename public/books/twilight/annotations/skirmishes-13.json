@@ -1,0 +1,96 @@
+{
+  "chapter": "skirmishes-13.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "quote": "Emerson",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Ralph Waldo Emerson (1803–1882), American essayist and philosopher associated with transcendentalism. He and Carlyle were friends and correspondents."
+    },
+    {
+      "id": "n02",
+      "quote": "ambrosia",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The food of the gods in Greek mythology. Nietzsche pictures Emerson selecting only what nourishes him."
+    },
+    {
+      "id": "n03",
+      "quote": "enough to chew",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The metaphor of digestion continues. Carlyle finds Emerson insufficiently substantial, a judgment Nietzsche turns into praise."
+    },
+    {
+      "id": "n04",
+      "quote": "Lope de Vega",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Spanish dramatist and poet (1562–1635). Nietzsche borrows a line to describe Emerson’s ability to renew himself."
+    },
+    {
+      "id": "n05",
+      "quote": "yo me sucedo a mi mismo",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "foreign",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Spanish for “I succeed myself.” The speaker is his own successor."
+    },
+    {
+      "id": "n06",
+      "quote": "bourgeois",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A member of the middle class. Here the term introduces a comic example of self-satisfaction."
+    },
+    {
+      "id": "n07",
+      "quote": "tamquam re bene gesta",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "foreign",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Latin for as if a deed had been well accomplished."
+    },
+    {
+      "id": "n08",
+      "quote": "Ut desint vires, tamen est laudanda voluptas",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "foreign",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Latin for “Even if strength fails, pleasure still deserves praise.” The joke adapts Ovid’s line about the praiseworthiness of the will, replacing will with pleasure."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Nietzsche · German text",
+      "url": "https://www.nietzschesource.org/eKGWB/GD"
+    },
+    {
+      "label": "Ludovici · 1911 translation",
+      "url": "https://www.gutenberg.org/files/52263/52263-h/52263-h.htm#SKIRMISHES_IN_A_WAR_WITH_THE_AGE"
+    }
+  ]
+}

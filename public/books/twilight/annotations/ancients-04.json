@@ -1,0 +1,107 @@
+{
+  "chapter": "ancients-04.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "quote": "Dionysus",
+      "anchor": "p1",
+      "placement": "page",
+      "type": "context",
+      "confidence": "certain",
+      "spoiler": false,
+      "title": "The Dionysian mysteries",
+      "note": "Dionysus was a Greek god of wine, festivity, theater and ecstatic experience. Mysteries were rites involving initiation and restricted knowledge.\n\nNietzsche interprets the rituals as expressions of abundant vitality and of continuity through generation and death. The surviving evidence for ancient cults is diverse."
+    },
+    {
+      "id": "n02",
+      "quote": "Jakob Burckhardt",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The Basel historian mentioned in Things the Germans Lack §5. His lectures on Greek cultural history were published posthumously as Griechische Kulturgeschichte."
+    },
+    {
+      "id": "n03",
+      "quote": "Lobeck",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Christian August Lobeck (1781–1860), a German classical scholar who challenged speculative accounts of secret teachings in ancient mystery cults."
+    },
+    {
+      "id": "n04",
+      "quote": "Aglaophamus",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Lobeck’s 1829 work on the Greek mysteries. Nietzsche quotes a passage from volume I, page 672, and attacks the explanation of ritual as an elaboration of ordinary behavior."
+    },
+    {
+      "id": "n05",
+      "quote": "Winckelmann",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Johann Joachim Winckelmann (1717–1768), historian of ancient art. Nietzsche challenges the ideal of calm grandeur he associates with Winckelmann and Goethe."
+    },
+    {
+      "id": "n06",
+      "quote": "orgiasm",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Ecstatic intensity associated with religious rites. The Greek orgia refers to sacred rites, particularly mysteries. Nietzsche emphasizes heightened vitality."
+    },
+    {
+      "id": "n07",
+      "quote": "collective prolongation",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The continuation of life through new generations. This is the sense of eternity Nietzsche emphasizes in the discussion of procreation."
+    },
+    {
+      "id": "n08",
+      "quote": "pains of childbirth",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The physical pain of birth becomes a model for the suffering involved in creating anything new."
+    },
+    {
+      "id": "n09",
+      "quote": "pronounced holy",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Declared sacred. Nietzsche’s interpretation makes the bodily conditions of generation central to Greek religious experience."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Nietzsche · German text",
+      "url": "https://www.nietzschesource.org/eKGWB/GD"
+    },
+    {
+      "label": "Ludovici · 1911 translation",
+      "url": "https://www.gutenberg.org/files/52263/52263-h/52263-h.htm#THINGS_I_OWE_TO_THE_ANCIENTS"
+    }
+  ]
+}

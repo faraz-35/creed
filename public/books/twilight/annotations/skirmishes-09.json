@@ -1,0 +1,81 @@
+{
+  "chapter": "skirmishes-09.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "quote": "transfigures",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Changes the appearance or character of something, usually in an elevated way."
+    },
+    {
+      "id": "n02",
+      "quote": "stamped with his perfection",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The artist’s sense of abundance shapes the perceived world like a stamp impressed on material."
+    },
+    {
+      "id": "n03",
+      "quote": "attenuates",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Weakens or thins out."
+    },
+    {
+      "id": "n04",
+      "quote": "Pascal",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Blaise Pascal, French mathematician and religious thinker. Nietzsche uses his Christian account of human misery as an example of an outlook that diminishes the world."
+    },
+    {
+      "id": "n05",
+      "quote": "homeopathic Christian",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A person whose Christianity has been diluted to a very small dose. The figure comes from homeopathy’s use of extreme dilutions."
+    },
+    {
+      "id": "n06",
+      "quote": "Raphael",
+      "anchor": "p1",
+      "placement": "page",
+      "type": "context",
+      "confidence": "certain",
+      "spoiler": false,
+      "title": "Raphael and affirmation",
+      "note": "Raphael (1483–1520) was an Italian Renaissance painter whose works include numerous Madonnas and Vatican frescoes.\n\nNietzsche’s declaration that Raphael was no Christian is a polemical judgment about the painter’s attitude to life. He interprets the vitality of the paintings as evidence against his own definition of Christian renunciation."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Nietzsche · German text",
+      "url": "https://www.nietzschesource.org/eKGWB/GD"
+    },
+    {
+      "label": "Ludovici · 1911 translation",
+      "url": "https://www.gutenberg.org/files/52263/52263-h/52263-h.htm#SKIRMISHES_IN_A_WAR_WITH_THE_AGE"
+    },
+    {
+      "label": "Nietzsche’s Aesthetics",
+      "url": "https://plato.stanford.edu/entries/nietzsche-aesthetics/"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "chapter": "maxims-28.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "quote": "masculine virtues",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Traits conventionally assigned to men. The joke relies on a gendered double standard."
+    },
+    {
+      "id": "n02",
+      "quote": "runs away",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The same verb reverses the roles of pursuer and pursued."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Nietzsche · German text",
+      "url": "https://www.nietzschesource.org/eKGWB/GD"
+    },
+    {
+      "label": "Ludovici · 1911 translation",
+      "url": "https://www.gutenberg.org/files/52263/52263-h/52263-h.htm#MAXIMS_AND_MISSILES"
+    }
+  ]
+}

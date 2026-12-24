@@ -1,0 +1,78 @@
+{
+  "chapter": "socrates-02.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "quote": "Hellas",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The Greek world."
+    },
+    {
+      "id": "n02",
+      "quote": "pseudo-Greek",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Nietzsche considers Socrates and Plato unrepresentative of the earlier Greek culture he admires."
+    },
+    {
+      "id": "n03",
+      "quote": "The Birth of Tragedy",
+      "anchor": "p1",
+      "placement": "page",
+      "type": "context",
+      "confidence": "certain",
+      "spoiler": false,
+      "title": "Nietzsche’s first book (1872)",
+      "note": "In §§12–15 Nietzsche links the decline of Greek tragedy with Euripides and a spirit of Socratic optimism. He sees the demand that everything be intelligible as a threat to tragic art.\n\nHere the earlier argument becomes a diagnosis of the philosophers themselves."
+    },
+    {
+      "id": "n04",
+      "quote": "per se",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "foreign",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Latin for in itself or considered on its own."
+    },
+    {
+      "id": "n05",
+      "quote": "the value of life cannot be estimated",
+      "anchor": "p1",
+      "placement": "page",
+      "type": "context",
+      "confidence": "certain",
+      "spoiler": false,
+      "title": "Who could judge life as a whole?",
+      "note": "Every living judge has a stake in the question and is part of what is being judged. A dead person cannot give a verdict either.\n\nNietzsche therefore treats an overall judgment of life as evidence about the person making it. This distinction returns in Morality as the Enemy of Nature §5."
+    },
+    {
+      "id": "n06",
+      "quote": "contending party",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "One of the parties involved in a dispute."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Nietzsche · German text",
+      "url": "https://www.nietzschesource.org/eKGWB/GD"
+    },
+    {
+      "label": "Ludovici · 1911 translation",
+      "url": "https://www.gutenberg.org/files/52263/52263-h/52263-h.htm#THE_PROBLEM_OF_SOCRATES"
+    }
+  ]
+}

@@ -1,0 +1,147 @@
+{
+  "chapter": "skirmishes-01.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "quote": "Seneca",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The Roman Stoic philosopher and playwright. A toreador is a bullfighter. Nietzsche imagines Seneca making a public spectacle of moral courage."
+    },
+    {
+      "id": "n02",
+      "quote": "in impuris naturalibus",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "foreign",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Mock Latin for in an impure state of nature or nakedness. Nietzsche twists Rousseau’s supposed return to nature into a joke about indecency."
+    },
+    {
+      "id": "n03",
+      "quote": "Moral-Trumpeter of Sackingen",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A parody of Joseph Victor von Scheffel’s popular verse romance The Trumpeter of Säckingen. Nietzsche pictures Friedrich Schiller as a noisy herald of virtue."
+    },
+    {
+      "id": "n04",
+      "quote": "Dante",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The tombs evoke the dead souls of Dante’s Divine Comedy, especially the heretics confined in burning tombs in Inferno X."
+    },
+    {
+      "id": "n05",
+      "quote": "cant as an intelligible character",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A pun on Kant and English cant, sanctimonious talk. Kant’s intelligible character is the aspect of an agent considered apart from observable behavior."
+    },
+    {
+      "id": "n06",
+      "quote": "Victor Hugo",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "French poet and novelist. The lighthouse suggests Hugo’s reputation as a moral beacon, with the sea of nonsense supplying the insult."
+    },
+    {
+      "id": "n07",
+      "quote": "Liszt",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Franz Liszt, composer and virtuoso pianist. The joke turns his celebrated dexterity at the keyboard into speed in pursuing women."
+    },
+    {
+      "id": "n08",
+      "quote": "lactea ubertas",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "foreign",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Latin for milky richness or abundance. Quintilian uses the phrase for the style of the Roman historian Livy. Nietzsche turns praise of fluent prose into a crude joke about George Sand."
+    },
+    {
+      "id": "n09",
+      "quote": "Michelet",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Jules Michelet, French historian of the Revolution. Enthusiasm in shirt sleeves suggests an informal, passionate presentation of history."
+    },
+    {
+      "id": "n10",
+      "quote": "Carlyle",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Thomas Carlyle, Scottish essayist and historian. Nietzsche reduces his gloomy moral rhetoric to indigestion."
+    },
+    {
+      "id": "n11",
+      "quote": "John Stuart Mill",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "English philosopher of logic, liberty and utilitarian ethics. The line mocks the clarity of his analytical prose."
+    },
+    {
+      "id": "n12",
+      "quote": "the two Ajaxes",
+      "anchor": "p1",
+      "placement": "page",
+      "type": "context",
+      "confidence": "certain",
+      "spoiler": false,
+      "title": "The Goncourts and Homer",
+      "note": "Edmond and Jules de Goncourt were French brothers who collaborated on novels and a journal. The two Ajaxes are Greek warriors in the Iliad.\n\nNietzsche pictures the literary pair fighting the poet who created their heroic counterparts. The reference to Jacques Offenbach, composer of comic operettas, turns the imagined battle into a farce."
+    },
+    {
+      "id": "n13",
+      "quote": "Zola",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Émile Zola, French novelist and leading naturalist. Nietzsche mocks his attention to the physical and social details of life, including unpleasant smells."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Nietzsche · German text",
+      "url": "https://www.nietzschesource.org/eKGWB/GD"
+    },
+    {
+      "label": "Ludovici · 1911 translation",
+      "url": "https://www.gutenberg.org/files/52263/52263-h/52263-h.htm#SKIRMISHES_IN_A_WAR_WITH_THE_AGE"
+    }
+  ]
+}

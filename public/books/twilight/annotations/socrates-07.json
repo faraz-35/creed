@@ -1,0 +1,66 @@
+{
+  "chapter": "socrates-07.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "quote": "Socratic irony",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The practice of appearing ignorant while drawing an interlocutor into an examination of their own claims. Nietzsche asks whether this apparent modesty conceals a desire to dominate."
+    },
+    {
+      "id": "n02",
+      "quote": "mob resentment",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Compare ressentiment in Genealogy I §10. The question is whether the powerless find a way to retaliate through argument."
+    },
+    {
+      "id": "n03",
+      "quote": "syllogism",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A form of reasoning in which a conclusion follows from premises. The knife image turns logical pressure into an attack."
+    },
+    {
+      "id": "n04",
+      "quote": "he compromises",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "He puts his opponent in an embarrassing position by exposing contradictions."
+    },
+    {
+      "id": "n05",
+      "quote": "paralyses",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The opponent can become unable to answer. Compare the image of Socrates as a numbing stingray in Plato’s Meno 80a."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Nietzsche · German text",
+      "url": "https://www.nietzschesource.org/eKGWB/GD"
+    },
+    {
+      "label": "Ludovici · 1911 translation",
+      "url": "https://www.gutenberg.org/files/52263/52263-h/52263-h.htm#THE_PROBLEM_OF_SOCRATES"
+    }
+  ]
+}

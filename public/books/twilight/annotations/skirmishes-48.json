@@ -1,0 +1,87 @@
+{
+  "chapter": "skirmishes-48.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "quote": "going up",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Nietzsche’s return to nature means developing a capacity for greater challenges. The direction is an ascent in strength, as distinct from a return to earlier social conditions."
+    },
+    {
+      "id": "n02",
+      "quote": "in rebus tacticis",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "foreign",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Latin for in matters of tactics. Tactics concern particular engagements, while strategy concerns the overall conduct of a campaign."
+    },
+    {
+      "id": "n03",
+      "quote": "canaille",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "foreign",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "French for rabble or a contemptible person. Nietzsche applies the insult to Jean-Jacques Rousseau."
+    },
+    {
+      "id": "n04",
+      "quote": "Rousseauesque morality",
+      "anchor": "p1",
+      "placement": "page",
+      "type": "context",
+      "confidence": "certain",
+      "spoiler": false,
+      "title": "Rousseau and the Revolution",
+      "note": "Jean-Jacques Rousseau’s Social Contract (1762) influenced revolutionary debates over popular sovereignty and equality. His account of natural and social inequality is more complex than the slogan Nietzsche attacks.\n\nNietzsche objects to what he considers an indiscriminate leveling of human differences."
+    },
+    {
+      "id": "n05",
+      "quote": "To equals equality, to unequals inequality",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A formulation reminiscent of Aristotle’s account of proportional justice in Nicomachean Ethics V.3. The question of what makes people equal in a given respect is left open here."
+    },
+    {
+      "id": "n06",
+      "quote": "halo of fire and glory",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The dramatic violence of the Revolution gives its ideals an aura of grandeur. Nietzsche questions whether that spectacle establishes their worth."
+    },
+    {
+      "id": "n07",
+      "quote": "Goethe",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The German writer’s distance from revolutionary enthusiasm is a recurring theme in Nietzsche’s portrait of him. Compare Things the Germans Lack §4."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Nietzsche · German text",
+      "url": "https://www.nietzschesource.org/eKGWB/GD"
+    },
+    {
+      "label": "Ludovici · 1911 translation",
+      "url": "https://www.gutenberg.org/files/52263/52263-h/52263-h.htm#SKIRMISHES_IN_A_WAR_WITH_THE_AGE"
+    }
+  ]
+}

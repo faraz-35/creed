@@ -1,0 +1,41 @@
+{
+  "chapter": "fable-03.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "quote": "an obligation, a command",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The third stage preserves the practical authority of an idea even when theoretical knowledge of it is unavailable."
+    },
+    {
+      "id": "n02",
+      "quote": "Königsbergian.)[1]",
+      "anchor": "p2",
+      "placement": "page",
+      "type": "context",
+      "confidence": "certain",
+      "spoiler": false,
+      "title": "Kant and Königsberg",
+      "note": "Ludovici’s note identifies Königsberg as Immanuel Kant’s birthplace and lifelong home. It is now Kaliningrad. The translator’s aside about Scottish Puritan ancestry is speculative.\n\nNietzsche connects the misty northern sun with Kant’s restrictions on theoretical knowledge and his account of practical reason. Kant’s moral law has authority even though God and immortality cannot be established by theoretical proof."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Nietzsche · German text",
+      "url": "https://www.nietzschesource.org/eKGWB/GD"
+    },
+    {
+      "label": "Ludovici · 1911 translation",
+      "url": "https://www.gutenberg.org/files/52263/52263-h/52263-h.htm#REASON_IN_PHILOSOPHY"
+    },
+    {
+      "label": "Kant",
+      "url": "https://plato.stanford.edu/entries/kant/"
+    }
+  ]
+}

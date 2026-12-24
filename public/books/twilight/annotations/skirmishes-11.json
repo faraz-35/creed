@@ -1,0 +1,66 @@
+{
+  "chapter": "skirmishes-11.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "quote": "mime",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A performer who conveys meaning through gesture and movement."
+    },
+    {
+      "id": "n02",
+      "quote": "lyricist",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A writer of lyric verse. The historical link with music recalls the singing of poetry to the accompaniment of a lyre."
+    },
+    {
+      "id": "n03",
+      "quote": "the will that moveth mountains",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "An adaptation of the biblical image of faith moving mountains, as in Matthew 17:20. Here it is the architect’s will that takes visible form."
+    },
+    {
+      "id": "n04",
+      "quote": "oratory of power",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Architecture communicates through scale, materials and form as a speaker communicates through words. A building can invite, persuade or command."
+    },
+    {
+      "id": "n05",
+      "quote": "grandeur of style",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A style expressing confidence without seeking approval. Nietzsche imagines it as the visible character of power secure in itself."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Nietzsche · German text",
+      "url": "https://www.nietzschesource.org/eKGWB/GD"
+    },
+    {
+      "label": "Ludovici · 1911 translation",
+      "url": "https://www.gutenberg.org/files/52263/52263-h/52263-h.htm#SKIRMISHES_IN_A_WAR_WITH_THE_AGE"
+    }
+  ]
+}

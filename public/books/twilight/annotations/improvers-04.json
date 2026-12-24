@@ -1,0 +1,71 @@
+{
+  "chapter": "improvers-04.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "quote": "Aryans",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Nietzsche uses a nineteenth-century racial category to interpret social hierarchy. Indo-Iranian uses of ārya and linguistic relationships do not establish the biological unity he assumes here."
+    },
+    {
+      "id": "n02",
+      "quote": "Book of Enoch",
+      "anchor": "p1",
+      "placement": "page",
+      "type": "context",
+      "confidence": "certain",
+      "spoiler": false,
+      "title": "The First Book of Enoch",
+      "note": "A collection of ancient Jewish apocalyptic writings, including visions of judgment against powerful oppressors. Chapters 94–105 contain warnings to the rich and assurances to the righteous.\n\nNietzsche treats the language of judgment as evidence for his account of a reversal of values. The text has its own religious and historical setting."
+    },
+    {
+      "id": "n03",
+      "quote": "anti-Aryan religion",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Nietzsche’s polemical classification of Christianity as a challenge to hereditary privilege. His contrast between racial groups is a speculative interpretation."
+    },
+    {
+      "id": "n04",
+      "quote": "gospel of the poor",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The language recalls Luke 4:18 and the blessings of the poor in Luke 6:20."
+    },
+    {
+      "id": "n05",
+      "quote": "immortal revenge",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The paradox of revenge expressed as love returns from Genealogy I §§7–8. Nietzsche interprets the reversal of values as a victory for the excluded."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Nietzsche · German text",
+      "url": "https://www.nietzschesource.org/eKGWB/GD"
+    },
+    {
+      "label": "Ludovici · 1911 translation",
+      "url": "https://www.gutenberg.org/files/52263/52263-h/52263-h.htm#THE_IMPROVERS_OF_MANKIND"
+    },
+    {
+      "label": "Luke 6",
+      "url": "https://bible.usccb.org/bible/luke/6"
+    }
+  ]
+}

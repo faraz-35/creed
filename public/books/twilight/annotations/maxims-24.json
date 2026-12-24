@@ -1,0 +1,36 @@
+{
+  "chapter": "maxims-24.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "quote": "a crab",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A joke about the backward motion traditionally attributed to crabs."
+    },
+    {
+      "id": "n02",
+      "quote": "believes backwards",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "likely",
+      "spoiler": false,
+      "note": "The historian’s attention to origins can become a preference for older beliefs or a habit of explaining everything through the past."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Nietzsche · German text",
+      "url": "https://www.nietzschesource.org/eKGWB/GD"
+    },
+    {
+      "label": "Ludovici · 1911 translation",
+      "url": "https://www.gutenberg.org/files/52263/52263-h/52263-h.htm#MAXIMS_AND_MISSILES"
+    }
+  ]
+}

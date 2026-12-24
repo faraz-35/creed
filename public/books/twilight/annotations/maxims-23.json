@@ -1,0 +1,36 @@
+{
+  "chapter": "maxims-23.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "quote": "eighteen years",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "likely",
+      "spoiler": false,
+      "note": "Counting back from 1888 gives 1870, the year of the Franco-Prussian War. Nietzsche associates the rise of the German Empire with a decline in intellectual life."
+    },
+    {
+      "id": "n02",
+      "quote": "contradictio in adjecto",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "foreign",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Latin for a contradiction in the adjective, as in a phrase whose descriptive word clashes with the noun."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Nietzsche · German text",
+      "url": "https://www.nietzschesource.org/eKGWB/GD"
+    },
+    {
+      "label": "Ludovici · 1911 translation",
+      "url": "https://www.gutenberg.org/files/52263/52263-h/52263-h.htm#MAXIMS_AND_MISSILES"
+    }
+  ]
+}

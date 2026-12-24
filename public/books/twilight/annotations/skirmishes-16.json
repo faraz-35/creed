@@ -1,0 +1,67 @@
+{
+  "chapter": "skirmishes-16.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "quote": "psychological tact",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Delicacy and accuracy in judging another person’s motives."
+    },
+    {
+      "id": "n02",
+      "quote": "backstairs philosophy",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "likely",
+      "spoiler": false,
+      "note": "An image of reaching a conclusion by a concealed route. Nietzsche suspects Kant of restoring moral beliefs through practical reason after questioning them in theoretical philosophy."
+    },
+    {
+      "id": "n03",
+      "quote": "Goethe and Schiller",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The two writers were friends and leading figures of Weimar Classicism. Nietzsche objects to the familiar pairing because he considers Goethe a far more important figure."
+    },
+    {
+      "id": "n04",
+      "quote": "egregious",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Outstandingly bad or offensive."
+    },
+    {
+      "id": "n05",
+      "quote": "Hartmann.” ...[3]",
+      "anchor": "p1",
+      "placement": "page",
+      "type": "context",
+      "confidence": "certain",
+      "spoiler": false,
+      "title": "Eduard von Hartmann (1842–1906)",
+      "note": "The German philosopher’s Philosophy of the Unconscious (1869) drew on both Schopenhauer and Hegel. Ludovici’s note describes him as softening Schopenhauer’s pessimism.\n\nNietzsche’s objection to the conjunction and is that it seems to put the two thinkers on the same level."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Nietzsche · German text",
+      "url": "https://www.nietzschesource.org/eKGWB/GD"
+    },
+    {
+      "label": "Ludovici · 1911 translation",
+      "url": "https://www.gutenberg.org/files/52263/52263-h/52263-h.htm#SKIRMISHES_IN_A_WAR_WITH_THE_AGE"
+    }
+  ]
+}

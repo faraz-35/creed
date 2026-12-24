@@ -1,0 +1,57 @@
+{
+  "chapter": "skirmishes-43.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "quote": "retrograde formation",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Development in a backward direction. Nietzsche argues that an earlier form of life cannot simply be restored."
+    },
+    {
+      "id": "n02",
+      "quote": "Procrustean bed",
+      "anchor": "p1",
+      "placement": "page",
+      "type": "context",
+      "confidence": "certain",
+      "spoiler": false,
+      "title": "Procrustes in Greek myth",
+      "note": "Procrustes forced travelers to fit a bed by stretching those who were too short and cutting down those who were too long. Theseus defeated him.\n\nThe metaphor describes a rigid standard imposed on people regardless of their differences."
+    },
+    {
+      "id": "n03",
+      "quote": "crab-march",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The image of walking backwards returns from Maxims §24. Here it represents political attempts to restore the past."
+    },
+    {
+      "id": "n04",
+      "quote": "dam up",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Block the flow of something and cause pressure to accumulate. Nietzsche suggests that slowing change could make a later eruption more violent."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Nietzsche · German text",
+      "url": "https://www.nietzschesource.org/eKGWB/GD"
+    },
+    {
+      "label": "Ludovici · 1911 translation",
+      "url": "https://www.gutenberg.org/files/52263/52263-h/52263-h.htm#SKIRMISHES_IN_A_WAR_WITH_THE_AGE"
+    }
+  ]
+}

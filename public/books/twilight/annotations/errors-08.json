@@ -1,0 +1,87 @@
+{
+  "chapter": "errors-08.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "quote": "intelligible freedom",
+      "anchor": "p1",
+      "placement": "page",
+      "type": "context",
+      "confidence": "certain",
+      "spoiler": false,
+      "title": "Kant on freedom",
+      "note": "Kant distinguishes human action considered as an event in nature from agency considered independently of the conditions of sensory experience. See Critique of Pure Reason A538/B566 and following.\n\nNietzsche challenges the idea that a person could be the ultimate author of their own character. The passage compresses a more complex Kantian account of responsibility."
+    },
+    {
+      "id": "n02",
+      "quote": "fatality",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The necessity or inevitability of an event. Nietzsche treats each individual’s existence as inseparable from the history of the whole."
+    },
+    {
+      "id": "n03",
+      "quote": "careering",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Moving rapidly or recklessly in a particular direction."
+    },
+    {
+      "id": "n04",
+      "quote": "purpose",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The target is a purpose supposedly built into existence as a whole. The book also describes people setting and pursuing particular goals."
+    },
+    {
+      "id": "n05",
+      "quote": "causa prima",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "foreign",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Latin for first cause. Here it means an ultimate agent held responsible for creating the world as it is."
+    },
+    {
+      "id": "n06",
+      "quote": "sensorium",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A center of sensation or perception. Nietzsche rejects the picture of the universe as a single conscious subject."
+    },
+    {
+      "id": "n07",
+      "quote": "responsibility in God",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Assigning the ultimate blame for existence to its supposed creator. Nietzsche sees this as another way of turning existence into something that needs justification."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Nietzsche · German text",
+      "url": "https://www.nietzschesource.org/eKGWB/GD"
+    },
+    {
+      "label": "Ludovici · 1911 translation",
+      "url": "https://www.gutenberg.org/files/52263/52263-h/52263-h.htm#THE_FOUR_GREAT_ERRORS"
+    }
+  ]
+}

@@ -1,0 +1,82 @@
+{
+  "chapter": "socrates-04.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "quote": "preponderance",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Dominance or greater weight."
+    },
+    {
+      "id": "n02",
+      "quote": "aural delusions",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "An experience of hearing something without an external sound. This is Nietzsche’s medical interpretation of a report about Socrates’ religious experience."
+    },
+    {
+      "id": "n03",
+      "quote": "the demon of Socrates",
+      "anchor": "p1",
+      "placement": "page",
+      "type": "context",
+      "confidence": "certain",
+      "spoiler": false,
+      "title": "The Socratic daimonion",
+      "note": "In Plato’s Apology 31c–d, Socrates describes a divine sign or voice that sometimes warns him against a course of action. It has accompanied him since childhood.\n\nDaimonion means something divine. The English word demon can misleadingly suggest an evil spirit."
+    },
+    {
+      "id": "n04",
+      "quote": "buffo",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "foreign",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Italian for comic or buffoonish, especially a comic role in opera."
+    },
+    {
+      "id": "n05",
+      "quote": "Reason = Virtue = Happiness",
+      "anchor": "p1",
+      "placement": "page",
+      "type": "context",
+      "confidence": "certain",
+      "spoiler": false,
+      "title": "The Socratic equation",
+      "note": "Nietzsche compresses several Socratic claims into a formula. Knowledge of the good guides right conduct, and living virtuously is essential to living well.\n\nThe equation is Nietzsche’s summary. Compare Plato’s Protagoras on knowledge and virtue and the Gorgias on whether an unjust person can be happy."
+    },
+    {
+      "id": "n06",
+      "quote": "Hellenes",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Greeks."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Nietzsche · German text",
+      "url": "https://www.nietzschesource.org/eKGWB/GD"
+    },
+    {
+      "label": "Ludovici · 1911 translation",
+      "url": "https://www.gutenberg.org/files/52263/52263-h/52263-h.htm#THE_PROBLEM_OF_SOCRATES"
+    },
+    {
+      "label": "Socrates",
+      "url": "https://plato.stanford.edu/entries/socrates/"
+    }
+  ]
+}

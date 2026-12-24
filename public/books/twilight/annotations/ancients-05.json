@@ -1,0 +1,82 @@
+{
+  "chapter": "ancients-05.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "quote": "superabundance",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "An excess or overflow. Nietzsche imagines strength so abundant that even pain can stimulate further activity."
+    },
+    {
+      "id": "n02",
+      "quote": "Schopenhauer",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Schopenhauer interprets tragedy as revealing the suffering inherent in existence and encouraging resignation. Nietzsche argues for a different response to the same spectacle."
+    },
+    {
+      "id": "n03",
+      "quote": "terror and pity",
+      "anchor": "p1",
+      "placement": "page",
+      "type": "context",
+      "confidence": "certain",
+      "spoiler": false,
+      "title": "Aristotle’s Poetics, chapter 6",
+      "note": "Aristotle describes tragedy as bringing about catharsis through pity and fear. Catharsis has been interpreted as purification, purgation or clarification.\n\nNietzsche takes it to mean discharging dangerous emotion and contrasts that with a tragic pleasure that embraces destruction as part of creation."
+    },
+    {
+      "id": "n04",
+      "quote": "lust of Becoming",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The joy of participating in a process of constant creation and destruction. Lust here means intense delight."
+    },
+    {
+      "id": "n05",
+      "quote": "Birth of Tragedy",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Nietzsche’s first book, published in 1872. The closing passage revisits its account of Dionysian art through the later language of revaluation."
+    },
+    {
+      "id": "n06",
+      "quote": "eternal recurrence",
+      "anchor": "p1",
+      "placement": "page",
+      "type": "context",
+      "confidence": "certain",
+      "spoiler": false,
+      "title": "The thought of life returning",
+      "note": "In The Gay Science §341 Nietzsche imagines a demon announcing that every detail of one’s life will recur innumerable times. The question is how one would respond to that prospect.\n\nHere the phrase links the affirmation of tragedy with the theme of recurrence developed in Thus Spoke Zarathustra."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Nietzsche · German text",
+      "url": "https://www.nietzschesource.org/eKGWB/GD"
+    },
+    {
+      "label": "Ludovici · 1911 translation",
+      "url": "https://www.gutenberg.org/files/52263/52263-h/52263-h.htm#THINGS_I_OWE_TO_THE_ANCIENTS"
+    },
+    {
+      "label": "Nietzsche’s Aesthetics",
+      "url": "https://plato.stanford.edu/entries/nietzsche-aesthetics/"
+    }
+  ]
+}

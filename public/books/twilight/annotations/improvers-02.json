@@ -1,0 +1,87 @@
+{
+  "chapter": "improvers-02.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "quote": "taming of the beast man",
+      "anchor": "p1",
+      "placement": "page",
+      "type": "context",
+      "confidence": "certain",
+      "spoiler": false,
+      "title": "Two senses of improvement",
+      "note": "Taming reduces the danger a person poses by restraining behavior. Rearing aims to cultivate a particular human type through selection and education.\n\nNietzsche asks what these practices actually do to people. The following examples are his polemical reconstructions of Christian discipline and caste rules."
+    },
+    {
+      "id": "n02",
+      "quote": "zoological termini",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Technical terms borrowed from the study of animals."
+    },
+    {
+      "id": "n03",
+      "quote": "menageries",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Collections of captive animals kept for display. The Church becomes a metaphorical enclosure."
+    },
+    {
+      "id": "n04",
+      "quote": "blond beast",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The predatory warrior figure from Genealogy I §11. Here Nietzsche applies the image to early Germanic elites."
+    },
+    {
+      "id": "n05",
+      "quote": "apparling notions",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A printing error for appalling notions. The cage is made of frightening beliefs about sin and punishment."
+    },
+    {
+      "id": "n06",
+      "quote": "malevolent",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Hostile or wishing harm. Here the hostility is directed inward."
+    },
+    {
+      "id": "n07",
+      "quote": "undersood",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A printing error for understood."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Nietzsche · German text",
+      "url": "https://www.nietzschesource.org/eKGWB/GD"
+    },
+    {
+      "label": "Ludovici · 1911 translation",
+      "url": "https://www.gutenberg.org/files/52263/52263-h/52263-h.htm#THE_IMPROVERS_OF_MANKIND"
+    }
+  ]
+}

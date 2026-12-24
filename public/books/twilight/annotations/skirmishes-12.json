@@ -1,0 +1,86 @@
+{
+  "chapter": "skirmishes-12.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "quote": "Thomas Carlyle",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Scottish writer and historian (1795–1881). His On Heroes, Hero-Worship, and the Heroic in History celebrates the power of exceptional individuals and their convictions."
+    },
+    {
+      "id": "n02",
+      "quote": "dyspeptic",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Suffering from indigestion. Nietzsche again uses digestion as a metaphor for a gloomy temperament."
+    },
+    {
+      "id": "n03",
+      "quote": "rhetorician",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A person skilled at persuasive speech. Nietzsche suggests that Carlyle needs emphatic language to sustain his own conviction."
+    },
+    {
+      "id": "n04",
+      "quote": "luxury of scepticism",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The ability to entertain doubt without feeling threatened. Nietzsche regards it as a possible sign of confidence."
+    },
+    {
+      "id": "n05",
+      "quote": "fortissimo",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "foreign",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Italian musical instruction meaning very loud. The image suggests that Carlyle drowns out his own doubts."
+    },
+    {
+      "id": "n06",
+      "quote": "proprium",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "foreign",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Latin for a distinctive or characteristic property."
+    },
+    {
+      "id": "n07",
+      "quote": "cant",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Insincere or conventional moral language."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Nietzsche · German text",
+      "url": "https://www.nietzschesource.org/eKGWB/GD"
+    },
+    {
+      "label": "Ludovici · 1911 translation",
+      "url": "https://www.gutenberg.org/files/52263/52263-h/52263-h.htm#SKIRMISHES_IN_A_WAR_WITH_THE_AGE"
+    }
+  ]
+}

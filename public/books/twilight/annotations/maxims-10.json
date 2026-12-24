@@ -1,0 +1,36 @@
+{
+  "chapter": "maxims-10.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "quote": "play the coward to his deeds",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Disown an action once it has been done. Nietzsche calls for taking responsibility without retreating into remorse."
+    },
+    {
+      "id": "n02",
+      "quote": "Pangs of conscience",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Sharp feelings of guilt or remorse."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Nietzsche · German text",
+      "url": "https://www.nietzschesource.org/eKGWB/GD"
+    },
+    {
+      "label": "Ludovici · 1911 translation",
+      "url": "https://www.gutenberg.org/files/52263/52263-h/52263-h.htm#MAXIMS_AND_MISSILES"
+    }
+  ]
+}

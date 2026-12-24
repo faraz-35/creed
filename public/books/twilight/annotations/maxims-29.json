@@ -1,0 +1,36 @@
+{
+  "chapter": "maxims-29.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "quote": "conscience had to bite",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The traditional Latin expression morsus conscientiae means the bite of conscience. Compare the discussion of Spinoza in Genealogy II §15."
+    },
+    {
+      "id": "n02",
+      "quote": "dentist’s question",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The dentist treats diminished remorse as a problem of worn-out teeth."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Nietzsche · German text",
+      "url": "https://www.nietzschesource.org/eKGWB/GD"
+    },
+    {
+      "label": "Ludovici · 1911 translation",
+      "url": "https://www.gutenberg.org/files/52263/52263-h/52263-h.htm#MAXIMS_AND_MISSILES"
+    }
+  ]
+}

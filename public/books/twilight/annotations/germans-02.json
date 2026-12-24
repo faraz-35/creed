@@ -1,0 +1,77 @@
+{
+  "chapter": "germans-02.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "quote": "narcotics",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Substances that dull awareness. Nietzsche uses the term metaphorically for institutions and habits he thinks suppress intellectual energy."
+    },
+    {
+      "id": "n02",
+      "quote": "costive",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Constipated or slow-moving. The attack on German music borrows the language of digestion."
+    },
+    {
+      "id": "n03",
+      "quote": "dressing-gown languor",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The sluggishness of someone lounging at home in a dressing gown."
+    },
+    {
+      "id": "n04",
+      "quote": "David Strauss",
+      "anchor": "p2",
+      "placement": "page",
+      "type": "context",
+      "confidence": "certain",
+      "spoiler": false,
+      "title": "David Friedrich Strauss (1808–1874)",
+      "note": "Strauss became famous for his critical study The Life of Jesus. His later book The Old Faith and the New (1872) sought a modern outlook informed by science.\n\nNietzsche attacked that later work in the first of his Untimely Meditations, David Strauss, the Confessor and the Writer (1873). The beer reference continues that personal polemic."
+    },
+    {
+      "id": "n05",
+      "quote": "suburban gospel",
+      "anchor": "p2",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "An insult suggesting a comfortable, conventional outlook presented as a new faith."
+    },
+    {
+      "id": "n06",
+      "quote": "brown liquor",
+      "anchor": "p2",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Beer. Nietzsche attributes Strauss’s intellectual decline to his tastes through a deliberately exaggerated association."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Nietzsche · German text",
+      "url": "https://www.nietzschesource.org/eKGWB/GD"
+    },
+    {
+      "label": "Ludovici · 1911 translation",
+      "url": "https://www.gutenberg.org/files/52263/52263-h/52263-h.htm#THINGS_THE_GERMANS_LACK"
+    }
+  ]
+}

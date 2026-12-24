@@ -1,0 +1,51 @@
+{
+  "chapter": "fable-06.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "quote": "world of appearance",
+      "anchor": "p1",
+      "placement": "page",
+      "type": "context",
+      "confidence": "certain",
+      "spoiler": false,
+      "title": "The disappearance of both worlds",
+      "note": "Calling this world merely apparent depends on contrasting it with a supposedly truer one. Once that contrast is abandoned, the label loses its force.\n\nNietzsche’s conclusion leaves the world of experience without the old ranking of appearance beneath reality."
+    },
+    {
+      "id": "n02",
+      "quote": "shortest shadows",
+      "anchor": "p2",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The final stage takes place at noon. The image recalls Zarathustra’s great noon, a turning point in humanity’s understanding of itself."
+    },
+    {
+      "id": "n03",
+      "quote": "Incipit Zarathustra",
+      "anchor": "p2",
+      "placement": "inline",
+      "type": "foreign",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Latin for “Zarathustra begins.” The phrase also titles §342 of The Gay Science, which introduces the opening scene of Thus Spoke Zarathustra."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Nietzsche · German text",
+      "url": "https://www.nietzschesource.org/eKGWB/GD"
+    },
+    {
+      "label": "Ludovici · 1911 translation",
+      "url": "https://www.gutenberg.org/files/52263/52263-h/52263-h.htm#REASON_IN_PHILOSOPHY"
+    },
+    {
+      "label": "The Gay Science §342",
+      "url": "https://www.nietzschesource.org/FW-342"
+    }
+  ]
+}

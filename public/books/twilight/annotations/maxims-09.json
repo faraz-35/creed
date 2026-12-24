@@ -1,0 +1,40 @@
+{
+  "chapter": "maxims-09.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "quote": "Help thyself",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A variation on the proverb that God helps those who help themselves. Here the promised assistance comes from other people."
+    },
+    {
+      "id": "n02",
+      "quote": "neighbour-love",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The biblical command to love one’s neighbor, as in Leviticus 19:18. Nietzsche gives it a deliberately self-interested twist."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Nietzsche · German text",
+      "url": "https://www.nietzschesource.org/eKGWB/GD"
+    },
+    {
+      "label": "Ludovici · 1911 translation",
+      "url": "https://www.gutenberg.org/files/52263/52263-h/52263-h.htm#MAXIMS_AND_MISSILES"
+    },
+    {
+      "label": "Leviticus 19",
+      "url": "https://bible.usccb.org/bible/leviticus/19"
+    }
+  ]
+}

@@ -1,0 +1,100 @@
+{
+  "chapter": "skirmishes-35.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "quote": "altruistic",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Concerned with the interests of others. Nietzsche takes the disappearance of self-interest as a sign of decline."
+    },
+    {
+      "id": "n02",
+      "quote": "disinterested",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Without a personal stake or expectation of gain."
+    },
+    {
+      "id": "n03",
+      "quote": "moral fig-leaf",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "An allusion to Adam and Eve covering themselves with fig leaves in Genesis 3:7. A respectable explanation conceals an uncomfortable condition."
+    },
+    {
+      "id": "n04",
+      "quote": "All is up with man",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "All hope is lost for humanity."
+    },
+    {
+      "id": "n05",
+      "quote": "Nothing is any good",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A private judgment about one’s own state is generalized into a verdict on life. Compare The Problem of Socrates §2."
+    },
+    {
+      "id": "n06",
+      "quote": "anon",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Soon afterward or at another time."
+    },
+    {
+      "id": "n07",
+      "quote": "effluvia",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Gases or odors given off by something. Nietzsche imagines pessimism as a poisonous plant spreading fumes."
+    },
+    {
+      "id": "n08",
+      "quote": "putrefaction",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The process of rotting."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Nietzsche · German text",
+      "url": "https://www.nietzschesource.org/eKGWB/GD"
+    },
+    {
+      "label": "Ludovici · 1911 translation",
+      "url": "https://www.gutenberg.org/files/52263/52263-h/52263-h.htm#SKIRMISHES_IN_A_WAR_WITH_THE_AGE"
+    },
+    {
+      "label": "Genesis 3",
+      "url": "https://bible.usccb.org/bible/genesis/3"
+    }
+  ]
+}

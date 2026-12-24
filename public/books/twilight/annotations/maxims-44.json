@@ -1,0 +1,36 @@
+{
+  "chapter": "maxims-44.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "quote": "a Yea, a Nay",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "An affirmation and a refusal. Choosing a direction entails both accepting a goal and rejecting distractions."
+    },
+    {
+      "id": "n02",
+      "quote": "a straight line",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A direct course toward the chosen goal. The German ends with ein Ziel, a goal."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Nietzsche · German text",
+      "url": "https://www.nietzschesource.org/eKGWB/GD"
+    },
+    {
+      "label": "Ludovici · 1911 translation",
+      "url": "https://www.gutenberg.org/files/52263/52263-h/52263-h.htm#MAXIMS_AND_MISSILES"
+    }
+  ]
+}

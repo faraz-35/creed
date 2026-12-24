@@ -1,0 +1,67 @@
+{
+  "chapter": "socrates-05.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "quote": "dialectics",
+      "anchor": "p1",
+      "placement": "page",
+      "type": "context",
+      "confidence": "certain",
+      "spoiler": false,
+      "title": "Socratic questioning",
+      "note": "Dialectic here means testing a claim through questions and answers. Socrates can ask someone to define courage, then show that their answer conflicts with something else they accept.\n\nNietzsche views this as a reversal of social authority. A person expected to justify a claim can be challenged by someone with lower status."
+    },
+    {
+      "id": "n02",
+      "quote": "proffering",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Offering or presenting."
+    },
+    {
+      "id": "n03",
+      "quote": "on their sleeve",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "In plain sight. Nietzsche imagines aristocratic authority as a matter of established custom that needs no public defense."
+    },
+    {
+      "id": "n04",
+      "quote": "good usage",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Accepted social convention or manners."
+    },
+    {
+      "id": "n05",
+      "quote": "a sort of clown",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The person demanding proof appears ridiculous in a setting where rank determines who may command. Socrates’ success is the puzzle."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Nietzsche · German text",
+      "url": "https://www.nietzschesource.org/eKGWB/GD"
+    },
+    {
+      "label": "Ludovici · 1911 translation",
+      "url": "https://www.gutenberg.org/files/52263/52263-h/52263-h.htm#THE_PROBLEM_OF_SOCRATES"
+    }
+  ]
+}

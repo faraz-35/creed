@@ -1,0 +1,66 @@
+{
+  "chapter": "reason-03.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "quote": "spectroscope",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "An instrument that separates light into a spectrum to reveal features such as chemical composition and motion. The comparison with smell is rhetorical."
+    },
+    {
+      "id": "n02",
+      "quote": "sharpened and armed",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Scientific instruments extend the powers of the senses. Nietzsche gives observation a central role in empirical inquiry."
+    },
+    {
+      "id": "n03",
+      "quote": "abortive",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Failing to develop fully or achieve its aim."
+    },
+    {
+      "id": "n04",
+      "quote": "epistemology",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The study of knowledge, its sources and limits."
+    },
+    {
+      "id": "n05",
+      "quote": "formal science",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Inquiry into structures and rules of inference, such as logic and mathematics. Nietzsche questions whether its symbols alone tell us what exists."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Nietzsche · German text",
+      "url": "https://www.nietzschesource.org/eKGWB/GD"
+    },
+    {
+      "label": "Ludovici · 1911 translation",
+      "url": "https://www.gutenberg.org/files/52263/52263-h/52263-h.htm#REASON_IN_PHILOSOPHY"
+    }
+  ]
+}

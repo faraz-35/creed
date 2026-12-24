@@ -1,0 +1,57 @@
+{
+  "chapter": "skirmishes-41.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "quote": "mean....”[6]",
+      "anchor": "p1",
+      "placement": "page",
+      "type": "context",
+      "confidence": "certain",
+      "spoiler": false,
+      "title": "Max von Schenkendorf · Freiheit",
+      "note": "Ludovici’s footnote identifies a parody of a patriotic poem by Max von Schenkendorf. Its opening phrase Freiheit, die ich meine means the freedom I mean.\n\nNietzsche inserts a negative to distance his conception of freedom from unrestricted development."
+    },
+    {
+      "id": "n02",
+      "quote": "physiological self-contradiction",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Nietzsche’s description of modern people as pulled in different directions by competing drives."
+    },
+    {
+      "id": "n03",
+      "quote": "prune him",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A gardening metaphor. Cutting back some growth is intended to let other parts develop and give the whole a definite shape."
+    },
+    {
+      "id": "n04",
+      "quote": "laisser aller",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "foreign",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "French for letting things go or allowing impulses free rein."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Nietzsche · German text",
+      "url": "https://www.nietzschesource.org/eKGWB/GD"
+    },
+    {
+      "label": "Ludovici · 1911 translation",
+      "url": "https://www.gutenberg.org/files/52263/52263-h/52263-h.htm#SKIRMISHES_IN_A_WAR_WITH_THE_AGE"
+    }
+  ]
+}

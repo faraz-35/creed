@@ -1,0 +1,92 @@
+{
+  "chapter": "skirmishes-14.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "quote": "struggle for existence",
+      "anchor": "p1",
+      "placement": "page",
+      "type": "context",
+      "confidence": "certain",
+      "spoiler": false,
+      "title": "Darwin’s phrase",
+      "note": "In On the Origin of Species, chapter 3, Charles Darwin uses the struggle for existence broadly, including dependence on other organisms and success in leaving offspring.\n\nNietzsche objects to treating scarcity as the normal condition of life. His contrast between strength and survival turns on his own ideal of excellence. Evolutionary fitness concerns reproductive success in particular conditions."
+    },
+    {
+      "id": "n02",
+      "quote": "prodigality",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Lavish expenditure or abundance."
+    },
+    {
+      "id": "n03",
+      "quote": "Malthus",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Thomas Robert Malthus (1766–1834), whose Essay on the Principle of Population influenced Darwin’s thinking about population growth and limited resources."
+    },
+    {
+      "id": "n04",
+      "quote": "Species do not evolve towards perfection",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Nietzsche rejects the idea that evolution necessarily favors what he calls the highest types. Natural selection itself does not require a general trend toward perfection."
+    },
+    {
+      "id": "n05",
+      "quote": "flings intellect to the deuce",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Throws intelligence away or sends it to the devil."
+    },
+    {
+      "id": "n06",
+      "quote": "let it go hence!”[2]",
+      "anchor": "p1",
+      "placement": "page",
+      "type": "context",
+      "confidence": "certain",
+      "spoiler": false,
+      "title": "Luther’s hymn",
+      "note": "Ludovici identifies an allusion to A Mighty Fortress Is Our God. In the hymn worldly goods may be lost, but the kingdom remains.\n\nNietzsche substitutes the German Empire for the kingdom of God. The joke is that Germany can afford to lose its intellect as long as it keeps its political power."
+    },
+    {
+      "id": "n07",
+      "quote": "mimicry",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Imitation that makes a creature resemble something else. Nietzsche extends the image to concealment and strategic behavior."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Nietzsche · German text",
+      "url": "https://www.nietzschesource.org/eKGWB/GD"
+    },
+    {
+      "label": "Ludovici · 1911 translation",
+      "url": "https://www.gutenberg.org/files/52263/52263-h/52263-h.htm#SKIRMISHES_IN_A_WAR_WITH_THE_AGE"
+    },
+    {
+      "label": "Darwin",
+      "url": "https://plato.stanford.edu/entries/darwinism/"
+    }
+  ]
+}

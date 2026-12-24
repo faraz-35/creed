@@ -1,0 +1,46 @@
+{
+  "chapter": "fable-02.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "quote": "unattainable for the moment",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The second stage moves fulfillment into the future. The true world becomes a promise rather than a present possession."
+    },
+    {
+      "id": "n02",
+      "quote": "the sinner who repents",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The promise is extended to someone who acknowledges wrongdoing and turns away from it. Nietzsche’s model is Christian salvation."
+    },
+    {
+      "id": "n03",
+      "quote": "becomes a woman",
+      "anchor": "p2",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Nietzsche personifies truth as a seductive figure who withdraws from immediate grasp. The image also recalls the opening of Beyond Good and Evil."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Nietzsche · German text",
+      "url": "https://www.nietzschesource.org/eKGWB/GD"
+    },
+    {
+      "label": "Ludovici · 1911 translation",
+      "url": "https://www.gutenberg.org/files/52263/52263-h/52263-h.htm#REASON_IN_PHILOSOPHY"
+    }
+  ]
+}

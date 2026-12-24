@@ -1,0 +1,97 @@
+{
+  "chapter": "ancients-01.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "quote": "epigram",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A short, pointed expression. Nietzsche names concision and force as the qualities he learned from Roman prose."
+    },
+    {
+      "id": "n02",
+      "quote": "Sallust",
+      "anchor": "p1",
+      "placement": "page",
+      "type": "context",
+      "confidence": "certain",
+      "spoiler": false,
+      "title": "Gaius Sallustius Crispus",
+      "note": "A Roman historian of the first century BCE, known for The War with Catiline and The Jugurthine War. His prose is famous for compression, abrupt contrasts and archaic vocabulary.\n\nNietzsche sees a model for making few words carry a large burden of meaning."
+    },
+    {
+      "id": "n03",
+      "quote": "Corssen",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Wilhelm Paul Corssen (1820–1875), a scholar of Latin and Nietzsche’s teacher at the school of Pforta."
+    },
+    {
+      "id": "n04",
+      "quote": "ære perennius",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "foreign",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Latin for more lasting than bronze. In Odes III.30 Horace calls his poetry a monument more enduring than bronze."
+    },
+    {
+      "id": "n05",
+      "quote": "Horace",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A Roman poet of the first century BCE. His Odes combine close attention to meter and sound with compact phrasing."
+    },
+    {
+      "id": "n06",
+      "quote": "mosaic of words",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Each word affects neighboring words through placement, sound and meaning. The image describes the structure of the whole poem."
+    },
+    {
+      "id": "n07",
+      "quote": "par excellence",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "foreign",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "French for the outstanding example of its kind."
+    },
+    {
+      "id": "n08",
+      "quote": "twaddle",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Trivial or foolish talk."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Nietzsche · German text",
+      "url": "https://www.nietzschesource.org/eKGWB/GD"
+    },
+    {
+      "label": "Ludovici · 1911 translation",
+      "url": "https://www.gutenberg.org/files/52263/52263-h/52263-h.htm#THINGS_I_OWE_TO_THE_ANCIENTS"
+    }
+  ]
+}

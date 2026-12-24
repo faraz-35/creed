@@ -1,0 +1,121 @@
+{
+  "chapter": "skirmishes-37.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "quote": "stultification",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The process of making someone or something dull or foolish."
+    },
+    {
+      "id": "n02",
+      "quote": "Cæsar Borgia",
+      "anchor": "p1",
+      "placement": "page",
+      "type": "context",
+      "confidence": "certain",
+      "spoiler": false,
+      "title": "Cesare Borgia and the Renaissance",
+      "note": "Cesare Borgia (1475–1507), son of Pope Alexander VI, was a military and political leader in Renaissance Italy. Machiavelli analyzes his rise and fall in The Prince, chapter VII.\n\nNietzsche uses Borgia as a provocative test of whether a person’s historical stature can be measured by modern moral standards."
+    },
+    {
+      "id": "n03",
+      "quote": "Superman",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Ludovici’s rendering of Übermensch, also translated as overman or overhuman. Nietzsche reports a critic’s interpretation of his praise of Borgia."
+    },
+    {
+      "id": "n04",
+      "quote": "the Bund",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Der Bund, a Swiss newspaper published in Bern. Nietzsche refers to its response to Beyond Good and Evil."
+    },
+    {
+      "id": "n05",
+      "quote": "per se",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "foreign",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Latin for in itself. Nietzsche evaluates moral standards in relation to the circumstances in which they arise."
+    },
+    {
+      "id": "n06",
+      "quote": "mollification",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Softening or making gentler."
+    },
+    {
+      "id": "n07",
+      "quote": "moral impressionism",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Nietzsche’s label for an ethics highly responsive to other people’s pain. The image suggests sensitivity to fleeting impressions."
+    },
+    {
+      "id": "n08",
+      "quote": "Schopenhauer’s morality of pity",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Schopenhauer treats compassion as the source of genuinely moral action. Compare the dispute about its value in Genealogy, Preface §5."
+    },
+    {
+      "id": "n09",
+      "quote": "pathos of distance",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The felt distinction between groups or ranks, introduced in Genealogy I §2. Nietzsche also associates it here with the desire to develop an individual character."
+    },
+    {
+      "id": "n10",
+      "quote": "Herbert Spencer",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "English philosopher and sociologist who studied the development of social cooperation and the relations between egoism and altruism. Nietzsche rejects his evaluation of that development."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Nietzsche · German text",
+      "url": "https://www.nietzschesource.org/eKGWB/GD"
+    },
+    {
+      "label": "Ludovici · 1911 translation",
+      "url": "https://www.gutenberg.org/files/52263/52263-h/52263-h.htm#SKIRMISHES_IN_A_WAR_WITH_THE_AGE"
+    },
+    {
+      "label": "Genealogy · I §2",
+      "url": "#/b/genealogy/c/essay-1-02.json"
+    }
+  ]
+}

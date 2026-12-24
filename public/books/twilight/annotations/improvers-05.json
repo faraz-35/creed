@@ -1,0 +1,66 @@
+{
+  "chapter": "improvers-05.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "quote": "quite worthy of each other",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "An ironic expression. Both methods claim to improve people while using means that violate the standards they profess."
+    },
+    {
+      "id": "n02",
+      "quote": "pia fraus",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "foreign",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Latin for a pious fraud, a deception justified by an allegedly sacred or beneficial end."
+    },
+    {
+      "id": "n03",
+      "quote": "heirloom",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Something passed down through generations."
+    },
+    {
+      "id": "n04",
+      "quote": "Plato",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Compare the founding myth in Republic III, 414b–415d, sometimes called the noble lie. Nietzsche treats this as an example of a ruler using a falsehood to shape a community."
+    },
+    {
+      "id": "n05",
+      "quote": "Confucius",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Chinese thinker traditionally dated to 551–479 BCE, associated with ethical cultivation and ritual. Nietzsche groups him with other teachers without citing a specific example of deception."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Nietzsche · German text",
+      "url": "https://www.nietzschesource.org/eKGWB/GD"
+    },
+    {
+      "label": "Ludovici · 1911 translation",
+      "url": "https://www.gutenberg.org/files/52263/52263-h/52263-h.htm#THE_IMPROVERS_OF_MANKIND"
+    }
+  ]
+}

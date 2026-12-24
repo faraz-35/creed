@@ -1,0 +1,81 @@
+{
+  "chapter": "skirmishes-10.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "quote": "Apollonian and Dionysian",
+      "anchor": "p1",
+      "placement": "page",
+      "type": "context",
+      "confidence": "certain",
+      "spoiler": false,
+      "title": "Two modes of artistic excitement",
+      "note": "Apollo and Dionysus are Greek gods whom Nietzsche made central to The Birth of Tragedy. Here the Apollonian mode heightens visual imagination and the Dionysian mode intensifies the whole range of expressive powers.\n\nThe distinction concerns what the artist can do in each state. The visual artist forms an image. The Dionysian artist can pass rapidly between emotions, gestures and roles."
+    },
+    {
+      "id": "n02",
+      "quote": "histrionic",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Relating to acting or theatrical performance."
+    },
+    {
+      "id": "n03",
+      "quote": "divination",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Intuitive perception of something hidden. Here the artist quickly grasps the feeling behind an outward sign."
+    },
+    {
+      "id": "n04",
+      "quote": "every skin",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The capacity to inhabit another character’s physical bearing and emotions."
+    },
+    {
+      "id": "n05",
+      "quote": "residuum",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A remainder left after other elements have disappeared."
+    },
+    {
+      "id": "n06",
+      "quote": "muscular sense",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Awareness of bodily position and motion. Nietzsche points to the impulse to move in response to rhythm as a surviving connection between music and bodily performance."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Nietzsche · German text",
+      "url": "https://www.nietzschesource.org/eKGWB/GD"
+    },
+    {
+      "label": "Ludovici · 1911 translation",
+      "url": "https://www.gutenberg.org/files/52263/52263-h/52263-h.htm#SKIRMISHES_IN_A_WAR_WITH_THE_AGE"
+    },
+    {
+      "label": "Nietzsche’s Aesthetics",
+      "url": "https://plato.stanford.edu/entries/nietzsche-aesthetics/"
+    }
+  ]
+}

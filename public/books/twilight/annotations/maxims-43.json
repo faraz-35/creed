@@ -1,0 +1,36 @@
+{
+  "chapter": "maxims-43.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "quote": "much too right",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "likely",
+      "spoiler": false,
+      "note": "The speaker claims to be so far ahead of accepted opinion that recognition is unlikely in the present."
+    },
+    {
+      "id": "n02",
+      "quote": "laugh last",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A reversal of the proverb that the person who laughs last laughs best."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Nietzsche · German text",
+      "url": "https://www.nietzschesource.org/eKGWB/GD"
+    },
+    {
+      "label": "Ludovici · 1911 translation",
+      "url": "https://www.gutenberg.org/files/52263/52263-h/52263-h.htm#MAXIMS_AND_MISSILES"
+    }
+  ]
+}

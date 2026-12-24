@@ -1,0 +1,36 @@
+{
+  "chapter": "maxims-42.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "quote": "rungs",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The horizontal bars of a ladder on which someone steps while climbing."
+    },
+    {
+      "id": "n02",
+      "quote": "go beyond them",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "An influence or achievement can help someone advance precisely because they eventually leave it behind."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Nietzsche · German text",
+      "url": "https://www.nietzschesource.org/eKGWB/GD"
+    },
+    {
+      "label": "Ludovici · 1911 translation",
+      "url": "https://www.gutenberg.org/files/52263/52263-h/52263-h.htm#MAXIMS_AND_MISSILES"
+    }
+  ]
+}

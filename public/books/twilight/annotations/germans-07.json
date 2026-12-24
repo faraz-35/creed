@@ -1,0 +1,66 @@
+{
+  "chapter": "germans-07.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "quote": "technique",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A skill acquired through repeated practice. Nietzsche treats the handling of ideas as something that can be trained."
+    },
+    {
+      "id": "n02",
+      "quote": "light footfalls",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The pleasure of a subtle argument or a precise turn of phrase, felt almost physically like the light steps of a dancer."
+    },
+    {
+      "id": "n03",
+      "quote": "nuances",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Fine shades of difference in meaning or feeling."
+    },
+    {
+      "id": "n04",
+      "quote": "the great Kant",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Immanuel Kant (1724–1804). The insult concerns the elegance of his philosophical style. Nietzsche uses German admiration for Kant as evidence for his caricature of national taste."
+    },
+    {
+      "id": "n05",
+      "quote": "dance with the pen",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Write with precision, rhythm and freedom of movement. The metaphor completes the threefold account of education begun in §6."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Nietzsche · German text",
+      "url": "https://www.nietzschesource.org/eKGWB/GD"
+    },
+    {
+      "label": "Ludovici · 1911 translation",
+      "url": "https://www.gutenberg.org/files/52263/52263-h/52263-h.htm#THINGS_THE_GERMANS_LACK"
+    }
+  ]
+}

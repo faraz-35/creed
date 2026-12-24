@@ -17,7 +17,7 @@ export default function Home({
   const begin = flat[0];
   const b = manifest.book;
   const groups = manifest.parts.flatMap((part) => part.books);
-  const hasSections = groups.some((group) => group.roman === "Preface");
+  const hasSections = groups.some((group) => group.roman === "Preface" || !group.roman);
   const unit = hasSections ? "section" : "chapter";
 
   return (
@@ -40,7 +40,7 @@ export default function Home({
               className="btn primary"
               href={`#/b/${book}/c/${resume.file}`}
             >
-              Continue — {hasSections ? "§" : "ch. "}{resume.roman}. {resume.title}
+              Continue — {resume.roman && (hasSections ? "§" : "ch. ") + resume.roman + ". "}{resume.title}
             </a>
           )}
           {begin && (
@@ -52,8 +52,8 @@ export default function Home({
             </a>
           )}
           {hasSections && groups.slice(1).map((group) => (
-            <a key={group.roman} className="btn" href={`#/b/${book}/c/${group.chapters[0].file}`}>
-              {group.roman}
+            <a key={group.title} className="btn" href={`#/b/${book}/c/${group.chapters[0].file}`}>
+              {group.roman || group.title}
             </a>
           ))}
         </div>

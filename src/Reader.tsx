@@ -303,12 +303,15 @@ export default function Reader({
       <div className="reader" ref={bodyRef}>
         <div className="chapter-col">
           <header className="chapter-head">
-            <div className="book-label">
-              {multiPart && `Part ${doc.part} · `}
-              {doc.book_roman}. {doc.book_title}
-            </div>
+            {doc.book_title !== doc.title && (
+              <div className="book-label">
+                {multiPart && `Part ${doc.part} · `}
+                {doc.book_roman && doc.book_roman + ". "}
+                {doc.book_title}
+              </div>
+            )}
             <h1 className="chapter-title">
-              <span className="chapter-roman">{doc.roman}.</span> {doc.title}
+              {doc.roman && <span className="chapter-roman">{doc.roman}. </span>}{doc.title}
             </h1>
             {ann && (
               <button className="pill reading-mode" onClick={() => setClean((v) => !v)}>

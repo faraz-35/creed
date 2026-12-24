@@ -29,10 +29,12 @@ export default function Toc({
               <div className="toc-part-title">Part {p.roman}</div>
             )}
             {p.books.map((b) => (
-              <div key={b.roman} className="toc-book">
-                <div className="toc-book-title">
-                  {b.roman}. {b.title}
-                </div>
+              <div key={b.chapters[0].file} className="toc-book">
+                {(b.roman || b.chapters.length > 1) && (
+                  <div className="toc-book-title">
+                    {b.roman && b.roman + ". "}{b.title}
+                  </div>
+                )}
                 {b.chapters.map((c) => (
                   <a
                     key={c.file}
@@ -42,7 +44,7 @@ export default function Toc({
                     }
                     onClick={onClose}
                   >
-                    <span className="toc-roman">{c.roman}.</span>
+                    {c.roman && <span className="toc-roman">{c.roman}.</span>}
                     <span className="toc-title">{c.title}</span>
                     {annIndex.has(c.file) && <span className="loc-dot" />}
                   </a>

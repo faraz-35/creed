@@ -1,0 +1,67 @@
+{
+  "chapter": "morality-02.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "quote": "la Trappe",
+      "anchor": "p1",
+      "placement": "page",
+      "type": "context",
+      "confidence": "certain",
+      "spoiler": false,
+      "title": "The Abbey of La Trappe",
+      "note": "The French Cistercian abbey became associated with the strict reforms of Armand Jean de Rancé in the seventeenth century. The Trappist name comes from the abbey.\n\nNietzsche invokes the monastery as a place of severe discipline and withdrawal from temptation."
+    },
+    {
+      "id": "n02",
+      "quote": "ultimatum of war",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A final demand that permits no compromise."
+    },
+    {
+      "id": "n03",
+      "quote": "inability not to react",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The weakness Nietzsche diagnoses is the inability to pause or withhold a response. This makes total separation from temptation seem necessary."
+    },
+    {
+      "id": "n04",
+      "quote": "diatribes",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Bitter verbal attacks."
+    },
+    {
+      "id": "n05",
+      "quote": "impossible ascetics",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "People who regard renunciation as indispensable yet cannot sustain it. Nietzsche suspects that the most passionate denunciations arise from this conflict."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Nietzsche · German text",
+      "url": "https://www.nietzschesource.org/eKGWB/GD"
+    },
+    {
+      "label": "Ludovici · 1911 translation",
+      "url": "https://www.gutenberg.org/files/52263/52263-h/52263-h.htm#MORALITY_AS_THE_ENEMY_OF_NATURE"
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "chapter": "skirmishes-50.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "quote": "catholicity",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Breadth or universality of interest and sympathy. Here the word refers to intellectual openness."
+    },
+    {
+      "id": "n02",
+      "quote": "in praxi",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "foreign",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Latin for in practice or in actual conduct."
+    },
+    {
+      "id": "n03",
+      "quote": "hark back",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Return to an earlier idea or period."
+    },
+    {
+      "id": "n04",
+      "quote": "maudlin",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Excessively sentimental or tearfully emotional."
+    },
+    {
+      "id": "n05",
+      "quote": "a beautiful “in vain”",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The possibility that Goethe’s achievement was remarkable but failed to transform the wider culture."
+    },
+    {
+      "id": "n06",
+      "quote": "public utility",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The usefulness of something to society as a whole. Nietzsche questions whether this is an adequate way to measure exceptional achievement."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Nietzsche · German text",
+      "url": "https://www.nietzschesource.org/eKGWB/GD"
+    },
+    {
+      "label": "Ludovici · 1911 translation",
+      "url": "https://www.gutenberg.org/files/52263/52263-h/52263-h.htm#SKIRMISHES_IN_A_WAR_WITH_THE_AGE"
+    }
+  ]
+}

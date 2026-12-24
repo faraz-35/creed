@@ -1,0 +1,36 @@
+{
+  "chapter": "maxims-19.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "quote": "heaving breast",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "An outward display of intense moral feeling."
+    },
+    {
+      "id": "n02",
+      "quote": "Antisemite’s door",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "likely",
+      "spoiler": false,
+      "note": "Nietzsche addresses an agitator who advertises virtue while envying the advantages he attributes to others. The image of nailing a notice to a door also evokes Luther’s theses."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Nietzsche · German text",
+      "url": "https://www.nietzschesource.org/eKGWB/GD"
+    },
+    {
+      "label": "Ludovici · 1911 translation",
+      "url": "https://www.gutenberg.org/files/52263/52263-h/52263-h.htm#MAXIMS_AND_MISSILES"
+    }
+  ]
+}

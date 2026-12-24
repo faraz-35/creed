@@ -1,0 +1,87 @@
+{
+  "chapter": "skirmishes-07.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "quote": "note-book psychology",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Recording observations deliberately as material for later writing. Nietzsche thinks the effort to collect details can alter the experience being observed."
+    },
+    {
+      "id": "n02",
+      "quote": "evil eye",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The traditional idea of a harmful gaze becomes an image of self-consciousness spoiling direct experience."
+    },
+    {
+      "id": "n03",
+      "quote": "camera obscura",
+      "anchor": "p1",
+      "placement": "page",
+      "type": "context",
+      "confidence": "certain",
+      "spoiler": false,
+      "title": "The dark chamber",
+      "note": "A camera obscura admits light through a small opening and projects an image onto a surface. Artists have used it as an aid to drawing.\n\nNietzsche uses it for the mind’s largely unconscious selection and arrangement of experience. The finished impression reaches awareness after the filtering has occurred."
+    },
+    {
+      "id": "n04",
+      "quote": "daubs",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Crude patches of paint or badly executed pictures."
+    },
+    {
+      "id": "n05",
+      "quote": "garish",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Overly bright or showy."
+    },
+    {
+      "id": "n06",
+      "quote": "Goncourts",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Edmond and Jules de Goncourt, French writers whose journal and novels are rich in observed details. Nietzsche mocks their method of gathering impressions."
+    },
+    {
+      "id": "n07",
+      "quote": "fatalism",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Here a passive submission to whatever happens to be given. Nietzsche expects an artist to select and transform the material."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Nietzsche · German text",
+      "url": "https://www.nietzschesource.org/eKGWB/GD"
+    },
+    {
+      "label": "Ludovici · 1911 translation",
+      "url": "https://www.gutenberg.org/files/52263/52263-h/52263-h.htm#SKIRMISHES_IN_A_WAR_WITH_THE_AGE"
+    }
+  ]
+}

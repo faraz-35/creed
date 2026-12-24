@@ -1,0 +1,46 @@
+{
+  "chapter": "skirmishes-15.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "quote": "Casuistry",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Reasoning about particular cases of conduct, especially cases where a general rule does not settle the matter."
+    },
+    {
+      "id": "n02",
+      "quote": "disinterested person",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Someone supposedly free from personal advantage. Nietzsche asks whether the feeling of superiority might itself be a reward."
+    },
+    {
+      "id": "n03",
+      "quote": "more humane type",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The politician who seeks an advantage still treats other people as participants in the same world of interests."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Nietzsche · German text",
+      "url": "https://www.nietzschesource.org/eKGWB/GD"
+    },
+    {
+      "label": "Ludovici · 1911 translation",
+      "url": "https://www.gutenberg.org/files/52263/52263-h/52263-h.htm#SKIRMISHES_IN_A_WAR_WITH_THE_AGE"
+    }
+  ]
+}

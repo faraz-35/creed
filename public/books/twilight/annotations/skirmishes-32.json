@@ -1,0 +1,66 @@
+{
+  "chapter": "skirmishes-32.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "quote": "desiderata",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "foreign",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Latin for things desired or considered necessary. Here it means the collection of imagined human ideals."
+    },
+    {
+      "id": "n02",
+      "quote": "nonentity",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Something without reality or substance."
+    },
+    {
+      "id": "n03",
+      "quote": "quaffed goblets",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Cups emptied by drinking deeply. Nietzsche pictures ideals as the residue left after intense activity."
+    },
+    {
+      "id": "n04",
+      "quote": "partie honteuse",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "foreign",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "French for the shameful part. The expression can also refer euphemistically to the genitals. Compare Genealogy I §1."
+    },
+    {
+      "id": "n05",
+      "quote": "phantom of desires",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A figure constructed from wishes about what humanity ought to be. Nietzsche contrasts it with people confronting actual problems through action."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Nietzsche · German text",
+      "url": "https://www.nietzschesource.org/eKGWB/GD"
+    },
+    {
+      "label": "Ludovici · 1911 translation",
+      "url": "https://www.gutenberg.org/files/52263/52263-h/52263-h.htm#SKIRMISHES_IN_A_WAR_WITH_THE_AGE"
+    }
+  ]
+}

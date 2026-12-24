@@ -1,0 +1,80 @@
+{
+  "chapter": "skirmishes-47.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "quote": "the altar ol good taste",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A printing error for the altar of good taste. The metaphor presents cultivation as a demanding practice involving sacrifices."
+    },
+    {
+      "id": "n02",
+      "quote": "seventeenth century in France",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The court of Louis XIV and the culture of French salons supply Nietzsche with examples of carefully regulated manners and style."
+    },
+    {
+      "id": "n03",
+      "quote": "let himself go",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "To abandon restraint or attention to one’s bearing. Nietzsche imagines habits practiced even without an audience."
+    },
+    {
+      "id": "n04",
+      "quote": "Cicero",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The Roman orator and philosopher visited Athens in the first century BCE. In On the Nature of the Gods I.79, Cicero’s speaker Cotta recalls finding very few beautiful young men in Athens. Nietzsche’s comparison of men and women is a separate claim."
+    },
+    {
+      "id": "n05",
+      "quote": "the body must be persuaded first",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The idea that repeated actions and habits of posture shape character. Nietzsche gives priority to training embodied conduct over cultivating feelings alone."
+    },
+    {
+      "id": "n06",
+      "quote": "demeanour",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Outward bearing, manners or behavior."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Nietzsche · German text",
+      "url": "https://www.nietzschesource.org/eKGWB/GD"
+    },
+    {
+      "label": "Ludovici · 1911 translation",
+      "url": "https://www.gutenberg.org/files/52263/52263-h/52263-h.htm#SKIRMISHES_IN_A_WAR_WITH_THE_AGE"
+    },
+    {
+      "label": "Cicero · On the Nature of the Gods I",
+      "url": "https://en.wikisource.org/wiki/On_the_Nature_of_the_Gods_(Yonge)/Book_1"
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "chapter": "skirmishes-02.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "quote": "Renan",
+      "anchor": "p1",
+      "placement": "page",
+      "type": "context",
+      "confidence": "certain",
+      "spoiler": false,
+      "title": "Ernest Renan (1823–1892)",
+      "note": "The French historian trained for the priesthood before leaving the seminary. His Life of Jesus (1863) treated Jesus as a historical person and provoked controversy.\n\nNietzsche argues that Renan’s manner of thought still reflects his religious education. The question of inherited commitments returns in §5."
+    },
+    {
+      "id": "n02",
+      "quote": "original sin",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The Christian doctrine of a fallen human condition. Nietzsche jokingly makes theology itself the corruption of reason."
+    },
+    {
+      "id": "n03",
+      "quote": "science is democratic",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The methods of inquiry can be learned and applied by many people. Nietzsche contrasts this with Renan’s aspiration to an intellectual aristocracy."
+    },
+    {
+      "id": "n04",
+      "quote": "gospel of the humble",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A reference to Christian praise of the meek and lowly, as in Matthew 5:3–5."
+    },
+    {
+      "id": "n05",
+      "quote": "forte",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A particular strength or talent."
+    },
+    {
+      "id": "n06",
+      "quote": "unctuous",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Excessively smooth, flattering or self-satisfied."
+    },
+    {
+      "id": "n07",
+      "quote": "enervating",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Draining strength or energy."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Nietzsche · German text",
+      "url": "https://www.nietzschesource.org/eKGWB/GD"
+    },
+    {
+      "label": "Ludovici · 1911 translation",
+      "url": "https://www.gutenberg.org/files/52263/52263-h/52263-h.htm#SKIRMISHES_IN_A_WAR_WITH_THE_AGE"
+    }
+  ]
+}

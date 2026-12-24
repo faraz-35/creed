@@ -1,0 +1,111 @@
+{
+  "chapter": "skirmishes-44.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "quote": "explosive material",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "An image of energy stored across generations and suddenly released through a particular person or event."
+    },
+    {
+      "id": "n02",
+      "quote": "fortuitous",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Happening by chance."
+    },
+    {
+      "id": "n03",
+      "quote": "Zeitgeist",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "foreign",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "German for the spirit of the age, the attitudes and tendencies characteristic of a period."
+    },
+    {
+      "id": "n04",
+      "quote": "Napoleon",
+      "anchor": "p1",
+      "placement": "page",
+      "type": "context",
+      "confidence": "certain",
+      "spoiler": false,
+      "title": "Napoleon and the Revolution",
+      "note": "Napoleon Bonaparte rose through the French revolutionary army, seized power in 1799 and became emperor in 1804. Nietzsche sees his concentrated authority as at odds with the political ideals of the Revolution.\n\nThe example illustrates Nietzsche’s distinction between long-term conditions that produce an exceptional person and the immediate occasion for their appearance."
+    },
+    {
+      "id": "n05",
+      "quote": "theory of environment",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Explanations of a person’s achievements through social circumstances and historical surroundings. Nietzsche disputes the priority given to the immediate environment."
+    },
+    {
+      "id": "n06",
+      "quote": "Buckle",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Henry Thomas Buckle, author of History of Civilization in England. He sought broad laws of historical development in collective conditions."
+    },
+    {
+      "id": "n07",
+      "quote": "Carlyle",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Thomas Carlyle’s lectures on heroes present exceptional individuals as decisive forces in history. Nietzsche calls this approach religious because it invites hero worship."
+    },
+    {
+      "id": "n08",
+      "quote": "sterility",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Inability to produce new growth. Nietzsche pictures a great age as consuming resources that will be depleted afterward."
+    },
+    {
+      "id": "n09",
+      "quote": "squanderer",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Someone who spends lavishly or wastefully. Nietzsche describes genius as an involuntary expenditure of energy that others interpret as self-sacrifice."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Nietzsche · German text",
+      "url": "https://www.nietzschesource.org/eKGWB/GD"
+    },
+    {
+      "label": "Ludovici · 1911 translation",
+      "url": "https://www.gutenberg.org/files/52263/52263-h/52263-h.htm#SKIRMISHES_IN_A_WAR_WITH_THE_AGE"
+    },
+    {
+      "label": "Genealogy · I §16",
+      "url": "#/b/genealogy/c/essay-1-16.json"
+    }
+  ]
+}

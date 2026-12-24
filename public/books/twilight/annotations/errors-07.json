@@ -1,0 +1,81 @@
+{
+  "chapter": "errors-07.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "quote": "egregious",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Outstandingly bad or shocking."
+    },
+    {
+      "id": "n02",
+      "quote": "inculcating",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Instilling an idea through repeated teaching."
+    },
+    {
+      "id": "n03",
+      "quote": "trace responsibility home",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Identify a person to whom the blame can be assigned."
+    },
+    {
+      "id": "n04",
+      "quote": "innocence of Becoming",
+      "anchor": "p1",
+      "placement": "page",
+      "type": "context",
+      "confidence": "certain",
+      "spoiler": false,
+      "title": "A world without cosmic blame",
+      "note": "Becoming means the unfolding of events. Nietzsche calls it innocent when events are understood without treating existence as the outcome of a guilty choice.\n\nHis account of free will begins with the desire to judge and punish. Compare Genealogy II §4, where he argues that retaliation preceded the idea that an offender could have acted otherwise."
+    },
+    {
+      "id": "n05",
+      "quote": "moral order of things",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A belief that the world is arranged so that actions receive their deserved rewards and punishments."
+    },
+    {
+      "id": "n06",
+      "quote": "metaphysics of the hangman",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A polemical description of a worldview that gives punishment a cosmic justification. The hangman represents the authority to judge and execute."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Nietzsche · German text",
+      "url": "https://www.nietzschesource.org/eKGWB/GD"
+    },
+    {
+      "label": "Ludovici · 1911 translation",
+      "url": "https://www.gutenberg.org/files/52263/52263-h/52263-h.htm#THE_FOUR_GREAT_ERRORS"
+    },
+    {
+      "label": "Genealogy · II §4",
+      "url": "#/b/genealogy/c/essay-2-04.json"
+    }
+  ]
+}

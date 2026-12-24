@@ -1,0 +1,76 @@
+{
+  "chapter": "errors-05.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "quote": "something familiar",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The unknown has a disturbing quality. Recognizing a familiar pattern can produce relief before the explanation has been tested."
+    },
+    {
+      "id": "n02",
+      "quote": "punctiliousness",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Careful attention to details or standards."
+    },
+    {
+      "id": "n03",
+      "quote": "criterion of truth",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A test for deciding what is true. Nietzsche describes people treating the comfort of an explanation as evidence for it."
+    },
+    {
+      "id": "n04",
+      "quote": "educe",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Draw out or bring to light."
+    },
+    {
+      "id": "n05",
+      "quote": "posited",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Put forward or assumed to exist."
+    },
+    {
+      "id": "n06",
+      "quote": "postulating causes",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Repeatedly selecting the same class of explanations. The final examples suggest how a person’s occupation or concerns can narrow the range of causes they consider."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Nietzsche · German text",
+      "url": "https://www.nietzschesource.org/eKGWB/GD"
+    },
+    {
+      "label": "Ludovici · 1911 translation",
+      "url": "https://www.gutenberg.org/files/52263/52263-h/52263-h.htm#THE_FOUR_GREAT_ERRORS"
+    }
+  ]
+}

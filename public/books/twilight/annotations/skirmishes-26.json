@@ -1,0 +1,56 @@
+{
+  "chapter": "skirmishes-26.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "quote": "garrulous",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Excessively talkative. Nietzsche imagines the deepest experiences as resistant to expression."
+    },
+    {
+      "id": "n02",
+      "quote": "wehave",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A printing error for we have. The claim is that experience becomes easy to describe only after some distance has been gained from it."
+    },
+    {
+      "id": "n03",
+      "quote": "vulgarised",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Made common or ordinary. Nietzsche plays on the fact that shared language must use terms recognizable to many people."
+    },
+    {
+      "id": "n04",
+      "quote": "moral code",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The mock attribution turns an argument for silence into a rule for philosophers. The period label for deaf people is now outdated."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Nietzsche · German text",
+      "url": "https://www.nietzschesource.org/eKGWB/GD"
+    },
+    {
+      "label": "Ludovici · 1911 translation",
+      "url": "https://www.gutenberg.org/files/52263/52263-h/52263-h.htm#SKIRMISHES_IN_A_WAR_WITH_THE_AGE"
+    }
+  ]
+}

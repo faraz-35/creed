@@ -1,0 +1,76 @@
+{
+  "chapter": "skirmishes-42.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "quote": "uprightness",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Honesty or integrity."
+    },
+    {
+      "id": "n02",
+      "quote": "hypocrisy forthwith becomes innocent",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The person comes to believe what it was initially useful to pretend. Compare the distinction between deliberate deception and divided convictions in §18."
+    },
+    {
+      "id": "n03",
+      "quote": "Kantingly",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A mocking coinage meaning in the manner of Kant."
+    },
+    {
+      "id": "n04",
+      "quote": "truths of practical reason",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Kant distinguishes theoretical knowledge from commitments of practical reason. Nietzsche suspects that moral necessities determine in advance which conclusions philosophers will accept."
+    },
+    {
+      "id": "n05",
+      "quote": "public sanction",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Public authorization or approval."
+    },
+    {
+      "id": "n06",
+      "quote": "Thou shalt not lie",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A moral prohibition recast as a warning about the professional cost of telling an unwelcome truth."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Nietzsche · German text",
+      "url": "https://www.nietzschesource.org/eKGWB/GD"
+    },
+    {
+      "label": "Ludovici · 1911 translation",
+      "url": "https://www.gutenberg.org/files/52263/52263-h/52263-h.htm#SKIRMISHES_IN_A_WAR_WITH_THE_AGE"
+    }
+  ]
+}

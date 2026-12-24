@@ -1,0 +1,77 @@
+{
+  "chapter": "germans-06.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "quote": "learn to see",
+      "anchor": "p1",
+      "placement": "page",
+      "type": "context",
+      "confidence": "certain",
+      "spoiler": false,
+      "title": "A discipline of attention",
+      "note": "Seeing includes waiting, suspending judgment and considering a case from several sides. The learner must be able to let a new impression arrive without immediately responding.\n\nThis is the first of three skills. Thinking and speaking or writing follow in §7."
+    },
+    {
+      "id": "n02",
+      "quote": "obstructing and isolating instincts",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The powers to block an immediate response and separate one impression from others. Compare active forgetting in Genealogy II §1."
+    },
+    {
+      "id": "n03",
+      "quote": "not to wish to see",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The capacity to decline an invitation to look or to postpone deciding what something means."
+    },
+    {
+      "id": "n04",
+      "quote": "refractory",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Resistant to direction or control."
+    },
+    {
+      "id": "n05",
+      "quote": "hostile calm",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A guarded attitude that permits inspection before acceptance."
+    },
+    {
+      "id": "n06",
+      "quote": "“objectivity” of modern times",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Nietzsche criticizes indiscriminate openness to every impression. Compare his positive account of controlling several perspectives in Genealogy III §12."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Nietzsche · German text",
+      "url": "https://www.nietzschesource.org/eKGWB/GD"
+    },
+    {
+      "label": "Ludovici · 1911 translation",
+      "url": "https://www.gutenberg.org/files/52263/52263-h/52263-h.htm#THINGS_THE_GERMANS_LACK"
+    }
+  ]
+}

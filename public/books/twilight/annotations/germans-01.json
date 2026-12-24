@@ -1,0 +1,87 @@
+{
+  "chapter": "germans-01.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "quote": "home-truths",
+      "anchor": "p2",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Unpleasant facts about someone that they may prefer not to hear."
+    },
+    {
+      "id": "n02",
+      "quote": "prodigality",
+      "anchor": "p2",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Extravagance or lavish spending. Nietzsche treats accumulated cultural ability as wealth that a nation can spend."
+    },
+    {
+      "id": "n03",
+      "quote": "reciprocity of duties",
+      "anchor": "p2",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Mutual obligations, each party accepting responsibilities toward the other."
+    },
+    {
+      "id": "n04",
+      "quote": "a spur than of a brake",
+      "anchor": "p2",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "An incentive to greater activity rather than a restraint. Nietzsche finds German seriousness more in need of encouragement than control."
+    },
+    {
+      "id": "n05",
+      "quote": "stultifies",
+      "anchor": "p3",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Makes someone dull or less capable of independent thought."
+    },
+    {
+      "id": "n06",
+      "quote": "Germany, Germany above all.”[1]",
+      "anchor": "p3",
+      "placement": "page",
+      "type": "context",
+      "confidence": "certain",
+      "spoiler": false,
+      "title": "The Song of the Germans",
+      "note": "Ludovici’s note identifies the opening of Das Lied der Deutschen, written by Hoffmann von Fallersleben in 1841 to a melody by Haydn. The original song called for unity among divided German states.\n\nNietzsche takes the line as a slogan for political preoccupation after unification in 1871. Compare Genealogy III §26."
+    },
+    {
+      "id": "n07",
+      "quote": "Bismarck",
+      "anchor": "p3",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Otto von Bismarck, architect of German unification and imperial chancellor. Nietzsche’s joke answers questions about poets and philosophers with the name of a statesman."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Nietzsche · German text",
+      "url": "https://www.nietzschesource.org/eKGWB/GD"
+    },
+    {
+      "label": "Ludovici · 1911 translation",
+      "url": "https://www.gutenberg.org/files/52263/52263-h/52263-h.htm#THINGS_THE_GERMANS_LACK"
+    }
+  ]
+}

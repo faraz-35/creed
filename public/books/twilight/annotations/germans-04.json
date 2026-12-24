@@ -1,0 +1,78 @@
+{
+  "chapter": "germans-04.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "quote": "modicum",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A limited supply or small amount."
+    },
+    {
+      "id": "n02",
+      "quote": "parliamentarism",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A political system centered on parliamentary government and debate."
+    },
+    {
+      "id": "n03",
+      "quote": "“culture-state”[2]",
+      "anchor": "p1",
+      "placement": "page",
+      "type": "context",
+      "confidence": "certain",
+      "spoiler": false,
+      "title": "Kultur-Staat",
+      "note": "The German term denotes a state that claims to foster or embody culture. Ludovici’s note identifies it as a contemporary expression.\n\nNietzsche treats artistic and intellectual creation as competing with the state for finite resources and attention."
+    },
+    {
+      "id": "n04",
+      "quote": "Goethe’s heart opened",
+      "anchor": "p1",
+      "placement": "page",
+      "type": "context",
+      "confidence": "certain",
+      "spoiler": false,
+      "title": "Goethe and Napoleon",
+      "note": "Goethe met Napoleon at Erfurt in 1808 and admired his abilities. The Wars of Liberation were the campaigns of 1813–1815 against Napoleonic domination.\n\nNietzsche invokes Goethe’s resistance to patriotic enthusiasm as an example of cultural allegiance crossing political boundaries."
+    },
+    {
+      "id": "n05",
+      "quote": "centre of gravity",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The place where intellectual activity is concentrated. Nietzsche argues that Paris has taken over a role formerly played by Germany."
+    },
+    {
+      "id": "n06",
+      "quote": "Heinrich Heine",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "German poet and critic (1797–1856) who spent much of his life in Paris. His work connects the two cultural centers Nietzsche contrasts."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Nietzsche · German text",
+      "url": "https://www.nietzschesource.org/eKGWB/GD"
+    },
+    {
+      "label": "Ludovici · 1911 translation",
+      "url": "https://www.gutenberg.org/files/52263/52263-h/52263-h.htm#THINGS_THE_GERMANS_LACK"
+    }
+  ]
+}

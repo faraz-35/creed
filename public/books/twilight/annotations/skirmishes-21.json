@@ -1,0 +1,61 @@
+{
+  "chapter": "skirmishes-21.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "quote": "European event",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A figure whose influence extends beyond a single nation. Nietzsche uses the same expression for Goethe in §49."
+    },
+    {
+      "id": "n02",
+      "quote": "nihilistic depreciation",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A lowering of the value assigned to life. Nietzsche thinks Schopenhauer uses admired human achievements to support this evaluation."
+    },
+    {
+      "id": "n03",
+      "quote": "denial, of the “will”",
+      "anchor": "p1",
+      "placement": "page",
+      "type": "context",
+      "confidence": "certain",
+      "spoiler": false,
+      "title": "Schopenhauer’s account of deliverance",
+      "note": "For Arthur Schopenhauer, the underlying will is a relentless striving that produces suffering. Aesthetic contemplation can suspend its pressure temporarily. Compassion and ascetic renunciation have a further ethical significance.\n\nNietzsche disputes the interpretation of these achievements as steps toward release from striving. He treats them as expressions of vitality."
+    },
+    {
+      "id": "n04",
+      "quote": "appetisers",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Things that stimulate a desire for something more. Nietzsche mocks the idea that beauty or knowledge might be valued as a taste of eventual salvation."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Nietzsche · German text",
+      "url": "https://www.nietzschesource.org/eKGWB/GD"
+    },
+    {
+      "label": "Ludovici · 1911 translation",
+      "url": "https://www.gutenberg.org/files/52263/52263-h/52263-h.htm#SKIRMISHES_IN_A_WAR_WITH_THE_AGE"
+    },
+    {
+      "label": "Nietzsche’s Aesthetics",
+      "url": "https://plato.stanford.edu/entries/nietzsche-aesthetics/"
+    }
+  ]
+}

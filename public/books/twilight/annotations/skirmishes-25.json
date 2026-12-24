@@ -1,0 +1,46 @@
+{
+  "chapter": "skirmishes-25.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "quote": "amiable",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Friendly and pleasant."
+    },
+    {
+      "id": "n02",
+      "quote": "noble hospitality",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The image of a house with shutters suggests that intimacy requires discretion and the ability to reserve attention for particular guests."
+    },
+    {
+      "id": "n03",
+      "quote": "somebodies",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "People of distinction or special importance to the host."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Nietzsche · German text",
+      "url": "https://www.nietzschesource.org/eKGWB/GD"
+    },
+    {
+      "label": "Ludovici · 1911 translation",
+      "url": "https://www.gutenberg.org/files/52263/52263-h/52263-h.htm#SKIRMISHES_IN_A_WAR_WITH_THE_AGE"
+    }
+  ]
+}

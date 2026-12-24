@@ -1,0 +1,67 @@
+{
+  "chapter": "skirmishes-30.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "quote": "savage instincts lulled",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "An echo of Goethe’s Faust I, in the study scene where Faust returns from a walk and describes the quieting of his wild impulses."
+    },
+    {
+      "id": "n02",
+      "quote": "sea-baths",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Bathing at the seaside, a popular form of recreation and health tourism in nineteenth-century Europe."
+    },
+    {
+      "id": "n03",
+      "quote": "Bayreuth",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The German town where Wagner founded a festival dedicated to his stage works. Nietzsche places it among the holiday destinations of exhausted city dwellers."
+    },
+    {
+      "id": "n04",
+      "quote": "foolishness[5]",
+      "anchor": "p1",
+      "placement": "page",
+      "type": "context",
+      "confidence": "certain",
+      "spoiler": false,
+      "title": "Wagner · Parsifal",
+      "note": "Ludovici’s note points to Parsifal, Wagner’s final stage work. Its hero is the pure fool who comes to understand suffering through compassion.\n\nNietzsche turns the religious figure into a joke about art as a restorative for tired people."
+    },
+    {
+      "id": "n05",
+      "quote": "pick-me-up",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Something that refreshes or restores energy."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Nietzsche · German text",
+      "url": "https://www.nietzschesource.org/eKGWB/GD"
+    },
+    {
+      "label": "Ludovici · 1911 translation",
+      "url": "https://www.gutenberg.org/files/52263/52263-h/52263-h.htm#SKIRMISHES_IN_A_WAR_WITH_THE_AGE"
+    }
+  ]
+}

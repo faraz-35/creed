@@ -1,0 +1,96 @@
+{
+  "chapter": "ancients-03.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "quote": "rout up",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Hunt out or uncover."
+    },
+    {
+      "id": "n02",
+      "quote": "golden means",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "An echo of Aristotle’s account of virtue as a mean between extremes in Nicomachean Ethics II.6."
+    },
+    {
+      "id": "n03",
+      "quote": "exalted simplicity",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The phrase recalls Johann Joachim Winckelmann’s praise of noble simplicity and quiet grandeur in Greek art."
+    },
+    {
+      "id": "n04",
+      "quote": "niaiserie allemande",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "foreign",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "French for German foolishness or naïveté."
+    },
+    {
+      "id": "n05",
+      "quote": "inner explosive material",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The desire for power and distinction that Nietzsche thinks Greek institutions had to channel into regulated competition."
+    },
+    {
+      "id": "n06",
+      "quote": "self-glorification",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Public celebration of one’s own excellence. Festivals and artistic contests become ways to display superiority."
+    },
+    {
+      "id": "n07",
+      "quote": "agonal instinct",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The impulse to compete, from Greek agōn, contest. Compare the account of Socratic questioning as a new contest in The Problem of Socrates §8."
+    },
+    {
+      "id": "n08",
+      "quote": "Polls",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A printing error for Polis, the Greek city-state. Nietzsche sees the city’s political life and traditions as part of the older culture challenged by Socrates."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Nietzsche · German text",
+      "url": "https://www.nietzschesource.org/eKGWB/GD"
+    },
+    {
+      "label": "Ludovici · 1911 translation",
+      "url": "https://www.gutenberg.org/files/52263/52263-h/52263-h.htm#THINGS_I_OWE_TO_THE_ANCIENTS"
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "chapter": "improvers-01.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "quote": "Beyond Good and Evil",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The title of Nietzsche’s 1886 book. Here the phrase means stepping outside the usual moral classifications to investigate how they arise."
+    },
+    {
+      "id": "n02",
+      "quote": "moral facts",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The claim concerns whether goodness and evil are properties of things independently of a judging perspective. Nietzsche treats moral judgments as interpretations."
+    },
+    {
+      "id": "n03",
+      "quote": "sign code",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A system of clues. A moral rule may reveal what a society fears, desires or needs even when its stated justification is misleading."
+    },
+    {
+      "id": "n04",
+      "quote": "symptomatology",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The study of symptoms. Nietzsche uses the medical analogy to read values as evidence of underlying conditions."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Nietzsche · German text",
+      "url": "https://www.nietzschesource.org/eKGWB/GD"
+    },
+    {
+      "label": "Ludovici · 1911 translation",
+      "url": "https://www.gutenberg.org/files/52263/52263-h/52263-h.htm#THE_IMPROVERS_OF_MANKIND"
+    }
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "chapter": "morality-05.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "quote": "sacrosanct",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Treated as sacred and beyond criticism."
+    },
+    {
+      "id": "n02",
+      "quote": "mutiny against life",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A rebellion by a living creature against the conditions of its own existence. The contradiction recalls Genealogy III §§11–13."
+    },
+    {
+      "id": "n03",
+      "quote": "placed outside life",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The argument from The Problem of Socrates §2 returns. A judge of life as a whole would need an impossible standpoint outside it."
+    },
+    {
+      "id": "n04",
+      "quote": "optics of life",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The perspective supplied by a person’s own way of living. Even a condemnation of life expresses a particular condition of life."
+    },
+    {
+      "id": "n05",
+      "quote": "The Denial of the Will to Life",
+      "anchor": "p1",
+      "placement": "page",
+      "type": "context",
+      "confidence": "certain",
+      "spoiler": false,
+      "title": "Schopenhauer’s denial of the will",
+      "note": "Schopenhauer sees striving as a source of recurring dissatisfaction. In The World as Will and Representation, book IV, he describes the possibility of release through a turning away from the will to live.\n\nNietzsche interprets this as an expression of exhaustion elevated into a moral demand."
+    },
+    {
+      "id": "n06",
+      "quote": "imperative",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A command or demand that claims authority over conduct."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Nietzsche · German text",
+      "url": "https://www.nietzschesource.org/eKGWB/GD"
+    },
+    {
+      "label": "Ludovici · 1911 translation",
+      "url": "https://www.gutenberg.org/files/52263/52263-h/52263-h.htm#MORALITY_AS_THE_ENEMY_OF_NATURE"
+    },
+    {
+      "label": "Schopenhauer",
+      "url": "https://plato.stanford.edu/entries/schopenhauer/"
+    },
+    {
+      "label": "Genealogy · III §13",
+      "url": "#/b/genealogy/c/essay-3-13.json"
+    }
+  ]
+}

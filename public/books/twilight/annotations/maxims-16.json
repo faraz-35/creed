@@ -1,0 +1,36 @@
+{
+  "chapter": "maxims-16.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "quote": "pudeurs",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "foreign",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "French for modest feelings, scruples or sensitivities about exposing something intimate."
+    },
+    {
+      "id": "n02",
+      "quote": "Among women",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Nietzsche stages a teasing exchange in which truth appears as a violation of privacy. The voice is a literary caricature."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Nietzsche · German text",
+      "url": "https://www.nietzschesource.org/eKGWB/GD"
+    },
+    {
+      "label": "Ludovici · 1911 translation",
+      "url": "https://www.gutenberg.org/files/52263/52263-h/52263-h.htm#MAXIMS_AND_MISSILES"
+    }
+  ]
+}

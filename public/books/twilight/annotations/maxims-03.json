@@ -1,0 +1,41 @@
+{
+  "chapter": "maxims-03.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "quote": "Aristotle",
+      "anchor": "p1",
+      "placement": "page",
+      "type": "context",
+      "confidence": "certain",
+      "spoiler": false,
+      "title": "Politics I.2",
+      "note": "Aristotle describes someone who lives outside a political community by nature as either a beast or a god. The beast falls below social life, while the god needs nothing from it.\n\nNietzsche makes the solitary philosopher both animal and god, combining bodily existence with an unusual independence."
+    },
+    {
+      "id": "n02",
+      "quote": "third alternative",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The joke is that the missing third possibility combines the other two."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Nietzsche · German text",
+      "url": "https://www.nietzschesource.org/eKGWB/GD"
+    },
+    {
+      "label": "Ludovici · 1911 translation",
+      "url": "https://www.gutenberg.org/files/52263/52263-h/52263-h.htm#MAXIMS_AND_MISSILES"
+    },
+    {
+      "label": "Aristotle’s Political Theory",
+      "url": "https://plato.stanford.edu/entries/aristotle-politics/"
+    }
+  ]
+}

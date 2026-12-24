@@ -1,0 +1,40 @@
+{
+  "chapter": "maxims-31.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "quote": "trodden worm",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A creature that has been stepped on. Its shrinking posture reduces the chance of a second injury."
+    },
+    {
+      "id": "n02",
+      "quote": "Humility",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A protective response is given the name of a virtue. Compare the workshop of ideals in Genealogy I §14."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Nietzsche · German text",
+      "url": "https://www.nietzschesource.org/eKGWB/GD"
+    },
+    {
+      "label": "Ludovici · 1911 translation",
+      "url": "https://www.gutenberg.org/files/52263/52263-h/52263-h.htm#MAXIMS_AND_MISSILES"
+    },
+    {
+      "label": "Genealogy · I §14",
+      "url": "#/b/genealogy/c/essay-1-14.json"
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "chapter": "socrates-08.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "quote": "Agon",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "foreign",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Greek agōn, a contest or competition. Athletic, poetic and political contests were prominent in Greek public life."
+    },
+    {
+      "id": "n02",
+      "quote": "fencing-master",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A teacher of swordsmanship. Socrates makes answering questions into a new kind of competitive skill."
+    },
+    {
+      "id": "n03",
+      "quote": "a great erotic",
+      "anchor": "p1",
+      "placement": "page",
+      "type": "context",
+      "confidence": "certain",
+      "spoiler": false,
+      "title": "Socrates and eros",
+      "note": "Eros means love or desire. Plato’s Symposium presents Socrates as a compelling figure whose conversations attract young men, especially Alcibiades.\n\nNietzsche connects the attraction of intellectual competition with the erotic life of Athenian society."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Nietzsche · German text",
+      "url": "https://www.nietzschesource.org/eKGWB/GD"
+    },
+    {
+      "label": "Ludovici · 1911 translation",
+      "url": "https://www.gutenberg.org/files/52263/52263-h/52263-h.htm#THE_PROBLEM_OF_SOCRATES"
+    },
+    {
+      "label": "Socrates",
+      "url": "https://plato.stanford.edu/entries/socrates/"
+    }
+  ]
+}

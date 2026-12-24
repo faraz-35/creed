@@ -1,0 +1,81 @@
+{
+  "chapter": "skirmishes-24.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "quote": "L’Art pour l’Art",
+      "anchor": "p1",
+      "placement": "page",
+      "type": "context",
+      "confidence": "certain",
+      "spoiler": false,
+      "title": "Art for art’s sake",
+      "note": "The French slogan expresses the independence of art from moral instruction and practical demands. It is associated with nineteenth-century writers such as Théophile Gautier.\n\nNietzsche asks whether rejecting moral instruction also removes every purpose. His answer turns on the way art selects and emphasizes certain possibilities of life."
+    },
+    {
+      "id": "n02",
+      "quote": "a snake which bites its own tail",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The image of a circle suggests a definition that repeats itself without explaining why art matters."
+    },
+    {
+      "id": "n03",
+      "quote": "valuations",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Judgments of worth. A portrait or tragedy can make a quality seem admirable simply by giving it prominence."
+    },
+    {
+      "id": "n04",
+      "quote": "free one from the Will",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Schopenhauer’s interpretation of aesthetic experience as a temporary release from striving. Nietzsche asks what the tragic artist actively communicates instead."
+    },
+    {
+      "id": "n05",
+      "quote": "Saturnalia",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A Roman festival honoring Saturn, characterized by celebration and temporary reversals of ordinary roles. Nietzsche imagines the courage and combativeness of the spectator finding an occasion for celebration in tragedy."
+    },
+    {
+      "id": "n06",
+      "quote": "sweetest cruelty",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The pleasure of confronting a painful spectacle with a sense of courage. Compare the account of tragic feeling in Things I Owe to the Ancients §5."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Nietzsche · German text",
+      "url": "https://www.nietzschesource.org/eKGWB/GD"
+    },
+    {
+      "label": "Ludovici · 1911 translation",
+      "url": "https://www.gutenberg.org/files/52263/52263-h/52263-h.htm#SKIRMISHES_IN_A_WAR_WITH_THE_AGE"
+    },
+    {
+      "label": "Nietzsche’s Aesthetics",
+      "url": "https://plato.stanford.edu/entries/nietzsche-aesthetics/"
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "chapter": "socrates-10.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "quote": "de rigueur",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "foreign",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "French for required by convention or strictly obligatory."
+    },
+    {
+      "id": "n02",
+      "quote": "last shift",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A final expedient when other options have failed."
+    },
+    {
+      "id": "n03",
+      "quote": "pathological condition",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A state of disorder or illness. Nietzsche treats the insistence on rational control as evidence of an underlying crisis."
+    },
+    {
+      "id": "n04",
+      "quote": "light of day",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Reason is compared to a light trained continuously on every impulse. The next section questions whether constant exposure can itself be harmful."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Nietzsche · German text",
+      "url": "https://www.nietzschesource.org/eKGWB/GD"
+    },
+    {
+      "label": "Ludovici · 1911 translation",
+      "url": "https://www.gutenberg.org/files/52263/52263-h/52263-h.htm#THE_PROBLEM_OF_SOCRATES"
+    }
+  ]
+}

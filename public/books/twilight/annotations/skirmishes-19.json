@@ -1,0 +1,77 @@
+{
+  "chapter": "skirmishes-19.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "quote": "Beauty in itself",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Beauty considered independently of any observer. Nietzsche claims that aesthetic judgments reflect the values of a particular species."
+    },
+    {
+      "id": "n02",
+      "quote": "postulates",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Sets up or assumes as a standard."
+    },
+    {
+      "id": "n03",
+      "quote": "human all-too-human",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "An echo of the title of Nietzsche’s 1878 book. Even apparently elevated judgments can express familiar human needs."
+    },
+    {
+      "id": "n04",
+      "quote": "vanity of his species",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Human beings take pleasure in finding their own image reflected in the world and mistake that pleasure for a universal measure of beauty."
+    },
+    {
+      "id": "n05",
+      "quote": "outré",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "foreign",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "French for exaggerated, peculiar or eccentric."
+    },
+    {
+      "id": "n06",
+      "quote": "Ariadne",
+      "anchor": "p1",
+      "placement": "page",
+      "type": "context",
+      "confidence": "certain",
+      "spoiler": false,
+      "title": "Ariadne and Dionysus",
+      "note": "In Greek myth Ariadne helps Theseus escape the labyrinth and is later associated with Dionysus on Naxos. Nietzsche invents an exchange in which the god questions the beauty of human ears.\n\nThe joke reverses the standpoint of the observer. A human feature can appear amusing or imperfect to a different judge."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Nietzsche · German text",
+      "url": "https://www.nietzschesource.org/eKGWB/GD"
+    },
+    {
+      "label": "Ludovici · 1911 translation",
+      "url": "https://www.gutenberg.org/files/52263/52263-h/52263-h.htm#SKIRMISHES_IN_A_WAR_WITH_THE_AGE"
+    }
+  ]
+}

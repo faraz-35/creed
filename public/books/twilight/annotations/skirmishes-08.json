@@ -1,0 +1,71 @@
+{
+  "chapter": "skirmishes-08.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "quote": "ecstasy.[1]",
+      "anchor": "p1",
+      "placement": "page",
+      "type": "context",
+      "confidence": "certain",
+      "spoiler": false,
+      "title": "Rausch · Intoxication and elation",
+      "note": "Ludovici’s first footnote explains that Rausch combines the senses of intoxication and elation. Nietzsche lists several ways of entering this heightened state, including excitement, victory and intense effort.\n\nThe common feature is the feeling of increased power and abundance. This is the condition he thinks makes artistic transformation possible."
+    },
+    {
+      "id": "n02",
+      "quote": "susceptibility",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Responsiveness to impressions or stimuli."
+    },
+    {
+      "id": "n03",
+      "quote": "meteorological",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Related to weather or atmospheric conditions."
+    },
+    {
+      "id": "n04",
+      "quote": "gives of himself to things",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The artist projects a feeling of strength into what is perceived and represented. The subject acquires an intensity drawn from the artist."
+    },
+    {
+      "id": "n05",
+      "quote": "idealising",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Emphasizing selected features so powerfully that less important details recede. This is Nietzsche’s account of artistic idealization."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Nietzsche · German text",
+      "url": "https://www.nietzschesource.org/eKGWB/GD"
+    },
+    {
+      "label": "Ludovici · 1911 translation",
+      "url": "https://www.gutenberg.org/files/52263/52263-h/52263-h.htm#SKIRMISHES_IN_A_WAR_WITH_THE_AGE"
+    },
+    {
+      "label": "Nietzsche’s Aesthetics",
+      "url": "https://plato.stanford.edu/entries/nietzsche-aesthetics/"
+    }
+  ]
+}

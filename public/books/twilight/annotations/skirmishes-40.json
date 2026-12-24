@@ -1,0 +1,67 @@
+{
+  "chapter": "skirmishes-40.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "quote": "question of the working-man",
+      "anchor": "p1",
+      "placement": "page",
+      "type": "context",
+      "confidence": "certain",
+      "spoiler": false,
+      "title": "The nineteenth-century labor question",
+      "note": "Industrialization made working conditions, wages and political representation major public issues. Nietzsche asks what happens when workers become able to contest their assigned place in society.\n\nHis argument assumes that a subordinate class is desirable and uses a racial stereotype of Chinese workers as an image of obedience."
+    },
+    {
+      "id": "n02",
+      "quote": "nipping the very pre-requisite",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Preventing a necessary condition from developing. The expression comes from cutting off a plant’s bud before it opens."
+    },
+    {
+      "id": "n03",
+      "quote": "right of combination",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The right of workers to organize collectively, especially in trade unions."
+    },
+    {
+      "id": "n04",
+      "quote": "voting",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The German Empire had universal male suffrage for elections to the Reichstag. Nietzsche sees a contradiction between political participation and an expectation of passive obedience."
+    },
+    {
+      "id": "n05",
+      "quote": "educate them to be masters",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "An ironic reversal. The institutions that make workers into participating citizens undermine the obedience expected of them."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Nietzsche · German text",
+      "url": "https://www.nietzschesource.org/eKGWB/GD"
+    },
+    {
+      "label": "Ludovici · 1911 translation",
+      "url": "https://www.gutenberg.org/files/52263/52263-h/52263-h.htm#SKIRMISHES_IN_A_WAR_WITH_THE_AGE"
+    }
+  ]
+}

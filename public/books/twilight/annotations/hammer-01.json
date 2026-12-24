@@ -1,0 +1,97 @@
+{
+  "chapter": "hammer-01.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "quote": "diamond once unto the charcoal",
+      "anchor": "p1",
+      "placement": "page",
+      "type": "context",
+      "confidence": "certain",
+      "spoiler": false,
+      "title": "Diamond and charcoal",
+      "note": "Both materials contain carbon. Diamond has a rigid crystalline structure, while charcoal is a porous carbon-rich material. Their kinship supplies the point of the parable.\n\nThe diamond asks why the charcoal is so hard. The speaker reverses the question and asks why his fellow human beings are so soft."
+    },
+    {
+      "id": "n02",
+      "quote": "servile",
+      "anchor": "p3",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Excessively willing to obey or submit."
+    },
+    {
+      "id": "n03",
+      "quote": "men of fate",
+      "anchor": "p4",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "People capable of giving a lasting direction to events. The expression recalls Nietzsche’s description of an individual as a piece of fate in Morality §6."
+    },
+    {
+      "id": "n04",
+      "quote": "inexorable",
+      "anchor": "p4",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Unyielding or impossible to turn aside."
+    },
+    {
+      "id": "n05",
+      "quote": "stamp your hand upon millenniums",
+      "anchor": "p6",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Leave an imprint on thousands of years of human life. Wax and brass suggest materials on which a lasting form can be impressed."
+    },
+    {
+      "id": "n06",
+      "quote": "table of values",
+      "anchor": "p8",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A set of judgments about what deserves priority. The image evokes the tablets of law and the new tables announced by Zarathustra."
+    },
+    {
+      "id": "n07",
+      "quote": "Become hard",
+      "anchor": "p8",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The closing demand joins firmness with the capacity to create new values. The diamond’s ability to cut and shine supplies the image."
+    },
+    {
+      "id": "n08",
+      "quote": "III., 29.",
+      "anchor": "p10",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The source is Thus Spoke Zarathustra, Part III, “Of Old and New Tables,” §29. The book ends with a quotation from Nietzsche’s earlier work."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Nietzsche · German text",
+      "url": "https://www.nietzschesource.org/eKGWB/GD"
+    },
+    {
+      "label": "Ludovici · 1911 translation",
+      "url": "https://www.gutenberg.org/files/52263/52263-h/52263-h.htm#THE_HAMMER_SPEAKETH"
+    }
+  ]
+}

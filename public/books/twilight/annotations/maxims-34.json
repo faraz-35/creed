@@ -1,0 +1,40 @@
+{
+  "chapter": "maxims-34.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "quote": "On ne peut penser et écrire qu’assis",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "foreign",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "French for “One can think and write only while seated.” Nietzsche attributes the remark to the French novelist Gustave Flaubert."
+    },
+    {
+      "id": "n02",
+      "quote": "sin against the Holy Spirit",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Mark 3:29 describes blasphemy against the Holy Spirit as an unforgivable sin. Nietzsche jokingly applies the language of spiritual offense to sitting still."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Nietzsche · German text",
+      "url": "https://www.nietzschesource.org/eKGWB/GD"
+    },
+    {
+      "label": "Ludovici · 1911 translation",
+      "url": "https://www.gutenberg.org/files/52263/52263-h/52263-h.htm#MAXIMS_AND_MISSILES"
+    },
+    {
+      "label": "Mark 3",
+      "url": "https://bible.usccb.org/bible/mark/3"
+    }
+  ]
+}

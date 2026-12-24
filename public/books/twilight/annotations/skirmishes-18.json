@@ -1,0 +1,76 @@
+{
+  "chapter": "skirmishes-18.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "quote": "genuine hypocrisy",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A person retains one conviction while deliberately pretending to hold another. Nietzsche thinks this requires a firmness of belief that modern people often lack."
+    },
+    {
+      "id": "n02",
+      "quote": "toleration towards one’s self",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Allowing oneself to hold several incompatible opinions without feeling pressure to resolve the conflict."
+    },
+    {
+      "id": "n03",
+      "quote": "compromise themselves",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Expose themselves to embarrassment or damage their standing. Nietzsche suggests that consistency is now the greater social risk."
+    },
+    {
+      "id": "n04",
+      "quote": "five faces",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A comic exaggeration of the different public identities someone can assume."
+    },
+    {
+      "id": "n05",
+      "quote": "strengh",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A printing error for strength."
+    },
+    {
+      "id": "n06",
+      "quote": "muggy",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Warm, humid and oppressive. The climate metaphor suggests conditions in which vigorous passions weaken."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Nietzsche · German text",
+      "url": "https://www.nietzschesource.org/eKGWB/GD"
+    },
+    {
+      "label": "Ludovici · 1911 translation",
+      "url": "https://www.gutenberg.org/files/52263/52263-h/52263-h.htm#SKIRMISHES_IN_A_WAR_WITH_THE_AGE"
+    }
+  ]
+}

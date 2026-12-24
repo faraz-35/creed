@@ -1,0 +1,96 @@
+{
+  "chapter": "reason-01.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "quote": "idiosyncrasy",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A distinctive habit or peculiarity."
+    },
+    {
+      "id": "n02",
+      "quote": "Becoming",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The process of change, growth and passing away. Nietzsche contrasts it with a conception of Being as permanent and unchanging."
+    },
+    {
+      "id": "n03",
+      "quote": "Egyptianism",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The image of preserving the dead through mummification. Nietzsche accuses philosophers of preserving a concept by removing the living history of its subject."
+    },
+    {
+      "id": "n04",
+      "quote": "sub specie æterni",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "foreign",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Latin for under the aspect of the eternal. The phrase recalls Spinoza’s sub specie aeternitatis, viewing things under the aspect of eternity."
+    },
+    {
+      "id": "n05",
+      "quote": "mummied concepts",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A concept treated as timeless and fixed, like a body preserved against decay."
+    },
+    {
+      "id": "n06",
+      "quote": "sensuality",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Here the German Sinnlichkeit means sensory experience in general, including sight and touch."
+    },
+    {
+      "id": "n07",
+      "quote": "monotono-theists",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A pun on monotony and monotheism. Nietzsche mocks philosophers whose many arguments arrive at the same unchanging divinity."
+    },
+    {
+      "id": "n08",
+      "quote": "idée fixe",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "foreign",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "French for a fixed or obsessive idea. The voice here parodies a philosopher who considers the body an obstacle to truth."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Nietzsche · German text",
+      "url": "https://www.nietzschesource.org/eKGWB/GD"
+    },
+    {
+      "label": "Ludovici · 1911 translation",
+      "url": "https://www.gutenberg.org/files/52263/52263-h/52263-h.htm#REASON_IN_PHILOSOPHY"
+    }
+  ]
+}

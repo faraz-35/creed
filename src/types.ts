@@ -39,6 +39,7 @@ export interface CatalogEntry {
   translator: string;
   chapters: number;
   annotated: number;
+  unit?: string;
 }
 
 export interface Catalog {

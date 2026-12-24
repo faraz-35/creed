@@ -1,0 +1,36 @@
+{
+  "chapter": "maxims-27.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "quote": "fathom",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "To measure depth or understand something fully. A fathom is a unit of depth at sea."
+    },
+    {
+      "id": "n02",
+      "quote": "not even shallow",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The joke twists the image of depth into a disparaging generalization about women. The observer’s failure to understand is what first produces the impression of profundity."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Nietzsche · German text",
+      "url": "https://www.nietzschesource.org/eKGWB/GD"
+    },
+    {
+      "label": "Ludovici · 1911 translation",
+      "url": "https://www.gutenberg.org/files/52263/52263-h/52263-h.htm#MAXIMS_AND_MISSILES"
+    }
+  ]
+}

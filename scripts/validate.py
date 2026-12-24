@@ -151,6 +151,9 @@ def write_catalog() -> None:
             "translator": m["book"].get("translator", ""),
             "chapters": n_ch,
             "annotated": n_ann,
+            **({"unit": "sections"} if any(
+                b["roman"] in ("", "Preface") for p in m["parts"] for b in p["books"]
+            ) else {}),
         })
     (ROOT / "public" / "books.json").write_text(
         json.dumps({"books": books}, ensure_ascii=False, indent=2), encoding="utf-8"

@@ -1,0 +1,72 @@
+{
+  "chapter": "socrates-03.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "quote": "Socrates was mob",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A contemptuous description of Socrates’ ordinary social background. Ancient accounts identify his father as a craftsman and his mother as a midwife."
+    },
+    {
+      "id": "n02",
+      "quote": "thwarted development",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Growth that has been obstructed. Nietzsche’s inference from appearance to character draws on discredited racial and criminal theories."
+    },
+    {
+      "id": "n03",
+      "quote": "monstrum in fronte, monstrum in animo",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "foreign",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Latin for “A monster in the face, a monster in the mind.” The phrase expresses the assumption that appearance reveals moral character."
+    },
+    {
+      "id": "n04",
+      "quote": "decadent?[1]",
+      "anchor": "p1",
+      "placement": "page",
+      "type": "context",
+      "confidence": "certain",
+      "spoiler": false,
+      "title": "Ludovici’s distinction",
+      "note": "The translator distinguishes a criminal driven by weakness from a strong person whose traits become dangerous under unfavorable social conditions. He points ahead to Skirmishes §45 for the second type.\n\nThis is Ludovici’s explanation of how to reconcile the passages."
+    },
+    {
+      "id": "n05",
+      "quote": "physiognomist",
+      "anchor": "p1",
+      "placement": "page",
+      "type": "context",
+      "confidence": "certain",
+      "spoiler": false,
+      "title": "Zopyrus and Socrates",
+      "note": "Physiognomy claims to read character from facial features. Cicero records a story in which Zopyrus diagnoses Socrates with various vices and his companions laugh.\n\nIn Tusculan Disputations IV.80, Socrates reportedly accepts that he had those tendencies and says he overcame them by reason. Nietzsche divides the anecdote between §§3 and 9."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Nietzsche · German text",
+      "url": "https://www.nietzschesource.org/eKGWB/GD"
+    },
+    {
+      "label": "Ludovici · 1911 translation",
+      "url": "https://www.gutenberg.org/files/52263/52263-h/52263-h.htm#THE_PROBLEM_OF_SOCRATES"
+    },
+    {
+      "label": "Socrates",
+      "url": "https://plato.stanford.edu/entries/socrates/"
+    }
+  ]
+}

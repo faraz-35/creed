@@ -1,0 +1,36 @@
+{
+  "chapter": "maxims-20.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "quote": "perpetrates",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Commits an act, usually a crime or offense. The choice of verb makes writing sound illicit."
+    },
+    {
+      "id": "n02",
+      "quote": "en passant",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "foreign",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "French for in passing or incidentally. The speaker caricatures women writers as pretending to hide an activity they want noticed."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Nietzsche · German text",
+      "url": "https://www.nietzschesource.org/eKGWB/GD"
+    },
+    {
+      "label": "Ludovici · 1911 translation",
+      "url": "https://www.gutenberg.org/files/52263/52263-h/52263-h.htm#MAXIMS_AND_MISSILES"
+    }
+  ]
+}

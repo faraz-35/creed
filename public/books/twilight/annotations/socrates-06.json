@@ -1,0 +1,57 @@
+{
+  "chapter": "socrates-06.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "quote": "dispelled",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Made to disappear or lose force."
+    },
+    {
+      "id": "n02",
+      "quote": "extort one’s right",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Force others to grant a claim they would otherwise refuse. Nietzsche pictures argument as a weapon available to people without social authority."
+    },
+    {
+      "id": "n03",
+      "quote": "the Jews",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Nietzsche generalizes about Jewish intellectual life using a stereotype. His comparison depends on his idea of argument as a last resort for an excluded group."
+    },
+    {
+      "id": "n04",
+      "quote": "Reynard the Fox",
+      "anchor": "p1",
+      "placement": "page",
+      "type": "context",
+      "confidence": "certain",
+      "spoiler": false,
+      "title": "The medieval trickster",
+      "note": "Reynard is a cunning fox in a cycle of medieval European animal stories. He survives accusations and outwits more powerful opponents through persuasive speech and trickery.\n\nNietzsche compares this verbal resourcefulness with Socrates’ ability to prevail through argument."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Nietzsche · German text",
+      "url": "https://www.nietzschesource.org/eKGWB/GD"
+    },
+    {
+      "label": "Ludovici · 1911 translation",
+      "url": "https://www.gutenberg.org/files/52263/52263-h/52263-h.htm#THE_PROBLEM_OF_SOCRATES"
+    }
+  ]
+}

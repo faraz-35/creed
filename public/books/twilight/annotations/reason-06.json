@@ -1,0 +1,96 @@
+{
+  "chapter": "reason-06.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "quote": "four theses",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Four claims offered for examination. Nietzsche explicitly invites contradiction."
+    },
+    {
+      "id": "n02",
+      "quote": "nonentity",
+      "anchor": "p3",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Something that has no real existence."
+    },
+    {
+      "id": "n03",
+      "quote": "moralo-optical delusion",
+      "anchor": "p3",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A distortion of vision produced by a moral preference. The imagined world looks more real because it has been endowed with qualities the thinker values."
+    },
+    {
+      "id": "n04",
+      "quote": "spinning yarns",
+      "anchor": "p4",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Inventing stories."
+    },
+    {
+      "id": "n05",
+      "quote": "phantasmagoria",
+      "anchor": "p4",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A sequence of imaginary or dreamlike images."
+    },
+    {
+      "id": "n06",
+      "quote": "Kant",
+      "anchor": "p5",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Kant distinguishes appearances from things considered independently of our mode of knowing them. Nietzsche interprets the division as a survival of the two-world picture."
+    },
+    {
+      "id": "n07",
+      "quote": "selected, strengthened and corrected",
+      "anchor": "p5",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Artistic appearance means a heightened presentation of this world. The artist can reshape experience without claiming access to a world beyond it."
+    },
+    {
+      "id": "n08",
+      "quote": "Dionysian",
+      "anchor": "p5",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Nietzsche’s name for affirmation of life including its painful and destructive aspects. See Things I Owe to the Ancients §5."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Nietzsche · German text",
+      "url": "https://www.nietzschesource.org/eKGWB/GD"
+    },
+    {
+      "label": "Ludovici · 1911 translation",
+      "url": "https://www.gutenberg.org/files/52263/52263-h/52263-h.htm#REASON_IN_PHILOSOPHY"
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "chapter": "germans-05.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "quote": "the process of cultivation",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The German Bildung means formation or cultivation of a person’s capacities and judgment. Nietzsche contrasts this goal with training for state employment."
+    },
+    {
+      "id": "n02",
+      "quote": "superior wet-nurses",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A wet nurse feeds another person’s infant. Nietzsche’s insult depicts teachers as providers of secondhand intellectual nourishment."
+    },
+    {
+      "id": "n03",
+      "quote": "Jacob Burckhardt of Bâle",
+      "anchor": "p1",
+      "placement": "page",
+      "type": "context",
+      "confidence": "certain",
+      "spoiler": false,
+      "title": "Jacob Burckhardt (1818–1897)",
+      "note": "A Swiss historian of art and culture, best known for The Civilization of the Renaissance in Italy. Bâle is the French name for Basel, where Nietzsche and Burckhardt were colleagues.\n\nNietzsche presents him as an educator whose bearing and conversation embody the cultivation he teaches."
+    },
+    {
+      "id": "n04",
+      "quote": "pulchrum est paucorum hominum",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "foreign",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Latin for “The beautiful belongs to few people.” The phrase expresses Nietzsche’s elitist view of higher education."
+    },
+    {
+      "id": "n05",
+      "quote": "privileges of the military profession",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "likely",
+      "spoiler": false,
+      "note": "A reference to the advantages attached to educational qualifications in Imperial Germany, including eligibility for shortened military service as a one-year volunteer."
+    },
+    {
+      "id": "n06",
+      "quote": "callings",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A play on the word for a profession and the idea of being called to a task. Nietzsche contrasts choosing a career quickly with developing a vocation over time."
+    },
+    {
+      "id": "n07",
+      "quote": "professors of Heidelberg",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Nietzsche refers to a contemporary defense of the educational system by university professors. He does not specify the publication here."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Nietzsche · German text",
+      "url": "https://www.nietzschesource.org/eKGWB/GD"
+    },
+    {
+      "label": "Ludovici · 1911 translation",
+      "url": "https://www.gutenberg.org/files/52263/52263-h/52263-h.htm#THINGS_THE_GERMANS_LACK"
+    }
+  ]
+}

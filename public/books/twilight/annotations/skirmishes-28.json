@@ -1,0 +1,56 @@
+{
+  "chapter": "skirmishes-28.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "quote": "objective ones",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The speakers are people who pride themselves on emotional detachment and impartiality. Nietzsche gives them a comic first-person confession."
+    },
+    {
+      "id": "n02",
+      "quote": "oil of indulgence",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The image suggests a smooth, soothing generosity that comes too easily to the speakers."
+    },
+    {
+      "id": "n03",
+      "quote": "a little emotional vice",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A deliberately cultivated personal feeling. For someone who naturally remains detached, taking sides becomes the difficult discipline."
+    },
+    {
+      "id": "n04",
+      "quote": "penance",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A self-imposed act of discipline or atonement. The reversal makes passionate involvement an exercise in ascetic restraint."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Nietzsche · German text",
+      "url": "https://www.nietzschesource.org/eKGWB/GD"
+    },
+    {
+      "label": "Ludovici · 1911 translation",
+      "url": "https://www.gutenberg.org/files/52263/52263-h/52263-h.htm#SKIRMISHES_IN_A_WAR_WITH_THE_AGE"
+    }
+  ]
+}

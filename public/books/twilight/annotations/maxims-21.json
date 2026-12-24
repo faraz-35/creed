@@ -1,0 +1,36 @@
+{
+  "chapter": "maxims-21.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "quote": "sham virtues",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Pretended virtues displayed for appearance’s sake."
+    },
+    {
+      "id": "n02",
+      "quote": "tight-rope dancer",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A situation in which skill is immediately tested. The performer’s ability to keep balance matters more than a claim to have it."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Nietzsche · German text",
+      "url": "https://www.nietzschesource.org/eKGWB/GD"
+    },
+    {
+      "label": "Ludovici · 1911 translation",
+      "url": "https://www.gutenberg.org/files/52263/52263-h/52263-h.htm#MAXIMS_AND_MISSILES"
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "chapter": "skirmishes-06.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "quote": "George Sand",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The pen name of Aurore Dupin (1804–1876), a French novelist who challenged conventions about women’s public roles and clothing. Nietzsche’s attack draws on gender stereotypes."
+    },
+    {
+      "id": "n02",
+      "quote": "Lettres d’un Voyageur",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "foreign",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "French for Letters of a Traveler. Sand’s collection combines travel writing, personal reflections and literary letters."
+    },
+    {
+      "id": "n03",
+      "quote": "wall-paper style",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A dismissive image for decorative prose that Nietzsche finds superficial."
+    },
+    {
+      "id": "n04",
+      "quote": "wound herself up like a clock",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A suggestion that the writer produces a display of feeling mechanically."
+    },
+    {
+      "id": "n05",
+      "quote": "Hugo and Balzac",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Victor Hugo and Honoré de Balzac, major French novelists. Nietzsche groups them with Romantic writers despite the differences between their literary projects."
+    },
+    {
+      "id": "n06",
+      "quote": "Renan",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The French historian attacked in §2. His admiration for Sand supplies Nietzsche with a final jab at both writers."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Nietzsche · German text",
+      "url": "https://www.nietzschesource.org/eKGWB/GD"
+    },
+    {
+      "label": "Ludovici · 1911 translation",
+      "url": "https://www.gutenberg.org/files/52263/52263-h/52263-h.htm#SKIRMISHES_IN_A_WAR_WITH_THE_AGE"
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "chapter": "reason-04.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "quote": "highest concept",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The most abstract category, reached by leaving aside the distinctive features of particular things. Nietzsche challenges the assumption that what is most general must also be most fundamental."
+    },
+    {
+      "id": "n02",
+      "quote": "causa sui",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "foreign",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Latin for cause of itself. In Spinoza’s Ethics I, definition 1, the phrase describes what has existence involved in its very essence."
+    },
+    {
+      "id": "n03",
+      "quote": "Absolute",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "That which is supposed to be independent of all conditions or relations."
+    },
+    {
+      "id": "n04",
+      "quote": "attenuated",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Thinned out or reduced in substance."
+    },
+    {
+      "id": "n05",
+      "quote": "ens realissimum",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "foreign",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Latin for the most real being. In traditional metaphysics this means a being possessing every positive perfection, identified with God."
+    },
+    {
+      "id": "n06",
+      "quote": "cobweb-spinners",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A hostile image of thinkers weaving elaborate systems from their own abstractions."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Nietzsche · German text",
+      "url": "https://www.nietzschesource.org/eKGWB/GD"
+    },
+    {
+      "label": "Ludovici · 1911 translation",
+      "url": "https://www.gutenberg.org/files/52263/52263-h/52263-h.htm#REASON_IN_PHILOSOPHY"
+    }
+  ]
+}

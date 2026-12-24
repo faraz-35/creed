@@ -1,0 +1,56 @@
+{
+  "chapter": "socrates-11.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "quote": "extricate",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Free oneself from a difficulty or entanglement."
+    },
+    {
+      "id": "n02",
+      "quote": "amelioration",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Improvement. Nietzsche uses the term for moral projects claiming to reform people."
+    },
+    {
+      "id": "n03",
+      "quote": "another kind of disease",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The apparent cure changes the form of the struggle. A person who must constantly police their drives still experiences conflict within themselves."
+    },
+    {
+      "id": "n04",
+      "quote": "ascending line",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Nietzsche’s image of increasing vitality. In this condition he imagines instinct and happiness working together."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Nietzsche · German text",
+      "url": "https://www.nietzschesource.org/eKGWB/GD"
+    },
+    {
+      "label": "Ludovici · 1911 translation",
+      "url": "https://www.gutenberg.org/files/52263/52263-h/52263-h.htm#THE_PROBLEM_OF_SOCRATES"
+    }
+  ]
+}

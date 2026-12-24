@@ -1,0 +1,72 @@
+{
+  "chapter": "reason-02.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "quote": "Heraclitus",
+      "anchor": "p1",
+      "placement": "page",
+      "type": "context",
+      "confidence": "certain",
+      "spoiler": false,
+      "title": "Heraclitus and change",
+      "note": "The Greek philosopher Heraclitus of Ephesus, active around 500 BCE, is associated with the image of a river whose waters continually change. His surviving fragments also emphasize patterns of unity among opposites.\n\nNietzsche credits him with recognizing the reality of change. The account of Heraclitus rejecting the senses is Nietzsche’s interpretation."
+    },
+    {
+      "id": "n02",
+      "quote": "multifariousness",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Variety or multiplicity."
+    },
+    {
+      "id": "n03",
+      "quote": "Eleatics",
+      "anchor": "p1",
+      "placement": "page",
+      "type": "context",
+      "confidence": "certain",
+      "spoiler": false,
+      "title": "Parmenides and the Eleatic school",
+      "note": "The school takes its name from Elea in southern Italy. Parmenides argues that what is cannot come into being from what is not. His account of Being challenges ordinary assumptions about change and multiplicity.\n\nNietzsche contrasts the Eleatics’ distrust of change with the suspicion of apparent permanence that he attributes to Heraclitus."
+    },
+    {
+      "id": "n04",
+      "quote": "substance",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A supposed enduring bearer of changing qualities. Nietzsche argues that this permanence is an interpretation imposed on experience."
+    },
+    {
+      "id": "n05",
+      "quote": "false adjunct",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A misleading addition. The supposed true world is added to the world we actually encounter."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Nietzsche · German text",
+      "url": "https://www.nietzschesource.org/eKGWB/GD"
+    },
+    {
+      "label": "Ludovici · 1911 translation",
+      "url": "https://www.gutenberg.org/files/52263/52263-h/52263-h.htm#REASON_IN_PHILOSOPHY"
+    },
+    {
+      "label": "Heraclitus",
+      "url": "https://plato.stanford.edu/entries/heraclitus/"
+    }
+  ]
+}

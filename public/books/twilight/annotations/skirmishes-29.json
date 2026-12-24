@@ -1,0 +1,67 @@
+{
+  "chapter": "skirmishes-29.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "quote": "doctor’s examination paper",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A parody of the question-and-answer format of an academic examination for a doctorate."
+    },
+    {
+      "id": "n02",
+      "quote": "philologist",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A scholar of languages and historical texts. Nietzsche himself trained as a classical philologist."
+    },
+    {
+      "id": "n03",
+      "quote": "swat",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "British slang for study hard, especially through memorization."
+    },
+    {
+      "id": "n04",
+      "quote": "Government official",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The model of someone trained to perform an assigned function reliably. The satire connects educational discipline to bureaucratic obedience."
+    },
+    {
+      "id": "n05",
+      "quote": "thing-in-itself",
+      "anchor": "p1",
+      "placement": "page",
+      "type": "context",
+      "confidence": "certain",
+      "spoiler": false,
+      "title": "Kant and the official",
+      "note": "Kant distinguishes things as they appear to us from things considered independently of our experience. Nietzsche turns that distinction into a joke about bureaucracy.\n\nThe official considered as a rational moral agent judges the same official as an ordinary person with desires and limitations. The joke exaggerates Kant’s account of duty."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Nietzsche · German text",
+      "url": "https://www.nietzschesource.org/eKGWB/GD"
+    },
+    {
+      "label": "Ludovici · 1911 translation",
+      "url": "https://www.gutenberg.org/files/52263/52263-h/52263-h.htm#SKIRMISHES_IN_A_WAR_WITH_THE_AGE"
+    }
+  ]
+}

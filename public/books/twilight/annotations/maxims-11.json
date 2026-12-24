@@ -1,0 +1,36 @@
+{
+  "chapter": "maxims-11.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "quote": "donkey",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A beast of burden. The philosopher’s problem becomes a load that can neither be carried successfully nor abandoned."
+    },
+    {
+      "id": "n02",
+      "quote": "tragic",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The conflict between two impossible choices gives an apparently comic animal a tragic predicament."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Nietzsche · German text",
+      "url": "https://www.nietzschesource.org/eKGWB/GD"
+    },
+    {
+      "label": "Ludovici · 1911 translation",
+      "url": "https://www.gutenberg.org/files/52263/52263-h/52263-h.htm#MAXIMS_AND_MISSILES"
+    }
+  ]
+}

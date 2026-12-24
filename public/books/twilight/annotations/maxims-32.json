@@ -1,0 +1,36 @@
+{
+  "chapter": "maxims-32.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "quote": "dissimulation",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Concealing one's real feelings or intentions by pretending otherwise."
+    },
+    {
+      "id": "n02",
+      "quote": "selfsame hatred",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "An identical dislike of lying can arise from a sense of the ridiculous or fear of punishment. Nietzsche separates the outward judgment from its motive."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Nietzsche · German text",
+      "url": "https://www.nietzschesource.org/eKGWB/GD"
+    },
+    {
+      "label": "Ludovici · 1911 translation",
+      "url": "https://www.gutenberg.org/files/52263/52263-h/52263-h.htm#MAXIMS_AND_MISSILES"
+    }
+  ]
+}

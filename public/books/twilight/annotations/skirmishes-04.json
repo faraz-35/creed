@@ -1,0 +1,67 @@
+{
+  "chapter": "skirmishes-04.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "quote": "The Imitation of Christ",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A late medieval devotional work traditionally attributed to Thomas à Kempis. It emphasizes humility, inward devotion and detachment from worldly attractions."
+    },
+    {
+      "id": "n02",
+      "quote": "eternally feminine",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "An echo of the final lines of Goethe’s Faust II, where the eternal feminine draws humanity upward. Nietzsche uses the phrase mockingly here."
+    },
+    {
+      "id": "n03",
+      "quote": "Wagnerite",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "An admirer or follower of Richard Wagner."
+    },
+    {
+      "id": "n04",
+      "quote": "Auguste Comte",
+      "anchor": "p1",
+      "placement": "page",
+      "type": "context",
+      "confidence": "certain",
+      "spoiler": false,
+      "title": "Positivism and the Religion of Humanity",
+      "note": "Comte (1798–1857) developed a philosophy of science known as positivism. His later Religion of Humanity adopted elements of religious ritual and emphasized social feeling.\n\nNietzsche calls him a Jesuit ironically. The return to Rome suggests a revival of Catholic forms through a philosophy that had rejected theology."
+    },
+    {
+      "id": "n05",
+      "quote": "circuitous",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Indirect or roundabout."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Nietzsche · German text",
+      "url": "https://www.nietzschesource.org/eKGWB/GD"
+    },
+    {
+      "label": "Ludovici · 1911 translation",
+      "url": "https://www.gutenberg.org/files/52263/52263-h/52263-h.htm#SKIRMISHES_IN_A_WAR_WITH_THE_AGE"
+    }
+  ]
+}

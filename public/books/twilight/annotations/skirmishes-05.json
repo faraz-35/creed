@@ -1,0 +1,87 @@
+{
+  "chapter": "skirmishes-05.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "quote": "G. Eliot",
+      "anchor": "p1",
+      "placement": "page",
+      "type": "context",
+      "confidence": "certain",
+      "spoiler": false,
+      "title": "George Eliot (1819–1880)",
+      "note": "The novelist Mary Ann Evans wrote under the name George Eliot. She lost her early evangelical faith and translated works by David Strauss and Ludwig Feuerbach into English.\n\nNietzsche takes her as an example of someone who retains ethical commitments associated with Christianity after abandoning Christian theology."
+    },
+    {
+      "id": "n02",
+      "quote": "incumbent upon",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Required as a duty or obligation."
+    },
+    {
+      "id": "n03",
+      "quote": "à la Eliot",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "foreign",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "French for in the manner of Eliot."
+    },
+    {
+      "id": "n04",
+      "quote": "shallow-pates",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "People of limited understanding. A pate is a head."
+    },
+    {
+      "id": "n05",
+      "quote": "transcendental",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Here a source of authority beyond human experience. Nietzsche describes Christian morality as a command whose validity depends on belief in God."
+    },
+    {
+      "id": "n06",
+      "quote": "intuitively",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Through an immediate sense of what is right. Nietzsche asks whether this apparent independence might itself be a result of inherited training."
+    },
+    {
+      "id": "n07",
+      "quote": "morality is not yet a problem",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The question is whether moral standards themselves require justification. Compare the critique of values in Genealogy, Preface §6."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Nietzsche · German text",
+      "url": "https://www.nietzschesource.org/eKGWB/GD"
+    },
+    {
+      "label": "Ludovici · 1911 translation",
+      "url": "https://www.gutenberg.org/files/52263/52263-h/52263-h.htm#SKIRMISHES_IN_A_WAR_WITH_THE_AGE"
+    }
+  ]
+}

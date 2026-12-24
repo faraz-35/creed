@@ -1,0 +1,36 @@
+{
+  "chapter": "maxims-36.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "quote": "immoralists",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Nietzsche’s name for critics who challenge the authority of prevailing morality."
+    },
+    {
+      "id": "n02",
+      "quote": "princes sit firmly",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "likely",
+      "spoiler": false,
+      "note": "The image evokes nineteenth-century attacks on rulers, including the two attempts on Kaiser Wilhelm I’s life in 1878. Nietzsche suggests that attack can rally support for the target."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Nietzsche · German text",
+      "url": "https://www.nietzschesource.org/eKGWB/GD"
+    },
+    {
+      "label": "Ludovici · 1911 translation",
+      "url": "https://www.gutenberg.org/files/52263/52263-h/52263-h.htm#MAXIMS_AND_MISSILES"
+    }
+  ]
+}

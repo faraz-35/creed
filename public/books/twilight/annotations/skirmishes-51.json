@@ -1,0 +1,81 @@
+{
+  "chapter": "skirmishes-51.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "quote": "three things",
+      "anchor": "p1",
+      "placement": "page",
+      "type": "context",
+      "confidence": "certain",
+      "spoiler": false,
+      "title": "Goethe’s epigram",
+      "note": "Ludovici’s note on page 147 of his translation of The Will to Power identifies a short poem attributed to Goethe. It lists tobacco smoke, garlic, bedbugs and the cross as four things the poet finds repellent.\n\nNietzsche turns the list into a private joke. The three unnamed agreements prepare the punchline about the fourth."
+    },
+    {
+      "id": "n02",
+      "quote": "“cross.”[9]",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The Christian cross is the fourth item in the epigram. The translator’s footnote points to his longer explanation in The Will to Power."
+    },
+    {
+      "id": "n03",
+      "quote": "time may try its teeth",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The image of time gnawing at a work recalls the aspiration to lasting literary form in Things I Owe to the Ancients §1."
+    },
+    {
+      "id": "n04",
+      "quote": "aphorism",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A compact, often pointed statement that can carry an argument in a few words. The 44 maxims near the beginning of this book illustrate the form."
+    },
+    {
+      "id": "n05",
+      "quote": "my Zarathustra",
+      "anchor": "p2",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Thus Spoke Zarathustra, Nietzsche’s philosophical work in the form of a prophet’s speeches and adventures. The closing quotation from it follows the chapter on the ancients."
+    },
+    {
+      "id": "n06",
+      "quote": "most independent one",
+      "anchor": "p2",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "likely",
+      "spoiler": false,
+      "note": "Nietzsche was preparing further works in 1888, including The Antichrist. The sentence leaves the promised book unnamed."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Nietzsche · German text",
+      "url": "https://www.nietzschesource.org/eKGWB/GD"
+    },
+    {
+      "label": "Ludovici · 1911 translation",
+      "url": "https://www.gutenberg.org/files/52263/52263-h/52263-h.htm#SKIRMISHES_IN_A_WAR_WITH_THE_AGE"
+    },
+    {
+      "label": "Ludovici’s note on Goethe · p. 147",
+      "url": "https://www.gutenberg.org/ebooks/52914"
+    }
+  ]
+}

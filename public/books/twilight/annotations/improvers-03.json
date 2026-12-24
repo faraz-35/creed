@@ -1,0 +1,92 @@
+{
+  "chapter": "improvers-03.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "quote": "Law of Manu",
+      "anchor": "p1",
+      "placement": "page",
+      "type": "context",
+      "confidence": "certain",
+      "spoiler": false,
+      "title": "Manusmṛti and Nietzsche’s source",
+      "note": "The Manusmṛti is a Sanskrit work on law, conduct and social duties. It sets out a hierarchical scheme of social classes. Nietzsche read material about Manu through the French writer Louis Jacolliot, whose account mixes the text with other claims.\n\nThe restrictions described below cannot all be attributed to the Manusmṛti. Nietzsche’s language of racial breeding is his own interpretation of the hierarchy."
+    },
+    {
+      "id": "n02",
+      "quote": "Sudras",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Śūdras are the fourth of the four varṇas, after Brahmins, Kshatriyas and Vaishyas. Varṇa refers to a social classification. The actual diversity of Indian caste practices is much greater than this fourfold scheme."
+    },
+    {
+      "id": "n03",
+      "quote": "salubrious",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Healthful or conducive to well-being."
+    },
+    {
+      "id": "n04",
+      "quote": "Chandala",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A term used in Brahmanical texts for a stigmatized group excluded from the fourfold hierarchy. Nietzsche makes it a broader symbol of exclusion and uses derogatory language about ancestry."
+    },
+    {
+      "id": "n05",
+      "quote": "Avadana-Sastra I.",
+      "anchor": "p1",
+      "placement": "page",
+      "type": "context",
+      "confidence": "certain",
+      "spoiler": false,
+      "title": "A disputed source",
+      "note": "Nietzsche’s reference comes through Jacolliot. The purported edict about food and water is not a passage from the standard text of the Manusmṛti. The named source cannot be reliably identified as a legal code supporting these claims.\n\nThe account of disease and the subsequent bodily restrictions likewise needs to be read as part of this unreliable source tradition."
+    },
+    {
+      "id": "n06",
+      "quote": "confinements",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Periods of childbirth."
+    },
+    {
+      "id": "n07",
+      "quote": "Manu himself says",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The quoted passage combines material resembling Manusmṛti X.51–56, on restrictions imposed on excluded groups, with claims absent from those verses. The supposed rule about writing direction is one such addition."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Nietzsche · German text",
+      "url": "https://www.nietzschesource.org/eKGWB/GD"
+    },
+    {
+      "label": "Ludovici · 1911 translation",
+      "url": "https://www.gutenberg.org/files/52263/52263-h/52263-h.htm#THE_IMPROVERS_OF_MANKIND"
+    },
+    {
+      "label": "Andreas Urs Sommer · Sources of the Manu passage",
+      "url": "https://digi.hadw-bw.de/view/nietzsche_kom6_1/0386?ui_lang=eng"
+    }
+  ]
+}

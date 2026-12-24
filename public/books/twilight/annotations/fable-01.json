@@ -1,0 +1,37 @@
+{
+  "chapter": "fable-01.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "quote": "attainable to the sage",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The first stage presents truth as something a wise person can directly possess or embody. The parenthesized passages act like stage directions in a miniature history."
+    },
+    {
+      "id": "n02",
+      "quote": "I, Plato, am the truth",
+      "anchor": "p2",
+      "placement": "page",
+      "type": "context",
+      "confidence": "certain",
+      "spoiler": false,
+      "title": "Plato and the Forms",
+      "note": "Plato’s Republic distinguishes changing sensible things from intelligible Forms that are stable objects of knowledge. A philosopher can turn toward these through education and dialectic.\n\nThe boast is Nietzsche’s invented paraphrase. It emphasizes the confidence of someone who claims access to genuine reality."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Nietzsche · German text",
+      "url": "https://www.nietzschesource.org/eKGWB/GD"
+    },
+    {
+      "label": "Ludovici · 1911 translation",
+      "url": "https://www.gutenberg.org/files/52263/52263-h/52263-h.htm#REASON_IN_PHILOSOPHY"
+    }
+  ]
+}

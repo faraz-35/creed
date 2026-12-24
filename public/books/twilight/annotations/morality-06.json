@@ -1,0 +1,82 @@
+{
+  "chapter": "morality-06.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "quote": "sanctimonious prig",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A person who displays a self-satisfied sense of moral superiority."
+    },
+    {
+      "id": "n02",
+      "quote": "ecce homo!",
+      "anchor": "p1",
+      "placement": "page",
+      "type": "context",
+      "confidence": "certain",
+      "spoiler": false,
+      "title": "John 19:5",
+      "note": "Latin for “Behold the man!” In the Gospel, Pilate presents Jesus to the crowd. Nietzsche imagines a moralist presenting his own image as the model of humanity.\n\nEcce Homo is also the title Nietzsche gave his autobiographical work later in 1888."
+    },
+    {
+      "id": "n03",
+      "quote": "piece of fate",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "An individual belongs to an interconnected history of conditions and events. Nietzsche argues that demanding a wholly different person would require a different past as well."
+    },
+    {
+      "id": "n04",
+      "quote": "per se",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "foreign",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Latin for in itself. The target is condemnation without regard to the aims or circumstances of life."
+    },
+    {
+      "id": "n05",
+      "quote": "approbation.[1]",
+      "anchor": "p1",
+      "placement": "page",
+      "type": "context",
+      "confidence": "certain",
+      "spoiler": false,
+      "title": "Spinoza · Political Treatise I.4",
+      "note": "The translator’s note compares Spinoza’s resolve to understand human actions instead of ridiculing, lamenting or detesting them. The Latin in the printed footnote contains typographical errors.\n\nNietzsche similarly describes an effort to understand even the people whose judgments he opposes."
+    },
+    {
+      "id": "n06",
+      "quote": "economy",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The way a whole uses its resources. Even a restrictive morality can produce the critics who learn to challenge it."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Nietzsche · German text",
+      "url": "https://www.nietzschesource.org/eKGWB/GD"
+    },
+    {
+      "label": "Ludovici · 1911 translation",
+      "url": "https://www.gutenberg.org/files/52263/52263-h/52263-h.htm#MORALITY_AS_THE_ENEMY_OF_NATURE"
+    },
+    {
+      "label": "John 19",
+      "url": "https://bible.usccb.org/bible/john/19"
+    }
+  ]
+}

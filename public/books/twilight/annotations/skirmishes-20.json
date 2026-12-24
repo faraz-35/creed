@@ -1,0 +1,76 @@
+{
+  "chapter": "skirmishes-20.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "quote": "ingenuousness",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Innocence or naïveté. The first axiom is an assumption about beauty that humans make without noticing it."
+    },
+    {
+      "id": "n02",
+      "quote": "dynamometer",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "An instrument for measuring force, including muscular strength. Nietzsche claims that the effect of ugliness on strength could be measured."
+    },
+    {
+      "id": "n03",
+      "quote": "premises",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The starting assumptions of an inference. The judgment draws on associations with danger and decline that Nietzsche thinks are stored in instinct."
+    },
+    {
+      "id": "n04",
+      "quote": "putrefaction",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Decay of organic matter."
+    },
+    {
+      "id": "n05",
+      "quote": "attenuated into symbols",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A distant reminder of decay can evoke the same response as the original sight or smell."
+    },
+    {
+      "id": "n06",
+      "quote": "decline of his type",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The threat Nietzsche thinks people perceive to the continued strength of their own kind. This is his speculative account of aesthetic aversion."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Nietzsche · German text",
+      "url": "https://www.nietzschesource.org/eKGWB/GD"
+    },
+    {
+      "label": "Ludovici · 1911 translation",
+      "url": "https://www.gutenberg.org/files/52263/52263-h/52263-h.htm#SKIRMISHES_IN_A_WAR_WITH_THE_AGE"
+    }
+  ]
+}

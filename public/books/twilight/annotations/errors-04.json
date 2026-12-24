@@ -1,0 +1,86 @@
+{
+  "chapter": "errors-04.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "quote": "dreamland",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A dream provides an example of an interpretation built after a sensation and experienced as if it preceded that sensation."
+    },
+    {
+      "id": "n02",
+      "quote": "a little romance",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "An invented story or adventure. The dreamer supplies a plot that makes the noise seem to have a reason."
+    },
+    {
+      "id": "n03",
+      "quote": "protracted",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Extended in time."
+    },
+    {
+      "id": "n04",
+      "quote": "motivation",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The explanatory sequence of events invented by the dream. The cannon shot appears to be its conclusion even though the sound prompted the sequence."
+    },
+    {
+      "id": "n05",
+      "quote": "nervus sympathies",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "An apparent printing error for nervus sympathicus, the sympathetic nerve. Nietzsche refers to bodily processes that influence how one feels."
+    },
+    {
+      "id": "n06",
+      "quote": "adduces",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Brings forward or cites. Memory supplies earlier experiences together with the explanations once attached to them."
+    },
+    {
+      "id": "n07",
+      "quote": "proper cause",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The actual process producing the sensation. Recalling a familiar explanation can prevent further investigation."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Nietzsche · German text",
+      "url": "https://www.nietzschesource.org/eKGWB/GD"
+    },
+    {
+      "label": "Ludovici · 1911 translation",
+      "url": "https://www.gutenberg.org/files/52263/52263-h/52263-h.htm#THE_FOUR_GREAT_ERRORS"
+    }
+  ]
+}

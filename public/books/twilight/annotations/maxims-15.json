@@ -1,0 +1,36 @@
+{
+  "chapter": "maxims-15.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "quote": "Posthumous men",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "People whose work belongs to a future audience. Nietzsche uses the term for himself while still alive."
+    },
+    {
+      "id": "n02",
+      "quote": "hence our authority",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "An ironic suggestion that obscurity can inspire respect precisely because readers cannot judge the claim."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Nietzsche · German text",
+      "url": "https://www.nietzschesource.org/eKGWB/GD"
+    },
+    {
+      "label": "Ludovici · 1911 translation",
+      "url": "https://www.gutenberg.org/files/52263/52263-h/52263-h.htm#MAXIMS_AND_MISSILES"
+    }
+  ]
+}

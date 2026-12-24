@@ -6,7 +6,8 @@
       "author": "Friedrich Nietzsche",
       "translator": "Horace B. Samuel (1913)",
       "chapters": 78,
-      "annotated": 78
+      "annotated": 78,
+      "unit": "sections"
     },
     {
       "id": "karamazov",
@@ -15,6 +16,15 @@
       "translator": "Constance Garnett (1912)",
       "chapters": 96,
       "annotated": 13
+    },
+    {
+      "id": "twilight",
+      "title": "Twilight of the Idols",
+      "author": "Friedrich Nietzsche",
+      "translator": "Anthony M. Ludovici (1911)",
+      "chapters": 152,
+      "annotated": 152,
+      "unit": "sections"
     }
   ]
 }

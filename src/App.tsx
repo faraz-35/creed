@@ -219,7 +219,7 @@ function LocationLabel({
   if (!ch) return null;
   return (
     <span className="location">
-      <span className="loc-sep">·</span> {ch.roman}. {ch.title}{" "}
+      <span className="loc-sep">·</span> {ch.roman && ch.roman + ". "}{ch.title}{" "}
       <span className="loc-dim">
         ({ch.order}/{flat.length})
       </span>

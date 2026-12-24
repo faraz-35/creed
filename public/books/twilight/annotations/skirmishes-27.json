@@ -1,0 +1,47 @@
+{
+  "chapter": "skirmishes-27.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "quote": "perfectly beautiful!”[4]",
+      "anchor": "p1",
+      "placement": "page",
+      "type": "context",
+      "confidence": "certain",
+      "spoiler": false,
+      "title": "Mozart · The Magic Flute",
+      "note": "The translator identifies the opening as an adaptation of Tamino’s aria in Act I of Mozart’s opera, with a libretto by Emanuel Schikaneder. Tamino sees a portrait of Pamina and falls in love.\n\nNietzsche redirects the admiration toward a writer imagining her own work. The passage relies on a caricature of women’s creative ambition."
+    },
+    {
+      "id": "n02",
+      "quote": "aut liberi, aut libri",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "foreign",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Latin for either children or books. The wordplay depends on the similarity between liberi, children, and libri, books."
+    },
+    {
+      "id": "n03",
+      "quote": "Je me verrai",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "foreign",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The French sentence means “I shall see myself, read myself, go into raptures and say, Is it possible that I had so much wit?”"
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Nietzsche · German text",
+      "url": "https://www.nietzschesource.org/eKGWB/GD"
+    },
+    {
+      "label": "Ludovici · 1911 translation",
+      "url": "https://www.gutenberg.org/files/52263/52263-h/52263-h.htm#SKIRMISHES_IN_A_WAR_WITH_THE_AGE"
+    }
+  ]
+}
