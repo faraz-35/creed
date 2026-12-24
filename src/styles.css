@@ -1003,3 +1003,58 @@ button {
   text-decoration: underline;
   text-underline-offset: 3px;
 }
+
+.narration {
+  position: sticky;
+  top: 52px;
+  z-index: 20;
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  padding: 10px 0;
+  margin: -24px 0 24px;
+  background: var(--bg);
+  border-bottom: 1px solid var(--hairline);
+  color: var(--text-dim);
+  font: 12px system-ui, sans-serif;
+  font-variant-numeric: tabular-nums;
+}
+
+.narration input {
+  flex: 1;
+  min-width: 70px;
+  accent-color: var(--accent);
+  cursor: pointer;
+}
+
+.narration [role="alert"] {
+  width: 100%;
+}
+
+::highlight(spoken) {
+  background-color: var(--accent-dim);
+  color: var(--accent);
+}
+
+.chapter-body p.spoken {
+  background-color: var(--accent-dim);
+}
+
+@media (max-width: 480px) {
+  .narration input {
+    order: 1;
+    flex-basis: 100%;
+  }
+}
+
+.narration select {
+  max-width: 36%;
+  min-width: 0;
+  padding: 5px 8px;
+  border: 1px solid var(--hairline);
+  border-radius: 8px;
+  color: var(--text);
+  background: var(--bg-elev);
+  font: inherit;
+}

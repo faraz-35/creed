@@ -7,6 +7,8 @@ import type {
 } from "./types";
 import { typeLabel, VOICE_LABEL } from "./types";
 import { loadProgress, saveProgress } from "./App";
+import Narration from "./Narration";
+import ReadAloud from "./ReadAloud";
 
 const CONFIDENCE_GLYPH: Record<string, string> = {
   certain: "●",
@@ -336,6 +338,11 @@ export default function Reader({
             )}
           </header>
 
+          {book === "zarathustra" && (file === "prologue-01.json" ? (
+            <Narration paragraphs={doc.paragraphs} reader={bodyRef} clean={clean} />
+          ) : (
+            <ReadAloud file={file} paragraphs={doc.paragraphs} reader={bodyRef} clean={clean} />
+          ))}
           <div className={"chapter-body" + (clean ? " clean" : "")}>
             {doc.paragraphs.map((p, i) => {
               const notes = byAnchor.get(p.id) ?? [];
