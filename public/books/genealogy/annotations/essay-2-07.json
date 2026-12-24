@@ -1,0 +1,257 @@
+{
+  "chapter": "essay-2-07.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "anchor": "p1",
+      "quote": "new water for the discordant and groaning mills",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "To supply the pessimists with fresh material for arguing that life is unbearable. Nietzsche wants to explain how cruelty could once have been experienced as a source of enjoyment."
+    },
+    {
+      "id": "n02",
+      "anchor": "p1",
+      "quote": "ennui",
+      "placement": "inline",
+      "type": "foreign",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "French for weariness or a pervasive sense of boredom."
+    },
+    {
+      "id": "n03",
+      "anchor": "p1",
+      "quote": "swamp-flowers",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The pessimistic outlook is the flower. The swamp that nourishes it is the shame people have learned to feel about their own instincts."
+    },
+    {
+      "id": "n04",
+      "anchor": "p1",
+      "quote": "dyspeptic stomach",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A stomach troubled by indigestion. The image of §1 returns as a metaphor for difficulty accepting one’s own animal life."
+    },
+    {
+      "id": "n05",
+      "anchor": "p1",
+      "quote": "Pope Innocent the Third",
+      "placement": "page",
+      "type": "context",
+      "confidence": "certain",
+      "spoiler": false,
+      "title": "Innocent III · On the Misery of the Human Condition",
+      "note": "Before becoming pope in 1198, Lotario dei Conti di Segni wrote a treatise also known as De contemptu mundi, On Contempt for the World. Its opening book dwells on conception, bodily fluids, disease and decay.\n\nNietzsche condenses that material into a list of horrors. He uses it to illustrate an outlook that treats ordinary bodily processes as grounds for shame."
+    },
+    {
+      "id": "n06",
+      "anchor": "p1",
+      "quote": "stopped nostrils",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A nose held shut to avoid a foul smell. Nietzsche imagines a person recoiling from their own body."
+    },
+    {
+      "id": "n07",
+      "anchor": "p2",
+      "quote": "representative of the prehistoric man",
+      "placement": "page",
+      "type": "context",
+      "confidence": "certain",
+      "spoiler": false,
+      "title": "A racial assumption about pain",
+      "note": "Nietzsche treats contemporary Black people as representatives of prehistoric humanity and claims that they are less sensitive to pain. Both the analogy and the racial generalization lack a sound basis.\n\nThe passage uses a nineteenth-century racial stereotype. Modern evidence documents how false beliefs about biological differences can distort judgments of pain and lead to unequal treatment."
+    },
+    {
+      "id": "n08",
+      "anchor": "p2",
+      "quote": "upper ten thousand",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "An idiom for the social elite. Nietzsche expands it to millions as he speculates about a highly cultivated minority."
+    },
+    {
+      "id": "n09",
+      "anchor": "p2",
+      "quote": "hysterical chit",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A contemptuous expression for a young woman. Hysteria was a period medical category often applied to women. Nietzsche’s comparison of suffering here is rhetorical."
+    },
+    {
+      "id": "n10",
+      "anchor": "p2",
+      "quote": "put to the question of the knife",
+      "placement": "inline",
+      "type": "term",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "An allusion to interrogation under torture. Here it means vivisection, the cutting of living animals for experimental purposes."
+    },
+    {
+      "id": "n11",
+      "anchor": "p2",
+      "quote": "sublimation and subtilisation",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Redirecting a crude impulse into a more refined form. Nietzsche asks whether enjoyment of cruelty can survive in imagination or art."
+    },
+    {
+      "id": "n12",
+      "anchor": "p2",
+      "quote": "Tragic pity",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "likely",
+      "spoiler": false,
+      "note": "The phrase recalls the role of pity and fear in Aristotle’s Poetics, chapter 6. Nietzsche suspects that spectators can take pleasure in the suffering that moves them to pity."
+    },
+    {
+      "id": "n13",
+      "anchor": "p2",
+      "quote": "les nostalgies de la croix",
+      "placement": "inline",
+      "type": "foreign",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "French for longings for the cross. Nietzsche suggests a desire to experience or contemplate suffering in the form of Christ’s Passion."
+    },
+    {
+      "id": "n14",
+      "anchor": "p2",
+      "quote": "senselessness of suffering",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The absence of a purpose or explanation for suffering. Nietzsche asks how people have made pain intelligible enough to endure it."
+    },
+    {
+      "id": "n15",
+      "anchor": "p2",
+      "quote": "salvation-apparatus",
+      "placement": "inline",
+      "type": "term",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Nietzsche’s deliberately mechanical label for a religious account in which suffering can take on meaning through redemption, judgment or divine providence."
+    },
+    {
+      "id": "n16",
+      "anchor": "p2",
+      "quote": "tour de force",
+      "placement": "inline",
+      "type": "foreign",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "French for a feat requiring exceptional skill. Here the feat is finding a justification for events that would otherwise appear intolerable."
+    },
+    {
+      "id": "n17",
+      "anchor": "p2",
+      "quote": "edification",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Instruction, improvement or uplifting satisfaction. Nietzsche uses the word ironically for what a god might gain from watching human suffering."
+    },
+    {
+      "id": "n18",
+      "anchor": "p2",
+      "quote": "Luther and Calvin",
+      "placement": "page",
+      "type": "context",
+      "confidence": "certain",
+      "spoiler": false,
+      "title": "The Reformers and divine judgment",
+      "note": "Martin Luther and John Calvin were influential sixteenth-century Protestant reformers. Both wrote about divine providence, human freedom and judgment. Luther’s On the Bondage of the Will and Calvin’s Institutes are relevant to these themes.\n\nNietzsche names them without specifying a passage. His suggestion that divine spectators enjoy cruelty is his characterization of religious ideas."
+    },
+    {
+      "id": "n19",
+      "anchor": "p2",
+      "quote": "Homer makes his gods look down",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "In the Iliad the gods watch, debate and intervene in the Trojan War. In Book XXII they discuss Hector’s fate as Achilles pursues him. Nietzsche interprets the divine audience as enjoying a spectacle."
+    },
+    {
+      "id": "n20",
+      "anchor": "p2",
+      "quote": "Heracles of duty",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Heracles, or Hercules, performed a series of famous labors. Nietzsche imagines the virtuous person as a heroic performer whose struggles are watched by the gods."
+    },
+    {
+      "id": "n21",
+      "anchor": "p2",
+      "quote": "absolute spontaneity",
+      "placement": "inline",
+      "type": "term",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The power to initiate an action without being wholly determined by prior causes. Nietzsche jokingly imagines free will as a way of keeping the gods interested in the plot."
+    },
+    {
+      "id": "n22",
+      "anchor": "p3",
+      "quote": "dearth",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A scarcity or shortage."
+    },
+    {
+      "id": "n23",
+      "anchor": "p3",
+      "quote": "deterministic lines",
+      "placement": "inline",
+      "type": "term",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A world in which prior conditions and laws fix what happens next. Nietzsche imagines an all-knowing audience able to predict the entire plot."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Nietzsche · German text, II §7",
+      "url": "https://www.nietzschesource.org/GM-II-7"
+    },
+    {
+      "label": "Horace B. Samuel · 1913 translation",
+      "url": "https://www.gutenberg.org/files/52319/52319-h/52319-h.htm#SECOND_ESSAY"
+    },
+    {
+      "label": "Pain assessment and false beliefs about race · PNAS",
+      "url": "https://www.pnas.org/doi/10.1073/pnas.1516047113"
+    },
+    {
+      "label": "Homer · Iliad XXII",
+      "url": "https://en.wikisource.org/wiki/The_Iliad_(Butler)/Book_XXII"
+    }
+  ]
+}

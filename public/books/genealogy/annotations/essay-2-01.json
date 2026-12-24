@@ -1,0 +1,172 @@
+{
+  "chapter": "essay-2-01.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "anchor": "p1",
+      "quote": "breeding of an animal that can promise",
+      "placement": "page",
+      "type": "context",
+      "confidence": "certain",
+      "spoiler": false,
+      "title": "How a promise becomes possible",
+      "note": "The German verb heranzüchten suggests cultivating a capacity over generations. Nietzsche asks how a creature that normally lets experiences fade can become reliable enough to commit itself to a future action.\n\nA promise requires a person to retain an intention through changes in mood and circumstances. It also requires some ability to predict what can be done and to judge whether one can count on oneself."
+    },
+    {
+      "id": "n02",
+      "anchor": "p1",
+      "quote": "vis inertiæ",
+      "placement": "inline",
+      "type": "foreign",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Latin for the force of inertia. The same expression appeared in I §1 in connection with habit. Here Nietzsche rejects the idea that forgetting is merely passive."
+    },
+    {
+      "id": "n03",
+      "anchor": "p1",
+      "quote": "power of obstruction",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "An active capacity to keep much of what happens within us out of conscious attention. Forgetting gives the mind room to respond to the present."
+    },
+    {
+      "id": "n04",
+      "anchor": "p1",
+      "quote": "psychic absorption",
+      "placement": "inline",
+      "type": "term",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The mind’s assimilation of experience, compared with the body’s digestion of food. Much of the process takes place outside awareness."
+    },
+    {
+      "id": "n05",
+      "anchor": "p1",
+      "quote": "clamant alarums and excursions",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Noisy alarms and sudden bursts of activity. The theatrical phrase evokes the sounds of a battle taking place offstage."
+    },
+    {
+      "id": "n06",
+      "anchor": "p1",
+      "quote": "tabula rasa",
+      "placement": "inline",
+      "type": "foreign",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Latin for a scraped or blank writing tablet. Here the image means a temporary clearing of consciousness."
+    },
+    {
+      "id": "n07",
+      "anchor": "p1",
+      "quote": "oligarchic model",
+      "placement": "inline",
+      "type": "term",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "An oligarchy is government by a few. Nietzsche pictures a small number of directing functions presiding over many processes that work beneath conscious awareness."
+    },
+    {
+      "id": "n08",
+      "anchor": "p1",
+      "quote": "sentinel and nurse",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A guard who keeps disturbances outside and a caretaker who preserves order inside. Both images give forgetfulness a protective role."
+    },
+    {
+      "id": "n09",
+      "anchor": "p1",
+      "quote": "dyspeptic",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A person suffering from indigestion. Nietzsche compares the inability to let go of an experience with the inability to digest food."
+    },
+    {
+      "id": "n10",
+      "anchor": "p1",
+      "quote": "once indented impression",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "An imprint left by an earlier experience, like a mark pressed into a soft surface."
+    },
+    {
+      "id": "n11",
+      "anchor": "p1",
+      "quote": "memory of the will",
+      "placement": "page",
+      "type": "context",
+      "confidence": "certain",
+      "spoiler": false,
+      "title": "Remembering an intention",
+      "note": "Suppose you promise to meet someone next month. You might remember the conversation perfectly while having abandoned the intention to go.\n\nNietzsche means the active continuation of the original commitment. The will that made the promise still directs the eventual action, even after other wishes and events have intervened."
+    },
+    {
+      "id": "n12",
+      "anchor": "p1",
+      "quote": "veritable volitions",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Actual new acts of willing or deciding. They can intervene between the promise and its fulfillment."
+    },
+    {
+      "id": "n13",
+      "anchor": "p1",
+      "quote": "necessitated and accidental phenomena",
+      "placement": "inline",
+      "type": "term",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Events that follow from definite conditions and events that may happen by chance. Distinguishing them helps a person plan ahead."
+    },
+    {
+      "id": "n14",
+      "anchor": "p1",
+      "quote": "calculable",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Predictable enough to be relied on. The person making a promise must be able to estimate their own future conduct."
+    },
+    {
+      "id": "n15",
+      "anchor": "p1",
+      "quote": "guarantee himself as a future",
+      "placement": "inline",
+      "type": "translation",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "To stand surety for one's own future self. The German suggests vouching now for the person one will be later."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Nietzsche · German text, II §1",
+      "url": "https://www.nietzschesource.org/GM-II-1"
+    },
+    {
+      "label": "Horace B. Samuel · 1913 translation",
+      "url": "https://www.gutenberg.org/files/52319/52319-h/52319-h.htm#SECOND_ESSAY"
+    },
+    {
+      "label": "Stanford Encyclopedia · Nietzsche on morality",
+      "url": "https://plato.stanford.edu/entries/nietzsche/"
+    }
+  ]
+}

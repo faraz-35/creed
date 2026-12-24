@@ -1,0 +1,171 @@
+{
+  "chapter": "preface-03.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "scrupulosity",
+      "note": "Persistent concern or uneasiness about whether something is morally right.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "scrupulosity"
+    },
+    {
+      "id": "n02",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "translation",
+      "quote": "â priori",
+      "note": "In philosophy, reasoning or knowledge independent of particular experience. Nietzsche humorously applies the expression to a suspicion about morality which arose extremely early in his life. The Samuel edition uses an accented spelling.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "A priori"
+    },
+    {
+      "id": "n03",
+      "anchor": "p1",
+      "placement": "page",
+      "type": "allusion",
+      "quote": "when games and God divide one's heart",
+      "note": "The quotation comes from Goethe's Faust, Part I, lines 3781–82, in the scene Walpurgisnacht. The image joins childish play with religious feeling. Nietzsche uses it to locate his first attempt at philosophy in a recognizably pious childhood.\n\nHis childhood argument is related to the problem of evil: if an all-powerful God is the ultimate source of the world, how can evil arise? Nietzsche recalls an audacious answer. This autobiographical episode introduces the question he later transforms into a historical inquiry into moral judgment.",
+      "confidence": "certain",
+      "spoiler": false,
+      "title": "Goethe · Faust I"
+    },
+    {
+      "id": "n04",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "quote": "father of evil",
+      "note": "The young Nietzsche attributed the origin of evil to God. As an adult he turns from this theological problem to the question of how humans developed the category of evil.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "The problem of evil"
+    },
+    {
+      "id": "n05",
+      "anchor": "p1",
+      "placement": "page",
+      "type": "allusion",
+      "quote": "categorical imperative",
+      "note": "Immanuel Kant argues that morality binds rational agents unconditionally. One formulation asks whether the principle on which you intend to act could be willed as a universal law (Groundwork, 4:421).\n\nNietzsche uses the Kantian language ironically for his own compelling urge to investigate morality. Kant aims to clarify the rational authority of moral duty; Nietzsche is asking how such authority acquired its standing and whether the values it enforces deserve it. His personal intellectual imperative is described as the opposite of the Kantian one.",
+      "confidence": "certain",
+      "spoiler": false,
+      "title": "Kant · An unconditional moral command"
+    },
+    {
+      "id": "n06",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "context",
+      "quote": "philological education",
+      "note": "The historical study of languages and texts. Nietzsche trained as a classical philologist and became a professor at Basel in 1869; this background informs his later attention to the histories of moral words.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "Philology"
+    },
+    {
+      "id": "n07",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "foreign",
+      "quote": "par excellence",
+      "note": "In an especially high degree; an outstanding example of a quality.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "French"
+    },
+    {
+      "id": "n08",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "quote": "Under what conditions",
+      "note": "Ask about particular social, historical and psychological circumstances under which people began to assign certain actions or people moral worth.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "Conditions of emergence"
+    },
+    {
+      "id": "n09",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "quote": "intrinsic value",
+      "note": "Beyond the emergence of a judgment, Nietzsche wants to assess its value: what sort of human life it makes possible or inhibits. The German asks how much value the judgments themselves possess.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "The further question"
+    },
+    {
+      "id": "n10",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "context",
+      "quote": "castes",
+      "note": "Social groups differentiated by status and power. Nietzsche compares distinct historical populations and ranks; his reconstruction is a hypothesis requiring evidence.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "Ranks"
+    },
+    {
+      "id": "n11",
+      "anchor": "p1",
+      "placement": "after",
+      "type": "idea",
+      "quote": "new investigations, new conjectures, new probabilities",
+      "note": "Origin: how did a judgment emerge? Value: how does living by that judgment affect people and their possibilities? The first can inform the second, but does not settle it automatically.",
+      "confidence": "likely",
+      "spoiler": false,
+      "label": "Two questions"
+    }
+  ],
+  "commentary": {
+    "correader": [
+      "As a boy Nietzsche dealt with evil as a theological puzzle. Here he says that he gave up searching for an explanation beyond the natural world and developed a different kind of question: how did people come to judge things as good and evil at all?",
+      "Suppose a school teaches that obedient children are good and questioning children are bad. A genealogist might investigate who established that rule and under what pressures. The evaluative question comes next: does the rule enable a flourishing education, or suppress independent thought? The two inquiries require different kinds of reasoning."
+    ],
+    "scholarly": [
+      "Kant supplies a deliberately provocative comparison. The historical and psychological turn challenges the assumption that moral conviction is transparent to reason and independent of its development. Nietzsche's investigation targets moral values as things to be assessed, a larger ambition than a naturalistic explanation of moral psychology.",
+      "The language of growth, impoverishment and strength already introduces a standard of assessment. The text leaves important questions open: whose flourishing matters, what counts as health, and why should those ends override other moral considerations? The preface presents a research programme and sets up the evaluative controversy."
+    ]
+  },
+  "reflection": {
+    "question": "A community has praised obedience for generations. Historical research discovers the rule originated during a period of constant military danger. Is its value today established?",
+    "options": [
+      {
+        "label": "Yes, the original danger proves obedience is morally good.",
+        "feedback": "The original circumstances may explain a useful function. Present circumstances and costs can differ."
+      },
+      {
+        "label": "No; we should also investigate its effects now.",
+        "feedback": "This is the distinction §3 establishes. History can help us evaluate a practice while allowing for changes in meaning and function."
+      },
+      {
+        "label": "No; any historically invented value is inherently worthless.",
+        "feedback": "Historical emergence alone is compatible with a value being beneficial or justified in current circumstances."
+      }
+    ]
+  },
+  "sources": [
+    {
+      "label": "German original · critical edition",
+      "url": "https://www.nietzschesource.org/eKGWB/GM"
+    },
+    {
+      "label": "Stanford Encyclopedia · Kant’s Moral Philosophy",
+      "url": "https://plato.stanford.edu/entries/kant-moral/"
+    },
+    {
+      "label": "Stanford Encyclopedia · Friedrich Nietzsche",
+      "url": "https://plato.stanford.edu/entries/nietzsche/"
+    },
+    {
+      "label": "Andreas Urs Sommer · Historical and Critical Commentary",
+      "url": "https://digi.hadw-bw.de/view/nietzsche_kom5_2"
+    }
+  ]
+}

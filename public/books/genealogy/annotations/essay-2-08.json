@@ -1,0 +1,141 @@
+{
+  "chapter": "essay-2-08.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "anchor": "p1",
+      "quote": "personal obligation",
+      "placement": "inline",
+      "type": "term",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A duty one person owes to another. The German phrase uses Schuld, the word for debt or guilt introduced in §4."
+    },
+    {
+      "id": "n02",
+      "anchor": "p1",
+      "quote": "individual matched himself against individual",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Two people compare what each can offer, demand or concede. The bargaining encounter becomes a model for measuring relative power."
+    },
+    {
+      "id": "n03",
+      "anchor": "p1",
+      "quote": "thinking out equivalents",
+      "placement": "inline",
+      "type": "term",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Working out what would count as an equal exchange between unlike things."
+    },
+    {
+      "id": "n04",
+      "anchor": "p1",
+      "quote": "sagacity",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Practical wisdom or sharpness of judgment."
+    },
+    {
+      "id": "n05",
+      "anchor": "p1",
+      "quote": "\"Mensch\" (manas)",
+      "placement": "page",
+      "type": "context",
+      "confidence": "certain",
+      "spoiler": false,
+      "title": "A conjecture about the word for human",
+      "note": "Mensch is German for a human being. Sanskrit manas means mind or thought. Nietzsche links these words with his picture of a human as a being who evaluates and measures.\n\nThe German text explicitly presents this as a possibility. The proposed meaning of an assessing animal is a philosophical interpretation, and the resemblance between the words does not establish it as their original meaning."
+    },
+    {
+      "id": "n06",
+      "anchor": "p1",
+      "quote": "par excellence",
+      "placement": "inline",
+      "type": "foreign",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "French for the outstanding example of a kind."
+    },
+    {
+      "id": "n07",
+      "anchor": "p1",
+      "quote": "psychological concomitants",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Mental habits that accompany a practice. Here they include assessing, comparing and calculating."
+    },
+    {
+      "id": "n08",
+      "anchor": "p1",
+      "quote": "social complexes",
+      "placement": "inline",
+      "type": "term",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Groups organized into larger units. Nietzsche imagines bargaining between individuals becoming a model for relations between communities."
+    },
+    {
+      "id": "n09",
+      "anchor": "p1",
+      "quote": "ponderous consistency",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A slow, heavy but relentless adherence to a line of reasoning."
+    },
+    {
+      "id": "n10",
+      "anchor": "p1",
+      "quote": "everything has its price",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The principle that an injury can be settled by finding an equivalent payment. In §10 Nietzsche imagines a community wealthy enough to waive this claim."
+    },
+    {
+      "id": "n11",
+      "anchor": "p1",
+      "quote": "moral canon",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A basic rule or standard of moral judgment."
+    },
+    {
+      "id": "n12",
+      "anchor": "p1",
+      "quote": "about equal power",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Roughly matched parties have an incentive to settle because neither can easily impose its will. Nietzsche also allows stronger parties to compel the weak to reach an agreement."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Nietzsche · German text, II §8",
+      "url": "https://www.nietzschesource.org/GM-II-8"
+    },
+    {
+      "label": "Horace B. Samuel · 1913 translation",
+      "url": "https://www.gutenberg.org/files/52319/52319-h/52319-h.htm#SECOND_ESSAY"
+    },
+    {
+      "label": "German word history · Mensch",
+      "url": "https://www.dwds.de/wb/Mensch"
+    }
+  ]
+}

@@ -1,0 +1,141 @@
+{
+  "chapter": "essay-2-04.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "anchor": "p1",
+      "quote": "five-spans-long",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A span is roughly the distance from thumb to little finger on an outstretched hand. Nietzsche mocks the narrow range of experience of his opponents."
+    },
+    {
+      "id": "n02",
+      "anchor": "p1",
+      "quote": "second sight",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "An imagined ability to see beyond the present. Here it means the historical imagination needed to reconstruct unfamiliar ways of thinking."
+    },
+    {
+      "id": "n03",
+      "anchor": "p2",
+      "quote": "\"ought\"[2]",
+      "placement": "page",
+      "type": "context",
+      "confidence": "certain",
+      "spoiler": false,
+      "title": "Schuld and Schulden",
+      "note": "Samuel’s footnote [2] explains his choice of the English pair ought and owe. The German text moves from Schuld, guilt or indebtedness, to Schulden, debts. English ought also has a historical connection with owe.\n\nNietzsche proposes that moral guilt grew out of material obligations. A debtor owes something to a creditor. The later moral sense allows someone to feel guilty even when no sum of money is involved.\n\nThe word history supplies a clue. The account of how one practice developed into another is Nietzsche’s historical hypothesis."
+    },
+    {
+      "id": "n04",
+      "anchor": "p2",
+      "quote": "retaliation",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Inflicting a harm in return for a harm suffered."
+    },
+    {
+      "id": "n05",
+      "anchor": "p2",
+      "quote": "freedom or determination of the will",
+      "placement": "inline",
+      "type": "term",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Whether a person could have chosen otherwise or whether their action followed necessarily from prior conditions. Nietzsche argues that punishment could arise before people asked this question."
+    },
+    {
+      "id": "n06",
+      "anchor": "p2",
+      "quote": "intentional",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Done deliberately. Nietzsche contrasts it with negligence, where someone fails to take due care, and accident, where the result was unintended."
+    },
+    {
+      "id": "n07",
+      "anchor": "p2",
+      "quote": "might have acted otherwise",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The familiar justification of blame by reference to a choice the person could have made. Nietzsche calls this a late development in the history of judgment."
+    },
+    {
+      "id": "n08",
+      "anchor": "p2",
+      "quote": "vents itself mechanically",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Discharges itself automatically, without a considered judgment."
+    },
+    {
+      "id": "n09",
+      "anchor": "p2",
+      "quote": "equivalent price",
+      "placement": "inline",
+      "type": "term",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Something treated as equal in value to the injury. The next question is how inflicting pain could come to count as repayment."
+    },
+    {
+      "id": "n10",
+      "anchor": "p2",
+      "quote": "ineradicable",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "So deeply rooted that it cannot easily be removed."
+    },
+    {
+      "id": "n11",
+      "anchor": "p2",
+      "quote": "creditor and ower",
+      "placement": "inline",
+      "type": "translation",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The creditor is owed something. Samuel’s unusual ower means debtor, the person who owes it. The German pair is Gläubiger and Schuldner."
+    },
+    {
+      "id": "n12",
+      "anchor": "p2",
+      "quote": "barter",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Direct exchange of goods or services without money."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Nietzsche · German text, II §4",
+      "url": "https://www.nietzschesource.org/GM-II-4"
+    },
+    {
+      "label": "Horace B. Samuel · 1913 translation",
+      "url": "https://www.gutenberg.org/files/52319/52319-h/52319-h.htm#SECOND_ESSAY"
+    },
+    {
+      "label": "Stanford Encyclopedia · Nietzsche on morality",
+      "url": "https://plato.stanford.edu/entries/nietzsche/"
+    }
+  ]
+}

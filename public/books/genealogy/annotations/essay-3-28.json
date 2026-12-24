@@ -1,0 +1,165 @@
+{
+  "chapter": "essay-3-28.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "anchor": "p1",
+      "quote": "contained no end",
+      "placement": "inline",
+      "type": "term",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Had no overarching purpose. End here means a goal that would explain the point of human existence."
+    },
+    {
+      "id": "n02",
+      "anchor": "p1",
+      "quote": "\"Vanity!\"",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "An echo of Ecclesiastes 1:2 and the earlier quotation in §3. Vanity means emptiness or futility, rather than excessive pride."
+    },
+    {
+      "id": "n03",
+      "anchor": "p1",
+      "quote": "inured to suffering",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Accustomed to enduring suffering through long experience."
+    },
+    {
+      "id": "n04",
+      "anchor": "p1",
+      "quote": "To what purpose do we suffer?",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The question asks what suffering is for. Nietzsche distinguishes it from asking what caused the pain or how to remove it."
+    },
+    {
+      "id": "n05",
+      "anchor": "p1",
+      "quote": "senselessness of suffering",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The distinction echoes II §7. There Nietzsche described ways people made suffering intelligible through imagined spectators or religious explanations."
+    },
+    {
+      "id": "n06",
+      "anchor": "p1",
+      "quote": "faute de mieux",
+      "placement": "inline",
+      "type": "foreign",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "French for for lack of anything better. The ascetic ideal fills a gap because no rival explanation has achieved comparable authority."
+    },
+    {
+      "id": "n07",
+      "anchor": "p1",
+      "quote": "par excellence",
+      "placement": "inline",
+      "type": "foreign",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "French for the outstanding example of its kind."
+    },
+    {
+      "id": "n08",
+      "anchor": "p1",
+      "quote": "suicidal Nihilism",
+      "placement": "inline",
+      "type": "term",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A loss of purpose so severe that the will to continue living collapses. Nietzsche credits the ideal with providing a reason to endure."
+    },
+    {
+      "id": "n09",
+      "anchor": "p1",
+      "quote": "brought in its train",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Produced as a consequence or brought along with it."
+    },
+    {
+      "id": "n10",
+      "anchor": "p1",
+      "quote": "perspective of guilt",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Pain comes to be seen as evidence of something wrong with the sufferer. This meaning can make the original distress more intense, as §20 describes."
+    },
+    {
+      "id": "n11",
+      "anchor": "p1",
+      "quote": "shuttle-cock of chance",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A shuttlecock is the object struck back and forth in badminton. The image suggests a person driven about by events without a direction of their own."
+    },
+    {
+      "id": "n12",
+      "anchor": "p1",
+      "quote": "the will itself was saved",
+      "placement": "page",
+      "type": "context",
+      "confidence": "certain",
+      "spoiler": false,
+      "title": "What the ideal preserves",
+      "note": "The ascetic ideal gives the sufferer a reason for suffering and a task to perform. Even the pursuit of self-denial can organize a life around a definite goal.\n\nNietzsche distinguishes the preservation of the capacity to will from the value of the goal chosen. This explains how an ideal opposed to life can also help sustain it."
+    },
+    {
+      "id": "n13",
+      "anchor": "p1",
+      "quote": "will for Nothingness",
+      "placement": "inline",
+      "type": "term",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "An active desire to escape the conditions of earthly life, including change, bodily sensation and desire itself. The German Wille zum Nichts names a direction of willing."
+    },
+    {
+      "id": "n14",
+      "anchor": "p1",
+      "quote": "man will wish",
+      "placement": "inline",
+      "type": "translation",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Samuel uses wish here for the German wollen, to will. The final sentence repeats the claim of §1 that a person would sooner will nothingness than have no object of willing at all."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Nietzsche · German text, III §28",
+      "url": "https://www.nietzschesource.org/GM-III-28"
+    },
+    {
+      "label": "Horace B. Samuel · 1913 translation",
+      "url": "https://www.gutenberg.org/files/52319/52319-h/52319-h.htm#THIRD_ESSAY"
+    },
+    {
+      "label": "Ecclesiastes 1",
+      "url": "https://bible.usccb.org/bible/ecclesiastes/1"
+    },
+    {
+      "label": "Stanford Encyclopedia · Nietzsche on morality",
+      "url": "https://plato.stanford.edu/entries/nietzsche/"
+    }
+  ]
+}

@@ -1,0 +1,141 @@
+{
+  "chapter": "essay-1-01.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "anchor": "p1",
+      "quote": "English psychologists",
+      "placement": "page",
+      "type": "context",
+      "confidence": "certain",
+      "spoiler": false,
+      "title": "Who are these psychologists?",
+      "note": "Nietzsche groups together thinkers who explain moral judgments through ordinary mental processes such as habit, association and the experience of benefit. His immediate target includes Paul Rée, the German author he discussed in Preface §4. The label refers to an intellectual tradition. Herbert Spencer appears by name in §3.\n\nPsychology here includes philosophical accounts of how moral feelings form. Imagine becoming so used to praising a helpful act that it eventually seems good in itself. Nietzsche asks what attracts the researchers to explanations of this kind."
+    },
+    {
+      "id": "n02",
+      "anchor": "p1",
+      "quote": "no paltry problem",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A considerable puzzle. Their own motives deserve investigation."
+    },
+    {
+      "id": "n03",
+      "anchor": "p1",
+      "quote": "partie honteuse",
+      "placement": "inline",
+      "type": "foreign",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "French for the shameful part. The expression can also refer euphemistically to the genitals. Nietzsche suggests that these writers expose what human pride would prefer to conceal."
+    },
+    {
+      "id": "n04",
+      "anchor": "p1",
+      "quote": "efficient, governing, and decisive principle",
+      "placement": "inline",
+      "type": "term",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The cause that actually produces and directs a development. Here the development is the formation of moral judgments."
+    },
+    {
+      "id": "n05",
+      "anchor": "p1",
+      "quote": "vis inertiæ",
+      "placement": "inline",
+      "type": "foreign",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Latin for the force of inertia. Once acquired, a habit tends to persist without any new decision."
+    },
+    {
+      "id": "n06",
+      "anchor": "p1",
+      "quote": "association of ideas",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A mental connection formed through repeated experience. A person might come to associate generosity with approval even when nobody is praising them."
+    },
+    {
+      "id": "n07",
+      "anchor": "p1",
+      "quote": "Christianity (and Plato)",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "likely",
+      "spoiler": false,
+      "note": "Both traditions give a prominent place to truths or goods that transcend ordinary sensory experience. Nietzsche wonders whether hostility to such ideals motivates the psychologists’ search for humble origins."
+    },
+    {
+      "id": "n08",
+      "anchor": "p1",
+      "quote": "piquancy",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A provocative quality that gives an idea a little extra spice."
+    },
+    {
+      "id": "n09",
+      "anchor": "p2",
+      "quote": "frigid and tedious frogs",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The caricature imagines cold observers at home in the murky depths of human motives. Nietzsche offers a more generous portrait in the next paragraph."
+    },
+    {
+      "id": "n10",
+      "anchor": "p3",
+      "quote": "magnanimous",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Generous in spirit, especially toward an opponent."
+    },
+    {
+      "id": "n11",
+      "anchor": "p3",
+      "quote": "bridle both their hearts and their smarts",
+      "placement": "inline",
+      "type": "translation",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "To rein in both their feelings and their pain. Nietzsche rhymes Herz (heart) with Schmerz (pain). Smarts here means hurts or stings."
+    },
+    {
+      "id": "n12",
+      "anchor": "p3",
+      "quote": "sacrifice what is desirable to what is true",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Accept a finding even when it conflicts with the beliefs or ideals you would prefer to hold."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Nietzsche · German text, I §1",
+      "url": "https://www.nietzschesource.org/GM-I-1"
+    },
+    {
+      "label": "Horace B. Samuel · 1913 translation",
+      "url": "https://www.gutenberg.org/files/52319/52319-h/52319-h.htm#FIRST_ESSAY"
+    },
+    {
+      "label": "Stanford Encyclopedia · Nietzsche on morality",
+      "url": "https://plato.stanford.edu/entries/nietzsche/"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "id": "genealogy",
+  "title": "On the Genealogy of Morality",
+  "author": "Friedrich Nietzsche",
+  "translator": "Horace B. Samuel (1913)",
+  "source": "Project Gutenberg eBook #52319",
+  "edition_label": "1887 · Samuel translation (1913) · complete text",
+  "foreign_label": "Original term",
+  "rights": "Samuel’s 1913 translation is public domain in the US. The archived Project Gutenberg source includes the complete volume. Commentary and annotations are CC BY 4.0.",
+  "source_path": "source/pg52319.html",
+  "pipeline": {
+    "commentary_optional": true,
+    "strict_anchors": true,
+    "editorial": "Preserve the source text and numbered sections. Explain difficult language, historical and textual references, and the argument in context. Distinguish Nietzsche’s claims, interpretive possibilities, and modern objections. Use inline notes and reference pages. The essays use only these two placements. Verify all anchors and references."
+  }
+}

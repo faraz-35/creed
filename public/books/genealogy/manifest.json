@@ -1,0 +1,588 @@
+{
+  "book": {
+    "title": "On the Genealogy of Morality",
+    "author": "Friedrich Nietzsche",
+    "translator": "Horace B. Samuel (1913)",
+    "source": "Project Gutenberg eBook #52319",
+    "edition_label": "1887 · Samuel translation (1913) · complete text",
+    "foreign_label": "Original term"
+  },
+  "parts": [
+    {
+      "n": 1,
+      "roman": "I",
+      "books": [
+        {
+          "roman": "Preface",
+          "title": "On the Genealogy of Morality",
+          "chapters": [
+            {
+              "file": "preface-01.json",
+              "n": 1,
+              "roman": "1",
+              "title": "Strangers to ourselves",
+              "order": 1
+            },
+            {
+              "file": "preface-02.json",
+              "n": 2,
+              "roman": "2",
+              "title": "The roots of a philosophy",
+              "order": 2
+            },
+            {
+              "file": "preface-03.json",
+              "n": 3,
+              "roman": "3",
+              "title": "Where do good and evil come from?",
+              "order": 3
+            },
+            {
+              "file": "preface-04.json",
+              "n": 4,
+              "roman": "4",
+              "title": "A conversation with Paul Rée",
+              "order": 4
+            },
+            {
+              "file": "preface-05.json",
+              "n": 5,
+              "roman": "5",
+              "title": "The value of pity",
+              "order": 5
+            },
+            {
+              "file": "preface-06.json",
+              "n": 6,
+              "roman": "6",
+              "title": "Questioning moral values",
+              "order": 6
+            },
+            {
+              "file": "preface-07.json",
+              "n": 7,
+              "roman": "7",
+              "title": "How to investigate morality",
+              "order": 7
+            },
+            {
+              "file": "preface-08.json",
+              "n": 8,
+              "roman": "8",
+              "title": "The art of slow reading",
+              "order": 8
+            }
+          ]
+        },
+        {
+          "roman": "First essay",
+          "title": "“Good and Evil,” “Good and Bad”",
+          "chapters": [
+            {
+              "file": "essay-1-01.json",
+              "n": 1,
+              "roman": "1",
+              "title": "The English psychologists",
+              "order": 9
+            },
+            {
+              "file": "essay-1-02.json",
+              "n": 2,
+              "roman": "2",
+              "title": "Who first called themselves good?",
+              "order": 10
+            },
+            {
+              "file": "essay-1-03.json",
+              "n": 3,
+              "roman": "3",
+              "title": "The problem of forgetting",
+              "order": 11
+            },
+            {
+              "file": "essay-1-04.json",
+              "n": 4,
+              "roman": "4",
+              "title": "Rank and the language of goodness",
+              "order": 12
+            },
+            {
+              "file": "essay-1-05.json",
+              "n": 5,
+              "roman": "5",
+              "title": "Names for the noble",
+              "order": 13
+            },
+            {
+              "file": "essay-1-06.json",
+              "n": 6,
+              "roman": "6",
+              "title": "Priests and purity",
+              "order": 14
+            },
+            {
+              "file": "essay-1-07.json",
+              "n": 7,
+              "roman": "7",
+              "title": "The reversal of values",
+              "order": 15
+            },
+            {
+              "file": "essay-1-08.json",
+              "n": 8,
+              "roman": "8",
+              "title": "Love and revenge",
+              "order": 16
+            },
+            {
+              "file": "essay-1-09.json",
+              "n": 9,
+              "roman": "9",
+              "title": "The free spirit interrupts",
+              "order": 17
+            },
+            {
+              "file": "essay-1-10.json",
+              "n": 10,
+              "roman": "10",
+              "title": "Ressentiment and its creations",
+              "order": 18
+            },
+            {
+              "file": "essay-1-11.json",
+              "n": 11,
+              "roman": "11",
+              "title": "The noble enemy and the beast of prey",
+              "order": 19
+            },
+            {
+              "file": "essay-1-12.json",
+              "n": 12,
+              "roman": "12",
+              "title": "Weariness of humanity",
+              "order": 20
+            },
+            {
+              "file": "essay-1-13.json",
+              "n": 13,
+              "roman": "13",
+              "title": "The lambs and the birds of prey",
+              "order": 21
+            },
+            {
+              "file": "essay-1-14.json",
+              "n": 14,
+              "roman": "14",
+              "title": "The workshop of ideals",
+              "order": 22
+            },
+            {
+              "file": "essay-1-15.json",
+              "n": 15,
+              "roman": "15",
+              "title": "The pleasures of judgment",
+              "order": 23
+            },
+            {
+              "file": "essay-1-16.json",
+              "n": 16,
+              "roman": "16",
+              "title": "Rome against Judea",
+              "order": 24
+            },
+            {
+              "file": "essay-1-17.json",
+              "n": 17,
+              "roman": "17",
+              "title": "The value of a moral code",
+              "order": 25
+            }
+          ]
+        },
+        {
+          "roman": "Second essay",
+          "title": "“Guilt,” “Bad Conscience,” and the Like",
+          "chapters": [
+            {
+              "file": "essay-2-01.json",
+              "n": 1,
+              "roman": "1",
+              "title": "The animal that can promise",
+              "order": 26
+            },
+            {
+              "file": "essay-2-02.json",
+              "n": 2,
+              "roman": "2",
+              "title": "The sovereign individual",
+              "order": 27
+            },
+            {
+              "file": "essay-2-03.json",
+              "n": 3,
+              "roman": "3",
+              "title": "The price of memory",
+              "order": 28
+            },
+            {
+              "file": "essay-2-04.json",
+              "n": 4,
+              "roman": "4",
+              "title": "Guilt and debt",
+              "order": 29
+            },
+            {
+              "file": "essay-2-05.json",
+              "n": 5,
+              "roman": "5",
+              "title": "The creditor’s satisfaction",
+              "order": 30
+            },
+            {
+              "file": "essay-2-06.json",
+              "n": 6,
+              "roman": "6",
+              "title": "Cruelty as a festival",
+              "order": 31
+            },
+            {
+              "file": "essay-2-07.json",
+              "n": 7,
+              "roman": "7",
+              "title": "The meaning of suffering",
+              "order": 32
+            },
+            {
+              "file": "essay-2-08.json",
+              "n": 8,
+              "roman": "8",
+              "title": "Measuring and exchanging",
+              "order": 33
+            },
+            {
+              "file": "essay-2-09.json",
+              "n": 9,
+              "roman": "9",
+              "title": "The community as creditor",
+              "order": 34
+            },
+            {
+              "file": "essay-2-10.json",
+              "n": 10,
+              "roman": "10",
+              "title": "The freedom to show mercy",
+              "order": 35
+            },
+            {
+              "file": "essay-2-11.json",
+              "n": 11,
+              "roman": "11",
+              "title": "Justice and revenge",
+              "order": 36
+            },
+            {
+              "file": "essay-2-12.json",
+              "n": 12,
+              "roman": "12",
+              "title": "Origins and purposes",
+              "order": 37
+            },
+            {
+              "file": "essay-2-13.json",
+              "n": 13,
+              "roman": "13",
+              "title": "The many uses of punishment",
+              "order": 38
+            },
+            {
+              "file": "essay-2-14.json",
+              "n": 14,
+              "roman": "14",
+              "title": "Does punishment produce guilt?",
+              "order": 39
+            },
+            {
+              "file": "essay-2-15.json",
+              "n": 15,
+              "roman": "15",
+              "title": "The prisoner’s judgment",
+              "order": 40
+            },
+            {
+              "file": "essay-2-16.json",
+              "n": 16,
+              "roman": "16",
+              "title": "The turn inward",
+              "order": 41
+            },
+            {
+              "file": "essay-2-17.json",
+              "n": 17,
+              "roman": "17",
+              "title": "The founding of the state",
+              "order": 42
+            },
+            {
+              "file": "essay-2-18.json",
+              "n": 18,
+              "roman": "18",
+              "title": "The pleasure of self-denial",
+              "order": 43
+            },
+            {
+              "file": "essay-2-19.json",
+              "n": 19,
+              "roman": "19",
+              "title": "Debts to the ancestors",
+              "order": 44
+            },
+            {
+              "file": "essay-2-20.json",
+              "n": 20,
+              "roman": "20",
+              "title": "Debt to God",
+              "order": 45
+            },
+            {
+              "file": "essay-2-21.json",
+              "n": 21,
+              "roman": "21",
+              "title": "The creditor’s sacrifice",
+              "order": 46
+            },
+            {
+              "file": "essay-2-22.json",
+              "n": 22,
+              "roman": "22",
+              "title": "The will to be guilty",
+              "order": 47
+            },
+            {
+              "file": "essay-2-23.json",
+              "n": 23,
+              "roman": "23",
+              "title": "The gods as a defense against guilt",
+              "order": 48
+            },
+            {
+              "file": "essay-2-24.json",
+              "n": 24,
+              "roman": "24",
+              "title": "A different use of bad conscience",
+              "order": 49
+            },
+            {
+              "file": "essay-2-25.json",
+              "n": 25,
+              "roman": "25",
+              "title": "Zarathustra the godless",
+              "order": 50
+            }
+          ]
+        },
+        {
+          "roman": "Third essay",
+          "title": "What Is the Meaning of Ascetic Ideals?",
+          "chapters": [
+            {
+              "file": "essay-3-01.json",
+              "n": 1,
+              "roman": "1",
+              "title": "What do ascetic ideals mean?",
+              "order": 51
+            },
+            {
+              "file": "essay-3-02.json",
+              "n": 2,
+              "roman": "2",
+              "title": "Wagner and chastity",
+              "order": 52
+            },
+            {
+              "file": "essay-3-03.json",
+              "n": 3,
+              "roman": "3",
+              "title": "The turn to Parsifal",
+              "order": 53
+            },
+            {
+              "file": "essay-3-04.json",
+              "n": 4,
+              "roman": "4",
+              "title": "The artist and his creation",
+              "order": 54
+            },
+            {
+              "file": "essay-3-05.json",
+              "n": 5,
+              "roman": "5",
+              "title": "The artist’s need for authority",
+              "order": 55
+            },
+            {
+              "file": "essay-3-06.json",
+              "n": 6,
+              "roman": "6",
+              "title": "Beauty and disinterested pleasure",
+              "order": 56
+            },
+            {
+              "file": "essay-3-07.json",
+              "n": 7,
+              "roman": "7",
+              "title": "The philosopher’s conditions for thinking",
+              "order": 57
+            },
+            {
+              "file": "essay-3-08.json",
+              "n": 8,
+              "roman": "8",
+              "title": "Poverty, humility and chastity",
+              "order": 58
+            },
+            {
+              "file": "essay-3-09.json",
+              "n": 9,
+              "roman": "9",
+              "title": "The philosopher in disguise",
+              "order": 59
+            },
+            {
+              "file": "essay-3-10.json",
+              "n": 10,
+              "roman": "10",
+              "title": "The priestly mask",
+              "order": 60
+            },
+            {
+              "file": "essay-3-11.json",
+              "n": 11,
+              "roman": "11",
+              "title": "The ascetic priest’s valuation of life",
+              "order": 61
+            },
+            {
+              "file": "essay-3-12.json",
+              "n": 12,
+              "roman": "12",
+              "title": "Perspectivism and objectivity",
+              "order": 62
+            },
+            {
+              "file": "essay-3-13.json",
+              "n": 13,
+              "roman": "13",
+              "title": "Life against itself",
+              "order": 63
+            },
+            {
+              "file": "essay-3-14.json",
+              "n": 14,
+              "roman": "14",
+              "title": "The sick and the healthy",
+              "order": 64
+            },
+            {
+              "file": "essay-3-15.json",
+              "n": 15,
+              "roman": "15",
+              "title": "Redirecting resentment",
+              "order": 65
+            },
+            {
+              "file": "essay-3-16.json",
+              "n": 16,
+              "roman": "16",
+              "title": "The treatment of suffering",
+              "order": 66
+            },
+            {
+              "file": "essay-3-17.json",
+              "n": 17,
+              "roman": "17",
+              "title": "The search for relief",
+              "order": 67
+            },
+            {
+              "file": "essay-3-18.json",
+              "n": 18,
+              "roman": "18",
+              "title": "Work, kindness and the herd",
+              "order": 68
+            },
+            {
+              "file": "essay-3-19.json",
+              "n": 19,
+              "roman": "19",
+              "title": "The guilty sufferer",
+              "order": 69
+            },
+            {
+              "file": "essay-3-20.json",
+              "n": 20,
+              "roman": "20",
+              "title": "The excess of feeling",
+              "order": 70
+            },
+            {
+              "file": "essay-3-21.json",
+              "n": 21,
+              "roman": "21",
+              "title": "The cost of the cure",
+              "order": 71
+            },
+            {
+              "file": "essay-3-22.json",
+              "n": 22,
+              "roman": "22",
+              "title": "Reading the Testaments",
+              "order": 72
+            },
+            {
+              "file": "essay-3-23.json",
+              "n": 23,
+              "roman": "23",
+              "title": "Science and the ascetic ideal",
+              "order": 73
+            },
+            {
+              "file": "essay-3-24.json",
+              "n": 24,
+              "roman": "24",
+              "title": "Faith in the value of truth",
+              "order": 74
+            },
+            {
+              "file": "essay-3-25.json",
+              "n": 25,
+              "roman": "25",
+              "title": "Art, science and the ideal",
+              "order": 75
+            },
+            {
+              "file": "essay-3-26.json",
+              "n": 26,
+              "roman": "26",
+              "title": "Historians and spectators",
+              "order": 76
+            },
+            {
+              "file": "essay-3-27.json",
+              "n": 27,
+              "roman": "27",
+              "title": "Truthfulness turns on itself",
+              "order": 77
+            },
+            {
+              "file": "essay-3-28.json",
+              "n": 28,
+              "roman": "28",
+              "title": "The will to nothingness",
+              "order": 78
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

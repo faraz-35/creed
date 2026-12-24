@@ -1,0 +1,142 @@
+{
+  "chapter": "essay-3-10.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "anchor": "p1",
+      "quote": "Aph. 12",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The reference is to The Dawn of Day §12, on the significance of madness in the history of morality. Nietzsche discusses how an innovator could gain authority in a society dominated by custom."
+    },
+    {
+      "id": "n02",
+      "anchor": "p1",
+      "quote": "contemplative men",
+      "placement": "inline",
+      "type": "term",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "People whose characteristic activity is reflection. Nietzsche imagines their withdrawal from warfare and practical work as a source of suspicion."
+    },
+    {
+      "id": "n03",
+      "anchor": "p1",
+      "quote": "old Brahmans",
+      "placement": "inline",
+      "type": "context",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Brahmins, members of a priestly and scholarly social group in South Asia. Here Nietzsche refers to the authority traditionally associated with religious learning and ritual."
+    },
+    {
+      "id": "n04",
+      "anchor": "p1",
+      "quote": "to a nicety",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "With great precision or skill."
+    },
+    {
+      "id": "n05",
+      "anchor": "p1",
+      "quote": "self-reverence",
+      "placement": "inline",
+      "type": "term",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A sense of awe toward oneself. The early thinker needs to overcome the inherited conviction that their own questioning is wrong."
+    },
+    {
+      "id": "n06",
+      "anchor": "p1",
+      "quote": "self-mortification",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Deliberately imposing pain or severe restraint on oneself."
+    },
+    {
+      "id": "n07",
+      "anchor": "p1",
+      "quote": "King Vicvamitra",
+      "placement": "page",
+      "type": "context",
+      "confidence": "certain",
+      "spoiler": false,
+      "title": "Viśvāmitra and the new heaven",
+      "note": "The name refers to Viśvāmitra, a king who becomes a powerful sage through austerities in Indian epic tradition. In the Rāmāyaṇa, Book I, he attempts to establish a heaven for King Triśaṅku after the gods reject him.\n\nNietzsche compresses several episodes into an image of creative power acquired through severe self-discipline. The new heaven stands for a new order of values."
+    },
+    {
+      "id": "n08",
+      "anchor": "p1",
+      "quote": "his own hell",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The personal ordeal of overcoming the authority of inherited beliefs. The contrast with the new heaven makes suffering the condition of creation."
+    },
+    {
+      "id": "n09",
+      "anchor": "p1",
+      "quote": "soothsayer",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A person who claims to predict the future or interpret signs."
+    },
+    {
+      "id": "n10",
+      "anchor": "p1",
+      "quote": "ascetic self-misunderstanding",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The thinker needs the role of the religious ascetic to gain legitimacy and eventually comes to believe that hostility to the senses belongs to philosophy itself."
+    },
+    {
+      "id": "n11",
+      "anchor": "p1",
+      "quote": "form of the caterpillar",
+      "placement": "page",
+      "type": "context",
+      "confidence": "certain",
+      "spoiler": false,
+      "title": "The priestly form of philosophy",
+      "note": "Nietzsche pictures the ascetic priest as the earlier form in which philosophical activity could develop. The butterfly represents an independent intellectual life that might emerge from it.\n\nThe closing questions ask whether philosophy has actually escaped the religious assumptions that once gave it protection."
+    },
+    {
+      "id": "n12",
+      "anchor": "p2",
+      "quote": "flamboyant",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Conspicuous, brightly colored or striking in appearance."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Nietzsche · German text, III §10",
+      "url": "https://www.nietzschesource.org/GM-III-10"
+    },
+    {
+      "label": "Horace B. Samuel · 1913 translation",
+      "url": "https://www.gutenberg.org/files/52319/52319-h/52319-h.htm#THIRD_ESSAY"
+    },
+    {
+      "label": "The Dawn of Day",
+      "url": "https://www.gutenberg.org/ebooks/39955"
+    }
+  ]
+}

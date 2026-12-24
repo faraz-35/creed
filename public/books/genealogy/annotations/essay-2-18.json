@@ -1,0 +1,165 @@
+{
+  "chapter": "essay-2-18.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "anchor": "p1",
+      "quote": "retrogressive tendency",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A direction back toward the person from whom the impulse came."
+    },
+    {
+      "id": "n02",
+      "anchor": "p1",
+      "quote": "bad science",
+      "placement": "inline",
+      "type": "translation",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A printing or translation error in this edition. The German schlechtes Gewissen means bad conscience. The active force creates a bad conscience within the person."
+    },
+    {
+      "id": "n03",
+      "anchor": "p1",
+      "quote": "labyrinth of the breast",
+      "placement": "page",
+      "type": "context",
+      "confidence": "certain",
+      "spoiler": false,
+      "title": "Goethe · An den Mond",
+      "note": "Nietzsche borrows the phrase from Johann Wolfgang von Goethe’s poem To the Moon. Its closing stanza describes something unknown or unimagined by other people wandering through the labyrinth of the breast at night.\n\nThe labyrinth is the intricate interior life of the person. Nietzsche uses the image for the place where the force that built states now turns back on itself."
+    },
+    {
+      "id": "n04",
+      "anchor": "p1",
+      "quote": "negative ideals",
+      "placement": "inline",
+      "type": "term",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Standards that define excellence through what a person must reject, suppress or deny in themselves."
+    },
+    {
+      "id": "n05",
+      "anchor": "p1",
+      "quote": "the will to power",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The same formative drive acts on different material. In §17 it shaped other people into a state. Here the person’s own impulses and character become the material."
+    },
+    {
+      "id": "n06",
+      "anchor": "p1",
+      "quote": "self-tyranny",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Ruling oneself harshly, as a tyrant rules subjects."
+    },
+    {
+      "id": "n07",
+      "anchor": "p1",
+      "quote": "refractory",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Resistant to control or difficult to shape."
+    },
+    {
+      "id": "n08",
+      "anchor": "p1",
+      "quote": "burning in a will",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Imprinting a demand on oneself so deeply that it persists. The language recalls the painful methods of making a memory in §3."
+    },
+    {
+      "id": "n09",
+      "anchor": "p1",
+      "quote": "cloven in two",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Split into two parts. One part of the will imposes a demand that another part resists."
+    },
+    {
+      "id": "n10",
+      "anchor": "p1",
+      "quote": "fountainhead",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The source from which something originates, like the spring of a river."
+    },
+    {
+      "id": "n11",
+      "anchor": "p1",
+      "quote": "beauty and affirmation",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Nietzsche thinks that the power to judge and reshape oneself can also produce new ideals and forms of beauty. The inward turn has creative consequences alongside its painful ones."
+    },
+    {
+      "id": "n12",
+      "anchor": "p1",
+      "quote": "\"I am ugly\"",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The contrast with beauty becomes conscious when a person can look at themselves and judge what they see against an imagined standard."
+    },
+    {
+      "id": "n13",
+      "anchor": "p1",
+      "quote": "selflessness",
+      "placement": "inline",
+      "type": "term",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Giving up personal interests for others. Nietzsche asks how the experience of denying oneself might itself become a source of pleasure."
+    },
+    {
+      "id": "n14",
+      "anchor": "p1",
+      "quote": "\"altruism\" as a moral value",
+      "placement": "inline",
+      "type": "translation",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Nietzsche’s German speaks of the value of the unegoistic. His question concerns how renouncing one's own interests acquired moral prestige. Compare the discussion of Schopenhauer in Preface §5."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Nietzsche · German text, II §18",
+      "url": "https://www.nietzschesource.org/GM-II-18"
+    },
+    {
+      "label": "Horace B. Samuel · 1913 translation",
+      "url": "https://www.gutenberg.org/files/52319/52319-h/52319-h.htm#SECOND_ESSAY"
+    },
+    {
+      "label": "Goethe · An den Mond",
+      "url": "https://de.wikisource.org/wiki/An_den_Mond"
+    },
+    {
+      "label": "Stanford Encyclopedia · Nietzsche on morality",
+      "url": "https://plato.stanford.edu/entries/nietzsche/"
+    }
+  ]
+}

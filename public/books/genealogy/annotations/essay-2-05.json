@@ -1,0 +1,156 @@
+{
+  "chapter": "essay-2-05.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "anchor": "p1",
+      "quote": "induce credit",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Persuade someone to trust a promise of repayment."
+    },
+    {
+      "id": "n02",
+      "anchor": "p1",
+      "quote": "contingency of his not paying",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The possibility that the debtor will fail to pay."
+    },
+    {
+      "id": "n03",
+      "anchor": "p1",
+      "quote": "pledge something",
+      "placement": "inline",
+      "type": "term",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Offer something as security for a debt. The creditor may claim it if the debtor defaults."
+    },
+    {
+      "id": "n04",
+      "anchor": "p1",
+      "quote": "so in Egypt",
+      "placement": "page",
+      "type": "context",
+      "confidence": "certain",
+      "spoiler": false,
+      "title": "Herodotus · Histories II.136",
+      "note": "Herodotus reports a law attributed to the Egyptian king Asychis under which a borrower could pledge the body of his dead father as security. The lender acquired a claim over the burial chamber. A defaulter risked losing burial rights for himself and his family.\n\nNietzsche compresses the account into an image of the debtor’s own corpse disturbed by the creditor. Herodotus describes the father’s body as the original pledge."
+    },
+    {
+      "id": "n05",
+      "anchor": "p1",
+      "quote": "meticulosity",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Extreme attention to minute details. Here it describes precise valuations assigned to different bodily injuries."
+    },
+    {
+      "id": "n06",
+      "anchor": "p1",
+      "quote": "Roman Code of the Twelve Tables",
+      "placement": "page",
+      "type": "context",
+      "confidence": "certain",
+      "spoiler": false,
+      "title": "Rome’s early written law",
+      "note": "The Twelve Tables are traditionally dated to 451–450 BCE. Their text survives in fragments quoted by later writers. Table III concerns debt and the treatment of a debtor who fails to satisfy a judgment.\n\nThe provision Nietzsche cites describes creditors cutting shares. Ancient and modern interpreters have disputed whether this meant literal dismemberment or division of property. Nietzsche adopts the literal reading and calls the lack of exact measurement an advance."
+    },
+    {
+      "id": "n07",
+      "anchor": "p1",
+      "quote": "si plus minusve secuerunt, ne fraude esto",
+      "placement": "inline",
+      "type": "foreign",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Latin for “If they cut more or less, let it count as no offense.” The phrase concerns the shares taken by creditors."
+    },
+    {
+      "id": "n08",
+      "anchor": "p1",
+      "quote": "chattel",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A movable item of property, such as an animal or a piece of equipment."
+    },
+    {
+      "id": "n09",
+      "anchor": "p1",
+      "quote": "de faire le mal pour le plaisir de le faire",
+      "placement": "inline",
+      "type": "foreign",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "French for doing harm for the pleasure of doing it."
+    },
+    {
+      "id": "n10",
+      "anchor": "p1",
+      "quote": "foretaste",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "An advance taste of an experience one might enjoy more fully later."
+    },
+    {
+      "id": "n11",
+      "anchor": "p1",
+      "quote": "participates in the rights of the masters",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A creditor of modest rank temporarily acquires a privilege of the powerful. The pleasure of exercising authority is what Nietzsche thinks compensates for the loss."
+    },
+    {
+      "id": "n12",
+      "anchor": "p1",
+      "quote": "administration of punishment",
+      "placement": "inline",
+      "type": "term",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The actual carrying out of the penalty. Once officials take over, the creditor may enjoy watching someone else impose it."
+    },
+    {
+      "id": "n13",
+      "anchor": "p1",
+      "quote": "a claim on cruelty",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The language of credit continues. The creditor is imagined as holding a right to draw a measure of satisfaction from another person’s suffering."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Nietzsche · German text, II §5",
+      "url": "https://www.nietzschesource.org/GM-II-5"
+    },
+    {
+      "label": "Horace B. Samuel · 1913 translation",
+      "url": "https://www.gutenberg.org/files/52319/52319-h/52319-h.htm#SECOND_ESSAY"
+    },
+    {
+      "label": "Herodotus · Histories II.136",
+      "url": "https://lexundria.com/hdt/2.136/mcly"
+    },
+    {
+      "label": "Twelve Tables · Table III",
+      "url": "https://avalon.law.yale.edu/ancient/twelve_tables.asp"
+    }
+  ]
+}

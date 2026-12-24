@@ -1,0 +1,161 @@
+{
+  "chapter": "essay-3-16.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "anchor": "p1",
+      "quote": "remedial instinct",
+      "placement": "inline",
+      "type": "term",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The impulse to find relief or protection. Nietzsche asks what the practices of the priest accomplish for life under strain."
+    },
+    {
+      "id": "n02",
+      "anchor": "p1",
+      "quote": "anomalous",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Unusual or seemingly at odds with what one would expect."
+    },
+    {
+      "id": "n03",
+      "anchor": "p1",
+      "quote": "man needs but one thing",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "An echo of Luke 10:42, where Jesus addresses Martha’s many concerns and says that one thing is necessary. Nietzsche uses the phrase for concentrating attention on oneself."
+    },
+    {
+      "id": "n04",
+      "anchor": "p1",
+      "quote": "self-surveillance",
+      "placement": "inline",
+      "type": "term",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The habit of watching and judging one’s own thoughts and actions."
+    },
+    {
+      "id": "n05",
+      "anchor": "p1",
+      "quote": "emotional medication",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A treatment that alters how suffering feels. Nietzsche contrasts managing distress with treating the bodily condition he believes underlies it."
+    },
+    {
+      "id": "n06",
+      "anchor": "p1",
+      "quote": "congestion and organisation",
+      "placement": "inline",
+      "type": "translation",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Gathering people together into a group. Nietzsche’s German uses Zusammenhäufung for the accumulation of people in one place."
+    },
+    {
+      "id": "n07",
+      "anchor": "p1",
+      "quote": "cleavage of a rift",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The opening of a divide. The separation protects those Nietzsche regards as relatively healthy from the effects of the group’s distress."
+    },
+    {
+      "id": "n08",
+      "anchor": "p2",
+      "quote": "\"sinfulness\" in man",
+      "placement": "page",
+      "type": "context",
+      "confidence": "certain",
+      "spoiler": false,
+      "title": "A feeling and its interpretation",
+      "note": "Nietzsche treats discomfort as the experience to be explained. Calling it sinfulness interprets the discomfort as evidence that the sufferer has done wrong or is morally defective.\n\nHe challenges the inference from feeling guilty to being guilty. The example of witch trials illustrates how a shared belief can make an interpretation seem certain to both judge and accused."
+    },
+    {
+      "id": "n09",
+      "anchor": "p2",
+      "quote": "witch-ordeals",
+      "placement": "inline",
+      "type": "context",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Trials and tests used to judge alleged witchcraft. Nietzsche invokes the history of witch persecution to illustrate the power of a shared conviction. His claim about what all accused people believed is sweeping."
+    },
+    {
+      "id": "n10",
+      "anchor": "p2",
+      "quote": "scientific cogency",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The force of an explanation supported by convincing evidence."
+    },
+    {
+      "id": "n11",
+      "anchor": "p2",
+      "quote": "a nice fat word",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A confident-sounding label that takes the place of an unanswered question. Nietzsche thinks the phrase pain in the soul can conceal ignorance about its causes."
+    },
+    {
+      "id": "n12",
+      "anchor": "p2",
+      "quote": "digests his experiences",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The image returns to II §1, where forgetting allows experiences to be assimilated like food. Here an inability to move past an event resembles indigestion."
+    },
+    {
+      "id": "n13",
+      "anchor": "p2",
+      "quote": "entre nous",
+      "placement": "inline",
+      "type": "foreign",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "French for between ourselves or in confidence."
+    },
+    {
+      "id": "n14",
+      "anchor": "p2",
+      "quote": "materialism",
+      "placement": "inline",
+      "type": "term",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The philosophical view that reality is fundamentally material. Nietzsche distinguishes looking for bodily conditions of an experience from adopting that wider metaphysical position."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Nietzsche · German text, III §16",
+      "url": "https://www.nietzschesource.org/GM-III-16"
+    },
+    {
+      "label": "Horace B. Samuel · 1913 translation",
+      "url": "https://www.gutenberg.org/files/52319/52319-h/52319-h.htm#THIRD_ESSAY"
+    },
+    {
+      "label": "Luke 10",
+      "url": "https://bible.usccb.org/bible/luke/10"
+    }
+  ]
+}

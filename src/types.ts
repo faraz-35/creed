@@ -48,6 +48,7 @@ export interface Catalog {
 export interface Paragraph {
   id: string;
   html: string;
+  epigraph?: boolean;
 }
 
 export interface ChapterDoc {
@@ -94,6 +95,11 @@ export interface AnnotationsDoc {
   chapter: string;
   annotations: Annotation[];
   commentary: Record<string, string[]>;
+  reflection?: {
+    question: string;
+    options: { label: string; feedback: string }[];
+  };
+  sources?: { label: string; url: string }[];
 }
 
 const TYPE_LABEL: Record<NoteType, string> = {

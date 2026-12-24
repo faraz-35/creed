@@ -1,0 +1,75 @@
+{
+  "chapter": "essay-2-25.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "anchor": "p1",
+      "quote": "Enough! Enough?",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The first exclamation interrupts the vision of §24. The question immediately casts doubt on whether the speaker can really stop there."
+    },
+    {
+      "id": "n02",
+      "anchor": "p1",
+      "quote": "silence",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Nietzsche breaks off just as he begins to describe the future figure’s task. The last sentence hands that subject to Zarathustra."
+    },
+    {
+      "id": "n03",
+      "anchor": "p1",
+      "quote": "tresspass",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A spelling of trespass in this edition. It means to enter a domain that belongs to someone else."
+    },
+    {
+      "id": "n04",
+      "anchor": "p1",
+      "quote": "more \"future\" than I",
+      "placement": "inline",
+      "type": "translation",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The German zukünftiger means more oriented toward the future or more fully belonging to it. Nietzsche imagines a voice capable of speaking for possibilities he has only sketched."
+    },
+    {
+      "id": "n05",
+      "anchor": "p1",
+      "quote": "Zarathustra the godless",
+      "placement": "page",
+      "type": "context",
+      "confidence": "certain",
+      "spoiler": false,
+      "title": "The speaker of Thus Spoke Zarathustra",
+      "note": "Zarathustra is Nietzsche’s fictional prophet in Thus Spoke Zarathustra (1883–1885). The name comes from the ancient Iranian religious figure also known as Zoroaster. Nietzsche’s literary character announces the death of God and urges his listeners to create new values.\n\nThe ending points back to the work mentioned in Preface §8. The prophetic voice of Zarathustra can speak directly about the future that the genealogist has approached through an account of the past."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Nietzsche · German text, II §25",
+      "url": "https://www.nietzschesource.org/GM-II-25"
+    },
+    {
+      "label": "Horace B. Samuel · 1913 translation",
+      "url": "https://www.gutenberg.org/files/52319/52319-h/52319-h.htm#SECOND_ESSAY"
+    },
+    {
+      "label": "Thus Spoke Zarathustra",
+      "url": "https://www.gutenberg.org/ebooks/1998"
+    },
+    {
+      "label": "Nietzsche’s Life and Works",
+      "url": "https://plato.stanford.edu/entries/nietzsche-life-works/"
+    }
+  ]
+}

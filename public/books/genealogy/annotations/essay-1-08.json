@@ -1,0 +1,130 @@
+{
+  "chapter": "essay-1-08.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "anchor": "p1",
+      "quote": "trunk of that tree",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The roots, trunk and crown belong to one organism. Nietzsche uses the tree to suggest that a new ideal of love can grow out of hostility and still serve its original purpose."
+    },
+    {
+      "id": "n02",
+      "anchor": "p1",
+      "quote": "a real negation",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A genuine cancellation or overcoming. He challenges the idea that the appearance of love means the earlier desire for revenge has disappeared."
+    },
+    {
+      "id": "n03",
+      "anchor": "p1",
+      "quote": "its spoil",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The prize or gains of victory, like the goods seized after a battle."
+    },
+    {
+      "id": "n04",
+      "anchor": "p1",
+      "quote": "incarnate gospel of love",
+      "placement": "inline",
+      "type": "term",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A message of love embodied in a person. Gospel means good news. Nietzsche treats Jesus as the living expression of the promise of salvation."
+    },
+    {
+      "id": "n05",
+      "anchor": "p1",
+      "quote": "Redeemer",
+      "placement": "inline",
+      "type": "context",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A Christian title for Jesus, understood as delivering humanity from sin and death. The word also evokes freeing someone from bondage by paying a price."
+    },
+    {
+      "id": "n06",
+      "anchor": "p1",
+      "quote": "Israel's adversary",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Nietzsche imagines a paradox in which a figure who appears to oppose a tradition helps its values spread. Jesus and his earliest followers were themselves Jewish."
+    },
+    {
+      "id": "n07",
+      "anchor": "p1",
+      "quote": "nail it to the cross",
+      "placement": "page",
+      "type": "context",
+      "confidence": "certain",
+      "spoiler": false,
+      "title": "Crucifixion and the claim of collective revenge",
+      "note": "Jesus was executed by Roman crucifixion under Pontius Pilate. The Gospel narratives describe conflicts with some Jewish authorities and identify Roman personnel as carrying out the execution.\n\nNietzsche’s image of Israel arranging the crucifixion to spread its values is a speculative personification. It assigns collective intention and responsibility to Jews without historical warrant. The Catholic declaration Nostra aetate §4 explicitly rejects collective blame for the death of Jesus."
+    },
+    {
+      "id": "n08",
+      "anchor": "p1",
+      "quote": "bait",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The metaphor casts the promise of salvation as an attraction that draws outsiders into accepting a moral outlook they might otherwise resist."
+    },
+    {
+      "id": "n09",
+      "anchor": "p1",
+      "quote": "god on the cross",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Christian belief in the incarnation makes the humiliation and execution of Jesus a paradox of divine power. Paul calls the proclamation of a crucified Christ a stumbling block and foolishness in 1 Corinthians 1:23."
+    },
+    {
+      "id": "n10",
+      "anchor": "p1",
+      "quote": "sub hoc signo",
+      "placement": "page",
+      "type": "context",
+      "confidence": "certain",
+      "spoiler": false,
+      "title": "Under this sign",
+      "note": "Latin for under this sign. The phrase echoes the legend of Constantine’s victory under a Christian sign before the Battle of the Milvian Bridge in 312 CE. The familiar Latin formula is in hoc signo vinces, in this sign you will conquer.\n\nNietzsche turns an emblem of Roman imperial victory into an emblem of the triumph of values he traces to Judea. The irony anticipates §16."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Nietzsche · German text, I §8",
+      "url": "https://www.nietzschesource.org/GM-I-8"
+    },
+    {
+      "label": "Horace B. Samuel · 1913 translation",
+      "url": "https://www.gutenberg.org/files/52319/52319-h/52319-h.htm#FIRST_ESSAY"
+    },
+    {
+      "label": "Mark 15",
+      "url": "https://bible.usccb.org/bible/mark/15"
+    },
+    {
+      "label": "1 Corinthians 1",
+      "url": "https://bible.usccb.org/bible/1corinthians/1"
+    },
+    {
+      "label": "Nostra aetate · §4",
+      "url": "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_decl_19651028_nostra-aetate_en.html"
+    }
+  ]
+}

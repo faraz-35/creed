@@ -1,0 +1,156 @@
+{
+  "chapter": "essay-2-15.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "anchor": "p1",
+      "quote": "Spinoza",
+      "placement": "page",
+      "type": "context",
+      "confidence": "certain",
+      "spoiler": false,
+      "title": "Baruch Spinoza (1632–1677)",
+      "note": "Spinoza’s Ethics explains human emotions through the same causal order that governs the rest of nature. Good and evil express ways people evaluate things in relation to their needs and aims.\n\nNietzsche imagines Spinoza wondering what remains of remorse once the world is understood in this way. The afternoon scene is a literary invention. The technical distinction between disappointment and repentance matters to the argument."
+    },
+    {
+      "id": "n02",
+      "anchor": "p1",
+      "quote": "Kuno Fischer",
+      "placement": "inline",
+      "type": "context",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A German historian of philosophy (1824–1907) who wrote extensively about Spinoza. Nietzsche names him as a commentator whose understanding he disputes."
+    },
+    {
+      "id": "n03",
+      "anchor": "p1",
+      "quote": "morsus conscientiæ",
+      "placement": "inline",
+      "type": "foreign",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Latin for the bite or sting of conscience. In Spinoza’s terminology it describes sadness at an unexpected outcome."
+    },
+    {
+      "id": "n04",
+      "anchor": "p1",
+      "quote": "\"free\" God",
+      "placement": "inline",
+      "type": "term",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "For Spinoza, God acts from the necessity of his own nature. Freedom here means independence from an external rule or constraint."
+    },
+    {
+      "id": "n05",
+      "anchor": "p1",
+      "quote": "sub ratione boni",
+      "placement": "inline",
+      "type": "foreign",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Latin for under the aspect of the good, or guided by a conception of what is good. Spinoza objects that this would make God answerable to a standard outside his own nature."
+    },
+    {
+      "id": "n06",
+      "anchor": "p1",
+      "quote": "subordinating God to fate",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Spinoza’s Ethics I, proposition 33, scholium 2, criticizes the idea that God acts for the sake of some independently existing good. Nietzsche paraphrases that objection."
+    },
+    {
+      "id": "n07",
+      "anchor": "p1",
+      "quote": "gaudium",
+      "placement": "inline",
+      "type": "foreign",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Latin for joy. In this technical use, joy at a past event that turned out better than feared or expected."
+    },
+    {
+      "id": "n08",
+      "anchor": "p1",
+      "quote": "Eth. III., Propos. XVIII. Schol. i. ii.",
+      "placement": "page",
+      "type": "context",
+      "confidence": "certain",
+      "spoiler": false,
+      "title": "Spinoza’s Ethics III.18",
+      "note": "The abbreviation points to the scholia, or explanatory notes, on proposition 18 in Part III of the Ethics. The second scholium pairs joy and the sting of conscience as responses to a past event whose outcome was unexpected.\n\nSpinoza also distinguishes repentance, which involves believing that one freely chose the action. See Part III, Definitions of the Emotions 16–17 and 27. Some English translations call the sting of conscience disappointment."
+    },
+    {
+      "id": "n09",
+      "anchor": "p1",
+      "quote": "contrary to my anticipation",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The person judges the outcome as a failed expectation. The alternative judgment that follows concerns whether the action itself ought to have been done."
+    },
+    {
+      "id": "n10",
+      "anchor": "p1",
+      "quote": "resigned fatalism",
+      "placement": "inline",
+      "type": "term",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Acceptance of what appears inevitable. Nietzsche’s comparison with Russians is a broad national generalization."
+    },
+    {
+      "id": "n11",
+      "anchor": "p1",
+      "quote": "criterion was prudence",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The standard is practical judgment about risks and consequences. A person can learn to avoid being caught while retaining the same aims."
+    },
+    {
+      "id": "n12",
+      "anchor": "p1",
+      "quote": "tames man",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Punishment can make conduct more cautious and controllable. Nietzsche distinguishes this effect from the formation of a moral conviction."
+    },
+    {
+      "id": "n13",
+      "anchor": "p1",
+      "quote": "Injury makes a man cunning",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The German proverb Schaden macht klug means that a loss teaches wisdom. Samuel’s cunning brings out the possibility that someone learns to be more calculating or secretive."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Nietzsche · German text, II §15",
+      "url": "https://www.nietzschesource.org/GM-II-15"
+    },
+    {
+      "label": "Horace B. Samuel · 1913 translation",
+      "url": "https://www.gutenberg.org/files/52319/52319-h/52319-h.htm#SECOND_ESSAY"
+    },
+    {
+      "label": "Spinoza · Ethics, Part III",
+      "url": "https://en.wikisource.org/wiki/Ethics_(Spinoza)/Part_3"
+    },
+    {
+      "label": "Stanford Encyclopedia · Spinoza",
+      "url": "https://plato.stanford.edu/entries/spinoza/"
+    }
+  ]
+}

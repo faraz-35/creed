@@ -16,6 +16,9 @@ export default function Home({
   const resume = saved ? flat.find((c) => c.file === saved.file) : null;
   const begin = flat[0];
   const b = manifest.book;
+  const groups = manifest.parts.flatMap((part) => part.books);
+  const hasSections = groups.some((group) => group.roman === "Preface");
+  const unit = hasSections ? "section" : "chapter";
 
   return (
     <div className="home">
@@ -37,7 +40,7 @@ export default function Home({
               className="btn primary"
               href={`#/b/${book}/c/${resume.file}`}
             >
-              Continue — ch. {resume.roman}. {resume.title}
+              Continue — {hasSections ? "§" : "ch. "}{resume.roman}. {resume.title}
             </a>
           )}
           {begin && (
@@ -48,18 +51,22 @@ export default function Home({
               Begin reading
             </a>
           )}
+          {hasSections && groups.slice(1).map((group) => (
+            <a key={group.roman} className="btn" href={`#/b/${book}/c/${group.chapters[0].file}`}>
+              {group.roman}
+            </a>
+          ))}
         </div>
 
         <div className="home-meta">
-          {flat.length} chapters · {b.translator} · text: {b.source}
+          {flat.length} {unit}s · {b.translator} · {b.source}
           <br />
-          {annIndex.size} chapter{annIndex.size === 1 ? "" : "s"} annotated —
-          notes, translations &amp; commentary grow chapter by chapter
+          {annIndex.size} {unit}{annIndex.size === 1 ? "" : "s"} annotated
         </div>
 
         <div className="home-keys">
           <span className="kbd">j</span>/<span className="kbd">k</span> scroll ·{" "}
-          <span className="kbd">n</span>/<span className="kbd">p</span> chapter ·{" "}
+          <span className="kbd">n</span>/<span className="kbd">p</span> {unit} ·{" "}
           <span className="kbd">t</span> contents ·{" "}
           <span className="kbd">a</span> clean mode ·{" "}
           <span className="kbd">?</span> all shortcuts

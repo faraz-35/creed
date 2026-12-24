@@ -1,0 +1,162 @@
+{
+  "chapter": "essay-1-02.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "anchor": "p1",
+      "quote": "would fain dominate",
+      "placement": "inline",
+      "type": "translation",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Would gladly guide or preside over. Nietzsche is speaking of the spirits of intellectual courage he wished for at the end of §1."
+    },
+    {
+      "id": "n02",
+      "anchor": "p1",
+      "quote": "historical sense",
+      "placement": "inline",
+      "type": "term",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The ability to recognize that a word, practice or value may have meant something quite different at the time it first arose."
+    },
+    {
+      "id": "n03",
+      "anchor": "p1",
+      "quote": "from the standpoint of those on whom they were conferred",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The beneficiaries do the judging. Someone helps me, I benefit, and I call the act good. Nietzsche presents this as the rival theory’s starting point."
+    },
+    {
+      "id": "n04",
+      "anchor": "p1",
+      "quote": "\"utility,\" \"forgetting,\" \"habit,\" and finally \"error,\"",
+      "placement": "page",
+      "type": "context",
+      "confidence": "certain",
+      "spoiler": false,
+      "title": "The four steps in the rival account",
+      "note": "A helpful act earns praise because it benefits someone. The original reason for the praise fades from memory. Repeated praise becomes habitual. People then experience goodness as a property of the act itself.\n\nNietzsche calls the last step an error because a judgment originally expressing a relationship between an act and its beneficiaries now appears to describe an inherent quality. This is his reconstruction of the theory he attacks."
+    },
+    {
+      "id": "n05",
+      "anchor": "p2",
+      "quote": "real homestead",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The original home or birthplace of a concept."
+    },
+    {
+      "id": "n06",
+      "anchor": "p2",
+      "quote": "the good themselves",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Nietzsche switches the identity of the first judges. In his account, a ruling group first calls itself good and extends that judgment to its characteristic actions."
+    },
+    {
+      "id": "n07",
+      "anchor": "p2",
+      "quote": "pathos of distance",
+      "placement": "page",
+      "type": "context",
+      "confidence": "certain",
+      "spoiler": false,
+      "title": "The felt distance between ranks",
+      "note": "Pathos here means a powerful, enduring feeling. Nietzsche imagines a ruling group experiencing its rank as a difference in human worth. Its members take the authority to define admirable conduct for granted.\n\nThe social distance between groups becomes a psychological distinction. A noble person can then mean someone with a certain character, even when their ancestry is unknown. §4 looks for traces of this shift in language."
+    },
+    {
+      "id": "n08",
+      "anchor": "p2",
+      "quote": "arrogated",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Claimed a right or authority for oneself without asking permission."
+    },
+    {
+      "id": "n09",
+      "anchor": "p2",
+      "quote": "volcanic an effervescence",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The image suggests an eruption of pride and energy. Nietzsche contrasts it with the cool calculation of whether an action is useful."
+    },
+    {
+      "id": "n10",
+      "anchor": "p2",
+      "quote": "esprit de corps",
+      "placement": "inline",
+      "type": "foreign",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "French for the spirit of a group. A shared pride and loyalty among members of the same body."
+    },
+    {
+      "id": "n11",
+      "anchor": "p2",
+      "quote": "under race",
+      "placement": "inline",
+      "type": "translation",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The German uses Art, meaning kind or type. Samuel’s wording makes the hierarchy sound more specifically racial here. Nietzsche also makes explicit racial claims in §5."
+    },
+    {
+      "id": "n12",
+      "anchor": "p3",
+      "quote": "The masters' right of giving names",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Naming something can establish whose description of it becomes authoritative. Calling an act courageous or reckless already gives it a place in a hierarchy of values."
+    },
+    {
+      "id": "n13",
+      "anchor": "p3",
+      "quote": "herd instinct",
+      "placement": "inline",
+      "type": "term",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Nietzsche’s disparaging label for the pressure to adopt the group’s standards and give priority to its shared interests."
+    },
+    {
+      "id": "n14",
+      "anchor": "p3",
+      "quote": "désintéressé",
+      "placement": "inline",
+      "type": "foreign",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "French for disinterested or selfless. Here it means acting without personal gain, rather than being bored or indifferent."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Nietzsche · German text, I §2",
+      "url": "https://www.nietzschesource.org/GM-I-2"
+    },
+    {
+      "label": "Horace B. Samuel · 1913 translation",
+      "url": "https://www.gutenberg.org/files/52319/52319-h/52319-h.htm#FIRST_ESSAY"
+    },
+    {
+      "label": "Stanford Encyclopedia · Nietzsche on morality",
+      "url": "https://plato.stanford.edu/entries/nietzsche/"
+    }
+  ]
+}

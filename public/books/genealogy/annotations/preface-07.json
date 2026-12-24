@@ -1,0 +1,160 @@
+{
+  "chapter": "preface-07.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "quote": "learned, bold, and industrious colleagues",
+      "note": "Nietzsche imagines collaborators with scholarship, the courage to question familiar values, and the patience to investigate concrete historical evidence.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "A research programme"
+    },
+    {
+      "id": "n02",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "quote": "actually lived",
+      "note": "Investigate how moral rules operated among actual people, in institutions and everyday life, including practices at odds with official explanations.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "Lived morality"
+    },
+    {
+      "id": "n03",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "translation",
+      "quote": "the blue vacuum of heaven",
+      "note": "Nietzsche contrasts an imaginative account constructed without sufficient historical grounding with the grey of records. German in's Blaue can imply guessing or speculation.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "Speculative blue"
+    },
+    {
+      "id": "n04",
+      "anchor": "p1",
+      "placement": "page",
+      "type": "idea",
+      "quote": "grey",
+      "note": "Nietzsche associates grey with the difficult record of actual moral history: texts, linguistic transformations, institutions and practices. Blue stands for airy hypothesis.\n\nSuppose someone says people began to praise generosity because it improved group survival. A grey investigation would seek dated documents, comparative histories of customs, evidence of who praised which acts, and possible examples inconsistent with the hypothesis. It would then revise the account.\n\nThe distinction is also a fair test of Nietzsche himself. A colorful account of ancient aristocrats and priests still needs support; the preface's stated commitment to evidence does not guarantee that each subsequent historical theory satisfies it.",
+      "confidence": "certain",
+      "spoiler": false,
+      "title": "Blue and grey · What counts as evidence?"
+    },
+    {
+      "id": "n05",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "context",
+      "quote": "hieroglyphic script",
+      "note": "The past leaves traces that are not self-interpreting. The metaphor recalls the effort required to read an unfamiliar inscription or reconstruct the context of a word.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "A script to decipher"
+    },
+    {
+      "id": "n06",
+      "anchor": "p1",
+      "placement": "page",
+      "type": "context",
+      "quote": "Darwin",
+      "note": "Darwin's On the Origin of Species (1859) presents evolution through natural selection, and The Descent of Man (1871) discusses the evolution of social instincts and the moral sense. Rée drew on elements of evolutionary reasoning.\n\nNietzsche mocks Rée for combining an account of animal instincts with a modern, finely mannered moral sensibility. His polemic is directed at a way of explaining moral development and the values that accompany it. Darwinian biological research and a particular speculative genealogy of modern altruism are distinct. Nietzsche's own disputes with evolutionary explanations are complex.",
+      "confidence": "certain",
+      "spoiler": false,
+      "title": "Charles Darwin (1809–82)"
+    },
+    {
+      "id": "n07",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "translation",
+      "quote": "that pink of modernity",
+      "note": "Pink here is an old idiom for the perfect representative or flower of something. The German describes a thoroughly modern, modest and delicate little moral creature; the caricature imagines someone who has ceased to bite.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "A refined modern figure"
+    },
+    {
+      "id": "n08",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "joyful wisdom",
+      "note": "An echo of Nietzsche's The Gay Science, published in 1882 and expanded in 1887. Samuel's phrase expresses the possibility of a joyful knowledge reached through serious questioning.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "Die fröhliche Wissenschaft"
+    },
+    {
+      "id": "n09",
+      "anchor": "p1",
+      "placement": "page",
+      "type": "allusion",
+      "quote": "Dionysian drama",
+      "note": "Dionysus is the Greek god associated with wine, ecstatic ritual and theatre. Nietzsche explored his significance in The Birth of Tragedy (1872) and developed Dionysian affirmation as a major theme.\n\nHere he moves from historical labour to the possibility that familiar moral solemnities can be treated as comedy. Once their contingencies become visible, they may furnish material for a new understanding of human life. Laughter is the reward made possible by prolonged inquiry.\n\nSamuel renders the title as The Soul's Fate; the German is Vom Schicksal der Seele. The passage imagines a drama rather than naming an existing work.",
+      "confidence": "certain",
+      "spoiler": false,
+      "title": "Dionysus · Comedy after tragedy"
+    },
+    {
+      "id": "n10",
+      "anchor": "p1",
+      "placement": "after",
+      "type": "idea",
+      "quote": "burrowing seriousness",
+      "note": "The movement toward comedy differs from casual dismissal. One must first understand why a belief mattered and how it developed. Once that work is done, Nietzsche imagines becoming free enough to laugh at formerly absolute demands.",
+      "confidence": "likely",
+      "spoiler": false,
+      "label": "A productive kind of play"
+    }
+  ],
+  "commentary": {
+    "correader": [
+      "Nietzsche tells us how his project is supposed to work. Begin with real traces of the past, learn to interpret them and test possible explanations. Picture an investigator comparing an appealing story about why a tradition arose with actual letters, laws and records of its changes.",
+      "Then the mood changes. Why should hard research make someone joyful? Imagine discovering that a rule you thought timeless was shaped by very particular human circumstances. You may become able to take its influence seriously while also gaining the freedom to entertain other ways to live."
+    ],
+    "scholarly": [
+      "The color opposition encodes Nietzsche's methodological disagreement with Rée: historical evidence should constrain explanatory conjecture. This is a demanding standard, and one can use it to evaluate the Genealogy's own evidence and speculations. It is especially relevant to the etymological arguments of Essay I.",
+      "The appeal to joyful wisdom links the labour of the moral historian to a broader Nietzschean ideal. The comedy motif invokes the possibility of overcoming the solemn authority of moral traditions after investigating them. There is also a tension: the book's highly stylized narratives and polemical character can make hypothesis and documented history difficult to separate."
+    ]
+  },
+  "reflection": {
+    "question": "Someone proposes that sharing food originated because humans who shared survived better. What would the grey method ask for?",
+    "options": [
+      {
+        "label": "A plausible evolutionary explanation is enough.",
+        "feedback": "Plausibility motivates inquiry. The question calls for evidence and attention to competing explanations."
+      },
+      {
+        "label": "Records and comparative evidence of how sharing was practiced and valued.",
+        "feedback": "This illustrates the historical labour Nietzsche demands, including checking for different meanings and functions."
+      },
+      {
+        "label": "Evolutionary theory is irrelevant to human behaviour.",
+        "feedback": "Nietzsche attacks particular uses of evolutionary hypotheses. Biology can inform inquiry when evidence supports the connection."
+      }
+    ]
+  },
+  "sources": [
+    {
+      "label": "German original · critical edition",
+      "url": "https://www.nietzschesource.org/eKGWB/GM"
+    },
+    {
+      "label": "Stanford Encyclopedia · Friedrich Nietzsche",
+      "url": "https://plato.stanford.edu/entries/nietzsche/"
+    },
+    {
+      "label": "Ian Johnston translation and textual references",
+      "url": "https://web.viu.ca/johnstoi/nietzsche/genealogypreface.htm"
+    },
+    {
+      "label": "Darwin Online · The Descent of Man",
+      "url": "https://darwin-online.org.uk/EditorialIntroductions/Freeman_TheDescentofMan.html"
+    }
+  ]
+}

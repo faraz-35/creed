@@ -115,6 +115,7 @@ export default function Reader({
   const [revealed, setRevealed] = useState<Set<string>>(new Set());
   const [openPage, setOpenPage] = useState<Annotation | null>(null);
   const [voice, setVoice] = useState<string>("scholarly");
+  const [reflectionChoice, setReflectionChoice] = useState<number | null>(null);
   const bodyRef = useRef<HTMLDivElement>(null);
 
   const idx = flat.findIndex((c) => c.file === file);
@@ -138,6 +139,7 @@ export default function Reader({
       .then(([d, a]) => {
         setDoc(d);
         setAnn(a);
+        if (a?.reflection && a?.commentary?.correader) setVoice("correader");
         const saved = loadProgress(book);
         if (saved && saved.file === file && saved.pct > 0.01) {
           requestAnimationFrame(() => {
@@ -255,15 +257,12 @@ export default function Reader({
     container.addEventListener("click", onClick);
     return () => {
       container.removeEventListener("click", onClick);
-      container
-        .querySelectorAll(".ann-inline, .ann-page-link, .ann-vocab")
-        .forEach((el) => {
-          const parent = el.parentNode;
-          if (!parent) return;
-          while (el.firstChild) parent.insertBefore(el.firstChild, el);
-          parent.removeChild(el);
-          parent.normalize();
-        });
+      for (const paragraph of doc.paragraphs) {
+        const element = container.querySelector<HTMLElement>(
+          `[data-pid="${paragraph.id}"]`
+        );
+        if (element) element.innerHTML = paragraph.html;
+      }
     };
   }, [doc, ann, clean, foreignLabel]);
 
@@ -311,6 +310,11 @@ export default function Reader({
             <h1 className="chapter-title">
               <span className="chapter-roman">{doc.roman}.</span> {doc.title}
             </h1>
+            {ann && (
+              <button className="pill reading-mode" onClick={() => setClean((v) => !v)}>
+                {clean ? "Show notes" : "Clean reading"}
+              </button>
+            )}
             {ann && !clean && placementCounts.length > 0 && (
               <div className="notes-count">
                 {ann.annotations.length} notes —{" "}
@@ -318,9 +322,9 @@ export default function Reader({
                   ...placementCounts.map((x) =>
                     x.pl === "inline"
                       ? `${x.n - vocabN} inline`
-                      : `${x.n} ${PLACEMENT_LABEL[x.pl]}`
+                      : `${x.n} ${x.pl === "page" && x.n === 1 ? "reference page" : PLACEMENT_LABEL[x.pl]}`
                   ),
-                  ...(vocabN > 0 ? [`${vocabN} word meanings`] : []),
+                  ...(vocabN > 0 ? [`${vocabN} word meaning${vocabN === 1 ? "" : "s"}`] : []),
                 ].join(" · ")}
                 {ann.annotations.some((a) => a.spoiler) && !spoilers
                   ? " · one reference page hides a spoiler (s to reveal all)"
@@ -346,7 +350,7 @@ export default function Reader({
                       />
                     ))}
                   <p
-                    className={i === 0 ? "first" : undefined}
+                    className={p.epigraph ? "opening-quote" : i === 0 || doc.paragraphs[i - 1]?.epigraph ? "first" : undefined}
                     data-pid={p.id}
                     dangerouslySetInnerHTML={{ __html: p.html }}
                   />
@@ -389,6 +393,42 @@ export default function Reader({
                 )
               )}
             </section>
+          )}
+
+          {ann?.reflection && !clean && (
+            <section className="reflection">
+              <span className="overline">Pause and think</span>
+              <h2>{ann.reflection.question}</h2>
+              <div className="reflection-options">
+                {ann.reflection.options.map((option, i) => (
+                  <button
+                    key={i}
+                    className={"reflection-option" + (reflectionChoice === i ? " selected" : "")}
+                    aria-pressed={reflectionChoice === i}
+                    onClick={() => setReflectionChoice(i)}
+                  >
+                    {option.label}
+                  </button>
+                ))}
+              </div>
+              {reflectionChoice !== null && (
+                <p className="reflection-feedback" aria-live="polite">
+                  {ann.reflection.options[reflectionChoice].feedback}
+                </p>
+              )}
+            </section>
+          )}
+          {ann?.sources && !clean && (
+            <details className="section-sources">
+              <summary>Sources &amp; further reading</summary>
+              <ul>
+                {ann.sources.map((source) => (
+                  <li key={source.url}>
+                    <a href={source.url} target="_blank" rel="noreferrer">{source.label}</a>
+                  </li>
+                ))}
+              </ul>
+            </details>
           )}
 
           <nav className="chapter-nav">

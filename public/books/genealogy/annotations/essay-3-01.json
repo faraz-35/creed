@@ -1,0 +1,147 @@
+{
+  "chapter": "essay-3-01.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "anchor": "p1",
+      "quote": "Careless, mocking, forceful",
+      "placement": "page",
+      "type": "context",
+      "confidence": "certain",
+      "spoiler": false,
+      "title": "Zarathustra · Reading and Writing",
+      "note": "The epigraph comes from the chapter called “Reading and Writing” in Thus Spoke Zarathustra. Wisdom appears as a woman who favors the warrior. The surrounding passage connects intellectual courage with laughter and a willingness to risk oneself.\n\nIn Preface §8 Nietzsche calls the third essay an example of interpreting an aphorism. Readers differ over whether he means this epigraph or the compact argument in §1 that the rest of the essay unfolds."
+    },
+    {
+      "id": "n02",
+      "anchor": "p2",
+      "quote": "ascetic ideals",
+      "placement": "page",
+      "type": "context",
+      "confidence": "certain",
+      "spoiler": false,
+      "title": "What counts as ascetic?",
+      "note": "Asceticism involves practices of restraint or renunciation, such as fasting, celibacy or voluntary poverty. The Greek root askēsis means training or exercise.\n\nAn ascetic ideal gives those practices a purpose and a standard of worth. Nietzsche asks what people gain from embracing such an ideal. The same practice can serve different ends for an artist, a philosopher or a priest."
+    },
+    {
+      "id": "n03",
+      "anchor": "p2",
+      "quote": "flair",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "An instinctive feel for what suits a particular activity."
+    },
+    {
+      "id": "n04",
+      "anchor": "p2",
+      "quote": "morbidezza",
+      "placement": "inline",
+      "type": "foreign",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Italian for softness or delicacy, especially the tender rendering of flesh in painting. Nietzsche uses the word for the allure he attributes to a hint of frailty."
+    },
+    {
+      "id": "n05",
+      "anchor": "p2",
+      "quote": "angelhood",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The appearance of spiritual purity. The language of flesh and angelic purity anticipates the contrast in §2. Nietzsche frames this example through a dismissive stereotype of women."
+    },
+    {
+      "id": "n06",
+      "anchor": "p2",
+      "quote": "debauchery",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Excessive indulgence. The paradox of holy indulgence suggests that someone may take an intense pleasure in self-denial."
+    },
+    {
+      "id": "n07",
+      "anchor": "p2",
+      "quote": "ennui",
+      "placement": "inline",
+      "type": "foreign",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "French for weariness or a deep sense of boredom."
+    },
+    {
+      "id": "n08",
+      "anchor": "p2",
+      "quote": "engine of power",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "An instrument for exercising authority. The ideal gives the priest both a way to direct others and a justification for doing so."
+    },
+    {
+      "id": "n09",
+      "anchor": "p2",
+      "quote": "hibernation",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A state of greatly reduced activity. The image anticipates the discussion of relief through stillness in §17."
+    },
+    {
+      "id": "n10",
+      "anchor": "p2",
+      "quote": "novissima gloriæ cupido",
+      "placement": "inline",
+      "type": "foreign",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Latin for the last or ultimate desire for glory. Even the saint’s wish for peace can conceal a final ambition."
+    },
+    {
+      "id": "n11",
+      "anchor": "p3",
+      "quote": "horror vacui",
+      "placement": "inline",
+      "type": "foreign",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Latin for dread of emptiness. Here the feared void is the absence of a purpose for willing."
+    },
+    {
+      "id": "n12",
+      "anchor": "p3",
+      "quote": "will nothingness",
+      "placement": "page",
+      "type": "context",
+      "confidence": "certain",
+      "spoiler": false,
+      "title": "Willing nothingness and having no will",
+      "note": "A person can actively pursue a goal that involves suppressing desire, avoiding change or escaping ordinary earthly life. That pursuit still gives the person something to strive for.\n\nNietzsche contrasts this with having no goal at all. The distinction is the puzzle behind the essay and returns in its last sentence."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Nietzsche · German text, III §1",
+      "url": "https://www.nietzschesource.org/GM-III-1"
+    },
+    {
+      "label": "Horace B. Samuel · 1913 translation",
+      "url": "https://www.gutenberg.org/files/52319/52319-h/52319-h.htm#THIRD_ESSAY"
+    },
+    {
+      "label": "Thus Spake Zarathustra",
+      "url": "https://www.gutenberg.org/ebooks/1998"
+    },
+    {
+      "label": "Stanford Encyclopedia · Nietzsche on morality",
+      "url": "https://plato.stanford.edu/entries/nietzsche/"
+    }
+  ]
+}

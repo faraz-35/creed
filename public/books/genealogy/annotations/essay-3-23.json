@@ -1,0 +1,171 @@
+{
+  "chapter": "essay-3-23.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "anchor": "p1",
+      "quote": "provisional expression",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A temporary formulation of something deeper. Nietzsche now asks what underlying drive the ideal expresses."
+    },
+    {
+      "id": "n02",
+      "anchor": "p1",
+      "quote": "bristling with queries",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Full of unresolved questions."
+    },
+    {
+      "id": "n03",
+      "anchor": "p1",
+      "quote": "monstrousness of its power",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The extraordinary reach of an ideal that can assign a purpose to almost every activity and experience."
+    },
+    {
+      "id": "n04",
+      "anchor": "p1",
+      "quote": "opposition will",
+      "placement": "inline",
+      "type": "term",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A rival commitment strong enough to organize life around a different purpose. Nietzsche searches for an alternative ideal with comparable reach."
+    },
+    {
+      "id": "n05",
+      "anchor": "p1",
+      "quote": "to one end",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A single overriding goal by which all other aims are measured. The ascetic ideal makes other pursuits valuable only insofar as they serve it."
+    },
+    {
+      "id": "n06",
+      "anchor": "p1",
+      "quote": "reality-philosophy",
+      "placement": "inline",
+      "type": "term",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A philosophy that claims to concern itself with the world accessible to inquiry. Nietzsche is voicing the case for modern science as the rival ideal."
+    },
+    {
+      "id": "n07",
+      "anchor": "p1",
+      "quote": "negative virtues",
+      "placement": "inline",
+      "type": "term",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Virtues defined through renunciation or restraint, such as abstinence and self-denial."
+    },
+    {
+      "id": "n08",
+      "anchor": "p2",
+      "quote": "trumpeters of reality",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Public advocates who loudly proclaim the victory of science. Nietzsche distinguishes their declarations from the work and motives of researchers."
+    },
+    {
+      "id": "n09",
+      "anchor": "p2",
+      "quote": "abyss of scientific knowledge",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The depth of inquiry and the unsettling questions it opens. The confident public slogans seem inadequate to this experience."
+    },
+    {
+      "id": "n10",
+      "anchor": "p2",
+      "quote": "latest and noblest form",
+      "placement": "page",
+      "type": "context",
+      "confidence": "certain",
+      "spoiler": false,
+      "title": "Science as an heir to the ideal",
+      "note": "Nietzsche separates the rejection of religious doctrines from the commitment to truth at any cost. A researcher can abandon belief in God while treating truth as an unconditional good.\n\nHe sees this devotion as a refined continuation of the ascetic ideal. In §24 he asks what gives truth that special authority."
+    },
+    {
+      "id": "n11",
+      "anchor": "p2",
+      "quote": "one passion for a great faith",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A shared conviction about why scientific inquiry is worth pursuing. The existence of useful tasks and dedicated workers alone cannot establish such a conviction."
+    },
+    {
+      "id": "n12",
+      "anchor": "p2",
+      "quote": "despectio sui",
+      "placement": "inline",
+      "type": "foreign",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Latin for contempt for oneself. Compare the related despectus sui attributed to Geulincx in §18."
+    },
+    {
+      "id": "n13",
+      "anchor": "p2",
+      "quote": "burning the candle of their brain at both ends",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Working so intensely that one exhausts one’s energy. Nietzsche adapts the familiar image of a candle consumed twice as fast."
+    },
+    {
+      "id": "n14",
+      "anchor": "p2",
+      "quote": "self-anæsthetic",
+      "placement": "inline",
+      "type": "term",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A means of numbing oneself. Scholarly work can occupy attention so completely that a person avoids confronting a painful question, much like the mechanical activity in §18."
+    },
+    {
+      "id": "n15",
+      "anchor": "p2",
+      "quote": "finesse",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Delicacy or skill in recognizing and handling a sensitive situation."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Nietzsche · German text, III §23",
+      "url": "https://www.nietzschesource.org/GM-III-23"
+    },
+    {
+      "label": "Horace B. Samuel · 1913 translation",
+      "url": "https://www.gutenberg.org/files/52319/52319-h/52319-h.htm#THIRD_ESSAY"
+    },
+    {
+      "label": "Stanford Encyclopedia · Nietzsche on morality",
+      "url": "https://plato.stanford.edu/entries/nietzsche/"
+    }
+  ]
+}

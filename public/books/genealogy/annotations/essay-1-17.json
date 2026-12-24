@@ -1,0 +1,166 @@
+{
+  "chapter": "essay-1-17.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "anchor": "p1",
+      "quote": "ad acta",
+      "placement": "inline",
+      "type": "foreign",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Latin for to the files. To relegate a question to the archives is to treat the matter as closed."
+    },
+    {
+      "id": "n02",
+      "anchor": "p1",
+      "quote": "conflagration",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A great destructive fire. Nietzsche imagines the conflict of values flaring up again."
+    },
+    {
+      "id": "n03",
+      "anchor": "p1",
+      "quote": "consummation",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The completion or culmination of a process. Here it means the renewed struggle reaching its decisive stage."
+    },
+    {
+      "id": "n04",
+      "anchor": "p1",
+      "quote": "Beyond Good and Evil",
+      "placement": "page",
+      "type": "context",
+      "confidence": "certain",
+      "spoiler": false,
+      "title": "Beyond good and evil, beyond good and bad",
+      "note": "The first phrase names Nietzsche’s 1886 book. It points here to the possibility of moving beyond a moral framework that begins by condemning an enemy as evil.\n\nThe second phrase would also discard distinctions between what is admirable and what is inferior. Nietzsche retains the task of ranking values. The final note makes that task explicit."
+    },
+    {
+      "id": "n05",
+      "anchor": "p2",
+      "quote": "prize essays",
+      "placement": "inline",
+      "type": "context",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Academic competitions in which a university or learned body offered a prize for the best answer to a specified research question. Nietzsche proposes one on the history of morality."
+    },
+    {
+      "id": "n06",
+      "anchor": "p3",
+      "quote": "philology",
+      "placement": "inline",
+      "type": "term",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The historical study of language and texts. Nietzsche’s proposed question asks what changing word meanings can tell us about moral concepts, as he attempted in §§4–5."
+    },
+    {
+      "id": "n07",
+      "anchor": "p4",
+      "quote": "physiologists",
+      "placement": "inline",
+      "type": "term",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Researchers who study how living bodies function. Nietzsche wants them to investigate the bodily conditions and effects of prevailing systems of value."
+    },
+    {
+      "id": "n08",
+      "anchor": "p4",
+      "quote": "reciprocity",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A relationship in which each side contributes to and benefits from the other."
+    },
+    {
+      "id": "n09",
+      "anchor": "p4",
+      "quote": "tables of values",
+      "placement": "inline",
+      "type": "term",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Ordered sets of judgments about what matters and what should take priority. A table can be implicit in a society’s rules and customs."
+    },
+    {
+      "id": "n10",
+      "anchor": "p4",
+      "quote": "\"thou shalts\"",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The traditional English wording of biblical commandments. Nietzsche uses it for moral demands in general."
+    },
+    {
+      "id": "n11",
+      "anchor": "p4",
+      "quote": "ethnology",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The comparative study of peoples, cultures and customs."
+    },
+    {
+      "id": "n12",
+      "anchor": "p4",
+      "quote": "valuable for what",
+      "placement": "page",
+      "type": "context",
+      "confidence": "certain",
+      "spoiler": false,
+      "title": "The purpose of a valuation",
+      "note": "The same practice can receive different assessments depending on the outcome being considered. A rule that helps a population survive in a hard climate might have a different effect on the development of unusual talents.\n\nNietzsche asks readers to specify the goal behind a judgment of value. He then disputes the assumption that the welfare of the greatest number automatically outranks other goals. The priority he gives to exceptional development is itself a value judgment."
+    },
+    {
+      "id": "n13",
+      "anchor": "p4",
+      "quote": "English biologists",
+      "placement": "inline",
+      "type": "context",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A polemical label for evolutionary thinkers whom Nietzsche associates with adaptation and preservation. Herbert Spencer in §3 is a useful point of comparison. The label compresses distinct accounts of evolution and ethics."
+    },
+    {
+      "id": "n14",
+      "anchor": "p4",
+      "quote": "hierarchy of values",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "An ordering of competing aims by importance. Historical and scientific inquiry can clarify the effects of a value system. Nietzsche assigns the decision about which ends deserve priority to the philosopher."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Nietzsche · German text, I §17",
+      "url": "https://www.nietzschesource.org/GM-I-17"
+    },
+    {
+      "label": "Horace B. Samuel · 1913 translation",
+      "url": "https://www.gutenberg.org/files/52319/52319-h/52319-h.htm#FIRST_ESSAY"
+    },
+    {
+      "label": "Stanford Encyclopedia · Nietzsche on morality",
+      "url": "https://plato.stanford.edu/entries/nietzsche/"
+    },
+    {
+      "label": "Beyond Good and Evil",
+      "url": "https://www.gutenberg.org/ebooks/4363"
+    }
+  ]
+}

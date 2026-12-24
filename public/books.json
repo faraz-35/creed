@@ -1,6 +1,14 @@
 {
   "books": [
     {
+      "id": "genealogy",
+      "title": "On the Genealogy of Morality",
+      "author": "Friedrich Nietzsche",
+      "translator": "Horace B. Samuel (1913)",
+      "chapters": 78,
+      "annotated": 78
+    },
+    {
       "id": "karamazov",
       "title": "The Brothers Karamazov",
       "author": "Fyodor Dostoevsky",

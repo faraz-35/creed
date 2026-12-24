@@ -1,0 +1,138 @@
+{
+  "chapter": "preface-01.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "quote": "we knowers",
+      "note": "People committed to acquiring knowledge, especially scholars and philosophers. Nietzsche includes himself. The irony is that knowing many things can coexist with ignorance of what moves us.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "The knowers"
+    },
+    {
+      "id": "n02",
+      "anchor": "p1",
+      "placement": "page",
+      "type": "allusion",
+      "quote": "Where your treasure is, there will your heart be also.",
+      "note": "In the Sermon on the Mount, Jesus contrasts earthly possessions with treasure in heaven. What a person regards as valuable determines the direction of their attention, desires and commitments.\n\nNietzsche redirects this religious saying towards the intellectual life: the scholar's treasure is accumulated knowledge. Even the pursuit of truth can absorb us so entirely that we fail to attend to ourselves. The biblical reference lets him borrow a familiar moral insight while examining the people who claim to possess insight. Compare Matthew 6:19–24; Luke 12:34 contains a parallel saying.",
+      "confidence": "certain",
+      "spoiler": false,
+      "title": "Matthew 6:21 · A borrowed teaching"
+    },
+    {
+      "id": "n03",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "quote": "honey-gatherers of the spirit",
+      "note": "Imagine a bee returning with nectar. Intellectuals collect discoveries and bring them back to the theories, projects or institutions they care about. An experience counts chiefly as something to learn from.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "The hive metaphor"
+    },
+    {
+      "id": "n04",
+      "anchor": "p2",
+      "placement": "inline",
+      "type": "term",
+      "quote": "so-called \"experiences\"",
+      "note": "The German is Erlebnisse, meaning experiences one has actually lived through. The scare quotes raise a question: did we really encounter what happened to us, or did life pass while our attention was elsewhere?",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "Experience"
+    },
+    {
+      "id": "n05",
+      "anchor": "p2",
+      "placement": "inline",
+      "type": "idea",
+      "quote": "twelve strokes of noon",
+      "note": "Someone hears a bell without paying attention, then tries to count the strokes retrospectively. This is his model of how we reconstruct our lives after the event. The reconstruction can be inaccurate.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "Late attention"
+    },
+    {
+      "id": "n06",
+      "anchor": "p2",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "endeavour",
+      "note": "An effort or attempt to accomplish something.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "endeavour"
+    },
+    {
+      "id": "n07",
+      "anchor": "p2",
+      "placement": "page",
+      "type": "allusion",
+      "quote": "Each one is the farthest away from himself",
+      "note": "The line turns the traditional idea that each person is nearest to themselves upside down. Terence's Andria, line 636, expresses the familiar self-nearness maxim. It also resonates with the ancient Delphic injunction to know oneself.\n\nNietzsche's claim concerns the difficulty of understanding the motives behind our own evaluations. Even sincerely reported motives may be incomplete, retrospective or flattering. Treat the connections to ancient maxims as echoes; Nietzsche names no author here.",
+      "confidence": "likely",
+      "spoiler": false,
+      "title": "Knowing oneself · An inversion"
+    },
+    {
+      "id": "n08",
+      "anchor": "p2",
+      "placement": "after",
+      "type": "idea",
+      "quote": "we are bound to be mistaken",
+      "note": "The rest of this book investigates values whose origins may be hidden from the people who endorse them. A believer's honest account of why an act is good is evidence about their beliefs; the history and psychology that helped produce those beliefs require a further investigation.",
+      "confidence": "likely",
+      "spoiler": false,
+      "label": "The challenge"
+    }
+  ],
+  "commentary": {
+    "correader": [
+      "Picture someone who studies human relationships for a living but repeatedly misunderstands the motives behind their own behaviour. This opening asks you to consider that possibility in yourself. The very dedication of the philosopher to knowledge can become a form of distraction.",
+      "Try reading the bee and the bell together. First we gather the things we have decided matter. Then we attempt to reconstruct the experiences we neglected. A moral psychologist who wants to know why people praise sacrifice, humility or punishment must bear this limitation in mind, including when examining their own values."
+    ],
+    "scholarly": [
+      "The preface begins with a first-person plural confession. That matters for the method of the book: Nietzsche implicates his own occupation in the problem he is about to diagnose. The biblical quotation ties self-interpretation to the economy of attention, and the missed strokes suggest the unreliability of retrospective accounts.",
+      "One should distinguish the sincere reason a person gives for a moral judgment from the forces that help explain why that reason came to seem compelling. These can coexist and support one another. A genealogy may disclose a motive or history without logically proving that the judgment itself is false. This distinction will matter throughout the book."
+    ]
+  },
+  "reflection": {
+    "question": "You volunteer every weekend and sincerely believe you do so out of kindness. Someone points out that you also love being admired. What follows?",
+    "options": [
+      {
+        "label": "My kindness must be fake.",
+        "feedback": "That is too quick. Mixed motives are common, and admiration can accompany genuine concern. Nietzsche invites suspicion toward simple self-descriptions."
+      },
+      {
+        "label": "I may have more than one motive.",
+        "feedback": "This is a good starting point for genealogy. Ask what conditions produce and reinforce the practice, while keeping open the question of its value."
+      },
+      {
+        "label": "The history of my motives has no relevance at all.",
+        "feedback": "Even if the action remains valuable, its motives can affect how it is performed, who benefits and how you understand yourself."
+      }
+    ]
+  },
+  "sources": [
+    {
+      "label": "German original · critical edition",
+      "url": "https://www.nietzschesource.org/eKGWB/GM"
+    },
+    {
+      "label": "Matthew 6:19–24",
+      "url": "https://bible.usccb.org/bible/matthew/6"
+    },
+    {
+      "label": "Stanford Encyclopedia · Friedrich Nietzsche",
+      "url": "https://plato.stanford.edu/entries/nietzsche/"
+    },
+    {
+      "label": "Andreas Urs Sommer · Historical and Critical Commentary",
+      "url": "https://digi.hadw-bw.de/view/nietzsche_kom5_2"
+    }
+  ]
+}

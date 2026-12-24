@@ -1,0 +1,121 @@
+{
+  "chapter": "essay-3-04.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "anchor": "p1",
+      "quote": "presupposition",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A prior condition that makes something possible. The artist supplies the conditions from which the work grows."
+    },
+    {
+      "id": "n02",
+      "anchor": "p1",
+      "quote": "vivisectors",
+      "placement": "inline",
+      "type": "term",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "People who dissect living organisms. Nietzsche uses the image for investigators who examine an artist’s motives and personal history."
+    },
+    {
+      "id": "n03",
+      "anchor": "p1",
+      "quote": "æsthetes",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "People especially concerned with art and the experience of beauty."
+    },
+    {
+      "id": "n04",
+      "anchor": "p1",
+      "quote": "malignant abstraction",
+      "placement": "inline",
+      "type": "translation",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A harmful withdrawal from intellectual discipline. Here abstraction means setting something aside."
+    },
+    {
+      "id": "n05",
+      "anchor": "p1",
+      "quote": "psychological \"contiguity\"",
+      "placement": "inline",
+      "type": "term",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Closeness or association in experience. The artist’s intimacy with an imagined character can invite the mistaken inference that the artist shares its beliefs."
+    },
+    {
+      "id": "n06",
+      "anchor": "p1",
+      "quote": "Homer would not have created an Achilles",
+      "placement": "page",
+      "type": "context",
+      "confidence": "certain",
+      "spoiler": false,
+      "title": "Achilles and Faust",
+      "note": "Achilles is the warrior whose anger drives Homer’s Iliad. Faust is the scholar in Goethe’s drama who makes a wager with Mephistopheles and pursues experiences beyond ordinary learning.\n\nNietzsche uses the examples to distinguish the ability to portray a character from actually being that character. This matters when interpreting Wagner’s personal beliefs from the figure of Parsifal."
+    },
+    {
+      "id": "n07",
+      "anchor": "p1",
+      "quote": "the \"real,\"",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The world in which a person acts and commits themselves. Nietzsche imagines the artist growing tired of continually inhabiting imagined possibilities."
+    },
+    {
+      "id": "n08",
+      "anchor": "p1",
+      "quote": "velleity",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A wish or inclination too weak to become a decisive act of will. Here the artist yearns to live out what they have represented."
+    },
+    {
+      "id": "n09",
+      "anchor": "p1",
+      "quote": "his most valuable friends",
+      "placement": "inline",
+      "type": "context",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Nietzsche includes himself among the friends lost to Wagner. Their estrangement involved artistic, philosophical and personal disagreements."
+    },
+    {
+      "id": "n10",
+      "anchor": "p1",
+      "quote": "Schopenhauerian",
+      "placement": "inline",
+      "type": "term",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Influenced by Arthur Schopenhauer’s philosophy, especially the idea that liberation from suffering involves quieting or denying the will to live."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Nietzsche · German text, III §4",
+      "url": "https://www.nietzschesource.org/GM-III-4"
+    },
+    {
+      "label": "Horace B. Samuel · 1913 translation",
+      "url": "https://www.gutenberg.org/files/52319/52319-h/52319-h.htm#THIRD_ESSAY"
+    },
+    {
+      "label": "Stanford Encyclopedia · Nietzsche’s Aesthetics",
+      "url": "https://plato.stanford.edu/entries/nietzsche-aesthetics/"
+    }
+  ]
+}

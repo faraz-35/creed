@@ -1,0 +1,132 @@
+{
+  "chapter": "essay-1-04.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "anchor": "p1",
+      "quote": "etymological significance",
+      "placement": "inline",
+      "type": "term",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "What the history of a word, including its earlier forms and meanings, can tell us about the concept it expresses."
+    },
+    {
+      "id": "n02",
+      "anchor": "p1",
+      "quote": "aristocrat",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Nietzsche proposes a sequence from social rank to a judgment of character. His claim that every language follows this pattern goes beyond the examples he supplies."
+    },
+    {
+      "id": "n03",
+      "anchor": "p1",
+      "quote": "plebeian",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Ordinary or common in social status. In ancient Rome the plebs were citizens outside the patrician order."
+    },
+    {
+      "id": "n04",
+      "anchor": "p1",
+      "quote": "schlecht",
+      "placement": "page",
+      "type": "context",
+      "confidence": "certain",
+      "spoiler": false,
+      "title": "From plain to bad",
+      "note": "Modern German schlecht means bad. Schlicht means plain, simple or unadorned. The words share a history, and older uses of schlecht could express simplicity or plainness.\n\nNietzsche infers a shift from the ordinary person to the inferior person. The change in meaning is real. His explanation in terms of aristocratic rank and his precise dating are further historical claims."
+    },
+    {
+      "id": "n05",
+      "anchor": "p1",
+      "quote": "schlechtweg",
+      "placement": "inline",
+      "type": "foreign",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "An older form of schlichtweg, meaning simply or downright. Schlechterdings likewise means absolutely or simply. These expressions retain a sense of plainness."
+    },
+    {
+      "id": "n06",
+      "anchor": "p1",
+      "quote": "sinister innuendo",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A suggestion of something disreputable or harmful."
+    },
+    {
+      "id": "n07",
+      "anchor": "p1",
+      "quote": "Thirty Years' War",
+      "placement": "inline",
+      "type": "context",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The wars of 1618–1648 devastated much of central Europe. Nietzsche uses the period as a chronological marker for a change in German usage."
+    },
+    {
+      "id": "n08",
+      "anchor": "p1",
+      "quote": "democratic prejudice",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Nietzsche suspects that a commitment to equality makes scholars reluctant to trace admired values to social privilege. This is his explanation for why the linguistic connection went unnoticed."
+    },
+    {
+      "id": "n09",
+      "anchor": "p1",
+      "quote": "prima facie",
+      "placement": "inline",
+      "type": "foreign",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Latin for at first sight, before closer examination."
+    },
+    {
+      "id": "n10",
+      "anchor": "p1",
+      "quote": "trammels",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Restrictions or restraints. Originally a kind of net or hobble."
+    },
+    {
+      "id": "n11",
+      "anchor": "p1",
+      "quote": "Buckle",
+      "placement": "page",
+      "type": "context",
+      "confidence": "certain",
+      "spoiler": false,
+      "title": "Henry Thomas Buckle (1821–1862)",
+      "note": "The English author of History of Civilization in England tried to discover general laws of historical development through statistics, geography and other empirical evidence. He emphasized the growth of knowledge and the conditions affecting whole populations.\n\nNietzsche treats this approach as an example of what he calls democratic prejudice. The volcano image is a personal attack on Buckle’s style and outlook."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Nietzsche · German text, I §4",
+      "url": "https://www.nietzschesource.org/GM-I-4"
+    },
+    {
+      "label": "Horace B. Samuel · 1913 translation",
+      "url": "https://www.gutenberg.org/files/52319/52319-h/52319-h.htm#FIRST_ESSAY"
+    },
+    {
+      "label": "German word history · schlecht",
+      "url": "https://www.dwds.de/wb/schlecht"
+    }
+  ]
+}

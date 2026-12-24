@@ -1,0 +1,161 @@
+{
+  "chapter": "essay-3-03.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "anchor": "p1",
+      "quote": "country bumpkin",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "An unsophisticated person from the countryside. Nietzsche’s description mocks Parsifal’s innocence."
+    },
+    {
+      "id": "n02",
+      "anchor": "p1",
+      "quote": "natural",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "An old term for a simpleton or someone regarded as naturally foolish. Wagner calls his hero the pure fool."
+    },
+    {
+      "id": "n03",
+      "anchor": "p1",
+      "quote": "Parsifal",
+      "placement": "page",
+      "type": "context",
+      "confidence": "certain",
+      "spoiler": false,
+      "title": "Wagner’s final stage work",
+      "note": "Parsifal premiered at Bayreuth in 1882. Its hero enters the community of knights guarding the Holy Grail. The wounded king Amfortas suffers after yielding to temptation and losing the sacred spear.\n\nKundry’s kiss awakens Parsifal to Amfortas’s pain. He resists her seduction, recovers the spear and eventually heals the king. Nietzsche reads the religious imagery and rejection of desire as a reversal of Wagner’s earlier outlook.\n\nThe story draws on medieval Grail traditions, especially Wolfram von Eschenbach’s Parzival. Nietzsche’s remark about making the hero Catholic is a polemical description of Wagner’s treatment."
+    },
+    {
+      "id": "n04",
+      "anchor": "p1",
+      "quote": "satyric drama",
+      "placement": "page",
+      "type": "context",
+      "confidence": "certain",
+      "spoiler": false,
+      "title": "The Greek satyr play",
+      "note": "At the Athenian dramatic festival a playwright could present three tragedies followed by a satyr play. A chorus of unruly satyrs brought humor and bodily comedy to mythic material.\n\nNietzsche imagines Wagner ending his career with a similarly playful send-up of his own tragic art. The suggestion is a deliberately extravagant alternative reading of Parsifal."
+    },
+    {
+      "id": "n05",
+      "anchor": "p1",
+      "quote": "artistic transcendency",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The capacity to rise above one’s own artistic habits and take a playful distance from them."
+    },
+    {
+      "id": "n06",
+      "anchor": "p1",
+      "quote": "apostasy",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Abandonment of a previously professed belief or allegiance."
+    },
+    {
+      "id": "n07",
+      "anchor": "p1",
+      "quote": "obscurantist",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Hostile to free inquiry or deliberately keeping knowledge inaccessible."
+    },
+    {
+      "id": "n08",
+      "anchor": "p1",
+      "quote": "Feuerbach",
+      "placement": "page",
+      "type": "context",
+      "confidence": "certain",
+      "spoiler": false,
+      "title": "Ludwig Feuerbach (1804–1872)",
+      "note": "In The Essence of Christianity Feuerbach interprets divine attributes as human powers projected outward and worshiped as a separate being. His philosophy emphasizes embodied human life and relations between people.\n\nWagner’s early revolutionary writings reflect Feuerbach’s influence. Nietzsche contrasts this enthusiasm with Wagner’s later interest in Schopenhauer and redemption."
+    },
+    {
+      "id": "n09",
+      "anchor": "p1",
+      "quote": "Young Germans",
+      "placement": "inline",
+      "type": "context",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Young Germany was a loose literary movement associated with writers such as Heinrich Heine and Karl Gutzkow. Nietzsche uses the name broadly for a generation drawn to emancipation from religious and social restrictions."
+    },
+    {
+      "id": "n10",
+      "anchor": "p1",
+      "quote": "lucubrations",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Laborious writings, originally work produced by lamplight late at night."
+    },
+    {
+      "id": "n11",
+      "anchor": "p1",
+      "quote": "retrogression",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A movement back toward an earlier condition."
+    },
+    {
+      "id": "n12",
+      "anchor": "p1",
+      "quote": "All is vanity!",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "An echo of Ecclesiastes 1:2. Vanity here means transience or futility. Nietzsche dramatizes what he takes to be Wagner’s later message."
+    },
+    {
+      "id": "n13",
+      "anchor": "p1",
+      "quote": "blood of the Redeemer",
+      "placement": "inline",
+      "type": "context",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Christian language for Christ’s sacrificial death. Nietzsche is pointing to the religious vocabulary of Wagner’s later writings."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Nietzsche · German text, III §3",
+      "url": "https://www.nietzschesource.org/GM-III-3"
+    },
+    {
+      "label": "Horace B. Samuel · 1913 translation",
+      "url": "https://www.gutenberg.org/files/52319/52319-h/52319-h.htm#THIRD_ESSAY"
+    },
+    {
+      "label": "Metropolitan Opera · Parsifal",
+      "url": "https://www.metopera.org/discover/synopses/parsifal/"
+    },
+    {
+      "label": "Feuerbach",
+      "url": "https://plato.stanford.edu/entries/ludwig-feuerbach/"
+    },
+    {
+      "label": "Ecclesiastes 1",
+      "url": "https://bible.usccb.org/bible/ecclesiastes/1"
+    }
+  ]
+}

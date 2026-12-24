@@ -1,0 +1,147 @@
+{
+  "chapter": "essay-2-09.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "anchor": "p1",
+      "quote": "this antiquity",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Nietzsche treats the pattern he calls ancient as something that can recur whenever the conditions supporting it return."
+    },
+    {
+      "id": "n02",
+      "anchor": "p1",
+      "quote": "creditor to his \"owers.\"",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The community supplies security and peace in advance. Members owe it compliance with the rules that keep those benefits possible."
+    },
+    {
+      "id": "n03",
+      "anchor": "p1",
+      "quote": "\"peaceless\" man",
+      "placement": "inline",
+      "type": "term",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Someone outside the protection of a community’s peace, exposed to hostility without the usual guarantees of safety."
+    },
+    {
+      "id": "n04",
+      "anchor": "p1",
+      "quote": "\"Elend\" (êlend)",
+      "placement": "page",
+      "type": "context",
+      "confidence": "certain",
+      "spoiler": false,
+      "title": "Exile and misery",
+      "note": "Modern German Elend means misery or distress. Older forms of the word referred to foreign territory, exile or life abroad. The historical association links being away from home with being vulnerable.\n\nNietzsche uses this connection to illustrate the cost of losing communal protection. His “peaceless” person is a description of the condition he imagines an outsider facing."
+    },
+    {
+      "id": "n05",
+      "anchor": "p1",
+      "quote": "subsidiary",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Of secondary importance. The offense against the community’s trust takes priority here over the immediate damage."
+    },
+    {
+      "id": "n06",
+      "anchor": "p1",
+      "quote": "criminal[3]",
+      "placement": "page",
+      "type": "context",
+      "confidence": "certain",
+      "spoiler": false,
+      "title": "Verbrecher · The breaker",
+      "note": "Samuel’s note [3] gives the German word Verbrecher, criminal. Nietzsche hears the verb brechen, to break, inside the word and develops the image of a broken pledge.\n\nThe offense is imagined as a breach of the agreement behind communal protection. This interpretation explains why the following sentence calls the offender a debtor."
+    },
+    {
+      "id": "n07",
+      "anchor": "p1",
+      "quote": "amenities",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Benefits or comforts provided by membership in the community."
+    },
+    {
+      "id": "n08",
+      "anchor": "p1",
+      "quote": "advances",
+      "placement": "inline",
+      "type": "term",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Benefits granted before repayment. The financial metaphor treats protection already received as a loan that the offender has failed to repay."
+    },
+    {
+      "id": "n09",
+      "anchor": "p1",
+      "quote": "outlawed status",
+      "placement": "inline",
+      "type": "term",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Exclusion from legal protection. In Nietzsche’s reconstruction, the community withdraws the protection that had kept private enemies from attacking the offender."
+    },
+    {
+      "id": "n10",
+      "anchor": "p1",
+      "quote": "the mimic",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "An imitation. Punishment reproduces the treatment of a defeated enemy."
+    },
+    {
+      "id": "n11",
+      "anchor": "p1",
+      "quote": "væ victis",
+      "placement": "page",
+      "type": "context",
+      "confidence": "certain",
+      "spoiler": false,
+      "title": "Woe to the conquered",
+      "note": "The Latin phrase is traditionally attributed to Brennus, the Gallic leader who demanded gold after the sack of Rome. In Livy’s History of Rome V.48 the Romans object to the weights used to measure the ransom. Brennus adds his sword to the scales and utters the phrase.\n\nThe story illustrates the victor’s ability to dictate terms to people who have lost the power to object."
+    },
+    {
+      "id": "n12",
+      "anchor": "p1",
+      "quote": "sacrificial cult of war",
+      "placement": "inline",
+      "type": "term",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Religious rites associated with victory and the treatment of captives. Nietzsche proposes that warfare supplied models for punitive practices."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Nietzsche · German text, II §9",
+      "url": "https://www.nietzschesource.org/GM-II-9"
+    },
+    {
+      "label": "Horace B. Samuel · 1913 translation",
+      "url": "https://www.gutenberg.org/files/52319/52319-h/52319-h.htm#SECOND_ESSAY"
+    },
+    {
+      "label": "German word history · Elend",
+      "url": "https://www.dwds.de/wb/Elend"
+    },
+    {
+      "label": "Livy · History of Rome, Book V",
+      "url": "https://www.perseus.tufts.edu/hopper/text?doc=Liv.%205.48"
+    }
+  ]
+}

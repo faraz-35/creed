@@ -1,0 +1,165 @@
+{
+  "chapter": "essay-1-07.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "anchor": "p1",
+      "quote": "knightly aristocratic mode",
+      "placement": "inline",
+      "type": "term",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The value system Nietzsche associates with warrior elites. It prizes bodily vigor, daring and the ability to act freely."
+    },
+    {
+      "id": "n02",
+      "anchor": "p1",
+      "quote": "the chase",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Hunting game, especially as an aristocratic pursuit."
+    },
+    {
+      "id": "n03",
+      "anchor": "p1",
+      "quote": "tourney",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A tournament, especially a competition between knights."
+    },
+    {
+      "id": "n04",
+      "anchor": "p1",
+      "quote": "the worst enemies",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The paradox turns on two kinds of power. A priest may be unable to defeat a warrior in combat yet able to change what people regard as honorable or shameful."
+    },
+    {
+      "id": "n05",
+      "anchor": "p1",
+      "quote": "fatuous",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Foolish or absurdly empty of interest."
+    },
+    {
+      "id": "n06",
+      "anchor": "p1",
+      "quote": "effecting satisfaction",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Obtaining redress or taking revenge for an injury."
+    },
+    {
+      "id": "n07",
+      "anchor": "p1",
+      "quote": "radical transvaluation of values",
+      "placement": "page",
+      "type": "context",
+      "confidence": "certain",
+      "spoiler": false,
+      "title": "A reversal of the standards of worth",
+      "note": "Transvaluation translates Umwertung, a reassessment or reversal of values. In Nietzsche’s example, the people who once claimed goodness through their power become the very people condemned as evil.\n\nThe change goes deeper than a new ranking of people. Suffering, humility and powerlessness can now count as signs of divine favor. The power to determine what counts as good becomes an instrument of conflict."
+    },
+    {
+      "id": "n08",
+      "anchor": "p1",
+      "quote": "the Jews",
+      "placement": "page",
+      "type": "context",
+      "confidence": "certain",
+      "spoiler": false,
+      "title": "Nietzsche’s account of ancient Judaism",
+      "note": "Nietzsche assigns a single motive of revenge to an entire people. This is a sweeping historical claim, expressed through hostile stereotypes. Jewish writings contain many distinct accounts of power, justice, suffering and divine favor.\n\nFor instance, the Hebrew prophets condemn exploitation of the poor, while the book of Job challenges the idea that a person’s fortunes reveal their moral standing. Neither establishes Nietzsche’s claim about a collective strategy. His argument here concerns the emergence of a value system that he thinks Christianity subsequently spread."
+    },
+    {
+      "id": "n09",
+      "anchor": "p1",
+      "quote": "aristocratic equation",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The equals signs express a cluster of judgments. The powerful imagine that their beauty, happiness and standing all testify to their goodness and the gods’ favor."
+    },
+    {
+      "id": "n10",
+      "anchor": "p1",
+      "quote": "the wretched are alone the good",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The speech is Nietzsche’s own dramatization. It echoes blessings of the poor and hungry in Luke 6 and the contrast with the rich. It is not a quotation from a Jewish scripture."
+    },
+    {
+      "id": "n11",
+      "anchor": "p1",
+      "quote": "reaped the heritage",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Christianity is the unnamed heir. §8 explains how Nietzsche thinks the figure of Jesus carried these values beyond their original setting."
+    },
+    {
+      "id": "n12",
+      "anchor": "p1",
+      "quote": "Beyond Good and Evil, Aph. 195",
+      "placement": "page",
+      "type": "context",
+      "confidence": "certain",
+      "spoiler": false,
+      "title": "Nietzsche’s earlier version of the argument",
+      "note": "In Beyond Good and Evil (1886), §195, Nietzsche already describes a reversal of aristocratic valuations in the language of Jewish prophets. He calls it the beginning of the slave revolt in morality.\n\nThe Genealogy expands that compressed account into a hypothesis about the psychology of revenge. The reference points to an earlier statement of his position."
+    },
+    {
+      "id": "n13",
+      "anchor": "p1",
+      "quote": "revolt of the slaves",
+      "placement": "inline",
+      "type": "term",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A change in who has the authority to define good and evil. The phrase describes a revolt in valuation, including people who lack the power to overthrow their rulers directly."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Nietzsche · German text, I §7",
+      "url": "https://www.nietzschesource.org/GM-I-7"
+    },
+    {
+      "label": "Horace B. Samuel · 1913 translation",
+      "url": "https://www.gutenberg.org/files/52319/52319-h/52319-h.htm#FIRST_ESSAY"
+    },
+    {
+      "label": "Luke 6",
+      "url": "https://bible.usccb.org/bible/luke/6"
+    },
+    {
+      "label": "Amos 5",
+      "url": "https://bible.usccb.org/bible/amos/5"
+    },
+    {
+      "label": "Beyond Good and Evil · §195",
+      "url": "https://www.gutenberg.org/ebooks/4363"
+    },
+    {
+      "label": "Stanford Encyclopedia · Nietzsche on morality",
+      "url": "https://plato.stanford.edu/entries/nietzsche/"
+    }
+  ]
+}

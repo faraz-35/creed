@@ -1,0 +1,127 @@
+{
+  "chapter": "essay-1-09.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "anchor": "p1",
+      "quote": "But why do you talk of nobler ideals?",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A new speaker interrupts. The long quotation is a democrat’s reply to Nietzsche, identified only after the closing quotation mark."
+    },
+    {
+      "id": "n02",
+      "anchor": "p1",
+      "quote": "no nation ever had a greater mission",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The speaker accepts Nietzsche’s account of a historical victory but sees liberation from masters as a reason to celebrate it."
+    },
+    {
+      "id": "n03",
+      "anchor": "p1",
+      "quote": "blood-poisoning",
+      "placement": "inline",
+      "type": "term",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A provocative metaphor for the spread and mixing of values. The speaker takes up the language of contamination while treating the outcome as a success."
+    },
+    {
+      "id": "n04",
+      "anchor": "p1",
+      "quote": "progressing swimmingly",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Proceeding smoothly and successfully. The speaker is being wry about the triumph of popular morality."
+    },
+    {
+      "id": "n05",
+      "anchor": "p1",
+      "quote": "body politic",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Society considered as a single living body. The speaker imagines moral ideas spreading through it like a substance in the bloodstream."
+    },
+    {
+      "id": "n06",
+      "anchor": "p1",
+      "quote": "Quæritur",
+      "placement": "inline",
+      "type": "foreign",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Latin for it is asked or the question arises. The question is whether the Church still serves a purpose once its values have spread."
+    },
+    {
+      "id": "n07",
+      "anchor": "p1",
+      "quote": "fetters",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Restrains or holds back. A fetter is a chain used to bind someone’s feet."
+    },
+    {
+      "id": "n08",
+      "anchor": "p1",
+      "quote": "freethinker",
+      "placement": "inline",
+      "type": "term",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Someone who forms judgments independently of religious authority and established doctrine."
+    },
+    {
+      "id": "n09",
+      "anchor": "p1",
+      "quote": "apart from the Church we like the poison",
+      "placement": "page",
+      "type": "context",
+      "confidence": "certain",
+      "spoiler": false,
+      "title": "The freethinker’s paradox",
+      "note": "The speaker dislikes the Church’s authority and manners while retaining the moral commitments it helped transmit. Opposition to the institution can even encourage people to think of themselves as independent.\n\nThe point anticipates Nietzsche’s treatment of secular European morality. A person can reject a religious explanation for a value while continuing to regard that value as self-evident."
+    },
+    {
+      "id": "n10",
+      "anchor": "p1",
+      "quote": "epilogue",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A concluding speech or passage. The narrator now identifies the voice that has been speaking."
+    },
+    {
+      "id": "n11",
+      "anchor": "p1",
+      "quote": "a democrat to boot",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A democrat as well. The phrase adds a detail with a touch of irony."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Nietzsche · German text, I §9",
+      "url": "https://www.nietzschesource.org/GM-I-9"
+    },
+    {
+      "label": "Horace B. Samuel · 1913 translation",
+      "url": "https://www.gutenberg.org/files/52319/52319-h/52319-h.htm#FIRST_ESSAY"
+    }
+  ]
+}

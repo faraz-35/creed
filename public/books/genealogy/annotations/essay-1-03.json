@@ -1,0 +1,101 @@
+{
+  "chapter": "essay-1-03.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "anchor": "p1",
+      "quote": "genesis",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The process by which something first came into existence."
+    },
+    {
+      "id": "n02",
+      "anchor": "p1",
+      "quote": "inherent psychological contradiction",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Nietzsche thinks the theory requires people to forget the source of a judgment even though they keep experiencing the very benefit that supposedly created it."
+    },
+    {
+      "id": "n03",
+      "anchor": "p1",
+      "quote": "a new and regular emphasis",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Each fresh instance of help would remind its recipient of the usefulness of helping. The disputed step is the transition from repeated benefit to forgetting."
+    },
+    {
+      "id": "n04",
+      "anchor": "p1",
+      "quote": "Herbert Spencer",
+      "placement": "page",
+      "type": "context",
+      "confidence": "certain",
+      "spoiler": false,
+      "title": "Herbert Spencer (1820–1903)",
+      "note": "An English philosopher who developed an evolutionary account of ethics. He studied how conduct becomes better adapted to the conditions of life and how moral feelings develop over generations.\n\nNietzsche credits Spencer with a more consistent account because repeated experiences of benefit reinforce moral judgment. The summary here is Nietzsche’s own. Spencer’s ethics also considers pleasure, social cooperation and the adjustment of competing interests."
+    },
+    {
+      "id": "n05",
+      "anchor": "p1",
+      "quote": "purposive",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Serving an end or suited to a purpose."
+    },
+    {
+      "id": "n06",
+      "anchor": "p1",
+      "quote": "investing with a sanction",
+      "placement": "inline",
+      "type": "term",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Giving a judgment authority or the force of a rule. A long record of benefits comes to support a general verdict about conduct."
+    },
+    {
+      "id": "n07",
+      "anchor": "p1",
+      "quote": "mischievous-non-purposive",
+      "placement": "inline",
+      "type": "translation",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Harmful and unsuited to the ends of life. Mischievous here means damaging."
+    },
+    {
+      "id": "n08",
+      "anchor": "p1",
+      "quote": "psychologically tenable",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Plausible as an account of how the mind works. Nietzsche distinguishes a theory’s internal consistency from its historical truth."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Nietzsche · German text, I §3",
+      "url": "https://www.nietzschesource.org/GM-I-3"
+    },
+    {
+      "label": "Horace B. Samuel · 1913 translation",
+      "url": "https://www.gutenberg.org/files/52319/52319-h/52319-h.htm#FIRST_ESSAY"
+    },
+    {
+      "label": "Spencer · The Data of Ethics",
+      "url": "https://www.gutenberg.org/ebooks/46129"
+    }
+  ]
+}

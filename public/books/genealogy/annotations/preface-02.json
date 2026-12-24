@@ -1,0 +1,134 @@
+{
+  "chapter": "preface-02.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "term",
+      "quote": "genealogy",
+      "note": "An investigation of the emergence, development and transformation of values across history. Nietzsche treats moral concepts as having a history, with motives and institutions that can change.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "Genealogie"
+    },
+    {
+      "id": "n02",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "polemic",
+      "note": "An argumentative work directed against a position or opponent; the German subtitle is Eine Streitschrift.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "polemic"
+    },
+    {
+      "id": "n03",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "bald, and provisional",
+      "note": "Plain or sketchy, and subject to later revision. Samuel's phrase describes the initial form of the hypotheses.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "bald, and provisional"
+    },
+    {
+      "id": "n04",
+      "anchor": "p1",
+      "placement": "page",
+      "type": "allusion",
+      "quote": "Human, all-too-Human, a Book for Free Minds",
+      "note": "This aphoristic book marks Nietzsche's movement towards historical and psychological accounts of moral, religious and aesthetic phenomena. The German subtitle is Ein Buch für freie Geister, often rendered A Book for Free Spirits.\n\nIn the mid-1870s Nietzsche moved away from the intellectual influence of Schopenhauer and Wagner. In Human, All Too Human he examines how apparently elevated human practices can emerge from ordinary drives and social circumstances. Preface §4 will name specific passages that he regards as ancestors of the present work.",
+      "confidence": "certain",
+      "spoiler": false,
+      "title": "Human, All Too Human (1878)"
+    },
+    {
+      "id": "n05",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "context",
+      "quote": "Sorrento",
+      "note": "Nietzsche spent the winter in Sorrento in the company of friends including Paul Rée. He describes the stay as a pause during a period of intellectual change.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "Southern Italy, 1876–77"
+    },
+    {
+      "id": "n06",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "translation",
+      "quote": "fundamental \"fiat\" of knowledge",
+      "note": "Samuel's unusual fiat (an authoritative command) renders a phrase meaning a basic or underlying will to knowledge. He senses a continuous drive directing the evolution of his questions.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "Grundwillen der Erkenntniss"
+    },
+    {
+      "id": "n07",
+      "anchor": "p2",
+      "placement": "inline",
+      "type": "idea",
+      "quote": "one will, one health, one kingdom, one sun",
+      "note": "The repeated 'one' imagines someone's judgments as expressions of the same developing life, like fruit produced by one tree. Health here concerns how a life and its thinking are organized.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "An organic unity"
+    },
+    {
+      "id": "n08",
+      "anchor": "p2",
+      "placement": "after",
+      "type": "idea",
+      "quote": "what matters that to the trees?",
+      "note": "Nietzsche compares philosophers to trees. Their theories develop out of the kinds of people they are, as fruit develops from a plant. This is a provocation about the origins of thinking, not a reason to dismiss every argument simply because it has a psychological origin.",
+      "confidence": "likely",
+      "spoiler": false,
+      "label": "Ideas as symptoms of a life"
+    }
+  ],
+  "commentary": {
+    "correader": [
+      "Section 1 asked why the knower remains unknown to himself. This section starts to put the investigator under the same lens: Nietzsche traces his own questions back across a decade and describes them as expressions of one evolving drive.",
+      "Imagine trying to understand why a friend has repeatedly changed their political or religious views. The particular conclusions may change, but a deeper concern, such as the wish for independence, might persist. Nietzsche makes a comparable autobiographical claim about his philosophy. The tree metaphor adds the thought that its products need not please everyone."
+    ],
+    "scholarly": [
+      "The Sorrento dating connects the genealogy project to Nietzsche's so-called middle period and his search for historically informed accounts of morality. His autobiographical story is itself a small genealogy. Read it as his retrospective description of intellectual continuity; it is an interpretation offered in 1887, when the earlier work can be viewed through the lens of the later one.",
+      "The image of fruit also anticipates the diagnostic method of the essays. A philosopher's system can express characteristic ambitions, fears and arrangements of drives. That explanation can coexist with the independent assessment of the system's reasoning. A theory's psychological roots alone cannot settle whether its arguments are valid."
+    ]
+  },
+  "reflection": {
+    "question": "A philosopher has held several different theories over ten years, but each centers on freedom from authority. How would Nietzsche's metaphor help you understand that?",
+    "options": [
+      {
+        "label": "The changing theories may grow from a persistent concern.",
+        "feedback": "The tree image suggests continuities beneath changing formulations. This is an interpretive hypothesis to investigate."
+      },
+      {
+        "label": "Every theory must be false because it expresses a drive.",
+        "feedback": "A psychological explanation does not establish falsity. You still have to examine the arguments and evidence."
+      },
+      {
+        "label": "The latest theory proves the earlier theories were identical.",
+        "feedback": "Nietzsche presents development, including revision and increasing clarity, rather than simple repetition."
+      }
+    ]
+  },
+  "sources": [
+    {
+      "label": "German original · critical edition",
+      "url": "https://www.nietzschesource.org/eKGWB/GM"
+    },
+    {
+      "label": "Stanford Encyclopedia · Friedrich Nietzsche",
+      "url": "https://plato.stanford.edu/entries/nietzsche/"
+    },
+    {
+      "label": "Ian Johnston translation and textual references",
+      "url": "https://web.viu.ca/johnstoi/nietzsche/genealogypreface.htm"
+    }
+  ]
+}

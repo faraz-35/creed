@@ -1,0 +1,171 @@
+{
+  "chapter": "preface-08.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "jar on his ears",
+      "note": "Sound unpleasant, discordant or disturbing to a listener.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "jar on his ears"
+    },
+    {
+      "id": "n02",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "grudged",
+      "note": "Given unwillingly or resentfully; here, having been unwilling to make an effort.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "grudged"
+    },
+    {
+      "id": "n03",
+      "anchor": "p1",
+      "placement": "page",
+      "type": "allusion",
+      "quote": "Zarathustra",
+      "note": "A philosophical and literary work told through the speeches, adventures and encounters of the fictional prophet Zarathustra. It employs symbolism, poetic forms and biblical echoes to explore self-overcoming, the creation of values, the death of God and eternal recurrence.\n\nIts fictional speaker should not automatically be identified with Nietzsche in every utterance. Here Nietzsche suggests that understanding this especially demanding work involves engagement with the emotions and tensions of its language, in addition to conceptual comprehension.",
+      "confidence": "certain",
+      "spoiler": false,
+      "title": "Thus Spoke Zarathustra (1883–85)"
+    },
+    {
+      "id": "n04",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "quote": "profound wound",
+      "note": "A passage may call into question something deeply important to you. Nietzsche wants a reader to register its emotional force, including both disturbance and delight.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "Reading that changes the reader"
+    },
+    {
+      "id": "n05",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "halcyon",
+      "note": "Peaceful, tranquil or radiant. The word carries the image of calm at sea.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "halcyon"
+    },
+    {
+      "id": "n06",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "term",
+      "quote": "aphoristic form",
+      "note": "A condensed formulation of an idea, often pointed or paradoxical. Nietzsche's short sections may leave connections and arguments implicit and reward close rereading.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "Aphorism"
+    },
+    {
+      "id": "n07",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "quote": "properly coined and cast into its final mould",
+      "note": "He compares composing an aphorism to making a deliberately shaped object; a short formulation may compress multiple distinctions and implications.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "A crafted text"
+    },
+    {
+      "id": "n08",
+      "anchor": "p1",
+      "placement": "page",
+      "type": "allusion",
+      "quote": "the essay itself is its commentary",
+      "note": "Nietzsche points toward his third essay on ascetic ideals as an example of interpreting an aphorism. The 1913 edition gives an epigraph drawn from Zarathustra concerning wisdom and the warrior, followed by the essay's inquiry into what ascetic ideals mean.\n\nScholars differ over whether the aphorism referred to is the epigraph or the compressed opening of §1. The latter interpretation treats the following sections as an unfolding of the different meanings of asceticism listed at the start. Either way the invitation is to follow the process of interpretation over an extended text.",
+      "confidence": "certain",
+      "spoiler": false,
+      "title": "How the third essay works"
+    },
+    {
+      "id": "n09",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "translation",
+      "quote": "rumination",
+      "note": "Literally chewing the cud again. A cow regurgitates and re-chews food. Nietzsche asks humans to revisit a text and slowly work through its implications. The joke reverses the usual prestige of hurried intellectual productivity.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "Wiederkäuen"
+    },
+    {
+      "id": "n10",
+      "anchor": "p2",
+      "placement": "inline",
+      "type": "context",
+      "quote": "Sils-Maria, Upper Engadine",
+      "note": "Nietzsche spent multiple summers in Sils-Maria, where he worked on several major writings. This location and date conclude the preface.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "Switzerland, July 1887"
+    },
+    {
+      "id": "n11",
+      "anchor": "p1",
+      "placement": "after",
+      "type": "idea",
+      "quote": "it is necessary to be a cow",
+      "note": "Read a section once for its general movement, look closely at a striking phrase, then try explaining it in your own words. A second reading can expose assumptions you missed on the first.",
+      "confidence": "likely",
+      "spoiler": false,
+      "label": "A way to read the book"
+    }
+  ],
+  "commentary": {
+    "correader": [
+      "Nietzsche ends the preface with a reading instruction. He believes the difficulty of his style requires active interpretation and that some works demand a willingness to be emotionally affected by what we read. This is an invitation to spend time with a passage even after you know the meaning of every word.",
+      "Take the phrase 'the value of these values' from §6. Initially you may understand the words. Reread it after §7 and ask what evidence would actually enable you to assess moral values. Now ask whether you accept Nietzsche's own picture of human flourishing. The short formulation has become a set of questions worth dwelling on."
+    ],
+    "scholarly": [
+      "The discussion of interpretation provides a methodological counterpart to §7's historical inquiry. A seemingly transparent text, like a seemingly transparent moral rule, requires work to reconstruct its layers of significance. The preface's memorable images are designed to reward this sort of reflection.",
+      "The demand for having read the earlier works acknowledges the interdependence of Nietzsche's writings. It also raises an issue about authority: a provocative text still admits evaluation of its claims even if readers have not mastered every predecessor. For a first reading of the Genealogy, reading slowly, pursuing necessary references and revising one's understanding of the arguments provides a viable beginning."
+    ]
+  },
+  "reflection": {
+    "question": "You read an aphorism and immediately understand its words. Which action exemplifies rumination?",
+    "options": [
+      {
+        "label": "Move on as quickly as possible.",
+        "feedback": "That is the kind of casual reading Nietzsche criticizes. The first pass gives you something to return to."
+      },
+      {
+        "label": "Reread it, connect it with earlier passages and test an example.",
+        "feedback": "This is the art of interpretation in miniature. You can see if your initial reading holds up and identify ambiguities."
+      },
+      {
+        "label": "Assume it must be correct because you find it moving.",
+        "feedback": "An emotional response matters to Nietzsche's conception of reading. Understanding a claim also involves examining its reasoning and what it entails."
+      }
+    ]
+  },
+  "sources": [
+    {
+      "label": "German original · critical edition",
+      "url": "https://www.nietzschesource.org/eKGWB/GM"
+    },
+    {
+      "label": "Stanford Encyclopedia · Friedrich Nietzsche",
+      "url": "https://plato.stanford.edu/entries/nietzsche/"
+    },
+    {
+      "label": "Ian Johnston translation and textual references",
+      "url": "https://web.viu.ca/johnstoi/nietzsche/genealogypreface.htm"
+    },
+    {
+      "label": "Andreas Urs Sommer · Historical and Critical Commentary",
+      "url": "https://digi.hadw-bw.de/view/nietzsche_kom5_2"
+    }
+  ]
+}

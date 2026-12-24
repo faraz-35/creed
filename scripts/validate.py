@@ -7,7 +7,7 @@ annotations/. For every annotations/<file>.json this script checks:
   2. every annotation anchor (paragraph id) exists in that chapter
   3. every quoted snippet actually appears in the chapter text
      (tags stripped, whitespace collapsed, quotes/dashes normalized)
-  4. annotation ids are unique; commentary has at least one voice
+  4. annotation ids are unique; commentary has at least one voice unless optional
 
 Exit code 1 on any failure. This gate is what makes hallucinated
 anchors/quotes impossible to ship: they are checked against the
@@ -35,7 +35,7 @@ ALLOWED_PLACEMENTS = {"inline", "before", "after", "page"}
 
 
 def norm(s: str) -> str:
-    s = re.sub(r"</?em>", "", s)
+    s = re.sub(r"</?(?:em|strong)>|<br>", "", s)
     s = s.replace("’", "'").replace("‘", "'").replace("“", '"').replace("”", '"')
     s = s.replace("—", "--").replace("–", "-")
     s = re.sub(r"\s+", " ", s)
@@ -52,6 +52,10 @@ def validate_book(book: Path) -> tuple[int, int, int]:
     if not files:
         print(f"[{book.name}] no annotation files yet")
         return 0, 0, 0
+    config = json.loads((book / "book.json").read_text(encoding="utf-8"))
+    rules = config.get("pipeline", {})
+    commentary_optional = rules.get("commentary_optional", False)
+    strict_anchors = rules.get("strict_anchors", False)
     for f in files:
         doc = json.loads(f.read_text(encoding="utf-8"))
         ch_path = ch_dir / f.name
@@ -95,11 +99,14 @@ def validate_book(book: Path) -> tuple[int, int, int]:
             if not q:
                 print(f"FAIL {tag}: missing quote")
                 failures += 1
-            elif norm(q) not in full_text:
-                print(f"FAIL {tag}: quote not found in chapter: {q[:60]!r}")
+            elif norm(q) not in (paras[a["anchor"]] if strict_anchors else full_text):
+                print(f"FAIL {tag}: quote not found at expected location: {q[:60]!r}")
                 failures += 1
         comm = doc.get("commentary", {})
-        if not any(v for v in comm.values()):
+        if not doc.get("annotations") and not any(comm.values()):
+            print(f"FAIL {f.name}: no annotations or commentary")
+            failures += 1
+        elif not commentary_optional and not any(comm.values()):
             print(f"FAIL {f.name}: no commentary voice")
             failures += 1
         n_ok = len(doc.get("annotations", []))

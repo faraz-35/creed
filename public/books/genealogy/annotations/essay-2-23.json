@@ -1,0 +1,156 @@
+{
+  "chapter": "essay-2-23.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "anchor": "p1",
+      "quote": "vagaries",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Unpredictable or extravagant turns of thought."
+    },
+    {
+      "id": "n02",
+      "anchor": "p1",
+      "quote": "self-crucifixion",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "An image of making oneself suffer for perceived wrongdoing. Nietzsche applies the imagery of the cross to the activity of judging and punishing oneself."
+    },
+    {
+      "id": "n03",
+      "anchor": "p1",
+      "quote": "mirrors of noble and grandiose men",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Nietzsche sees the Greek gods as reflecting and magnifying traits their worshipers admired in human beings, including bodily desires and passions."
+    },
+    {
+      "id": "n04",
+      "anchor": "p1",
+      "quote": "deified",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Made divine or treated as worthy of worship."
+    },
+    {
+      "id": "n05",
+      "anchor": "p1",
+      "quote": "buffers",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Things that absorb a shock or soften its impact. The gods can take some of the blame that would otherwise fall on the person."
+    },
+    {
+      "id": "n06",
+      "anchor": "p1",
+      "quote": "Ægistheus",
+      "placement": "page",
+      "type": "context",
+      "confidence": "certain",
+      "spoiler": false,
+      "title": "Aegisthus · The opening of the Odyssey",
+      "note": "While Agamemnon is away fighting at Troy, Aegisthus takes up with his wife Clytemnestra. He kills Agamemnon on his return and is later killed by Agamemnon’s son Orestes.\n\nIn Odyssey I.28–43 Zeus recalls that Hermes warned Aegisthus against the affair and murder. Aegisthus ignored the warning. The three lines Nietzsche quotes introduce this example of mortals bringing disaster upon themselves."
+    },
+    {
+      "id": "n07",
+      "anchor": "p2",
+      "quote": "spite of fate",
+      "placement": "inline",
+      "type": "translation",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Despite or beyond what fate allotted. Zeus says that people can add to their allotted suffering through their own reckless actions."
+    },
+    {
+      "id": "n08",
+      "anchor": "p3",
+      "quote": "Olympian spectator",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Zeus, ruler of the gods associated with Mount Olympus. The scene recalls the divine spectators of §§7 and 16."
+    },
+    {
+      "id": "n09",
+      "anchor": "p3",
+      "quote": "Folly, not sin",
+      "placement": "inline",
+      "type": "term",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Nietzsche distinguishes a lapse of judgment from a moral offense against divine law. This is his interpretation of the language of Zeus’s speech."
+    },
+    {
+      "id": "n10",
+      "anchor": "p3",
+      "quote": "sacrilege",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "An act that violates or dishonors something regarded as sacred."
+    },
+    {
+      "id": "n11",
+      "anchor": "p3",
+      "quote": "a god had infatuated him",
+      "placement": "page",
+      "type": "context",
+      "confidence": "certain",
+      "spoiler": false,
+      "title": "Divine delusion in Homer",
+      "note": "Infatuated here means made foolish or blinded in judgment. A close parallel occurs in Iliad XIX.86–138. Agamemnon blames Zeus, Fate and the spirit of delusion, Atē, for the error that led him to take Achilles’ prize.\n\nNietzsche reads this as a way to preserve a person’s sense of worth after a disastrous act. The speech of Zeus in the Odyssey also shows the opposite possibility, a god blaming mortals for their own folly."
+    },
+    {
+      "id": "n12",
+      "anchor": "p3",
+      "quote": "subserved",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Served or helped to fulfill a purpose."
+    },
+    {
+      "id": "n13",
+      "anchor": "p3",
+      "quote": "took upon themselves",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "In Nietzsche’s contrast, the Greek gods can bear responsibility for a mortal’s mistake. The Christian creditor of §21 bears the punishment for a guilt still attributed to humans."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Nietzsche · German text, II §23",
+      "url": "https://www.nietzschesource.org/GM-II-23"
+    },
+    {
+      "label": "Horace B. Samuel · 1913 translation",
+      "url": "https://www.gutenberg.org/files/52319/52319-h/52319-h.htm#SECOND_ESSAY"
+    },
+    {
+      "label": "Homer · Odyssey, Book I",
+      "url": "https://www.gutenberg.org/ebooks/1728"
+    },
+    {
+      "label": "Homer · Iliad XIX",
+      "url": "https://en.wikisource.org/wiki/The_Iliad_(Butler)/Book_XIX"
+    }
+  ]
+}

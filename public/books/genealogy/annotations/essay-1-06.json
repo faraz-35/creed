@@ -1,0 +1,163 @@
+{
+  "chapter": "essay-1-06.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "anchor": "p1",
+      "quote": "priestly caste",
+      "placement": "inline",
+      "type": "term",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A hereditary or socially distinct group whose authority comes from religious duties. Here the priests are themselves an aristocracy, a point that matters for §7."
+    },
+    {
+      "id": "n02",
+      "anchor": "p1",
+      "quote": "\"clean\" and \"unclean\"",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Nietzsche proposes that distinctions about bodies, food and contact become markers of rank, then judgments about the worth of persons. This is his reconstruction of the sequence."
+    },
+    {
+      "id": "n03",
+      "anchor": "p1",
+      "quote": "essentially unsymbolical",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Originally literal and practical in Nietzsche’s account. He asks the reader to imagine washing and dietary restrictions before the idea of a pure soul."
+    },
+    {
+      "id": "n04",
+      "anchor": "p1",
+      "quote": "Achilles",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The formidable Greek warrior of Homer’s Iliad. Even an Achilles of independent thought, Nietzsche jokes, might hesitate to cross these social divides."
+    },
+    {
+      "id": "n05",
+      "anchor": "p1",
+      "quote": "sacerdotal",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Relating to priests or the priesthood."
+    },
+    {
+      "id": "n06",
+      "anchor": "p1",
+      "quote": "neurasthenia",
+      "placement": "inline",
+      "type": "context",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A nineteenth-century diagnosis of nervous exhaustion, often associated with fatigue and irritability. Nietzsche uses the medical vocabulary of his time to characterize a whole social group."
+    },
+    {
+      "id": "n07",
+      "anchor": "p1",
+      "quote": "sexual continence",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Abstaining from sexual activity or restraining sexual desire."
+    },
+    {
+      "id": "n08",
+      "anchor": "p1",
+      "quote": "Weir-Mitchell isolation",
+      "placement": "page",
+      "type": "context",
+      "confidence": "certain",
+      "spoiler": false,
+      "title": "The nineteenth-century rest cure",
+      "note": "The American physician Silas Weir Mitchell prescribed isolation, bed rest, abundant food and sometimes massage or electrical stimulation for patients diagnosed with nervous conditions. The treatment was especially associated with women diagnosed with hysteria or exhaustion.\n\nNietzsche compares retreat into the wilderness with the isolation part of the treatment, then jokes that fasting removes the generous feeding. His analogy depends on a period medical theory."
+    },
+    {
+      "id": "n09",
+      "anchor": "p1",
+      "quote": "metaphysic of the priests",
+      "placement": "inline",
+      "type": "term",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A picture of reality in which a higher spiritual realm gives authority to rules about the body and the senses. Nietzsche sees this picture as part of the supposed cure."
+    },
+    {
+      "id": "n10",
+      "anchor": "p1",
+      "quote": "fakir and Brahman principles",
+      "placement": "page",
+      "type": "context",
+      "confidence": "certain",
+      "spoiler": false,
+      "title": "Religious practice and the hypnosis analogy",
+      "note": "Fakir originally denotes a religious mendicant, especially in Islamic contexts. European writers also applied it loosely to South Asian ascetics. Brahman, in several Hindu philosophical traditions, names ultimate reality. It differs from Brahmin, a member of a priestly class.\n\nA shiny disc could serve as a point of fixation in hypnosis. Nietzsche compares concentration on Brahman to staring at such an object. The comparison collapses diverse religious practices into a single psychological explanation."
+    },
+    {
+      "id": "n11",
+      "anchor": "p1",
+      "quote": "panacea",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A supposed cure for every illness or difficulty."
+    },
+    {
+      "id": "n12",
+      "anchor": "p1",
+      "quote": "unio mystica",
+      "placement": "inline",
+      "type": "foreign",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Latin for mystical union. Here it means union with God in religious experience."
+    },
+    {
+      "id": "n13",
+      "anchor": "p1",
+      "quote": "Nirvana",
+      "placement": "page",
+      "type": "context",
+      "confidence": "certain",
+      "spoiler": false,
+      "title": "Nirvana and the extinction of craving",
+      "note": "In Buddhist traditions nirvana refers to liberation from suffering and the conditions that sustain it, including craving and ignorance. Buddhist accounts differ over how to describe that liberation.\n\nNietzsche equates it with nothingness and with mystical union with God. These are his polemical comparisons. The Buddhist concept does not require union with a creator deity."
+    },
+    {
+      "id": "n14",
+      "anchor": "p1",
+      "quote": "interesting animal",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The same priestly practices Nietzsche calls dangerous also give human motives greater complexity. His account credits this form of life with producing psychological depth."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Nietzsche · German text, I §6",
+      "url": "https://www.nietzschesource.org/GM-I-6"
+    },
+    {
+      "label": "Horace B. Samuel · 1913 translation",
+      "url": "https://www.gutenberg.org/files/52319/52319-h/52319-h.htm#FIRST_ESSAY"
+    },
+    {
+      "label": "Buddhist philosophy · The Buddha",
+      "url": "https://plato.stanford.edu/entries/buddha/"
+    }
+  ]
+}
