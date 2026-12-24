@@ -1,0 +1,57 @@
+{
+  "chapter": "section-048.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "quote": "Auguste Comte",
+      "anchor": "p2",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The founder of positivism developed a secular Religion of Humanity with rituals modeled in part on Catholic practice."
+    },
+    {
+      "id": "n02",
+      "quote": "Port Royal",
+      "anchor": "p2",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A French convent and intellectual center associated with Jansenism and Pascal. Sainte-Beuve wrote a history of it."
+    },
+    {
+      "id": "n03",
+      "quote": "DISONS DONC",
+      "anchor": "p2",
+      "placement": "page",
+      "type": "context",
+      "confidence": "certain",
+      "spoiler": false,
+      "title": "Renan on religious feeling",
+      "note": "Ernest Renan argues that people see most clearly when they are religious, desire virtue to have an eternal reward and find death absurd. Nietzsche recognizes his own view in reverse.\n\nFor Nietzsche, the power of a wish gives reason to examine the beliefs that satisfy it."
+    },
+    {
+      "id": "n04",
+      "quote": "NIAISERIE",
+      "anchor": "p2",
+      "placement": "inline",
+      "type": "foreign",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "French for foolishness. Nietzsche calls Renan’s reasoning an outstanding specimen of religious naïveté."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Nietzsche · German text",
+      "url": "https://www.nietzschesource.org/eKGWB/JGB"
+    },
+    {
+      "label": "Project Gutenberg · English text",
+      "url": "https://www.gutenberg.org/cache/epub/4363/pg4363-images.html#link2HCH0003"
+    }
+  ]
+}

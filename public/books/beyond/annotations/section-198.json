@@ -1,0 +1,46 @@
+{
+  "chapter": "section-198.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "quote": "DANGER",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Each moral prescription addresses a different risk posed by the individual’s own impulses."
+    },
+    {
+      "id": "n02",
+      "quote": "Hafis",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Hafez, the Persian lyric poet whose verse inspired Goethe’s West–Eastern Divan. Nietzsche associates both poets with a freer attitude toward desire."
+    },
+    {
+      "id": "n03",
+      "quote": "licentia morum",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "foreign",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Freedom or looseness of conduct. The Latin adds a mock-solemn tone to the image of letting go of the reins."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Nietzsche · German text",
+      "url": "https://www.nietzschesource.org/eKGWB/JGB"
+    },
+    {
+      "label": "Project Gutenberg · English text",
+      "url": "https://www.gutenberg.org/cache/epub/4363/pg4363-images.html#link2HCH0005"
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "chapter": "section-022.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "quote": "philologist",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A scholar who scrutinizes language and the interpretation of texts. Nietzsche reads the physicist’s account as he would a disputed passage."
+    },
+    {
+      "id": "n02",
+      "quote": "Cheers",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The cheer for equality exposes a political association in the idea that all things obey the same laws."
+    },
+    {
+      "id": "n03",
+      "quote": "only interpretation",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Nietzsche explicitly allows the same objection to his own account in terms of power."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Nietzsche · German text",
+      "url": "https://www.nietzschesource.org/eKGWB/JGB"
+    },
+    {
+      "label": "Project Gutenberg · English text",
+      "url": "https://www.gutenberg.org/cache/epub/4363/pg4363-images.html#link2HCH0001"
+    }
+  ]
+}

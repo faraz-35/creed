@@ -1,0 +1,56 @@
+{
+  "chapter": "section-188.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "quote": "laisser-aller",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "foreign",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "French for letting things take their course. The opposite is sustained obedience to a rule."
+    },
+    {
+      "id": "n02",
+      "quote": "Port Royal",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The Jansenist community associated with Pascal. Nietzsche groups its strict discipline with Stoicism and Puritanism."
+    },
+    {
+      "id": "n03",
+      "quote": "NARROWING",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A poet develops freedom of movement within the demands of meter. Nietzsche extends that model to the formation of character."
+    },
+    {
+      "id": "n04",
+      "quote": "Thou",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The long period of obedience to a particular demand matters here even when the demand seems arbitrary."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Nietzsche · German text",
+      "url": "https://www.nietzschesource.org/eKGWB/JGB"
+    },
+    {
+      "label": "Project Gutenberg · English text",
+      "url": "https://www.gutenberg.org/cache/epub/4363/pg4363-images.html#link2HCH0005"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "chapter": "section-247.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "quote": "Demosthenes",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The Greek orator and the Roman Cicero exemplify prose composed for listeners who hear the full movement of a sentence."
+    },
+    {
+      "id": "n02",
+      "quote": "Luther",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Martin Luther’s German Bible was widely read aloud. Nietzsche makes it an exception to his complaint about German prose."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Nietzsche · German text",
+      "url": "https://www.nietzschesource.org/eKGWB/JGB"
+    },
+    {
+      "label": "Project Gutenberg · English text",
+      "url": "https://www.gutenberg.org/cache/epub/4363/pg4363-images.html#link2HCH0008"
+    }
+  ]
+}

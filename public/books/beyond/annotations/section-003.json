@@ -1,0 +1,36 @@
+{
+  "chapter": "section-003.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "quote": "instinctive functions",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The conscious steps in an argument can be guided by needs the thinker never notices."
+    },
+    {
+      "id": "n02",
+      "quote": "measure of things",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "An echo of Protagoras’ claim that man is the measure of all things. Nietzsche asks what our standards look like outside human needs."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Nietzsche · German text",
+      "url": "https://www.nietzschesource.org/eKGWB/JGB"
+    },
+    {
+      "label": "Project Gutenberg · English text",
+      "url": "https://www.gutenberg.org/cache/epub/4363/pg4363-images.html#link2HCH0001"
+    }
+  ]
+}

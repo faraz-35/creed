@@ -1,0 +1,36 @@
+{
+  "chapter": "section-222.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "quote": "fellow-suffering",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The literal sense of the German Mitleid. Nietzsche suggests that the preacher of sympathy may prefer to describe personal distress as shared suffering."
+    },
+    {
+      "id": "n02",
+      "quote": "Madame d'Epinay",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Louise d’Épinay, a French writer and salon host who corresponded with the Italian diplomat Galiani."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Nietzsche · German text",
+      "url": "https://www.nietzschesource.org/eKGWB/JGB"
+    },
+    {
+      "label": "Project Gutenberg · English text",
+      "url": "https://www.gutenberg.org/cache/epub/4363/pg4363-images.html#link2HCH0007"
+    }
+  ]
+}

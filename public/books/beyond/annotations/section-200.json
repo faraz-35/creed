@@ -1,0 +1,36 @@
+{
+  "chapter": "section-200.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "quote": "Sabbath of Sabbaths",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Augustine’s Confessions ends with a prayer for everlasting rest. Nietzsche reads the longing for peace as a response to inner conflict."
+    },
+    {
+      "id": "n02",
+      "quote": "Alcibiades",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The Athenian general and political adventurer exemplifies the opposite possibility, a person energized by competing impulses."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Nietzsche · German text",
+      "url": "https://www.nietzschesource.org/eKGWB/JGB"
+    },
+    {
+      "label": "Project Gutenberg · English text",
+      "url": "https://www.gutenberg.org/cache/epub/4363/pg4363-images.html#link2HCH0005"
+    }
+  ]
+}

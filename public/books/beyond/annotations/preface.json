@@ -1,0 +1,117 @@
+{
+  "chapter": "preface.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "quote": "Truth is a woman",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The pursuit of certainty becomes a courtship. The dogmatist assumes that persistence and solemnity entitle him to a conquest."
+    },
+    {
+      "id": "n02",
+      "quote": "tyronism",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The inexperience of a beginner."
+    },
+    {
+      "id": "n03",
+      "quote": "soul-superstition",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The habit of treating the grammatical subject of a sentence as proof of a permanent inner entity. See §17."
+    },
+    {
+      "id": "n04",
+      "quote": "Vedanta",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A family of Indian philosophical traditions interpreting the Upanishads. Nietzsche groups it with Platonism for its claims about ultimate reality."
+    },
+    {
+      "id": "n05",
+      "quote": "Good in Itself",
+      "anchor": "p1",
+      "placement": "page",
+      "type": "context",
+      "confidence": "certain",
+      "spoiler": false,
+      "title": "Plato’s Good",
+      "note": "In Republic VI, the Form of the Good makes knowledge possible as sunlight makes sight possible. Nietzsche objects to a standard of goodness detached from the conditions of particular lives.\n\nHis phrase about Christianity compresses a long history of Christian borrowings from Greek philosophy into a polemical analogy."
+    },
+    {
+      "id": "n06",
+      "quote": "hemlock",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Socrates was condemned at Athens in 399 BCE on charges including corrupting the young. Nietzsche jokingly recasts Plato as the victim."
+    },
+    {
+      "id": "n07",
+      "quote": "Jesuitism",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The Society of Jesus, a Catholic religious order founded in the sixteenth century. Nietzsche pairs religious discipline with mass education as two ways of relieving intellectual tension."
+    },
+    {
+      "id": "n08",
+      "quote": "gunpowder",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A joke about the German legend of Berthold Schwarz and Gutenberg’s printing press. Gunpowder originated in China, where printing also long preceded Gutenberg."
+    },
+    {
+      "id": "n09",
+      "quote": "tension of its bow",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The struggle against inherited beliefs has stored up energy. The question of what to aim at remains open."
+    },
+    {
+      "id": "n10",
+      "quote": "Sils Maria",
+      "anchor": "p2",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A village in the Swiss Alps where Nietzsche spent several summers writing."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Nietzsche · German text",
+      "url": "https://www.nietzschesource.org/eKGWB/JGB"
+    },
+    {
+      "label": "Project Gutenberg · English text",
+      "url": "https://www.gutenberg.org/cache/epub/4363/pg4363-images.html#link2H_PREF"
+    }
+  ]
+}

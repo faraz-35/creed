@@ -1,0 +1,36 @@
+{
+  "chapter": "section-013.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "quote": "DISCHARGE",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A living being spends and exercises its strength. Survival may follow from that activity even when the activity itself involves danger."
+    },
+    {
+      "id": "n02",
+      "quote": "Spinoza",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Spinoza’s Ethics III, proposition 6, describes each thing as striving to persevere in its being. Nietzsche questions the priority given to that striving."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Nietzsche · German text",
+      "url": "https://www.nietzschesource.org/eKGWB/JGB"
+    },
+    {
+      "label": "Project Gutenberg · English text",
+      "url": "https://www.gutenberg.org/cache/epub/4363/pg4363-images.html#link2HCH0001"
+    }
+  ]
+}

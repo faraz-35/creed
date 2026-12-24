@@ -1,0 +1,36 @@
+{
+  "chapter": "section-255.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "quote": "Mediterranean",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The South names an aesthetic ideal of clarity, sensuality and lightness as well as a geographical region."
+    },
+    {
+      "id": "n02",
+      "quote": "fugitives",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The imagined listeners escape the heaviness Nietzsche associates with northern music and seek a more hospitable art."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Nietzsche · German text",
+      "url": "https://www.nietzschesource.org/eKGWB/JGB"
+    },
+    {
+      "label": "Project Gutenberg · English text",
+      "url": "https://www.gutenberg.org/cache/epub/4363/pg4363-images.html#link2HCH0008"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "chapter": "section-192.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "quote": "ARCUBALISTA",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "foreign",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Latin for a crossbow. Nietzsche uses the resemblance to German Armbrust to illustrate how a familiar pattern can reshape what we hear."
+    },
+    {
+      "id": "n02",
+      "quote": "inventors",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The reader who guesses missing words illustrates how perception fills in what the senses leave open."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Nietzsche · German text",
+      "url": "https://www.nietzschesource.org/eKGWB/JGB"
+    },
+    {
+      "label": "Project Gutenberg · English text",
+      "url": "https://www.gutenberg.org/cache/epub/4363/pg4363-images.html#link2HCH0005"
+    }
+  ]
+}

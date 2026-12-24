@@ -1,0 +1,66 @@
+{
+  "chapter": "section-028.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "quote": "TEMPO",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The pace and rhythm of a piece. A translation can preserve the argument while losing the speed at which its jokes and ideas arrive."
+    },
+    {
+      "id": "n02",
+      "quote": "Petronius",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Roman author of the Satyricon, admired here for the lightness of his treatment of vulgarity."
+    },
+    {
+      "id": "n03",
+      "quote": "Aristophanes",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The Athenian comic playwright who satirized Socrates in The Clouds. Nietzsche imagines that even Plato needed a dose of comedy."
+    },
+    {
+      "id": "n04",
+      "quote": "Principe",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Machiavelli’s The Prince, a study of political power. Nietzsche admires the speed with which its prose moves through dangerous subjects."
+    },
+    {
+      "id": "n05",
+      "quote": "allegrissimo",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "foreign",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Italian for very lively or fast. The musical instruction conveys the pace of Machiavelli’s writing."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Nietzsche · German text",
+      "url": "https://www.nietzschesource.org/eKGWB/JGB"
+    },
+    {
+      "label": "Project Gutenberg · English text",
+      "url": "https://www.gutenberg.org/cache/epub/4363/pg4363-images.html#link2HCH0002"
+    }
+  ]
+}

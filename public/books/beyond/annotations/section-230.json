@@ -1,0 +1,46 @@
+{
+  "chapter": "section-230.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "quote": "Protean",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Able to change shape, like the Greek sea god Proteus. The mind can adjust its appearance to suit different circumstances."
+    },
+    {
+      "id": "n02",
+      "quote": "HOMO NATURA",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "foreign",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Latin for the human being as nature. Nietzsche pictures cultural praise as layers of writing to be scraped away from an older text."
+    },
+    {
+      "id": "n03",
+      "quote": "Oedipus",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Oedipus solved the Sphinx’s riddle. Odysseus stopped his sailors’ ears against the Sirens. Both figures suggest resistance to seductive answers."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Nietzsche · German text",
+      "url": "https://www.nietzschesource.org/eKGWB/JGB"
+    },
+    {
+      "label": "Project Gutenberg · English text",
+      "url": "https://www.gutenberg.org/cache/epub/4363/pg4363-images.html#link2HCH0007"
+    }
+  ]
+}

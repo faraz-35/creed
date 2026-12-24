@@ -1,0 +1,37 @@
+{
+  "chapter": "section-001.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "quote": "VALUE of this Will",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Asking where the desire for truth comes from leaves open whether satisfying it is always worthwhile."
+    },
+    {
+      "id": "n02",
+      "quote": "Oedipus",
+      "anchor": "p1",
+      "placement": "page",
+      "type": "context",
+      "confidence": "certain",
+      "spoiler": false,
+      "title": "The riddle of the Sphinx",
+      "note": "In Greek myth Oedipus saves Thebes by answering the Sphinx’s riddle about the creature that walks on four, two and then three legs. The answer is a human being at different ages.\n\nHere the roles keep changing. The investigator who asks what truth is worth becomes the subject of the question."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Nietzsche · German text",
+      "url": "https://www.nietzschesource.org/eKGWB/JGB"
+    },
+    {
+      "label": "Project Gutenberg · English text",
+      "url": "https://www.gutenberg.org/cache/epub/4363/pg4363-images.html#link2HCH0001"
+    }
+  ]
+}

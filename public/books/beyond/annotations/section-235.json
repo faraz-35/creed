@@ -1,0 +1,36 @@
+{
+  "chapter": "section-235.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "quote": "Madame de Lambert",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Anne-Thérèse de Lambert, a French salon host who wrote advice for her children."
+    },
+    {
+      "id": "n02",
+      "quote": "MON AMI",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "foreign",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "“My friend, never allow yourself any follies except those that will give you great pleasure.” The rule concerns the quality of the pleasure."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Nietzsche · German text",
+      "url": "https://www.nietzschesource.org/eKGWB/JGB"
+    },
+    {
+      "label": "Project Gutenberg · English text",
+      "url": "https://www.gutenberg.org/cache/epub/4363/pg4363-images.html#link2HCH0007"
+    }
+  ]
+}

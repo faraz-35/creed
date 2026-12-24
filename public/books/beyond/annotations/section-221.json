@@ -1,0 +1,36 @@
+{
+  "chapter": "section-221.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "quote": "pedant",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Someone excessively concerned with rules or details. The speaker judges a sacrifice by what kind of person makes it."
+    },
+    {
+      "id": "n02",
+      "quote": "IMMORAL",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A universal command to give up one’s interests might itself deserve condemnation if it prevented a valuable life from developing."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Nietzsche · German text",
+      "url": "https://www.nietzschesource.org/eKGWB/JGB"
+    },
+    {
+      "label": "Project Gutenberg · English text",
+      "url": "https://www.gutenberg.org/cache/epub/4363/pg4363-images.html#link2HCH0007"
+    }
+  ]
+}

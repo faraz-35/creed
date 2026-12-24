@@ -1,0 +1,36 @@
+{
+  "chapter": "section-016.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "quote": "I think",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Descartes’ starting point for certainty. Nietzsche asks how one knows that the activity in question is thinking and who is doing it."
+    },
+    {
+      "id": "n02",
+      "quote": "CONTRADICTIO IN ADJECTO",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "foreign",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Contradictio in adjecto means a contradiction within a description. Nietzsche thinks the phrase “immediate certainty” hides a process of comparison."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Nietzsche · German text",
+      "url": "https://www.nietzschesource.org/eKGWB/JGB"
+    },
+    {
+      "label": "Project Gutenberg · English text",
+      "url": "https://www.gutenberg.org/cache/epub/4363/pg4363-images.html#link2HCH0001"
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "chapter": "section-262.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "quote": "UNFAVOURABLE",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Persistent danger rewards a narrow range of traits. Nietzsche sees aristocratic education as a means of fixing them across generations."
+    },
+    {
+      "id": "n02",
+      "quote": "LUXURY",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Once the danger passes, the same community can support a wider variety of characters."
+    },
+    {
+      "id": "n03",
+      "quote": "MEDIOCRE",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The old rules of restraint acquire a new audience among those who fear the newly emerging extremes."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Nietzsche · German text",
+      "url": "https://www.nietzschesource.org/eKGWB/JGB"
+    },
+    {
+      "label": "Project Gutenberg · English text",
+      "url": "https://www.gutenberg.org/cache/epub/4363/pg4363-images.html#link2HCH0009"
+    }
+  ]
+}

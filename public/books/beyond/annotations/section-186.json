@@ -1,0 +1,47 @@
+{
+  "chapter": "section-186.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "quote": "Science of Morals",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Nietzsche proposes collecting and comparing different moral practices before trying to justify a single code."
+    },
+    {
+      "id": "n02",
+      "quote": "Zeitgeist",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "foreign",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The spirit of the age. What seems self-evident to a philosopher may reflect the assumptions of a particular time."
+    },
+    {
+      "id": "n03",
+      "quote": "neminem laede",
+      "anchor": "p1",
+      "placement": "page",
+      "type": "context",
+      "confidence": "certain",
+      "spoiler": false,
+      "title": "Schopenhauer’s maxim",
+      "note": "The Latin means “Harm no one. Rather, help everyone as much as you can.” Schopenhauer takes compassion to be the foundation of morality.\n\nNietzsche’s joke about the flute asks why someone so skeptical about the world should accept this moral harmony so readily."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Nietzsche · German text",
+      "url": "https://www.nietzschesource.org/eKGWB/JGB"
+    },
+    {
+      "label": "Project Gutenberg · English text",
+      "url": "https://www.gutenberg.org/cache/epub/4363/pg4363-images.html#link2HCH0005"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "chapter": "section-223.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "quote": "moribus et artibus",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "foreign",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Latin for “in customs and arts.” The modern European tries on an entire way of life as if it were a costume."
+    },
+    {
+      "id": "n02",
+      "quote": "Aristophanic",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "After Aristophanes, the Greek comic playwright. The changing styles of the age offer material for an enormous comedy."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Nietzsche · German text",
+      "url": "https://www.nietzschesource.org/eKGWB/JGB"
+    },
+    {
+      "label": "Project Gutenberg · English text",
+      "url": "https://www.gutenberg.org/cache/epub/4363/pg4363-images.html#link2HCH0007"
+    }
+  ]
+}

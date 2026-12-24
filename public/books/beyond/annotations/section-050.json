@@ -1,0 +1,46 @@
+{
+  "chapter": "section-050.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "quote": "DELICATEZZA",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "foreign",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Italian for delicacy or refinement. Nietzsche contrasts styles of religious devotion."
+    },
+    {
+      "id": "n02",
+      "quote": "UNIO MYSTICA",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "foreign",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Mystical union with God. The addition of physica emphasizes the bodily character of the experience."
+    },
+    {
+      "id": "n03",
+      "quote": "Madame de Guyon",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Jeanne Guyon, a French mystic associated with Quietism and the surrender of personal will in prayer."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Nietzsche · German text",
+      "url": "https://www.nietzschesource.org/eKGWB/JGB"
+    },
+    {
+      "label": "Project Gutenberg · English text",
+      "url": "https://www.gutenberg.org/cache/epub/4363/pg4363-images.html#link2HCH0003"
+    }
+  ]
+}

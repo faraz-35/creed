@@ -1,0 +1,36 @@
+{
+  "chapter": "section-105.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "quote": "pia fraus",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "foreign",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Latin for a pious deception, a lie told for a supposedly good end. Impia fraus is an impious deception."
+    },
+    {
+      "id": "n02",
+      "quote": "non-freedom",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The free spirit’s devotion to honesty becomes a constraint on what that person can bring themselves to do."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Nietzsche · German text",
+      "url": "https://www.nietzschesource.org/eKGWB/JGB"
+    },
+    {
+      "label": "Project Gutenberg · English text",
+      "url": "https://www.gutenberg.org/cache/epub/4363/pg4363-images.html#link2HCH0004"
+    }
+  ]
+}

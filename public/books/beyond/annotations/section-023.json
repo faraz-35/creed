@@ -1,0 +1,46 @@
+{
+  "chapter": "section-023.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "quote": "Morphology",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The study of forms and their organization. Nietzsche wants to trace how drives develop and combine."
+    },
+    {
+      "id": "n02",
+      "quote": "sacrifizio dell' intelletto",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "foreign",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Italian for the sacrifice of the intellect. The psychologist risks losing moral certainties precisely by refusing to give up inquiry."
+    },
+    {
+      "id": "n03",
+      "quote": "right OVER morality",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The voyage into deeper waters requires entertaining the possibility that traits condemned as evil help sustain valued ones."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Nietzsche · German text",
+      "url": "https://www.nietzschesource.org/eKGWB/JGB"
+    },
+    {
+      "label": "Project Gutenberg · English text",
+      "url": "https://www.gutenberg.org/cache/epub/4363/pg4363-images.html#link2HCH0001"
+    }
+  ]
+}

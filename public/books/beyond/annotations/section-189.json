@@ -1,0 +1,36 @@
+{
+  "chapter": "section-189.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "quote": "begloom",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Make gloomy. A dreary Sunday makes the working week attractive again."
+    },
+    {
+      "id": "n02",
+      "quote": "amour-passion",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "foreign",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Passionate love. Nietzsche suggests that Christian restrictions helped transform sexual desire into a refined form of romantic attachment."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Nietzsche · German text",
+      "url": "https://www.nietzschesource.org/eKGWB/JGB"
+    },
+    {
+      "label": "Project Gutenberg · English text",
+      "url": "https://www.gutenberg.org/cache/epub/4363/pg4363-images.html#link2HCH0005"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "chapter": "section-210.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "quote": "great critic",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The reference is to Kant of Königsberg, author of three major Critiques. Nietzsche uses a racial stereotype to characterize the limits he sees in Kant’s work."
+    },
+    {
+      "id": "n02",
+      "quote": "STERNER",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The future philosopher can practice rigorous criticism while also taking responsibility for a positive direction."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Nietzsche · German text",
+      "url": "https://www.nietzschesource.org/eKGWB/JGB"
+    },
+    {
+      "label": "Project Gutenberg · English text",
+      "url": "https://www.gutenberg.org/cache/epub/4363/pg4363-images.html#link2HCH0006"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "chapter": "section-006.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "quote": "auto-biography",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The priorities a philosopher builds into a system reveal which drives rule that person."
+    },
+    {
+      "id": "n02",
+      "quote": "INSPIRING GENII",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The guiding spirits behind a work. Each drive wants to make its own priorities supreme."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Nietzsche · German text",
+      "url": "https://www.nietzschesource.org/eKGWB/JGB"
+    },
+    {
+      "label": "Project Gutenberg · English text",
+      "url": "https://www.gutenberg.org/cache/epub/4363/pg4363-images.html#link2HCH0001"
+    }
+  ]
+}

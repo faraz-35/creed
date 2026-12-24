@@ -1,6 +1,15 @@
 {
   "books": [
     {
+      "id": "beyond",
+      "title": "Beyond Good and Evil",
+      "author": "Friedrich Nietzsche",
+      "translator": "Helen Zimmern (1909–1913) · L. A. Magnus (poem)",
+      "chapters": 298,
+      "annotated": 298,
+      "unit": "sections"
+    },
+    {
       "id": "genealogy",
       "title": "On the Genealogy of Morality",
       "author": "Friedrich Nietzsche",

@@ -1,0 +1,36 @@
+{
+  "chapter": "section-203.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "quote": "CONSTRAINT",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Nietzsche imagines future philosophers deliberately shaping the conditions under which different human capacities can develop."
+    },
+    {
+      "id": "n02",
+      "quote": "POSSIBLE",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The question of what humanity could become makes the present look like one outcome among many."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Nietzsche · German text",
+      "url": "https://www.nietzschesource.org/eKGWB/JGB"
+    },
+    {
+      "label": "Project Gutenberg · English text",
+      "url": "https://www.gutenberg.org/cache/epub/4363/pg4363-images.html#link2HCH0005"
+    }
+  ]
+}

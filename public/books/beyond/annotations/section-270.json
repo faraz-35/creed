@@ -1,0 +1,36 @@
+{
+  "chapter": "section-270.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "quote": "Epicurism",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The pursuit of tranquility associated with Epicurus. A cheerful exterior can protect a person who knows suffering intimately."
+    },
+    {
+      "id": "n02",
+      "quote": "Hamlet",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Shakespeare’s prince adopts a show of madness. Nietzsche treats the disguise as a reason for the observer to respect privacy."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Nietzsche · German text",
+      "url": "https://www.nietzschesource.org/eKGWB/JGB"
+    },
+    {
+      "label": "Project Gutenberg · English text",
+      "url": "https://www.gutenberg.org/cache/epub/4363/pg4363-images.html#link2HCH0009"
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "chapter": "section-019.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "quote": "Schopenhauer",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "In The World as Will and Representation, bodily willing gives us special access to what lies behind appearances."
+    },
+    {
+      "id": "n02",
+      "quote": "COMPLICATED",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A single act of willing includes bodily sensations, a thought about what to do and the feeling of issuing an order."
+    },
+    {
+      "id": "n03",
+      "quote": "Freedom",
+      "anchor": "p1",
+      "placement": "page",
+      "type": "context",
+      "confidence": "certain",
+      "spoiler": false,
+      "title": "The feeling of freedom",
+      "note": "A person who wills an action identifies with the commanding part of the process. The work of the parts that obey is credited to the commander.\n\nNietzsche treats the body as a community in which a successful order gives the ruler a feeling of increased power."
+    },
+    {
+      "id": "n04",
+      "quote": "L'EFFET C'EST MOI",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "foreign",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "French for “I am the effect.” The person who gives the order takes the pleasure of the successful result as proof of the power of the will."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Nietzsche · German text",
+      "url": "https://www.nietzschesource.org/eKGWB/JGB"
+    },
+    {
+      "label": "Project Gutenberg · English text",
+      "url": "https://www.gutenberg.org/cache/epub/4363/pg4363-images.html#link2HCH0001"
+    }
+  ]
+}

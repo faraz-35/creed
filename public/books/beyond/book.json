@@ -1,0 +1,16 @@
+{
+  "id": "beyond",
+  "title": "Beyond Good and Evil",
+  "author": "Friedrich Nietzsche",
+  "translator": "Helen Zimmern (1909–1913) · L. A. Magnus (poem)",
+  "source": "Project Gutenberg eBook #4363",
+  "edition_label": "1886 · Prelude to a Philosophy of the Future · complete text",
+  "foreign_label": "Original term",
+  "source_path": "source/pg4363.html",
+  "rights": "The translations are public domain in the US. Annotations are CC BY 4.0.",
+  "pipeline": {
+    "commentary_optional": true,
+    "strict_anchors": true,
+    "editorial": "Explain meanings and references at their original locations throughout the preface, 296 numbered sections and closing poem."
+  }
+}

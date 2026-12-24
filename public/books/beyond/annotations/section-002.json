@@ -1,0 +1,56 @@
+{
+  "chapter": "section-002.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "quote": "ANTITHESES",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Pairs of opposed concepts, here treated as if they had entirely separate origins."
+    },
+    {
+      "id": "n02",
+      "quote": "OMNIBUS DUBITANDUM",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "foreign",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Everything must be doubted. The maxim turns against the philosopher’s own starting assumptions."
+    },
+    {
+      "id": "n03",
+      "quote": "Perhapses",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Nietzsche makes a plural noun out of uncertainty. The possibility that generosity grows out of self-interest is worth investigating even before it can be proved."
+    },
+    {
+      "id": "n04",
+      "quote": "Thing-in-itself",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The thing in itself is Kant’s term for a thing considered independently of how it appears to us. Nietzsche questions the assumption that the highest values must come from such a source."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Nietzsche · German text",
+      "url": "https://www.nietzschesource.org/eKGWB/JGB"
+    },
+    {
+      "label": "Project Gutenberg · English text",
+      "url": "https://www.gutenberg.org/cache/epub/4363/pg4363-images.html#link2HCH0001"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "chapter": "section-015.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "quote": "regulative",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Used as a working rule for inquiry. Physiologists must treat organs as capable of causing effects."
+    },
+    {
+      "id": "n02",
+      "quote": "REDUCTIO AD ABSURDUM",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "foreign",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "An argument that follows a premise to an absurd conclusion. If organs create the external world, they apparently create themselves too."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Nietzsche · German text",
+      "url": "https://www.nietzschesource.org/eKGWB/JGB"
+    },
+    {
+      "label": "Project Gutenberg · English text",
+      "url": "https://www.gutenberg.org/cache/epub/4363/pg4363-images.html#link2HCH0001"
+    }
+  ]
+}

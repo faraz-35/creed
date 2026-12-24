@@ -1,0 +1,36 @@
+{
+  "chapter": "section-045.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "quote": "Pascal",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Blaise Pascal, the French mathematician and religious writer, offers Nietzsche an example of the extremes of inward experience."
+    },
+    {
+      "id": "n02",
+      "quote": "reward in heaven",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "An ironic echo of the Beatitudes in Matthew 5. The investigator of suffering may become a sufferer."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Nietzsche · German text",
+      "url": "https://www.nietzschesource.org/eKGWB/JGB"
+    },
+    {
+      "label": "Project Gutenberg · English text",
+      "url": "https://www.gutenberg.org/cache/epub/4363/pg4363-images.html#link2HCH0003"
+    }
+  ]
+}

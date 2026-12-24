@@ -1,0 +1,36 @@
+{
+  "chapter": "section-147.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "quote": "Buona femmina",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "foreign",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The Italian proverb claims that both good and bad women need a stick. It expresses a rule of violence regardless of conduct."
+    },
+    {
+      "id": "n02",
+      "quote": "Sacchetti",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Franco Sacchetti, a fourteenth-century Florentine storyteller. The number refers to tale 86 of his collection."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Nietzsche · German text",
+      "url": "https://www.nietzschesource.org/eKGWB/JGB"
+    },
+    {
+      "label": "Project Gutenberg · English text",
+      "url": "https://www.gutenberg.org/cache/epub/4363/pg4363-images.html#link2HCH0004"
+    }
+  ]
+}

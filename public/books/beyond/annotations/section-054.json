@@ -1,0 +1,56 @@
+{
+  "chapter": "section-054.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "quote": "ATTENTAT",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "foreign",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "French for an attack or attempted assassination. The target is the supposedly permanent soul behind thought."
+    },
+    {
+      "id": "n02",
+      "quote": "Descartes",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The certainty of the thinking self in Descartes becomes the starting point for a dispute over what the word “I” actually establishes."
+    },
+    {
+      "id": "n03",
+      "quote": "Vedanta",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Nietzsche draws a parallel with Indian accounts of the ordinary individual self as an appearance. The traditions of Vedanta differ on the nature of that self."
+    },
+    {
+      "id": "n04",
+      "quote": "KANT",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Kant’s Critique of Pure Reason challenges the inference from the thought “I think” to the existence of a simple, immortal soul."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Nietzsche · German text",
+      "url": "https://www.nietzschesource.org/eKGWB/JGB"
+    },
+    {
+      "label": "Project Gutenberg · English text",
+      "url": "https://www.gutenberg.org/cache/epub/4363/pg4363-images.html#link2HCH0003"
+    }
+  ]
+}

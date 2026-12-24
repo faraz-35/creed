@@ -1,0 +1,36 @@
+{
+  "chapter": "section-252.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "quote": "Bacon",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Francis Bacon argued for systematic inquiry grounded in observation. Nietzsche groups him with later English-language thinkers who challenged speculative philosophy."
+    },
+    {
+      "id": "n02",
+      "quote": "JE MEPRISE LOCKE",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "foreign",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "“I despise Locke.” Nietzsche quotes the German idealist Schelling in support of his own polemic against empiricism."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Nietzsche · German text",
+      "url": "https://www.nietzschesource.org/eKGWB/JGB"
+    },
+    {
+      "label": "Project Gutenberg · English text",
+      "url": "https://www.gutenberg.org/cache/epub/4363/pg4363-images.html#link2HCH0008"
+    }
+  ]
+}

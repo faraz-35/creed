@@ -1,0 +1,50 @@
+{
+  "chapter": "section-274.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "quote": "Raphael",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The Renaissance painter exemplifies a talent that found the circumstances needed for its full development."
+    },
+    {
+      "id": "n02",
+      "quote": "καιρός",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "foreign",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Greek for the opportune moment. The image of catching chance by the hair expresses the need to recognize and seize it in time."
+    },
+    {
+      "id": "n03",
+      "quote": "forelock",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The traditional personification of opportunity has hair at the front and a bald head behind. Once the moment passes there is nothing left to grasp."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Nietzsche · German text",
+      "url": "https://www.nietzschesource.org/eKGWB/JGB"
+    },
+    {
+      "label": "Project Gutenberg · English text",
+      "url": "https://www.gutenberg.org/cache/epub/4363/pg4363-images.html#link2HCH0009"
+    },
+    {
+      "label": "Nietzsche · Greek passage in the German edition",
+      "url": "https://www.nietzschesource.org/eKGWB/JGB-274"
+    }
+  ]
+}

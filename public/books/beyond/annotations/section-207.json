@@ -1,0 +1,46 @@
+{
+  "chapter": "section-207.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "quote": "IPSISIMOSITY",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "foreign",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A comic coinage from Latin ipse, meaning oneself. It mocks the habit of putting one’s own personality into everything."
+    },
+    {
+      "id": "n02",
+      "quote": "CAPUT MORTUUM",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "foreign",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Literally “dead head.” In alchemy, the residue left after distillation. The objective scholar can be left with little personal force after developing the virtues of a mirror."
+    },
+    {
+      "id": "n03",
+      "quote": "JE NE MEPRISE PRESQUE RIEN",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "foreign",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "French for “I despise almost nothing.” Nietzsche singles out Leibniz’s “almost” as the faint survival of a personal judgment."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Nietzsche · German text",
+      "url": "https://www.nietzschesource.org/eKGWB/JGB"
+    },
+    {
+      "label": "Project Gutenberg · English text",
+      "url": "https://www.gutenberg.org/cache/epub/4363/pg4363-images.html#link2HCH0006"
+    }
+  ]
+}

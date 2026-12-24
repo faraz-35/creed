@@ -1,0 +1,36 @@
+{
+  "chapter": "section-038.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "quote": "French Revolution",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The upheaval beginning in 1789 became an emblem of freedom for European admirers. Nietzsche distinguishes their hopes from the events they witnessed."
+    },
+    {
+      "id": "n02",
+      "quote": "TEXT",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The event is like a document buried under layers of interpretation. A similar fate may await the present."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Nietzsche · German text",
+      "url": "https://www.nietzschesource.org/eKGWB/JGB"
+    },
+    {
+      "label": "Project Gutenberg · English text",
+      "url": "https://www.gutenberg.org/cache/epub/4363/pg4363-images.html#link2HCH0002"
+    }
+  ]
+}

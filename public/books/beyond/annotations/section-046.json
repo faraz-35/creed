@@ -1,0 +1,57 @@
+{
+  "chapter": "section-046.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "quote": "Imperium Romanum",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "foreign",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The Roman Empire. Nietzsche imagines early Christian faith confronting an educated public accustomed to competing philosophical schools."
+    },
+    {
+      "id": "n02",
+      "quote": "Pascal",
+      "anchor": "p1",
+      "placement": "page",
+      "type": "context",
+      "confidence": "certain",
+      "spoiler": false,
+      "title": "The believer’s surrender",
+      "note": "In the Pensées Pascal explores the limits of reason and the need for faith. Nietzsche takes him as an example of a powerful mind turning its powers against itself."
+    },
+    {
+      "id": "n03",
+      "quote": "Cross",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Roman crucifixion was a degrading form of execution. The worship of a crucified god reverses the expected connection between divinity and worldly rank."
+    },
+    {
+      "id": "n04",
+      "quote": "Phoenicianism",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Nietzsche’s polemical label for the extreme cruelty he associates with sacrifice. Here it names the painful surrender of pride and confidence in reason."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Nietzsche · German text",
+      "url": "https://www.nietzschesource.org/eKGWB/JGB"
+    },
+    {
+      "label": "Project Gutenberg · English text",
+      "url": "https://www.gutenberg.org/cache/epub/4363/pg4363-images.html#link2HCH0003"
+    }
+  ]
+}

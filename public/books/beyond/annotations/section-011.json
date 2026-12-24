@@ -1,0 +1,67 @@
+{
+  "chapter": "section-011.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "quote": "Table of Categories",
+      "anchor": "p1",
+      "placement": "page",
+      "type": "context",
+      "confidence": "certain",
+      "spoiler": false,
+      "title": "Kant’s categories",
+      "note": "In the Critique of Pure Reason Kant lists basic concepts such as unity, substance and causality. He asks how judgments can extend knowledge while holding independently of particular experiences.\n\nNietzsche parodies an answer that merely names the capacity to make such judgments."
+    },
+    {
+      "id": "n02",
+      "quote": "Tubingen",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The German university town where Schelling, Hegel and Hölderlin studied together."
+    },
+    {
+      "id": "n03",
+      "quote": "virtus dormitiva",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "foreign",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A sleep-producing power. In Molière’s The Imaginary Invalid a candidate explains why opium induces sleep by naming its ability to induce sleep."
+    },
+    {
+      "id": "n04",
+      "quote": "sensus assoupire",
+      "anchor": "p2",
+      "placement": "inline",
+      "type": "foreign",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "To lull the senses to sleep. The deliberately mixed Latin and French prolong the joke."
+    },
+    {
+      "id": "n05",
+      "quote": "niaiserie allemande",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "foreign",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "French for German foolishness. The foreign phrase punctures the solemnity of the supposed discovery."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Nietzsche · German text",
+      "url": "https://www.nietzschesource.org/eKGWB/JGB"
+    },
+    {
+      "label": "Project Gutenberg · English text",
+      "url": "https://www.gutenberg.org/cache/epub/4363/pg4363-images.html#link2HCH0001"
+    }
+  ]
+}

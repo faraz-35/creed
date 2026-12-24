@@ -1,0 +1,46 @@
+{
+  "chapter": "section-047.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "quote": "Kundry",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "In Wagner’s Parsifal, Kundry passes from seduction and mockery to penitence and service. Nietzsche uses the sudden reversal as a case for psychological study."
+    },
+    {
+      "id": "n02",
+      "quote": "Salvation Army",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A Christian evangelical organization founded in London in the nineteenth century, known for public preaching and conversion campaigns."
+    },
+    {
+      "id": "n03",
+      "quote": "philology",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The experience is the text. The claim that it was a miracle is one possible reading of it."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Nietzsche · German text",
+      "url": "https://www.nietzschesource.org/eKGWB/JGB"
+    },
+    {
+      "label": "Project Gutenberg · English text",
+      "url": "https://www.gutenberg.org/cache/epub/4363/pg4363-images.html#link2HCH0003"
+    }
+  ]
+}

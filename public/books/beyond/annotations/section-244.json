@@ -1,0 +1,46 @@
+{
+  "chapter": "section-244.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "quote": "Two souls",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "In Goethe’s Faust I, Faust describes two souls struggling within him. Nietzsche jokes that two would be far too few for the German character."
+    },
+    {
+      "id": "n02",
+      "quote": "BECOMING",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The German identity he describes is continually reconstructed out of differing inheritances."
+    },
+    {
+      "id": "n03",
+      "quote": "TIUSCHE VOLK",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "foreign",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A pun connecting the German name for the people with deception. The joke turns a reputation for honesty against itself."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Nietzsche · German text",
+      "url": "https://www.nietzschesource.org/eKGWB/JGB"
+    },
+    {
+      "label": "Project Gutenberg · English text",
+      "url": "https://www.gutenberg.org/cache/epub/4363/pg4363-images.html#link2HCH0008"
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "chapter": "section-012.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "quote": "Boscovich",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Roger Joseph Boscovich, an eighteenth-century mathematician and physicist, modeled matter through points and forces rather than solid particles."
+    },
+    {
+      "id": "n02",
+      "quote": "SOUL-ATOMISM",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Nietzsche extends the challenge to the picture of a soul as an indivisible particle. An arrangement of competing drives could also be called a soul."
+    },
+    {
+      "id": "n03",
+      "quote": "Copernicus",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Nicolaus Copernicus put Earth in motion around the sun. Nietzsche compares the difficulty of accepting this with the difficulty of giving up the familiar picture of solid matter."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Nietzsche · German text",
+      "url": "https://www.nietzschesource.org/eKGWB/JGB"
+    },
+    {
+      "label": "Project Gutenberg · English text",
+      "url": "https://www.gutenberg.org/cache/epub/4363/pg4363-images.html#link2HCH0001"
+    }
+  ]
+}

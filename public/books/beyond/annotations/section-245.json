@@ -1,0 +1,46 @@
+{
+  "chapter": "section-245.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "quote": "ROCOCO",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A graceful, ornate eighteenth-century style. Nietzsche hears a disappearing social world in Mozart’s music."
+    },
+    {
+      "id": "n02",
+      "quote": "Werther",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The emotionally intense hero of Goethe’s novel The Sorrows of Young Werther. Nietzsche associates him with the inwardness of German Romanticism."
+    },
+    {
+      "id": "n03",
+      "quote": "NOLI ME TANGERE",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "foreign",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Latin for “touch me not,” from John 20. Here it evokes the forbidding delicacy Nietzsche hears in Schumann."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Nietzsche · German text",
+      "url": "https://www.nietzschesource.org/eKGWB/JGB"
+    },
+    {
+      "label": "Project Gutenberg · English text",
+      "url": "https://www.gutenberg.org/cache/epub/4363/pg4363-images.html#link2HCH0008"
+    }
+  ]
+}

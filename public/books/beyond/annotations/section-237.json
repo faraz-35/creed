@@ -1,0 +1,46 @@
+{
+  "chapter": "section-237.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "quote": "APOPHTHEGMS",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Short, pointed sayings. The rhymes deliver a series of caricatures about courtship, age and social appearance."
+    },
+    {
+      "id": "n02",
+      "quote": "jenny-ass",
+      "anchor": "p8",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A female donkey. The closing rhyme turns the advice about brevity into an insult."
+    },
+    {
+      "id": "n03",
+      "quote": "cooped up",
+      "anchor": "p9",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The additional §237A compares admiration for a bird’s freedom with the impulse to confine it."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Nietzsche · German text",
+      "url": "https://www.nietzschesource.org/eKGWB/JGB"
+    },
+    {
+      "label": "Project Gutenberg · English text",
+      "url": "https://www.gutenberg.org/cache/epub/4363/pg4363-images.html#link2HCH0007"
+    }
+  ]
+}

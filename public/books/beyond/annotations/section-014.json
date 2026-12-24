@@ -1,0 +1,36 @@
+{
+  "chapter": "section-014.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "quote": "world-arrangement",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A scientific account orders experience using human concepts. Its success in fitting observations gives it persuasive force."
+    },
+    {
+      "id": "n02",
+      "quote": "Platonic",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Plato’s philosophers learn to distrust the immediate evidence of the senses and reason toward intelligible forms. Nietzsche stresses the pleasure of that resistance."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Nietzsche · German text",
+      "url": "https://www.nietzschesource.org/eKGWB/JGB"
+    },
+    {
+      "label": "Project Gutenberg · English text",
+      "url": "https://www.gutenberg.org/cache/epub/4363/pg4363-images.html#link2HCH0001"
+    }
+  ]
+}

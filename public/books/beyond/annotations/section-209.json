@@ -1,0 +1,46 @@
+{
+  "chapter": "section-209.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "quote": "Frederick",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Frederick the Great of Prussia, whose father feared his French tastes and intellectual interests. Nietzsche makes the son’s independence a model of active skepticism."
+    },
+    {
+      "id": "n02",
+      "quote": "FATALISTE",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "foreign",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The French historian Michelet describes a fatalistic, ironic, devilishly skeptical spirit. Mephistopheles is the tempter in Goethe’s Faust."
+    },
+    {
+      "id": "n03",
+      "quote": "VOILA UN HOMME",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "foreign",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "“There is a man!” Napoleon’s reported greeting to Goethe becomes a compliment at the expense of German stereotypes."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Nietzsche · German text",
+      "url": "https://www.nietzschesource.org/eKGWB/JGB"
+    },
+    {
+      "label": "Project Gutenberg · English text",
+      "url": "https://www.gutenberg.org/cache/epub/4363/pg4363-images.html#link2HCH0006"
+    }
+  ]
+}

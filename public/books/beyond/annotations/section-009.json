@@ -1,0 +1,56 @@
+{
+  "chapter": "section-009.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "quote": "Stoics",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The Stoics understood a good life as one in agreement with rational nature. Nietzsche asks how an indifferent universe could prescribe their particular code."
+    },
+    {
+      "id": "n02",
+      "quote": "Bedlamite",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "An archaic insult for a mad person, derived from the name of Bethlem Hospital in London."
+    },
+    {
+      "id": "n03",
+      "quote": "causa prima",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "foreign",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "First cause. A system claims the authority to decide what the world fundamentally is."
+    },
+    {
+      "id": "n04",
+      "quote": "Stoa",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "foreign",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Greek for a covered colonnade. The Stoic school took its name from the Painted Stoa in Athens where Zeno taught."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Nietzsche · German text",
+      "url": "https://www.nietzschesource.org/eKGWB/JGB"
+    },
+    {
+      "label": "Project Gutenberg · English text",
+      "url": "https://www.gutenberg.org/cache/epub/4363/pg4363-images.html#link2HCH0001"
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "chapter": "section-251.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "quote": "Treitschkes",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Heinrich von Treitschke, a German historian whose writing helped provoke the Berlin antisemitism controversy of 1879–81."
+    },
+    {
+      "id": "n02",
+      "quote": "RES FACTA",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "foreign",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A thing made rather than born. Res ficta et picta means a thing invented and painted. The Latin undercuts the idea of a timeless nation."
+    },
+    {
+      "id": "n03",
+      "quote": "anti-Semitic bawlers",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Nietzsche calls for the expulsion of antisemitic agitators while still using ethnic stereotypes in his proposed scheme for a European ruling class."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Nietzsche · German text",
+      "url": "https://www.nietzschesource.org/eKGWB/JGB"
+    },
+    {
+      "label": "Project Gutenberg · English text",
+      "url": "https://www.gutenberg.org/cache/epub/4363/pg4363-images.html#link2HCH0008"
+    }
+  ]
+}

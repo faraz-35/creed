@@ -1,0 +1,46 @@
+{
+  "chapter": "section-021.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "quote": "CAUSA SUI",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "foreign",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Cause of itself. To take absolute responsibility for becoming who one is would require having already existed to choose oneself."
+    },
+    {
+      "id": "n02",
+      "quote": "Munchausen",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The legendary teller of tall tales who pulls himself out of a swamp by his own hair."
+    },
+    {
+      "id": "n03",
+      "quote": "la religion de la souffrance humaine",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "foreign",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The religion of human suffering. Nietzsche suspects that an interest in excusing oneself can turn into a general doctrine of necessity."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Nietzsche · German text",
+      "url": "https://www.nietzschesource.org/eKGWB/JGB"
+    },
+    {
+      "label": "Project Gutenberg · English text",
+      "url": "https://www.gutenberg.org/cache/epub/4363/pg4363-images.html#link2HCH0001"
+    }
+  ]
+}

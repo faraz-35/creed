@@ -1,0 +1,56 @@
+{
+  "chapter": "section-204.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "quote": "MONTRER SES PLAIES",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "foreign",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "French for showing one’s wounds. The reference to Balzac makes the protest itself a revelation of personal injury."
+    },
+    {
+      "id": "n02",
+      "quote": "Jack Horner",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The nursery rhyme character who pulls a plum from a pie and congratulates himself. The specialist takes pride in a small domain."
+    },
+    {
+      "id": "n03",
+      "quote": "OTIUM",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "foreign",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Latin for leisure, especially time available for study and reflection."
+    },
+    {
+      "id": "n04",
+      "quote": "Duhring",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Eugen Dühring and Eduard von Hartmann were contemporary German philosophers. Nietzsche uses the pair to illustrate the poor reputation of philosophy among specialists."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Nietzsche · German text",
+      "url": "https://www.nietzschesource.org/eKGWB/JGB"
+    },
+    {
+      "label": "Project Gutenberg · English text",
+      "url": "https://www.gutenberg.org/cache/epub/4363/pg4363-images.html#link2HCH0006"
+    }
+  ]
+}

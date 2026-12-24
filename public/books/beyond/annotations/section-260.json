@@ -1,0 +1,57 @@
+{
+  "chapter": "section-260.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "quote": "MASTER",
+      "anchor": "p1",
+      "placement": "page",
+      "type": "context",
+      "confidence": "certain",
+      "spoiler": false,
+      "title": "Two ways of judging",
+      "note": "In the first pattern, a noble group calls its own qualities good and contrasts them with what it considers low or common. In the second, those exposed to the power of others first call the threatening qualities evil.\n\nThe qualities valued as good in the second pattern include patience and helpfulness. Nietzsche allows both patterns to coexist in one person."
+    },
+    {
+      "id": "n02",
+      "quote": "Wotan",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The Germanic god Odin. Nietzsche invokes the world of Norse legend to illustrate a form of honor bound to rank and loyalty."
+    },
+    {
+      "id": "n03",
+      "quote": "DESINTERESSEMENT",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "foreign",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "French for disinterestedness or absence of personal advantage. Nietzsche questions its status as a universal virtue."
+    },
+    {
+      "id": "n04",
+      "quote": "gai saber",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "foreign",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Occitan for the joyous art of poetry. The medieval troubadours of southern France developed the courtly language of passionate love."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Nietzsche · German text",
+      "url": "https://www.nietzschesource.org/eKGWB/JGB"
+    },
+    {
+      "label": "Project Gutenberg · English text",
+      "url": "https://www.gutenberg.org/cache/epub/4363/pg4363-images.html#link2HCH0009"
+    }
+  ]
+}
