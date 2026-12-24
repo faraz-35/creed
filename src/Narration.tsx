@@ -1,11 +1,18 @@
 import { useEffect, useRef, useState, type RefObject } from "react";
 import type { Paragraph } from "./types";
 
-// Starts of the three opening sentences, then one cue per paragraph.
-const starts = [0.3, 9.7, 16.7, 27.6, 36.1, 51.9, 60.1, 71.8, 83.5, 98, 105.7, 113.9, 126.1, 134.8];
+type Cue = [milliseconds: number, paragraph: number, offset: number, length: number];
+const scenes: Record<string, { id: string; clip: string }> = {
+  "prologue-01.json": { id: "p1", clip: "mountain" },
+  "prologue-03.json": { id: "p1", clip: "crowd" },
+  "prologue-05.json": { id: "p30", clip: "crowd" },
+  "discourse-46.json": { id: "p42", clip: "howl" },
+  "discourse-79.json": { id: "p12", clip: "bell" },
+};
+
 const folder = "books/zarathustra/audio/";
 
-export function follow(container: HTMLDivElement, paragraph: Paragraph, from: number, length: number) {
+function follow(container: HTMLDivElement, paragraph: Paragraph, from: number, length: number) {
   const element = container.querySelector<HTMLElement>(`[data-pid="${paragraph.id}"]`);
   if (!element) return;
   let to = from + length;
@@ -48,7 +55,8 @@ function timeLabel(seconds: number) {
   return `${Math.floor(seconds / 60)}:${String(Math.floor(seconds % 60)).padStart(2, "0")}`;
 }
 
-export default function Narration({ paragraphs, reader, clean }: {
+export default function Narration({ file, paragraphs, reader, clean }: {
+  file: string;
   paragraphs: Paragraph[];
   reader: RefObject<HTMLDivElement>;
   clean: boolean;
@@ -57,10 +65,26 @@ export default function Narration({ paragraphs, reader, clean }: {
   const wind = useRef<HTMLAudioElement>(null);
   const [playing, setPlaying] = useState(false);
   const [position, setPosition] = useState(0);
-  const [duration, setDuration] = useState(138.7);
-  const [effects, setEffects] = useState(true);
+  const [duration, setDuration] = useState(0);
+  const [effects, setEffects] = useState(() => localStorage.getItem("zarathustraEffects") !== "off");
+  const [speed, setSpeed] = useState(() => Number(localStorage.getItem("zarathustraSpeed")) || 1);
   const [error, setError] = useState("");
-  const cue = starts.filter(start => start <= position).length - 1;
+  const [cues, setCues] = useState<Cue[]>([]);
+  const base = folder + file.replace(/\.json$/, "");
+  const scene = scenes[file];
+  const start = scene && cues.find(c => paragraphs[c[1]].id === scene.id)?.[0];
+  const cue = position || playing ? cues.find((_, i) => !cues[i+1] || cues[i+1][0] > position * 1000) : undefined;
+
+  useEffect(() => {
+    const controller = new AbortController();
+    fetch(base + ".timing.json", { signal: controller.signal })
+      .then(response => response.json())
+      .then(data => setCues(data.cues))
+      .catch(() => {
+        if (!controller.signal.aborted) setError("Sentence highlighting is unavailable.");
+      });
+    return () => controller.abort();
+  }, [base]);
 
   useEffect(() => {
     const track = speech.current;
@@ -73,31 +97,30 @@ export default function Narration({ paragraphs, reader, clean }: {
 
   useEffect(() => {
     const container = reader.current;
-    if (!container || cue < 0) return;
-    const paragraph = paragraphs[Math.max(0, cue - 2)];
-    const sentences = paragraph.html.split(/(?<=\.) /);
-    const sentence = cue < 3 ? cue : 0;
-    const offset = sentences.slice(0, sentence).join(" ").length + (sentence ? 1 : 0);
-    follow(container, paragraph, offset, sentences[sentence].length);
+    if (!container || !cue) return;
+    const [, index, offset, length] = cue;
+    // Wait for the reader to wrap inline notes when changing reading modes.
+    const frame = requestAnimationFrame(() => follow(container, paragraphs[index], offset, length));
     return () => {
+      cancelAnimationFrame(frame);
       CSS.highlights?.delete("spoken");
       container.querySelector(".spoken")?.classList.remove("spoken");
     };
   }, [reader, paragraphs, cue, clean]);
 
-  function syncEffects() {
-    const track = speech.current;
+  useEffect(() => {
     const ambience = wind.current;
-    if (!track || !ambience) return;
-    if (!effects || track.paused || track.currentTime >= 18) {
+    if (!ambience) return;
+    const elapsed = (position - (start ?? Infinity) / 1000) / speed;
+    if (!playing || !effects || elapsed < 0 || elapsed >= ambience.duration || !Number.isFinite(ambience.duration)) {
       ambience.pause();
       return;
     }
-    if (Math.abs(ambience.currentTime - track.currentTime) > 0.2) {
-      ambience.currentTime = track.currentTime;
-    }
-    if (ambience.paused) void ambience.play().catch(() => setEffects(false));
-  }
+    if (Math.abs(ambience.currentTime - elapsed) > .35) ambience.currentTime = elapsed;
+    if (ambience.paused) void ambience.play().catch(e => {
+      if (e.name !== "AbortError") setEffects(false);
+    });
+  }, [position, playing, effects, start, speed]);
 
   function toggle() {
     const track = speech.current;
@@ -107,21 +130,21 @@ export default function Narration({ paragraphs, reader, clean }: {
       return;
     }
     setError("");
+    track.playbackRate = speed;
     void track.play().catch(() => setError("Unable to play the recording. Select Play to try again."));
-    syncEffects();
   }
 
   return (
     <div className="narration" role="group" aria-label="Voice over">
-      <audio ref={speech} preload="metadata" src={folder + "prologue-01.mp3"}
+      <audio ref={speech} preload="metadata" src={base + ".mp3"}
         onLoadedMetadata={event => setDuration(event.currentTarget.duration)}
-        onPlaying={() => { setPlaying(true); syncEffects(); }}
+        onPlaying={() => setPlaying(true)}
         onPause={() => { setPlaying(false); wind.current?.pause(); }}
         onTimeUpdate={event => setPosition(event.currentTarget.currentTime)}
-        onSeeking={syncEffects}
+        onWaiting={() => wind.current?.pause()}
         onEnded={event => { event.currentTarget.currentTime = 0; setPosition(0); }}
       />
-      <audio ref={wind} preload="none" src={folder + "mountain.mp3"} muted={!effects} />
+      {scene && <audio ref={wind} preload="metadata" src={folder + scene.clip + ".mp3"} muted={!effects} />}
       <button type="button" className="pill on" onClick={toggle}>
         {playing ? "Pause" : position ? "Resume" : "Play narration"}
       </button>
@@ -133,15 +156,19 @@ export default function Narration({ paragraphs, reader, clean }: {
         }}
       />
       <span>{timeLabel(position)} / {timeLabel(duration)}</span>
-      <button type="button" className={"pill" + (effects ? " on" : "")} aria-pressed={effects}
+      <select aria-label="Narration speed" value={speed} onChange={event => {
+        const rate = Number(event.target.value);
+        setSpeed(rate);
+        if (speech.current) speech.current.playbackRate = rate;
+        localStorage.setItem("zarathustraSpeed", String(rate));
+      }}>
+        {[0.75, 0.85, 0.95, 1, 1.1, 1.25, 1.5].map(rate => <option key={rate} value={rate}>{rate}×</option>)}
+      </select>
+      {scene && <button type="button" className={"pill" + (effects ? " on" : "")} aria-pressed={effects}
         onClick={() => {
           setEffects(!effects);
-          if (effects) wind.current?.pause();
-          else if (speech.current && !speech.current.paused && speech.current.currentTime < 18 && wind.current) {
-            wind.current.currentTime = speech.current.currentTime;
-            void wind.current.play().catch(() => setEffects(false));
-          }
-        }}>Effects</button>
+          localStorage.setItem("zarathustraEffects", effects ? "off" : "on");
+        }}>Effects</button>}
       {error && <span role="alert">{error}</span>}
     </div>
   );
