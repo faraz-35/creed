@@ -1,0 +1,57 @@
+{
+  "chapter": "discourse-37.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "quote": "monk in the moon",
+      "anchor": "p4",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The moon looks longingly at the earth while pretending to keep a safe, chaste distance from it."
+    },
+    {
+      "id": "n02",
+      "quote": "IMMACULATE perception",
+      "anchor": "p15",
+      "placement": "page",
+      "type": "context",
+      "confidence": "certain",
+      "spoiler": false,
+      "title": "The spotless mirror",
+      "note": "The title plays on the Catholic doctrine of the Immaculate Conception, which concerns Mary’s freedom from original sin. Here the claim to purity belongs to the observer.\n\nThe supposedly passive mirror wants the pleasure of looking while concealing its own desires."
+    },
+    {
+      "id": "n03",
+      "quote": "procreation",
+      "anchor": "p18",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The speaker uses the language of conception to describe a willingness to participate in the creation of something new."
+    },
+    {
+      "id": "n04",
+      "quote": "like the sun",
+      "anchor": "p38",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The rising sun gives heat and light to what it loves. Its activity answers the moon’s hidden longing."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Nietzsche · German text",
+      "url": "https://www.nietzschesource.org/eKGWB/Za-II"
+    },
+    {
+      "label": "Thomas Common · English text",
+      "url": "https://www.gutenberg.org/cache/epub/1998/pg1998-images.html#link2H_4_0043"
+    }
+  ]
+}

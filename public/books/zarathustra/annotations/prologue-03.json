@@ -1,0 +1,67 @@
+{
+  "chapter": "prologue-03.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "quote": "SUPERMAN",
+      "anchor": "p2",
+      "placement": "page",
+      "type": "context",
+      "confidence": "certain",
+      "spoiler": false,
+      "title": "The meaning of Übermensch",
+      "note": "Common translates Übermensch as “Superman.” The German suggests a human being who goes beyond the limits of the present human type. The term predates the comic-book character.\n\nZarathustra asks the crowd what they have done to surpass themselves. His answer begins with a task for human beings on earth."
+    },
+    {
+      "id": "n02",
+      "quote": "REMAIN TRUE TO THE EARTH",
+      "anchor": "p9",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The speaker asks his listeners to find their purpose in embodied life instead of looking for a reward beyond it."
+    },
+    {
+      "id": "n03",
+      "quote": "polluted stream",
+      "anchor": "p15",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A sea can receive the stream without becoming polluted itself. Zarathustra imagines a capacity to transform even disgust with oneself."
+    },
+    {
+      "id": "n04",
+      "quote": "hour of great contempt",
+      "anchor": "p17",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The moment when familiar satisfactions suddenly seem inadequate. The questions that follow test happiness, reason, virtue, justice and pity in turn."
+    },
+    {
+      "id": "n05",
+      "quote": "crieth unto heaven",
+      "anchor": "p24",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "In Genesis 4, Abel’s blood cries out from the ground after Cain kills him. Here the offense is complacency."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Nietzsche · German text",
+      "url": "https://www.nietzschesource.org/eKGWB/Za-I"
+    },
+    {
+      "label": "Thomas Common · English text",
+      "url": "https://www.gutenberg.org/cache/epub/1998/pg1998-images.html#link2H_4_0004"
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "chapter": "prologue-08.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "quote": "grave-diggers",
+      "anchor": "p2",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The men who make a living from death mock the stranger who voluntarily carries the dead man."
+    },
+    {
+      "id": "n02",
+      "quote": "repast",
+      "anchor": "p2",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A meal. Zarathustra jokes that his hunger arrives at the wrong time."
+    },
+    {
+      "id": "n03",
+      "quote": "bread",
+      "anchor": "p8",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The bread and wine recall the Last Supper. The old man offers nourishment even to a guest who has died."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Nietzsche · German text",
+      "url": "https://www.nietzschesource.org/eKGWB/Za-I"
+    },
+    {
+      "label": "Thomas Common · English text",
+      "url": "https://www.gutenberg.org/cache/epub/1998/pg1998-images.html#link2H_4_0004"
+    }
+  ]
+}

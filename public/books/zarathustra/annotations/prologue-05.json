@@ -1,0 +1,67 @@
+{
+  "chapter": "prologue-05.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "quote": "chaos",
+      "anchor": "p10",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The unsettled forces within a person can give birth to something new. The dancing star gives that creative act a visible form."
+    },
+    {
+      "id": "n02",
+      "quote": "THE LAST MAN",
+      "anchor": "p5",
+      "placement": "page",
+      "type": "context",
+      "confidence": "certain",
+      "spoiler": false,
+      "title": "The last man",
+      "note": "Zarathustra imagines a society that has eliminated the desire to risk anything for an unfamiliar goal. Its members are healthy, comfortable and convinced that they have solved the problem of happiness.\n\nHe offers the picture as a warning. The crowd hears a promise and asks for exactly this life."
+    },
+    {
+      "id": "n03",
+      "quote": "blink thereby",
+      "anchor": "p15",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The repeated gesture gives the claim to have discovered happiness a knowing, self-satisfied air."
+    },
+    {
+      "id": "n04",
+      "quote": "No shepherd",
+      "anchor": "p21",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The herd has learned to enforce its own conformity. It no longer needs someone standing above it to give orders."
+    },
+    {
+      "id": "n05",
+      "quote": "mouth for these ears",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The speaker recognizes a mismatch between his way of speaking and the desires of the people listening."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Nietzsche · German text",
+      "url": "https://www.nietzschesource.org/eKGWB/Za-I"
+    },
+    {
+      "label": "Thomas Common · English text",
+      "url": "https://www.gutenberg.org/cache/epub/1998/pg1998-images.html#link2H_4_0004"
+    }
+  ]
+}

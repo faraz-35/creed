@@ -1,0 +1,66 @@
+{
+  "chapter": "discourse-64.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "quote": "leech",
+      "anchor": "p14",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A worm that feeds on blood. The investigator has offered his own arm to the creature he studies."
+    },
+    {
+      "id": "n02",
+      "quote": "cupping-glass",
+      "anchor": "p16",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A vessel used to draw blood or create suction on the skin. The researcher praises the leech as a living medical instrument."
+    },
+    {
+      "id": "n03",
+      "quote": "handbreadth",
+      "anchor": "p20",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The width of a hand. A small area of firm ground seems preferable to the largest field of uncertainty."
+    },
+    {
+      "id": "n04",
+      "quote": "BRAIN of the leech",
+      "anchor": "p24",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The specialist refuses to claim expertise even in the whole animal. The narrowness of his subject becomes a test of his honesty."
+    },
+    {
+      "id": "n05",
+      "quote": "spiritual conscience",
+      "anchor": "p28",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "His intellectual scruples require him to acknowledge how much he leaves unknown."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Nietzsche · German text",
+      "url": "https://www.nietzschesource.org/eKGWB/Za-IV"
+    },
+    {
+      "label": "Thomas Common · English text",
+      "url": "https://www.gutenberg.org/cache/epub/1998/pg1998-images.html#link2H_4_0072"
+    }
+  ]
+}

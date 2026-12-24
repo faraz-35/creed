@@ -1,0 +1,66 @@
+{
+  "chapter": "discourse-04.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "quote": "big sagacity",
+      "anchor": "p4",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A greater wisdom. The body coordinates many competing processes without having to explain each one consciously."
+    },
+    {
+      "id": "n02",
+      "quote": "little sagacity",
+      "anchor": "p5",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The mind that calls itself spirit is one of the instruments through which the body acts."
+    },
+    {
+      "id": "n03",
+      "quote": "Ego",
+      "anchor": "p6",
+      "placement": "inline",
+      "type": "foreign",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Latin for “I.” Zarathustra distinguishes the conscious voice that says “I” from the wider bodily Self that directs it."
+    },
+    {
+      "id": "n04",
+      "quote": "Feel pain",
+      "anchor": "p13",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The Self gives the conscious mind a problem to solve. Thinking begins in a demand felt by the body."
+    },
+    {
+      "id": "n05",
+      "quote": "despisers",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Even the wish to escape the body expresses a desire of the body itself."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Nietzsche · German text",
+      "url": "https://www.nietzschesource.org/eKGWB/Za-I"
+    },
+    {
+      "label": "Thomas Common · English text",
+      "url": "https://www.gutenberg.org/cache/epub/1998/pg1998-images.html#link2H_4_0009"
+    }
+  ]
+}

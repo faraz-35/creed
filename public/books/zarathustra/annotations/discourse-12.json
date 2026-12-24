@@ -1,0 +1,56 @@
+{
+  "chapter": "discourse-12.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "quote": "market-place",
+      "anchor": "p3",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The public arena where reputation is traded and people demand immediate judgments."
+    },
+    {
+      "id": "n02",
+      "quote": "actors",
+      "anchor": "p3",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The performer attracts attention by making people believe. The creator’s influence can remain invisible for a long time."
+    },
+    {
+      "id": "n03",
+      "quote": "poisonous flies",
+      "anchor": "p17",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Small attacks accumulate through repetition. Each sting may be trivial while the exhaustion they produce is serious."
+    },
+    {
+      "id": "n04",
+      "quote": "fly-flap",
+      "anchor": "p19",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A flyswatter. Constantly answering every critic would become a full-time occupation."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Nietzsche · German text",
+      "url": "https://www.nietzschesource.org/eKGWB/Za-I"
+    },
+    {
+      "label": "Thomas Common · English text",
+      "url": "https://www.gutenberg.org/cache/epub/1998/pg1998-images.html#link2H_4_0017"
+    }
+  ]
+}

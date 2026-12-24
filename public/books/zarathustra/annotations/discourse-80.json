@@ -1,0 +1,77 @@
+{
+  "chapter": "discourse-80.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "quote": "morning sun",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The final scene returns to the dawn of the prologue. Zarathustra is once more ready to leave the cave."
+    },
+    {
+      "id": "n02",
+      "quote": "THE SIGN COMETH",
+      "anchor": "p12",
+      "placement": "page",
+      "type": "context",
+      "confidence": "certain",
+      "spoiler": false,
+      "title": "The lion and the doves",
+      "note": "The lion combines strength with tenderness. The doves approach it without fear, and it laughs as they brush its nose.\n\nThe laughing lions anticipated in “The Greeting” are now close. The guests who flee from the roar are still a different company."
+    },
+    {
+      "id": "n03",
+      "quote": "MY CHILDREN",
+      "anchor": "p13",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The word names the future companions Zarathustra has been waiting for. The sign of their approach arrives before they do."
+    },
+    {
+      "id": "n04",
+      "quote": "FELLOW-SUFFERING",
+      "anchor": "p21",
+      "placement": "inline",
+      "type": "foreign",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Common’s literal rendering of Mitleid, the German word for pity or compassion. Zarathustra recognizes what the soothsayer meant by his last temptation."
+    },
+    {
+      "id": "n05",
+      "quote": "WORK",
+      "anchor": "p22",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The final decision concerns what will direct the speaker’s day. His concern for the guests gives way to his task."
+    },
+    {
+      "id": "n06",
+      "quote": "GREAT NOONTIDE",
+      "anchor": "p24",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The promised noon marks the midpoint of humanity’s journey in “The Bestowing Virtue.” The book ends with a morning call for that hour to come."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Nietzsche · German text",
+      "url": "https://www.nietzschesource.org/eKGWB/Za-IV"
+    },
+    {
+      "label": "Thomas Common · English text",
+      "url": "https://www.gutenberg.org/cache/epub/1998/pg1998-images.html#link2H_4_0088"
+    }
+  ]
+}

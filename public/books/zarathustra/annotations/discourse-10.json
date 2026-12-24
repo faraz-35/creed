@@ -1,0 +1,56 @@
+{
+  "chapter": "discourse-10.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "quote": "Uniform",
+      "anchor": "p5",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The word refers both to a soldier’s clothing and to sameness. Zarathustra wants distinct characters beneath the matching garments."
+    },
+    {
+      "id": "n02",
+      "quote": "for the sake of your thoughts",
+      "anchor": "p7",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The fighting includes intellectual conflict. A thinker can lose an argument and still win by honestly acknowledging the defeat."
+    },
+    {
+      "id": "n03",
+      "quote": "good war",
+      "anchor": "p11",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The reversal asks whether the courage of a struggle can confer value on its cause."
+    },
+    {
+      "id": "n04",
+      "quote": "thou shalt",
+      "anchor": "p20",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The warrior still finds satisfaction in a command. Compare the lion’s “I will” in the first discourse."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Nietzsche · German text",
+      "url": "https://www.nietzschesource.org/eKGWB/Za-I"
+    },
+    {
+      "label": "Thomas Common · English text",
+      "url": "https://www.gutenberg.org/cache/epub/1998/pg1998-images.html#link2H_4_0015"
+    }
+  ]
+}

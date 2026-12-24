@@ -1,0 +1,56 @@
+{
+  "chapter": "discourse-53.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "quote": "MORE FORSAKEN",
+      "anchor": "p4",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The speaker felt most abandoned among people with whom he could not speak openly."
+    },
+    {
+      "id": "n02",
+      "quote": "lonesomeness",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Solitude speaks to Zarathustra as a familiar host. He can tell this companion what he could not tell people."
+    },
+    {
+      "id": "n03",
+      "quote": "taking not more blessed",
+      "anchor": "p13",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The question reverses the saying attributed to Jesus in Acts 20 that giving is more blessed than receiving. Zarathustra remembers the exhaustion of giving."
+    },
+    {
+      "id": "n04",
+      "quote": "mountain-freedom",
+      "anchor": "p42",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The relief of returning home is felt through the nose. The silence and fresh air replace the smells and noise of the crowd."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Nietzsche · German text",
+      "url": "https://www.nietzschesource.org/eKGWB/Za-III"
+    },
+    {
+      "label": "Thomas Common · English text",
+      "url": "https://www.gutenberg.org/cache/epub/1998/pg1998-images.html#link2H_4_0060"
+    }
+  ]
+}

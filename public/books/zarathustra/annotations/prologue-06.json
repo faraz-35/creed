@@ -1,0 +1,46 @@
+{
+  "chapter": "prologue-06.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "quote": "buffoon",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A clown or comic performer. The taunting figure on the rope turns the earlier metaphor of a dangerous crossing into an actual danger."
+    },
+    {
+      "id": "n02",
+      "quote": "devil",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The dying man expects the devil to take him to hell. Zarathustra offers him freedom from that fear."
+    },
+    {
+      "id": "n03",
+      "quote": "calling",
+      "anchor": "p5",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A vocation or chosen occupation. Zarathustra honors the performer for making danger his work."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Nietzsche · German text",
+      "url": "https://www.nietzschesource.org/eKGWB/Za-I"
+    },
+    {
+      "label": "Thomas Common · English text",
+      "url": "https://www.gutenberg.org/cache/epub/1998/pg1998-images.html#link2H_4_0004"
+    }
+  ]
+}

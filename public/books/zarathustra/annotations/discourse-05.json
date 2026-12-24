@@ -1,0 +1,66 @@
+{
+  "chapter": "discourse-05.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "quote": "Ineffable",
+      "anchor": "p4",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Too particular or powerful to put into words. Naming a personal virtue gives it a label that anyone can use."
+    },
+    {
+      "id": "n02",
+      "quote": "bird built its nest",
+      "anchor": "p9",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The virtue has taken up residence in this particular life. The speaker cares for it because of that intimate connection."
+    },
+    {
+      "id": "n03",
+      "quote": "wild dogs",
+      "anchor": "p15",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The drives once kept out of sight become sources of song when given a purpose."
+    },
+    {
+      "id": "n04",
+      "quote": "balsam",
+      "anchor": "p16",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A soothing or healing preparation. The same passions that once seemed poisonous can furnish a remedy."
+    },
+    {
+      "id": "n05",
+      "quote": "Jealous",
+      "anchor": "p22",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Each virtue wants the whole person to serve it. Even good qualities can become destructive when their demands collide."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Nietzsche · German text",
+      "url": "https://www.nietzschesource.org/eKGWB/Za-I"
+    },
+    {
+      "label": "Thomas Common · English text",
+      "url": "https://www.gutenberg.org/cache/epub/1998/pg1998-images.html#link2H_4_0010"
+    }
+  ]
+}

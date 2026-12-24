@@ -1,0 +1,16 @@
+{
+  "id": "zarathustra",
+  "title": "Thus Spoke Zarathustra",
+  "author": "Friedrich Nietzsche",
+  "translator": "Thomas Common",
+  "source": "Project Gutenberg eBook #1998",
+  "edition_label": "1883–1885 · A Book for All and None · complete text",
+  "foreign_label": "Original term",
+  "source_path": "source/pg1998.html",
+  "rights": "The translation is public domain in the US. Annotations are CC BY 4.0.",
+  "pipeline": {
+    "commentary_optional": true,
+    "strict_anchors": true,
+    "editorial": "Explain meanings, images, vocabulary and references in the prologue and all four parts of Nietzsche’s text."
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "chapter": "discourse-33.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "quote": "evergreen wreath",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "An evergreen plant brought to a grave carries a sign of continuing life into a place of mourning."
+    },
+    {
+      "id": "n02",
+      "quote": "playmates",
+      "anchor": "p15",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The speaker mourns the loss of youthful hopes as though his enemies had killed actual companions."
+    },
+    {
+      "id": "n03",
+      "quote": "unburiable",
+      "anchor": "p34",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A power to begin again has survived the loss of the things he once wanted."
+    },
+    {
+      "id": "n04",
+      "quote": "resurrections",
+      "anchor": "p38",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The Christian image of rising from the dead becomes a claim about the renewed activity of the will."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Nietzsche · German text",
+      "url": "https://www.nietzschesource.org/eKGWB/Za-II"
+    },
+    {
+      "label": "Thomas Common · English text",
+      "url": "https://www.gutenberg.org/cache/epub/1998/pg1998-images.html#link2H_4_0039"
+    }
+  ]
+}

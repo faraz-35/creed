@@ -1,0 +1,56 @@
+{
+  "chapter": "discourse-17.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "quote": "yoke",
+      "anchor": "p9",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A wooden frame joining draft animals. Escaping a yoke means getting free of an imposed obligation."
+    },
+    {
+      "id": "n02",
+      "quote": "FOR WHAT",
+      "anchor": "p11",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The harder question is what purpose the newly independent person can give to freedom."
+    },
+    {
+      "id": "n03",
+      "quote": "heretic",
+      "anchor": "p29",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Someone who rejects an established doctrine. A creator may have to rebel against convictions that were once their own."
+    },
+    {
+      "id": "n04",
+      "quote": "ashes",
+      "anchor": "p30",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The fire destroys an old identity and creates the conditions for a new one. The saint saw those ashes at the beginning of the prologue."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Nietzsche · German text",
+      "url": "https://www.nietzschesource.org/eKGWB/Za-I"
+    },
+    {
+      "label": "Thomas Common · English text",
+      "url": "https://www.gutenberg.org/cache/epub/1998/pg1998-images.html#link2H_4_0022"
+    }
+  ]
+}

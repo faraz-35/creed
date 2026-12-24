@@ -1,0 +1,67 @@
+{
+  "chapter": "discourse-34.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "quote": "thinkableness",
+      "anchor": "p2",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The wise want everything to fit within the reach of human thought. Zarathustra identifies a desire to shape the world within that demand."
+    },
+    {
+      "id": "n02",
+      "quote": "boat",
+      "anchor": "p7",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The people carry the values that thinkers have put aboard. The current can resist the boat while still moving it forward."
+    },
+    {
+      "id": "n03",
+      "quote": "commandeth itself",
+      "anchor": "p19",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Giving oneself a law also means bearing the risk and consequences of obeying it."
+    },
+    {
+      "id": "n04",
+      "quote": "WHICH MUST EVER SURPASS ITSELF",
+      "anchor": "p27",
+      "placement": "page",
+      "type": "context",
+      "confidence": "certain",
+      "spoiler": false,
+      "title": "Life’s account of power",
+      "note": "Life speaks in the first person. Even a living thing that obeys may be seeking power over something else or giving itself to a larger purpose.\n\nThe drive that creates a value can eventually turn against that creation. That is how the speaker connects power with self-surpassing."
+    },
+    {
+      "id": "n05",
+      "quote": "everlasting",
+      "anchor": "p38",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The argument reaches the speaker’s own judgments. If values arise from life, they too can be surpassed."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Nietzsche · German text",
+      "url": "https://www.nietzschesource.org/eKGWB/Za-II"
+    },
+    {
+      "label": "Thomas Common · English text",
+      "url": "https://www.gutenberg.org/cache/epub/1998/pg1998-images.html#link2H_4_0040"
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "chapter": "discourse-19.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "quote": "adder",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A venomous snake. The unexpected exchange between the bitten man and the snake sets up a challenge to the usual moral of a fable."
+    },
+    {
+      "id": "n02",
+      "quote": "abash",
+      "anchor": "p4",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Embarrass or humiliate. An apparently generous response can put an enemy in a position of inferiority."
+    },
+    {
+      "id": "n03",
+      "quote": "bless",
+      "anchor": "p5",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Luke 6 directs listeners to bless those who curse them. Zarathustra questions the pride that can accompany such a gesture."
+    },
+    {
+      "id": "n04",
+      "quote": "love with seeing eyes",
+      "anchor": "p11",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The proposed justice would take account of a person’s circumstances and make the judge answerable too."
+    },
+    {
+      "id": "n05",
+      "quote": "anchorite",
+      "anchor": "p16",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A religious recluse or hermit. The well illustrates how long an injury can remain with someone who lives alone."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Nietzsche · German text",
+      "url": "https://www.nietzschesource.org/eKGWB/Za-I"
+    },
+    {
+      "label": "Thomas Common · English text",
+      "url": "https://www.gutenberg.org/cache/epub/1998/pg1998-images.html#link2H_4_0024"
+    }
+  ]
+}

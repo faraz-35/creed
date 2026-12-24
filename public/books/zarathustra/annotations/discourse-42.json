@@ -1,0 +1,58 @@
+{
+  "chapter": "discourse-42.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "quote": "a reversed cripple",
+      "anchor": "p6",
+      "placement": "page",
+      "type": "context",
+      "confidence": "certain",
+      "spoiler": false,
+      "title": "The ear as big as a man",
+      "note": "The crowd calls an extraordinary specialist a genius. Zarathustra sees a single capacity grown enormous at the expense of the rest of the person.\n\nThe deliberately harsh image introduces his wish to bring the scattered fragments of humanity together."
+    },
+    {
+      "id": "n02",
+      "quote": "It was",
+      "anchor": "p19",
+      "placement": "page",
+      "type": "context",
+      "confidence": "certain",
+      "spoiler": false,
+      "title": "The problem of the past",
+      "note": "The will can change what it does next. It cannot undo a single event that has already occurred. Its frustration with time can turn into the wish to make someone suffer.\n\nZarathustra asks whether a creative act can give the past a place in a life one would willingly choose. The question of willing backwards remains open."
+    },
+    {
+      "id": "n03",
+      "quote": "Penalty",
+      "anchor": "p32",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Revenge borrows the respectable language of punishment and begins to treat suffering itself as evidence of guilt."
+    },
+    {
+      "id": "n04",
+      "quote": "hunchback",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The questioner notices that Zarathustra speaks differently to different audiences. He finally asks why the teacher also speaks differently to himself."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Nietzsche · German text",
+      "url": "https://www.nietzschesource.org/eKGWB/Za-II"
+    },
+    {
+      "label": "Thomas Common · English text",
+      "url": "https://www.gutenberg.org/cache/epub/1998/pg1998-images.html#link2H_4_0048"
+    }
+  ]
+}

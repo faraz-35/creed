@@ -1,0 +1,66 @@
+{
+  "chapter": "discourse-06.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "quote": "Enemy",
+      "anchor": "p7",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The proposed names describe a conflict, an illness or a mistake. The rejected names condemn the whole person."
+    },
+    {
+      "id": "n02",
+      "quote": "streak of chalk",
+      "anchor": "p12",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "An old demonstration of animal immobility involves drawing a line before a restrained hen’s beak. The criminal likewise becomes fixed on a single image."
+    },
+    {
+      "id": "n03",
+      "quote": "AFTER",
+      "anchor": "p12",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The criminal comes to see himself entirely through one exceptional act. The memory becomes his permanent identity."
+    },
+    {
+      "id": "n04",
+      "quote": "BEFORE",
+      "anchor": "p13",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The judge explains the killing as a means to robbery. Zarathustra imagines the robbery as a pretext supplied afterward by the killer’s reasoning."
+    },
+    {
+      "id": "n05",
+      "quote": "railing",
+      "anchor": "p27",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The speaker offers a handhold beside a dangerous current. He cannot make the danger disappear."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Nietzsche · German text",
+      "url": "https://www.nietzschesource.org/eKGWB/Za-I"
+    },
+    {
+      "label": "Thomas Common · English text",
+      "url": "https://www.gutenberg.org/cache/epub/1998/pg1998-images.html#link2H_4_0011"
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "chapter": "discourse-03.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "quote": "backworldsmen",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "foreign",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Common’s rendering of Hinterweltler, people who believe in a world behind or beyond the one we experience."
+    },
+    {
+      "id": "n02",
+      "quote": "dream—and diction",
+      "anchor": "p2",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The world once seemed to Zarathustra like a god speaking or dreaming to distract himself from his own suffering."
+    },
+    {
+      "id": "n03",
+      "quote": "convalescent",
+      "anchor": "p10",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Someone recovering from illness. The speaker describes his former belief from the standpoint of recovery."
+    },
+    {
+      "id": "n04",
+      "quote": "ultimate walls",
+      "anchor": "p13",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A tired body imagines an escape from its own limits. The wish to leave the body thus has a bodily origin."
+    },
+    {
+      "id": "n05",
+      "quote": "redeeming blood-drops",
+      "anchor": "p23",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "An allusion to salvation through Christ’s blood and to the wine of Communion. Zarathustra urges his listeners to attend to what their own bodies tell them."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Nietzsche · German text",
+      "url": "https://www.nietzschesource.org/eKGWB/Za-I"
+    },
+    {
+      "label": "Thomas Common · English text",
+      "url": "https://www.gutenberg.org/cache/epub/1998/pg1998-images.html#link2H_4_0008"
+    }
+  ]
+}

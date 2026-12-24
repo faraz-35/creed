@@ -1,0 +1,108 @@
+{
+  "chapter": "discourse-46.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "quote": "half-dwarf",
+      "anchor": "p11",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The spirit of gravity takes a physical form on the climber’s shoulder. The leaden thoughts it whispers make the ascent harder."
+    },
+    {
+      "id": "n02",
+      "quote": "Haltfoot",
+      "anchor": "p32",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Someone who limps. Zarathustra mocks the dwarf for having to be carried up the mountain."
+    },
+    {
+      "id": "n03",
+      "quote": "Look at this gateway",
+      "anchor": "p27",
+      "placement": "page",
+      "type": "context",
+      "confidence": "certain",
+      "spoiler": false,
+      "title": "The gateway called Moment",
+      "note": "An endless road stretches into the past and another into the future. Both meet at the present instant, including the two speakers and the spider beside them.\n\nZarathustra asks whether an event that can occur must already have occurred in an infinite past. The further claim that this very moment must return is posed as a question."
+    },
+    {
+      "id": "n04",
+      "quote": "time itself is a circle",
+      "anchor": "p31",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The dwarf gives a quick formula for the riddle. Zarathustra objects that he is making the problem too easy."
+    },
+    {
+      "id": "n05",
+      "quote": "slow spider",
+      "anchor": "p38",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The thought concerns the return of every detail, down to this spider in this particular light."
+    },
+    {
+      "id": "n06",
+      "quote": "dog howl",
+      "anchor": "p41",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The sound reaches back to a childhood memory and interrupts the argument with a scene of fear."
+    },
+    {
+      "id": "n07",
+      "quote": "young shepherd",
+      "anchor": "p47",
+      "placement": "page",
+      "type": "context",
+      "confidence": "certain",
+      "spoiler": false,
+      "title": "The shepherd and the snake",
+      "note": "The shepherd is choking on something Zarathustra cannot pull out for him. The frightening thought has become a bodily experience.\n\nPart III’s “The Convalescent” returns to the image of choking and spitting. It gives a clue to the burden the shepherd faces."
+    },
+    {
+      "id": "n08",
+      "quote": "Bite",
+      "anchor": "p49",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Only the shepherd can free himself. Zarathustra’s contradictory feelings converge in the one command."
+    },
+    {
+      "id": "n09",
+      "quote": "LAUGHED",
+      "anchor": "p56",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The final transformation is heard as laughter. Zarathustra longs to experience the freedom he has witnessed."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Nietzsche · German text",
+      "url": "https://www.nietzschesource.org/eKGWB/Za-III"
+    },
+    {
+      "label": "Thomas Common · English text",
+      "url": "https://www.gutenberg.org/cache/epub/1998/pg1998-images.html#link2H_4_0053"
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "chapter": "discourse-20.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "quote": "upward",
+      "anchor": "p7",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The speaker imagines parenthood as the creation of possibilities that go beyond the parents’ own achievements."
+    },
+    {
+      "id": "n02",
+      "quote": "twain",
+      "anchor": "p9",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Two people. Marriage is defined here by a shared project that calls for mutual respect."
+    },
+    {
+      "id": "n03",
+      "quote": "made in heaven",
+      "anchor": "p12",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A familiar claim about divine approval becomes the target of jokes about poor judgment in choosing a partner."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Nietzsche · German text",
+      "url": "https://www.nietzschesource.org/eKGWB/Za-I"
+    },
+    {
+      "label": "Thomas Common · English text",
+      "url": "https://www.gutenberg.org/cache/epub/1998/pg1998-images.html#link2H_4_0025"
+    }
+  ]
+}

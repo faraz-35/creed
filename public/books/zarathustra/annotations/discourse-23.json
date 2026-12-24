@@ -1,0 +1,66 @@
+{
+  "chapter": "discourse-23.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "quote": "denied me",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The opening quotation repeats the condition for Zarathustra’s return at the end of Part I. His disciples must first learn to stand apart from him."
+    },
+    {
+      "id": "n02",
+      "quote": "mirror",
+      "anchor": "p6",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The face in the mirror shows what his teaching has come to look like in the hands of others."
+    },
+    {
+      "id": "n03",
+      "quote": "portent and monition",
+      "anchor": "p9",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "An omen and a warning."
+    },
+    {
+      "id": "n04",
+      "quote": "tares",
+      "anchor": "p9",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Weeds that resemble wheat. In Matthew 13 an enemy sows them among the grain. Zarathustra fears the imitation will be accepted as his teaching."
+    },
+    {
+      "id": "n05",
+      "quote": "Happy Isles",
+      "anchor": "p24",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Greek tradition places the Isles of the Blessed far to the west. In this story the islands are where Zarathustra hopes to find his friends."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Nietzsche · German text",
+      "url": "https://www.nietzschesource.org/eKGWB/Za-II"
+    },
+    {
+      "label": "Thomas Common · English text",
+      "url": "https://www.gutenberg.org/cache/epub/1998/pg1998-images.html#link2H_4_0029"
+    }
+  ]
+}

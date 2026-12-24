@@ -1,0 +1,56 @@
+{
+  "chapter": "discourse-38.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "quote": "ivy-wreath",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Ivy was associated with Dionysus and poetry in ancient Greece. Here the sheep eats the badge of learning from the speaker’s head."
+    },
+    {
+      "id": "n02",
+      "quote": "clockworks",
+      "anchor": "p15",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A well-wound clock performs reliably without choosing its purpose. The scholar’s precision becomes the subject of the joke."
+    },
+    {
+      "id": "n03",
+      "quote": "millstones",
+      "anchor": "p16",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The scholars can grind material supplied to them into fine particles. Their skill lies in processing what is given."
+    },
+    {
+      "id": "n04",
+      "quote": "false dice",
+      "anchor": "p19",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Dice weighted or marked to give a player an unfair advantage. The image suggests that even a skilled scholar can manipulate the game."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Nietzsche · German text",
+      "url": "https://www.nietzschesource.org/eKGWB/Za-II"
+    },
+    {
+      "label": "Thomas Common · English text",
+      "url": "https://www.gutenberg.org/cache/epub/1998/pg1998-images.html#link2H_4_0044"
+    }
+  ]
+}

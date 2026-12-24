@@ -1,0 +1,47 @@
+{
+  "chapter": "discourse-18.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "quote": "little truth",
+      "anchor": "p3",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The story treats the old woman’s reply as a baby to be wrapped up and kept quiet."
+    },
+    {
+      "id": "n02",
+      "quote": "plaything",
+      "anchor": "p12",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Zarathustra describes women through what he imagines men want from them. The old woman gets the final word."
+    },
+    {
+      "id": "n03",
+      "quote": "thy whip",
+      "anchor": "p33",
+      "placement": "page",
+      "type": "context",
+      "confidence": "certain",
+      "spoiler": false,
+      "title": "Who speaks the last line?",
+      "note": "The old woman says this to Zarathustra in return for his discourse. He then repeats her words to another listener.\n\nThe image leaves the use of the whip unspecified. The framing makes room for an unsettling reply to his claims about who has power in a relationship."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Nietzsche · German text",
+      "url": "https://www.nietzschesource.org/eKGWB/Za-I"
+    },
+    {
+      "label": "Thomas Common · English text",
+      "url": "https://www.gutenberg.org/cache/epub/1998/pg1998-images.html#link2H_4_0023"
+    }
+  ]
+}

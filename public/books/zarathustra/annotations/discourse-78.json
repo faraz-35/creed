@@ -1,0 +1,66 @@
+{
+  "chapter": "discourse-78.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "quote": "litany",
+      "anchor": "p2",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A prayer with repeated responses. Zarathustra interrupts the ceremony by outdoing the donkey’s own cry."
+    },
+    {
+      "id": "n02",
+      "quote": "God is a Spirit",
+      "anchor": "p7",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "John 4 describes God as spirit. The pope argues that removing every visible form of worship makes disbelief easier."
+    },
+    {
+      "id": "n03",
+      "quote": "by laughter",
+      "anchor": "p30",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The ugliest man quotes “Reading and Writing” back to its author. The guests may be using laughter to overcome their former reverence."
+    },
+    {
+      "id": "n04",
+      "quote": "THAT kingdom",
+      "anchor": "p37",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Matthew 18 makes becoming like children a condition of entering heaven. Zarathustra redirects the wish toward a kingdom on earth."
+    },
+    {
+      "id": "n05",
+      "quote": "ass-festival",
+      "anchor": "p42",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The teacher accepts the celebration as an invention of his guests, an experiment in creating a festival of their own."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Nietzsche · German text",
+      "url": "https://www.nietzschesource.org/eKGWB/Za-IV"
+    },
+    {
+      "label": "Thomas Common · English text",
+      "url": "https://www.gutenberg.org/cache/epub/1998/pg1998-images.html#link2H_4_0086"
+    }
+  ]
+}

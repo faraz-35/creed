@@ -1,0 +1,57 @@
+{
+  "chapter": "prologue-02.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "quote": "ashes",
+      "anchor": "p3",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The saint remembers a man carrying the remains of a former life. Now he sees a fire that might spread to others."
+    },
+    {
+      "id": "n02",
+      "quote": "a child",
+      "anchor": "p5",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The lightness of a child anticipates the final transformation of the spirit in the first discourse."
+    },
+    {
+      "id": "n03",
+      "quote": "alms",
+      "anchor": "p12",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Gifts made to relieve poverty. Zarathustra thinks a gift from abundance should do more than ease a burden."
+    },
+    {
+      "id": "n04",
+      "quote": "GOD IS DEAD",
+      "anchor": "p21",
+      "placement": "page",
+      "type": "context",
+      "confidence": "certain",
+      "spoiler": false,
+      "title": "What has died?",
+      "note": "In The Gay Science §125, a madman announces that people have killed God. The image concerns the loss of a shared conviction that once gave the world its order and its values.\n\nThe saint still sings to God in the forest. His happiness shows how unevenly that loss is experienced."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Nietzsche · German text",
+      "url": "https://www.nietzschesource.org/eKGWB/Za-I"
+    },
+    {
+      "label": "Thomas Common · English text",
+      "url": "https://www.gutenberg.org/cache/epub/1998/pg1998-images.html#link2H_4_0004"
+    }
+  ]
+}

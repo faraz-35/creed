@@ -1,0 +1,46 @@
+{
+  "chapter": "discourse-14.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "quote": "best enemy",
+      "anchor": "p10",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A friend can oppose what one says while remaining close enough to understand why it matters."
+    },
+    {
+      "id": "n02",
+      "quote": "slave",
+      "anchor": "p20",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The slave cannot speak freely and the tyrant cannot tolerate resistance. Friendship requires room for both people to disagree."
+    },
+    {
+      "id": "n03",
+      "quote": "who of you",
+      "anchor": "p24",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "After his claims about women, Zarathustra turns the test back on the men listening."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Nietzsche · German text",
+      "url": "https://www.nietzschesource.org/eKGWB/Za-I"
+    },
+    {
+      "label": "Thomas Common · English text",
+      "url": "https://www.gutenberg.org/cache/epub/1998/pg1998-images.html#link2H_4_0019"
+    }
+  ]
+}

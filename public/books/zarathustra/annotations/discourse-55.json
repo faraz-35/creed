@@ -1,0 +1,66 @@
+{
+  "chapter": "discourse-55.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "quote": "Angora rabbits",
+      "anchor": "p2",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A breed prized for its soft fur. The speaker jokes that his rough language will offend delicate listeners."
+    },
+    {
+      "id": "n02",
+      "quote": "ostrich",
+      "anchor": "p12",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The bird can run quickly but is pictured with its head in the ground. The image captures the contradiction of a person who longs for lightness while clinging to heavy values."
+    },
+    {
+      "id": "n03",
+      "quote": "EXTRANEOUS",
+      "anchor": "p23",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Coming from outside. The camel of the first discourse returns as a bearer of other people’s judgments."
+    },
+    {
+      "id": "n04",
+      "quote": "lickspittles",
+      "anchor": "p36",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "People who flatter others to gain favor. The name suggests servility and disgust."
+    },
+    {
+      "id": "n05",
+      "quote": "THE way",
+      "anchor": "p47",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The speaker has found a route through attempts and detours. He denies that there is a single path everyone must follow."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Nietzsche · German text",
+      "url": "https://www.nietzschesource.org/eKGWB/Za-III"
+    },
+    {
+      "label": "Thomas Common · English text",
+      "url": "https://www.gutenberg.org/cache/epub/1998/pg1998-images.html#link2H_4_0062"
+    }
+  ]
+}

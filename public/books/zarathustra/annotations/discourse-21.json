@@ -1,0 +1,46 @@
+{
+  "chapter": "discourse-21.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "quote": "right time",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The speaker measures the timing of death by a person’s work and what can be passed on to a successor."
+    },
+    {
+      "id": "n02",
+      "quote": "Hebrew Jesus",
+      "anchor": "p26",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The Gospels describe a short public ministry ending in crucifixion. Zarathustra imagines how Jesus might have changed had he lived longer."
+    },
+    {
+      "id": "n03",
+      "quote": "Naysayer",
+      "anchor": "p31",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "One who says no. The speaker wants the final refusal to follow a life that has already said yes to a purpose."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Nietzsche · German text",
+      "url": "https://www.nietzschesource.org/eKGWB/Za-I"
+    },
+    {
+      "label": "Thomas Common · English text",
+      "url": "https://www.gutenberg.org/cache/epub/1998/pg1998-images.html#link2H_4_0026"
+    }
+  ]
+}

@@ -1,0 +1,96 @@
+{
+  "chapter": "discourse-76.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "quote": "after-dinner psalm",
+      "anchor": "p14",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A song of praise usually associated with worship. The shadow borrows the form for a comic performance meant to lift the guests’ spirits."
+    },
+    {
+      "id": "n02",
+      "quote": "DESERTS GROW",
+      "anchor": "p16",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The warning about spreading deserts frames a song about enjoying an oasis. The shadow’s earlier fear of having no home gives the refrain an uneasy edge."
+    },
+    {
+      "id": "n03",
+      "quote": "Selah",
+      "anchor": "p17",
+      "placement": "inline",
+      "type": "foreign",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A Hebrew term found in the Psalms, possibly marking a pause or musical instruction. Its exact meaning is uncertain."
+    },
+    {
+      "id": "n04",
+      "quote": "whale",
+      "anchor": "p19",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "In Jonah 1–2 a great fish swallows the prophet. The shadow hopes Jonah enjoyed a belly as comfortable as this oasis."
+    },
+    {
+      "id": "n05",
+      "quote": "Dudu and Suleika",
+      "anchor": "p21",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Suleika recalls the beloved of Goethe’s West–Eastern Divan. The names contribute to the shadow’s extravagant European fantasy of the East."
+    },
+    {
+      "id": "n06",
+      "quote": "ROUNDSPHINXED",
+      "anchor": "p21",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A comic invention suggesting that the women surrounding the speaker are sphinxes, creatures associated with riddles."
+    },
+    {
+      "id": "n07",
+      "quote": "SINGLE leg",
+      "anchor": "p22",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The palm resembles a dancer balanced on one leg. The singer turns the missing second leg into a mock tragedy."
+    },
+    {
+      "id": "n08",
+      "quote": "Bellows-box",
+      "anchor": "p23",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A bellows pumps air into a fire. The singer imagines pumping up his grand European moral indignation until it becomes a roar."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Nietzsche · German text",
+      "url": "https://www.nietzschesource.org/eKGWB/Za-IV"
+    },
+    {
+      "label": "Thomas Common · English text",
+      "url": "https://www.gutenberg.org/cache/epub/1998/pg1998-images.html#link2H_4_0084"
+    }
+  ]
+}

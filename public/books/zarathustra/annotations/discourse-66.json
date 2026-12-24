@@ -1,0 +1,66 @@
+{
+  "chapter": "discourse-66.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "quote": "out of service",
+      "anchor": "p11",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The former pope has lost his master but still lives by the habits formed in that service."
+    },
+    {
+      "id": "n02",
+      "quote": "two wolves",
+      "anchor": "p14",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The old saint’s absence is announced by mourning animals. The pope had hoped to find one last companion in faith."
+    },
+    {
+      "id": "n03",
+      "quote": "hung on the cross",
+      "anchor": "p23",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The pope imagines God unable to bear the sight of the crucified human being. His story gives a new form to the claim that God died of pity."
+    },
+    {
+      "id": "n04",
+      "quote": "chimney-corner",
+      "anchor": "p33",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The all-powerful father becomes an elderly figure sitting by the fire. The story pictures a divine character changing with the people who worship him."
+    },
+    {
+      "id": "n05",
+      "quote": "good taste in piety",
+      "anchor": "p40",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The former believer’s own sense of what deserves worship can become a reason to reject the god he was taught to honor."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Nietzsche · German text",
+      "url": "https://www.nietzschesource.org/eKGWB/Za-IV"
+    },
+    {
+      "label": "Thomas Common · English text",
+      "url": "https://www.gutenberg.org/cache/epub/1998/pg1998-images.html#link2H_4_0074"
+    }
+  ]
+}

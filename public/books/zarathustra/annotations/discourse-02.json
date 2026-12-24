@@ -1,0 +1,66 @@
+{
+  "chapter": "discourse-02.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "quote": "academic chair",
+      "anchor": "p24",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A professor’s position. The joke gives a teacher of good sleep the prestige of a moral philosopher."
+    },
+    {
+      "id": "n02",
+      "quote": "Ten times",
+      "anchor": "p5",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Four sets of ten daily duties supply the forty thoughts the teacher counts at bedtime."
+    },
+    {
+      "id": "n03",
+      "quote": "covet",
+      "anchor": "p10",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The prohibition on coveting a neighbor’s household comes from Exodus 20. The teacher measures obedience by how well he sleeps afterward."
+    },
+    {
+      "id": "n04",
+      "quote": "poor in spirit",
+      "anchor": "p18",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Matthew 5 promises the kingdom of heaven to the poor in spirit. Here their reward is a quiet night."
+    },
+    {
+      "id": "n05",
+      "quote": "Blessed are those drowsy ones",
+      "anchor": "p34",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The closing blessing turns a life devoted to avoiding disturbance into a life spent preparing to disappear."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Nietzsche · German text",
+      "url": "https://www.nietzschesource.org/eKGWB/Za-I"
+    },
+    {
+      "label": "Thomas Common · English text",
+      "url": "https://www.gutenberg.org/cache/epub/1998/pg1998-images.html#link2H_4_0007"
+    }
+  ]
+}

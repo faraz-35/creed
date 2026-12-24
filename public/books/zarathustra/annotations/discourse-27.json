@@ -1,0 +1,56 @@
+{
+  "chapter": "discourse-27.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "quote": "paymaster",
+      "anchor": "p6",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Someone who pays wages. The expectation of heaven makes virtue resemble work done for a salary."
+    },
+    {
+      "id": "n02",
+      "quote": "mother",
+      "anchor": "p11",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The mother’s love illustrates an attachment whose exercise needs no further payment."
+    },
+    {
+      "id": "n03",
+      "quote": "ring’s thirst",
+      "anchor": "p12",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The ring curves back to itself. The person recognizes their own deepest commitments in the act they perform."
+    },
+    {
+      "id": "n04",
+      "quote": "speckled shells",
+      "anchor": "p41",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The waves that carry away the children’s old toys also bring new ones. Losing familiar rules opens the possibility of finding new forms of virtue."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Nietzsche · German text",
+      "url": "https://www.nietzschesource.org/eKGWB/Za-II"
+    },
+    {
+      "label": "Thomas Common · English text",
+      "url": "https://www.gutenberg.org/cache/epub/1998/pg1998-images.html#link2H_4_0033"
+    }
+  ]
+}

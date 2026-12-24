@@ -1,0 +1,56 @@
+{
+  "chapter": "discourse-24.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "quote": "figs",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The doctrines are ripe fruit. The speaker is the wind that brings them down within reach of the listeners."
+    },
+    {
+      "id": "n02",
+      "quote": "conjecture",
+      "anchor": "p5",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A guess that goes beyond what is known. Zarathustra wants imagination to stay within the scope of what people can bring about."
+    },
+    {
+      "id": "n03",
+      "quote": "perishableness",
+      "anchor": "p19",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The condition of being subject to decay and death. The speaker wants images that praise the passing of time."
+    },
+    {
+      "id": "n04",
+      "quote": "hammer",
+      "anchor": "p30",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The sculptor sees a possible figure within a block of stone. The work of shaping it requires breaking away parts of the material that first made it visible."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Nietzsche · German text",
+      "url": "https://www.nietzschesource.org/eKGWB/Za-II"
+    },
+    {
+      "label": "Thomas Common · English text",
+      "url": "https://www.gutenberg.org/cache/epub/1998/pg1998-images.html#link2H_4_0030"
+    }
+  ]
+}

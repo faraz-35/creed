@@ -1,0 +1,56 @@
+{
+  "chapter": "discourse-47.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "quote": "afternoon of my life",
+      "anchor": "p5",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The time after noon suggests a life now directed toward the future of others."
+    },
+    {
+      "id": "n02",
+      "quote": "children",
+      "anchor": "p7",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The pupils who can create for themselves are the children of the speaker’s hope. Their development gives him a reason to continue his own."
+    },
+    {
+      "id": "n03",
+      "quote": "keyhole",
+      "anchor": "p19",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The competing invitations to come and go express the pull of companionship and the need to leave it behind."
+    },
+    {
+      "id": "n04",
+      "quote": "thought bit me",
+      "anchor": "p25",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The dangerous thought from the vision returns as a bite. It interrupts the happiness that has delayed the journey."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Nietzsche · German text",
+      "url": "https://www.nietzschesource.org/eKGWB/Za-III"
+    },
+    {
+      "label": "Thomas Common · English text",
+      "url": "https://www.gutenberg.org/cache/epub/1998/pg1998-images.html#link2H_4_0054"
+    }
+  ]
+}

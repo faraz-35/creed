@@ -1,0 +1,56 @@
+{
+  "chapter": "discourse-75.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "quote": "SECURITY",
+      "anchor": "p11",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The specialist wants firmer ground for knowledge. He notices that the others have come to the mountain seeking greater danger."
+    },
+    {
+      "id": "n02",
+      "quote": "SCIENCE",
+      "anchor": "p18",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The specialist traces inquiry back to the fear of wild animals and the wish to predict their behavior."
+    },
+    {
+      "id": "n03",
+      "quote": "COURAGE",
+      "anchor": "p20",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Zarathustra supplies a rival account. The delight of entering unfamiliar territory can also drive a person to investigate."
+    },
+    {
+      "id": "n04",
+      "quote": "eagle’s pinions",
+      "anchor": "p22",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The outer parts of a bird’s wings. The eagle and serpent from the prologue reappear as emblems of courage and wisdom."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Nietzsche · German text",
+      "url": "https://www.nietzschesource.org/eKGWB/Za-IV"
+    },
+    {
+      "label": "Thomas Common · English text",
+      "url": "https://www.gutenberg.org/cache/epub/1998/pg1998-images.html#link2H_4_0083"
+    }
+  ]
+}

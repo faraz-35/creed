@@ -1,0 +1,86 @@
+{
+  "chapter": "discourse-60.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "quote": "YE-A AND AMEN",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "foreign",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The subtitle names a song of assent. Yea means yes and amen expresses the wish that something should be so."
+    },
+    {
+      "id": "n02",
+      "quote": "diviner",
+      "anchor": "p3",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Someone who claims to see the future. The seven seals of the title recall the scroll in Revelation 5–8. Here each of seven verses ends in a vow to eternity."
+    },
+    {
+      "id": "n03",
+      "quote": "marriage-ring",
+      "anchor": "p7",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The ring represents both the promise of lasting devotion and the circular return of what the speaker loves."
+    },
+    {
+      "id": "n04",
+      "quote": "besom",
+      "anchor": "p11",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A broom made of twigs. The speaker sweeps away old words as if they were cobwebs."
+    },
+    {
+      "id": "n05",
+      "quote": "charnel-houses",
+      "anchor": "p11",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Places where the bones of the dead are stored. The image makes abandoned beliefs resemble remains awaiting burial."
+    },
+    {
+      "id": "n06",
+      "quote": "dice-casts",
+      "anchor": "p20",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Chance becomes part of the earth’s creative play. The divine table is a surface on which the dice can fall in unexpected ways."
+    },
+    {
+      "id": "n07",
+      "quote": "Alpha and Omega",
+      "anchor": "p41",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The first and last letters of the Greek alphabet. Revelation uses them as a title for God. The speaker makes the transformation of heaviness into lightness his beginning and end."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Nietzsche · German text",
+      "url": "https://www.nietzschesource.org/eKGWB/Za-III"
+    },
+    {
+      "label": "Thomas Common · English text",
+      "url": "https://www.gutenberg.org/cache/epub/1998/pg1998-images.html#link2H_4_0067"
+    }
+  ]
+}

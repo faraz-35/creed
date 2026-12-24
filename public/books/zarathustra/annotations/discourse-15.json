@@ -1,0 +1,66 @@
+{
+  "chapter": "discourse-15.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "quote": "table of excellencies",
+      "anchor": "p5",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The qualities a people learns to praise reflect the challenges it has faced and the victories it remembers."
+    },
+    {
+      "id": "n02",
+      "quote": "foremost and prominent",
+      "anchor": "p9",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "In Homer’s Iliad VI, Glaucus recalls his father’s instruction to excel and surpass others. Nietzsche takes the ideal of competition as characteristic of Greece."
+    },
+    {
+      "id": "n03",
+      "quote": "bow and arrow",
+      "anchor": "p10",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Herodotus, Histories I.136, describes Persian boys learning to ride, shoot and tell the truth. Persia is the homeland associated with Zarathustra’s name."
+    },
+    {
+      "id": "n04",
+      "quote": "honour father and mother",
+      "anchor": "p11",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The wording recalls the commandment in Exodus 20. The sequence moves from competitive excellence to truthfulness, filial obedience and fidelity."
+    },
+    {
+      "id": "n05",
+      "quote": "Valuing is creating",
+      "anchor": "p15",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "People confer a human significance on things through what they praise, condemn and pursue."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Nietzsche · German text",
+      "url": "https://www.nietzschesource.org/eKGWB/Za-I"
+    },
+    {
+      "label": "Thomas Common · English text",
+      "url": "https://www.gutenberg.org/cache/epub/1998/pg1998-images.html#link2H_4_0020"
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "chapter": "discourse-31.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "quote": "gushing fountains",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "At night the water can be heard more clearly. The speaker’s own need for love becomes audible in the same silence."
+    },
+    {
+      "id": "n02",
+      "quote": "begirt",
+      "anchor": "p4",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Surrounded or encircled. He is enclosed by the light he gives off."
+    },
+    {
+      "id": "n03",
+      "quote": "craving to crave",
+      "anchor": "p10",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The giver longs to experience the desire of someone who needs a gift. Abundance has become a form of loneliness."
+    },
+    {
+      "id": "n04",
+      "quote": "suns",
+      "anchor": "p19",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Each sun illuminates the darkness around it while remaining distant from the other suns."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Nietzsche · German text",
+      "url": "https://www.nietzschesource.org/eKGWB/Za-II"
+    },
+    {
+      "label": "Thomas Common · English text",
+      "url": "https://www.gutenberg.org/cache/epub/1998/pg1998-images.html#link2H_4_0037"
+    }
+  ]
+}

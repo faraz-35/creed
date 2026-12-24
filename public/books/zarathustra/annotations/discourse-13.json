@@ -1,0 +1,56 @@
+{
+  "chapter": "discourse-13.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "quote": "chastity",
+      "anchor": "p7",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Sexual abstinence or restraint. The speaker judges it by the effect it has on a particular person."
+    },
+    {
+      "id": "n02",
+      "quote": "continent",
+      "anchor": "p8",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Able to restrain sexual desire. The older sense concerns self-control."
+    },
+    {
+      "id": "n03",
+      "quote": "doggish lust",
+      "anchor": "p8",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A desire denied a bodily outlet may seek satisfaction in supposedly spiritual experiences."
+    },
+    {
+      "id": "n04",
+      "quote": "tragedies",
+      "anchor": "p11",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The enjoyment of heartbreaking stories can be one such disguised satisfaction."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Nietzsche · German text",
+      "url": "https://www.nietzschesource.org/eKGWB/Za-I"
+    },
+    {
+      "label": "Thomas Common · English text",
+      "url": "https://www.gutenberg.org/cache/epub/1998/pg1998-images.html#link2H_4_0018"
+    }
+  ]
+}

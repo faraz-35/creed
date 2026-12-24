@@ -1,0 +1,56 @@
+{
+  "chapter": "discourse-30.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "quote": "skin of the lion",
+      "anchor": "p10",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The image recalls the fable of the donkey in a lion’s skin. The famous thinkers borrow the appearance of independence while serving popular beliefs."
+    },
+    {
+      "id": "n02",
+      "quote": "draught-beasts",
+      "anchor": "p18",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Animals that pull a load. The well-fed scholar is contrasted with the hungry lion of the wilderness."
+    },
+    {
+      "id": "n03",
+      "quote": "lukewarm",
+      "anchor": "p34",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Revelation 3 condemns the lukewarm church of Laodicea. Here the desired alternative is the cold clarity of deep knowledge."
+    },
+    {
+      "id": "n04",
+      "quote": "Ice-cold",
+      "anchor": "p34",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Knowledge can refresh a passionate person precisely because it has a different temperature from the passion."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Nietzsche · German text",
+      "url": "https://www.nietzschesource.org/eKGWB/Za-II"
+    },
+    {
+      "label": "Thomas Common · English text",
+      "url": "https://www.gutenberg.org/cache/epub/1998/pg1998-images.html#link2H_4_0036"
+    }
+  ]
+}

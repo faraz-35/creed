@@ -1,0 +1,46 @@
+{
+  "chapter": "prologue-10.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "quote": "proudest animal",
+      "anchor": "p3",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The eagle embodies pride and the serpent wisdom. Their companionship offers a model for the relation Zarathustra wants between those traits in himself."
+    },
+    {
+      "id": "n02",
+      "quote": "not like a prey",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The serpent circles the eagle’s neck as a friend. The expected relation between predator and prey is reversed."
+    },
+    {
+      "id": "n03",
+      "quote": "down-going",
+      "anchor": "p10",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The prologue ends with the very words that closed its opening section. The descent now has a new purpose."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Nietzsche · German text",
+      "url": "https://www.nietzschesource.org/eKGWB/Za-I"
+    },
+    {
+      "label": "Thomas Common · English text",
+      "url": "https://www.gutenberg.org/cache/epub/1998/pg1998-images.html#link2H_4_0004"
+    }
+  ]
+}

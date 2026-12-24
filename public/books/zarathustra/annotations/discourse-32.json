@@ -1,0 +1,56 @@
+{
+  "chapter": "discourse-32.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "quote": "Cupid",
+      "anchor": "p10",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The Roman god of love, usually pictured as a winged child. His presence turns the struggle against gravity into a dance."
+    },
+    {
+      "id": "n02",
+      "quote": "lord of the world",
+      "anchor": "p9",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The description of the devil echoes the ruler of this world in John 12. Zarathustra gives that role to the spirit of gravity."
+    },
+    {
+      "id": "n03",
+      "quote": "unfathomable",
+      "anchor": "p11",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Too deep to measure or understand. Life resists the speaker’s attempt to fix her nature with a single description."
+    },
+    {
+      "id": "n04",
+      "quote": "wild Wisdom",
+      "anchor": "p18",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Life and Wisdom are personified as rivals. The speaker’s love of Wisdom depends on her resemblance to Life."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Nietzsche · German text",
+      "url": "https://www.nietzschesource.org/eKGWB/Za-II"
+    },
+    {
+      "label": "Thomas Common · English text",
+      "url": "https://www.gutenberg.org/cache/epub/1998/pg1998-images.html#link2H_4_0038"
+    }
+  ]
+}

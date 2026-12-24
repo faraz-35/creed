@@ -1,0 +1,66 @@
+{
+  "chapter": "discourse-26.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "quote": "sleeping swords",
+      "anchor": "p2",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The disciples are told to pass without fighting. The speaker recognizes a kinship with his opponents."
+    },
+    {
+      "id": "n02",
+      "quote": "stigmatised",
+      "anchor": "p8",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Marked with a sign of disgrace. The word also recalls the wounds of Christ, called stigmata."
+    },
+    {
+      "id": "n03",
+      "quote": "those tabernacles",
+      "anchor": "p13",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Places of worship. In Exodus the Tabernacle is the portable sanctuary of the Israelites."
+    },
+    {
+      "id": "n04",
+      "quote": "save them from their Saviour",
+      "anchor": "p9",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The paradox rests on the idea that the promise of salvation can itself bind believers to a life of guilt."
+    },
+    {
+      "id": "n05",
+      "quote": "blood is the very worst witness",
+      "anchor": "p31",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A martyr’s death shows the strength of a conviction. It cannot establish that the conviction is true."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Nietzsche · German text",
+      "url": "https://www.nietzschesource.org/eKGWB/Za-II"
+    },
+    {
+      "label": "Thomas Common · English text",
+      "url": "https://www.gutenberg.org/cache/epub/1998/pg1998-images.html#link2H_4_0032"
+    }
+  ]
+}

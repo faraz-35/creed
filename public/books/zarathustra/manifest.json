@@ -1,0 +1,696 @@
+{
+  "book": {
+    "title": "Thus Spoke Zarathustra",
+    "author": "Friedrich Nietzsche",
+    "translator": "Thomas Common",
+    "source": "Project Gutenberg eBook #1998",
+    "edition_label": "1883–1885 · A Book for All and None · complete text",
+    "foreign_label": "Original term"
+  },
+  "parts": [
+    {
+      "n": 1,
+      "roman": "I",
+      "books": [
+        {
+          "roman": "",
+          "title": "Zarathustra’s Prologue",
+          "chapters": [
+            {
+              "file": "prologue-01.json",
+              "n": 1,
+              "roman": "1",
+              "title": "The Sun and the Cave",
+              "order": 1
+            },
+            {
+              "file": "prologue-02.json",
+              "n": 2,
+              "roman": "2",
+              "title": "The Saint in the Forest",
+              "order": 2
+            },
+            {
+              "file": "prologue-03.json",
+              "n": 3,
+              "roman": "3",
+              "title": "The Superman",
+              "order": 3
+            },
+            {
+              "file": "prologue-04.json",
+              "n": 4,
+              "roman": "4",
+              "title": "The Rope over the Abyss",
+              "order": 4
+            },
+            {
+              "file": "prologue-05.json",
+              "n": 5,
+              "roman": "5",
+              "title": "The Last Man",
+              "order": 5
+            },
+            {
+              "file": "prologue-06.json",
+              "n": 6,
+              "roman": "6",
+              "title": "The Rope-Dancer",
+              "order": 6
+            },
+            {
+              "file": "prologue-07.json",
+              "n": 7,
+              "roman": "7",
+              "title": "The Promise of Burial",
+              "order": 7
+            },
+            {
+              "file": "prologue-08.json",
+              "n": 8,
+              "roman": "8",
+              "title": "The Journey through the Night",
+              "order": 8
+            },
+            {
+              "file": "prologue-09.json",
+              "n": 9,
+              "roman": "9",
+              "title": "The Search for Companions",
+              "order": 9
+            },
+            {
+              "file": "prologue-10.json",
+              "n": 10,
+              "roman": "10",
+              "title": "The Eagle and the Serpent",
+              "order": 10
+            }
+          ]
+        },
+        {
+          "roman": "",
+          "title": "Zarathustra’s Discourses",
+          "chapters": [
+            {
+              "file": "discourse-01.json",
+              "n": 1,
+              "roman": "I",
+              "title": "The Three Metamorphoses",
+              "order": 11
+            },
+            {
+              "file": "discourse-02.json",
+              "n": 2,
+              "roman": "II",
+              "title": "The Academic Chairs of Virtue",
+              "order": 12
+            },
+            {
+              "file": "discourse-03.json",
+              "n": 3,
+              "roman": "III",
+              "title": "Backworldsmen",
+              "order": 13
+            },
+            {
+              "file": "discourse-04.json",
+              "n": 4,
+              "roman": "IV",
+              "title": "The Despisers of the Body",
+              "order": 14
+            },
+            {
+              "file": "discourse-05.json",
+              "n": 5,
+              "roman": "V",
+              "title": "Joys and Passions",
+              "order": 15
+            },
+            {
+              "file": "discourse-06.json",
+              "n": 6,
+              "roman": "VI",
+              "title": "The Pale Criminal",
+              "order": 16
+            },
+            {
+              "file": "discourse-07.json",
+              "n": 7,
+              "roman": "VII",
+              "title": "Reading and Writing",
+              "order": 17
+            },
+            {
+              "file": "discourse-08.json",
+              "n": 8,
+              "roman": "VIII",
+              "title": "The Tree on the Hill",
+              "order": 18
+            },
+            {
+              "file": "discourse-09.json",
+              "n": 9,
+              "roman": "IX",
+              "title": "The Preachers of Death",
+              "order": 19
+            },
+            {
+              "file": "discourse-10.json",
+              "n": 10,
+              "roman": "X",
+              "title": "War and Warriors",
+              "order": 20
+            },
+            {
+              "file": "discourse-11.json",
+              "n": 11,
+              "roman": "XI",
+              "title": "The New Idol",
+              "order": 21
+            },
+            {
+              "file": "discourse-12.json",
+              "n": 12,
+              "roman": "XII",
+              "title": "The Flies in the Market-Place",
+              "order": 22
+            },
+            {
+              "file": "discourse-13.json",
+              "n": 13,
+              "roman": "XIII",
+              "title": "Chastity",
+              "order": 23
+            },
+            {
+              "file": "discourse-14.json",
+              "n": 14,
+              "roman": "XIV",
+              "title": "The Friend",
+              "order": 24
+            },
+            {
+              "file": "discourse-15.json",
+              "n": 15,
+              "roman": "XV",
+              "title": "The Thousand and One Goals",
+              "order": 25
+            },
+            {
+              "file": "discourse-16.json",
+              "n": 16,
+              "roman": "XVI",
+              "title": "Neighbour-Love",
+              "order": 26
+            },
+            {
+              "file": "discourse-17.json",
+              "n": 17,
+              "roman": "XVII",
+              "title": "The Way of the Creating One",
+              "order": 27
+            },
+            {
+              "file": "discourse-18.json",
+              "n": 18,
+              "roman": "XVIII",
+              "title": "Old and Young Women",
+              "order": 28
+            },
+            {
+              "file": "discourse-19.json",
+              "n": 19,
+              "roman": "XIX",
+              "title": "The Bite of the Adder",
+              "order": 29
+            },
+            {
+              "file": "discourse-20.json",
+              "n": 20,
+              "roman": "XX",
+              "title": "Child and Marriage",
+              "order": 30
+            },
+            {
+              "file": "discourse-21.json",
+              "n": 21,
+              "roman": "XXI",
+              "title": "Voluntary Death",
+              "order": 31
+            },
+            {
+              "file": "discourse-22.json",
+              "n": 22,
+              "roman": "XXII",
+              "title": "The Bestowing Virtue",
+              "order": 32
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "roman": "II",
+      "books": [
+        {
+          "roman": "",
+          "title": "Second Part",
+          "chapters": [
+            {
+              "file": "discourse-23.json",
+              "n": 23,
+              "roman": "XXIII",
+              "title": "The Child with the Mirror",
+              "order": 33
+            },
+            {
+              "file": "discourse-24.json",
+              "n": 24,
+              "roman": "XXIV",
+              "title": "In the Happy Isles",
+              "order": 34
+            },
+            {
+              "file": "discourse-25.json",
+              "n": 25,
+              "roman": "XXV",
+              "title": "The Pitiful",
+              "order": 35
+            },
+            {
+              "file": "discourse-26.json",
+              "n": 26,
+              "roman": "XXVI",
+              "title": "The Priests",
+              "order": 36
+            },
+            {
+              "file": "discourse-27.json",
+              "n": 27,
+              "roman": "XXVII",
+              "title": "The Virtuous",
+              "order": 37
+            },
+            {
+              "file": "discourse-28.json",
+              "n": 28,
+              "roman": "XXVIII",
+              "title": "The Rabble",
+              "order": 38
+            },
+            {
+              "file": "discourse-29.json",
+              "n": 29,
+              "roman": "XXIX",
+              "title": "The Tarantulas",
+              "order": 39
+            },
+            {
+              "file": "discourse-30.json",
+              "n": 30,
+              "roman": "XXX",
+              "title": "The Famous Wise Ones",
+              "order": 40
+            },
+            {
+              "file": "discourse-31.json",
+              "n": 31,
+              "roman": "XXXI",
+              "title": "The Night-Song",
+              "order": 41
+            },
+            {
+              "file": "discourse-32.json",
+              "n": 32,
+              "roman": "XXXII",
+              "title": "The Dance-Song",
+              "order": 42
+            },
+            {
+              "file": "discourse-33.json",
+              "n": 33,
+              "roman": "XXXIII",
+              "title": "The Grave-Song",
+              "order": 43
+            },
+            {
+              "file": "discourse-34.json",
+              "n": 34,
+              "roman": "XXXIV",
+              "title": "Self-Surpassing",
+              "order": 44
+            },
+            {
+              "file": "discourse-35.json",
+              "n": 35,
+              "roman": "XXXV",
+              "title": "The Sublime Ones",
+              "order": 45
+            },
+            {
+              "file": "discourse-36.json",
+              "n": 36,
+              "roman": "XXXVI",
+              "title": "The Land of Culture",
+              "order": 46
+            },
+            {
+              "file": "discourse-37.json",
+              "n": 37,
+              "roman": "XXXVII",
+              "title": "Immaculate Perception",
+              "order": 47
+            },
+            {
+              "file": "discourse-38.json",
+              "n": 38,
+              "roman": "XXXVIII",
+              "title": "Scholars",
+              "order": 48
+            },
+            {
+              "file": "discourse-39.json",
+              "n": 39,
+              "roman": "XXXIX",
+              "title": "Poets",
+              "order": 49
+            },
+            {
+              "file": "discourse-40.json",
+              "n": 40,
+              "roman": "XL",
+              "title": "Great Events",
+              "order": 50
+            },
+            {
+              "file": "discourse-41.json",
+              "n": 41,
+              "roman": "XLI",
+              "title": "The Soothsayer",
+              "order": 51
+            },
+            {
+              "file": "discourse-42.json",
+              "n": 42,
+              "roman": "XLII",
+              "title": "Redemption",
+              "order": 52
+            },
+            {
+              "file": "discourse-43.json",
+              "n": 43,
+              "roman": "XLIII",
+              "title": "Manly Prudence",
+              "order": 53
+            },
+            {
+              "file": "discourse-44.json",
+              "n": 44,
+              "roman": "XLIV",
+              "title": "The Stillest Hour",
+              "order": 54
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "roman": "III",
+      "books": [
+        {
+          "roman": "",
+          "title": "Third Part",
+          "chapters": [
+            {
+              "file": "discourse-45.json",
+              "n": 45,
+              "roman": "XLV",
+              "title": "The Wanderer",
+              "order": 55
+            },
+            {
+              "file": "discourse-46.json",
+              "n": 46,
+              "roman": "XLVI",
+              "title": "The Vision and the Enigma",
+              "order": 56
+            },
+            {
+              "file": "discourse-47.json",
+              "n": 47,
+              "roman": "XLVII",
+              "title": "Involuntary Bliss",
+              "order": 57
+            },
+            {
+              "file": "discourse-48.json",
+              "n": 48,
+              "roman": "XLVIII",
+              "title": "Before Sunrise",
+              "order": 58
+            },
+            {
+              "file": "discourse-49.json",
+              "n": 49,
+              "roman": "XLIX",
+              "title": "The Bedwarfing Virtue",
+              "order": 59
+            },
+            {
+              "file": "discourse-50.json",
+              "n": 50,
+              "roman": "L",
+              "title": "On the Olive-Mount",
+              "order": 60
+            },
+            {
+              "file": "discourse-51.json",
+              "n": 51,
+              "roman": "LI",
+              "title": "On Passing-by",
+              "order": 61
+            },
+            {
+              "file": "discourse-52.json",
+              "n": 52,
+              "roman": "LII",
+              "title": "The Apostates",
+              "order": 62
+            },
+            {
+              "file": "discourse-53.json",
+              "n": 53,
+              "roman": "LIII",
+              "title": "The Return Home",
+              "order": 63
+            },
+            {
+              "file": "discourse-54.json",
+              "n": 54,
+              "roman": "LIV",
+              "title": "The Three Evil Things",
+              "order": 64
+            },
+            {
+              "file": "discourse-55.json",
+              "n": 55,
+              "roman": "LV",
+              "title": "The Spirit of Gravity",
+              "order": 65
+            },
+            {
+              "file": "discourse-56.json",
+              "n": 56,
+              "roman": "LVI",
+              "title": "Old and New Tables",
+              "order": 66
+            },
+            {
+              "file": "discourse-57.json",
+              "n": 57,
+              "roman": "LVII",
+              "title": "The Convalescent",
+              "order": 67
+            },
+            {
+              "file": "discourse-58.json",
+              "n": 58,
+              "roman": "LVIII",
+              "title": "The Great Longing",
+              "order": 68
+            },
+            {
+              "file": "discourse-59.json",
+              "n": 59,
+              "roman": "LIX",
+              "title": "The Second Dance-Song",
+              "order": 69
+            },
+            {
+              "file": "discourse-60.json",
+              "n": 60,
+              "roman": "LX",
+              "title": "The Seven Seals",
+              "order": 70
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "roman": "IV",
+      "books": [
+        {
+          "roman": "",
+          "title": "Fourth and Last Part",
+          "chapters": [
+            {
+              "file": "discourse-61.json",
+              "n": 61,
+              "roman": "LXI",
+              "title": "The Honey Sacrifice",
+              "order": 71
+            },
+            {
+              "file": "discourse-62.json",
+              "n": 62,
+              "roman": "LXII",
+              "title": "The Cry of Distress",
+              "order": 72
+            },
+            {
+              "file": "discourse-63.json",
+              "n": 63,
+              "roman": "LXIII",
+              "title": "Talk with the Kings",
+              "order": 73
+            },
+            {
+              "file": "discourse-64.json",
+              "n": 64,
+              "roman": "LXIV",
+              "title": "The Leech",
+              "order": 74
+            },
+            {
+              "file": "discourse-65.json",
+              "n": 65,
+              "roman": "LXV",
+              "title": "The Magician",
+              "order": 75
+            },
+            {
+              "file": "discourse-66.json",
+              "n": 66,
+              "roman": "LXVI",
+              "title": "Out of Service",
+              "order": 76
+            },
+            {
+              "file": "discourse-67.json",
+              "n": 67,
+              "roman": "LXVII",
+              "title": "The Ugliest Man",
+              "order": 77
+            },
+            {
+              "file": "discourse-68.json",
+              "n": 68,
+              "roman": "LXVIII",
+              "title": "The Voluntary Beggar",
+              "order": 78
+            },
+            {
+              "file": "discourse-69.json",
+              "n": 69,
+              "roman": "LXIX",
+              "title": "The Shadow",
+              "order": 79
+            },
+            {
+              "file": "discourse-70.json",
+              "n": 70,
+              "roman": "LXX",
+              "title": "Noontide",
+              "order": 80
+            },
+            {
+              "file": "discourse-71.json",
+              "n": 71,
+              "roman": "LXXI",
+              "title": "The Greeting",
+              "order": 81
+            },
+            {
+              "file": "discourse-72.json",
+              "n": 72,
+              "roman": "LXXII",
+              "title": "The Supper",
+              "order": 82
+            },
+            {
+              "file": "discourse-73.json",
+              "n": 73,
+              "roman": "LXXIII",
+              "title": "The Higher Man",
+              "order": 83
+            },
+            {
+              "file": "discourse-74.json",
+              "n": 74,
+              "roman": "LXXIV",
+              "title": "The Song of Melancholy",
+              "order": 84
+            },
+            {
+              "file": "discourse-75.json",
+              "n": 75,
+              "roman": "LXXV",
+              "title": "Science",
+              "order": 85
+            },
+            {
+              "file": "discourse-76.json",
+              "n": 76,
+              "roman": "LXXVI",
+              "title": "Among Daughters of the Desert",
+              "order": 86
+            },
+            {
+              "file": "discourse-77.json",
+              "n": 77,
+              "roman": "LXXVII",
+              "title": "The Awakening",
+              "order": 87
+            },
+            {
+              "file": "discourse-78.json",
+              "n": 78,
+              "roman": "LXXVIII",
+              "title": "The Ass-Festival",
+              "order": 88
+            },
+            {
+              "file": "discourse-79.json",
+              "n": 79,
+              "roman": "LXXIX",
+              "title": "The Drunken Song",
+              "order": 89
+            },
+            {
+              "file": "discourse-80.json",
+              "n": 80,
+              "roman": "LXXX",
+              "title": "The Sign",
+              "order": 90
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

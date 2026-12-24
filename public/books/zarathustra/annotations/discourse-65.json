@@ -1,0 +1,86 @@
+{
+  "chapter": "discourse-65.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "quote": "Recondite",
+      "anchor": "p3",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Hidden or difficult to understand. The magician addresses the unknown power that seems to pursue him."
+    },
+    {
+      "id": "n02",
+      "quote": "huntsman",
+      "anchor": "p3",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The singer casts himself as the quarry of a god who takes pleasure in pursuing and tormenting him."
+    },
+    {
+      "id": "n03",
+      "quote": "hangman-God",
+      "anchor": "p5",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The tormentor is also the singer’s only companion. He asks for the return of the very pain he has begged to escape."
+    },
+    {
+      "id": "n04",
+      "quote": "stage-player",
+      "anchor": "p12",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The scene of suffering turns out to be a performance. Zarathustra reacts to the discovery with anger and laughter."
+    },
+    {
+      "id": "n05",
+      "quote": "PENITENT IN SPIRIT",
+      "anchor": "p19",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A person who repents. The actor says he was playing a poet whose powers of invention have turned against him."
+    },
+    {
+      "id": "n06",
+      "quote": "bad false coiner",
+      "anchor": "p25",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A maker of counterfeit money. Zarathustra suspects that even the magician’s confession could be another performance."
+    },
+    {
+      "id": "n07",
+      "quote": "not GREAT",
+      "anchor": "p30",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The moment of weariness with his own art gives the magician a chance to speak honestly about himself."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Nietzsche · German text",
+      "url": "https://www.nietzschesource.org/eKGWB/Za-IV"
+    },
+    {
+      "label": "Thomas Common · English text",
+      "url": "https://www.gutenberg.org/cache/epub/1998/pg1998-images.html#link2H_4_0073"
+    }
+  ]
+}

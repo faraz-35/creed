@@ -1,0 +1,66 @@
+{
+  "chapter": "discourse-62.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "quote": "soothsayer",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A person who predicts the future. This is the voice of exhaustion from Part II, where everything seemed empty and already done."
+    },
+    {
+      "id": "n02",
+      "quote": "messmate",
+      "anchor": "p3",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Someone with whom one shares meals. The guest is familiar even though his message disturbs the host."
+    },
+    {
+      "id": "n03",
+      "quote": "PITY",
+      "anchor": "p5",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The soothsayer calls pity Zarathustra’s last sin because the urge to relieve distress could draw him away from the work he has been waiting to begin."
+    },
+    {
+      "id": "n04",
+      "quote": "THE HIGHER MAN",
+      "anchor": "p8",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The cry sounds like the voice of one person. The speaker goes to look for the person whose need he hears."
+    },
+    {
+      "id": "n05",
+      "quote": "scath",
+      "anchor": "p20",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Harm or injury. Zarathustra accepts responsibility for the stranger’s safety in his territory."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Nietzsche · German text",
+      "url": "https://www.nietzschesource.org/eKGWB/Za-IV"
+    },
+    {
+      "label": "Thomas Common · English text",
+      "url": "https://www.gutenberg.org/cache/epub/1998/pg1998-images.html#link2H_4_0070"
+    }
+  ]
+}

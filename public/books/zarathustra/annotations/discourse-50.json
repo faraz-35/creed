@@ -1,0 +1,66 @@
+{
+  "chapter": "discourse-50.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "quote": "olive-mount",
+      "anchor": "p3",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The Mount of Olives is the setting of Jesus’ prayer before his arrest in the Gospels. Zarathustra finds a sunny place of refuge from winter."
+    },
+    {
+      "id": "n02",
+      "quote": "stifleth",
+      "anchor": "p16",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Suppresses or muffles. The winter sky hides its own sun, teaching the speaker how to conceal his warmth."
+    },
+    {
+      "id": "n03",
+      "quote": "swallowed gold",
+      "anchor": "p28",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The person who carries something precious inside may be torn apart by those who want to extract it."
+    },
+    {
+      "id": "n04",
+      "quote": "stilts",
+      "anchor": "p29",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "An exaggerated display of height can disguise the real extent of one’s reach."
+    },
+    {
+      "id": "n05",
+      "quote": "flight FROM",
+      "anchor": "p38",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The contrast turns on the reason for seeking solitude. One person escapes the world through illness and another escapes the illness of the world."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Nietzsche · German text",
+      "url": "https://www.nietzschesource.org/eKGWB/Za-III"
+    },
+    {
+      "label": "Thomas Common · English text",
+      "url": "https://www.gutenberg.org/cache/epub/1998/pg1998-images.html#link2H_4_0057"
+    }
+  ]
+}

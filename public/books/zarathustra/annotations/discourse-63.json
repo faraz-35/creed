@@ -1,0 +1,76 @@
+{
+  "chapter": "discourse-63.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "quote": "Two kings",
+      "anchor": "p2",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The joke is that two kings have only one donkey between them. The number of supposed fools seems to exceed the number of animals."
+    },
+    {
+      "id": "n02",
+      "quote": "Noah’s ark",
+      "anchor": "p10",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Genesis 6–9 tells how Noah preserved many kinds of animals through the flood. The king uses the crowded ark as an insult to a mixed society."
+    },
+    {
+      "id": "n03",
+      "quote": "pomp",
+      "anchor": "p12",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Ceremonial display. The kings dislike the gap between their inherited symbols of authority and their actual position."
+    },
+    {
+      "id": "n04",
+      "quote": "Y-E-A",
+      "anchor": "p28",
+      "placement": "inline",
+      "type": "foreign",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The German donkey’s bray, I-A, sounds like ja, meaning yes. Common spells it out as the English affirmation “yea.”"
+    },
+    {
+      "id": "n05",
+      "quote": "Sybil",
+      "anchor": "p29",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A Sibyl was an ancient prophetic woman. The mock prophecy gives a pagan voice to a complaint about Rome and the rise of Christianity."
+    },
+    {
+      "id": "n06",
+      "quote": "halloweth",
+      "anchor": "p35",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Makes holy. The kings quote the discourse on war and hear in it a summons to recover their ancestors’ courage."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Nietzsche · German text",
+      "url": "https://www.nietzschesource.org/eKGWB/Za-IV"
+    },
+    {
+      "label": "Thomas Common · English text",
+      "url": "https://www.gutenberg.org/cache/epub/1998/pg1998-images.html#link2H_4_0071"
+    }
+  ]
+}

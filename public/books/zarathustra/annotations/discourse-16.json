@@ -1,0 +1,46 @@
+{
+  "chapter": "discourse-16.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "quote": "neighbour-love",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The command to love your neighbor as yourself appears in Leviticus 19 and Matthew 22. Zarathustra asks what happens when the person obeying it cannot bear their own company."
+    },
+    {
+      "id": "n02",
+      "quote": "furthest love",
+      "anchor": "p4",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Care for future possibilities can direct present action even when no one nearby recognizes its value."
+    },
+    {
+      "id": "n03",
+      "quote": "sponge",
+      "anchor": "p16",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "An overflowing friend needs someone capable of receiving a gift. The image recalls Zarathustra’s appeal to the sun."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Nietzsche · German text",
+      "url": "https://www.nietzschesource.org/eKGWB/Za-I"
+    },
+    {
+      "label": "Thomas Common · English text",
+      "url": "https://www.gutenberg.org/cache/epub/1998/pg1998-images.html#link2H_4_0021"
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "chapter": "discourse-28.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "quote": "rabble",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A contemptuous term for a crowd. Zarathustra’s disgust at other people threatens his ability to enjoy life itself."
+    },
+    {
+      "id": "n02",
+      "quote": "well of delight",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The same water that seemed poisoned below can be enjoyed again at the source."
+    },
+    {
+      "id": "n03",
+      "quote": "wings",
+      "anchor": "p20",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The speaker asks whether his disgust gave him the power to rise above it."
+    },
+    {
+      "id": "n04",
+      "quote": "snowflakes in June",
+      "anchor": "p25",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A lingering chill in the season of warmth represents the persistence of his earlier distaste."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Nietzsche · German text",
+      "url": "https://www.nietzschesource.org/eKGWB/Za-II"
+    },
+    {
+      "label": "Thomas Common · English text",
+      "url": "https://www.gutenberg.org/cache/epub/1998/pg1998-images.html#link2H_4_0034"
+    }
+  ]
+}

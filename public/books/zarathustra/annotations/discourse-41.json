@@ -1,0 +1,56 @@
+{
+  "chapter": "discourse-41.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "quote": "All is empty",
+      "anchor": "p2",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The soothsayer’s refrain makes every possible action look futile because nothing seems new or worth choosing."
+    },
+    {
+      "id": "n02",
+      "quote": "glass coffins",
+      "anchor": "p18",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Life has become a collection of dead specimens to be guarded and observed."
+    },
+    {
+      "id": "n03",
+      "quote": "peals of laughter",
+      "anchor": "p29",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The sound that bursts out of the coffin interrupts the dream of death’s complete victory."
+    },
+    {
+      "id": "n04",
+      "quote": "sepulchres",
+      "anchor": "p9",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Tombs or burial chambers. The disciple interprets the laughter as Zarathustra’s power to disturb the guardians of dead things."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Nietzsche · German text",
+      "url": "https://www.nietzschesource.org/eKGWB/Za-II"
+    },
+    {
+      "label": "Thomas Common · English text",
+      "url": "https://www.gutenberg.org/cache/epub/1998/pg1998-images.html#link2H_4_0047"
+    }
+  ]
+}

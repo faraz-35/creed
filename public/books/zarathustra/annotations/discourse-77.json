@@ -1,0 +1,87 @@
+{
+  "chapter": "discourse-77.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "quote": "bait",
+      "anchor": "p11",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Zarathustra thinks the guests have taken the bait set out in the first discourse of Part IV. Their laughter seems to confirm his success."
+    },
+    {
+      "id": "n02",
+      "quote": "CONVALESCENTS",
+      "anchor": "p18",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "People recovering from illness. Their host takes the disappearance of shame and disgust as signs of recovery."
+    },
+    {
+      "id": "n03",
+      "quote": "Amen!",
+      "anchor": "p23",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The prayer echoes the praise of God in Revelation 7. The assembly directs it to the donkey."
+    },
+    {
+      "id": "n04",
+      "quote": "form of a servant",
+      "anchor": "p25",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Philippians 2 describes Christ taking the form of a servant. The donkey carries actual burdens."
+    },
+    {
+      "id": "n05",
+      "quote": "brayed YE-A",
+      "anchor": "p24",
+      "placement": "page",
+      "type": "context",
+      "confidence": "certain",
+      "spoiler": false,
+      "title": "The ass’s litany",
+      "note": "A litany is a prayer in which a congregation repeats a response. Here the donkey supplies the same bray after every statement.\n\nThe sound resembles the German word for yes. The guests turn the teacher’s invitation to affirm life into the worship of an animal that can say nothing else."
+    },
+    {
+      "id": "n06",
+      "quote": "own image",
+      "anchor": "p31",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Genesis 1 describes humanity as created in God’s image. The worshippers use the world’s stupidity to infer the nature of its creator."
+    },
+    {
+      "id": "n07",
+      "quote": "little children",
+      "anchor": "p35",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Mark 10 describes Jesus welcoming children. Here even mischievous boys who lure the donkey away receive its assent."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Nietzsche · German text",
+      "url": "https://www.nietzschesource.org/eKGWB/Za-IV"
+    },
+    {
+      "label": "Thomas Common · English text",
+      "url": "https://www.gutenberg.org/cache/epub/1998/pg1998-images.html#link2H_4_0085"
+    }
+  ]
+}

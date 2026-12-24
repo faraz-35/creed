@@ -1,0 +1,76 @@
+{
+  "chapter": "discourse-52.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "quote": "apostates",
+      "anchor": "p17",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "People who abandon a former belief. These apostates have abandoned their independence by returning to religious faith."
+    },
+    {
+      "id": "n02",
+      "quote": "pusillanimous",
+      "anchor": "p17",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Timid or lacking courage. Some cannot even admit that they have changed sides."
+    },
+    {
+      "id": "n03",
+      "quote": "withered",
+      "anchor": "p2",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The fading leaves represent the early enthusiasm of people who have lost their nerve."
+    },
+    {
+      "id": "n04",
+      "quote": "little children",
+      "anchor": "p26",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Matthew 18 calls for becoming like children. Here the wish to return to childhood becomes a plea for comfort."
+    },
+    {
+      "id": "n05",
+      "quote": "Gods, but no God",
+      "anchor": "p47",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The gods laugh at the claim that one jealous god alone deserves worship. Their laughter destroys them."
+    },
+    {
+      "id": "n06",
+      "quote": "ear let him hear",
+      "anchor": "p48",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A formula from the Gospels and Revelation. The mock sermon invites the reader to hear the joke about divine authority."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Nietzsche · German text",
+      "url": "https://www.nietzschesource.org/eKGWB/Za-III"
+    },
+    {
+      "label": "Thomas Common · English text",
+      "url": "https://www.gutenberg.org/cache/epub/1998/pg1998-images.html#link2H_4_0059"
+    }
+  ]
+}

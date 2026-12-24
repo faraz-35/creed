@@ -1,0 +1,56 @@
+{
+  "chapter": "discourse-72.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "quote": "wine",
+      "anchor": "p7",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The soothsayer’s thirst brings the discussion down to the practical question of what everyone will drink."
+    },
+    {
+      "id": "n02",
+      "quote": "man doth not live by bread alone",
+      "anchor": "p9",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "In Matthew 4, Jesus answers the tempter by quoting Deuteronomy 8. Zarathustra supplies a comic alternative to the word of God by offering lamb."
+    },
+    {
+      "id": "n03",
+      "quote": "sage",
+      "anchor": "p10",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "An aromatic herb used in cooking. The word also means a wise person, a fitting seasoning for a gathering of philosophers."
+    },
+    {
+      "id": "n04",
+      "quote": "moderate poverty",
+      "anchor": "p14",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The guest discovers that a modest life in the mountains can still include a carefully prepared meal."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Nietzsche · German text",
+      "url": "https://www.nietzschesource.org/eKGWB/Za-IV"
+    },
+    {
+      "label": "Thomas Common · English text",
+      "url": "https://www.gutenberg.org/cache/epub/1998/pg1998-images.html#link2H_4_0080"
+    }
+  ]
+}

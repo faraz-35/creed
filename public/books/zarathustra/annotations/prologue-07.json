@@ -1,0 +1,36 @@
+{
+  "chapter": "prologue-07.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "quote": "catch of fish",
+      "anchor": "p2",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Jesus calls his disciples fishers of people in Matthew 4. Zarathustra’s first attempt to win followers has yielded a dead companion."
+    },
+    {
+      "id": "n02",
+      "quote": "buffoon",
+      "anchor": "p3",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A chance encounter with a clown can decide the course of a life. The speaker is looking for a purpose large enough to answer that vulnerability."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Nietzsche · German text",
+      "url": "https://www.nietzschesource.org/eKGWB/Za-I"
+    },
+    {
+      "label": "Thomas Common · English text",
+      "url": "https://www.gutenberg.org/cache/epub/1998/pg1998-images.html#link2H_4_0004"
+    }
+  ]
+}

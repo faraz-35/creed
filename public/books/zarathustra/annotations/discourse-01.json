@@ -1,0 +1,77 @@
+{
+  "chapter": "discourse-01.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "quote": "metamorphoses",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Transformations of form. The three animals and the child mark successive changes in what the spirit can do."
+    },
+    {
+      "id": "n02",
+      "quote": "camel",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The camel willingly takes on heavy burdens. The first test of strength is the capacity to bear difficult demands."
+    },
+    {
+      "id": "n03",
+      "quote": "Thou shalt",
+      "anchor": "p14",
+      "placement": "page",
+      "type": "context",
+      "confidence": "certain",
+      "spoiler": false,
+      "title": "The dragon’s scales",
+      "note": "Each scale bears a command with the authority of a long tradition. The dragon claims that every possible value has already been established.\n\nThe lion answers with “I will.” Its victory makes room for a new choice."
+    },
+    {
+      "id": "n04",
+      "quote": "holy Nay",
+      "anchor": "p20",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The lion needs the power to refuse even what it once held sacred. That refusal alone cannot produce a new value."
+    },
+    {
+      "id": "n05",
+      "quote": "forgetfulness",
+      "anchor": "p24",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The child can start a game without having to justify every move against the old rules. Forgetting makes a fresh beginning possible."
+    },
+    {
+      "id": "n06",
+      "quote": "Pied Cow",
+      "anchor": "p27",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Pied means marked with patches of different colors. This is the name of the town where Zarathustra gives his early teachings."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Nietzsche · German text",
+      "url": "https://www.nietzschesource.org/eKGWB/Za-I"
+    },
+    {
+      "label": "Thomas Common · English text",
+      "url": "https://www.gutenberg.org/cache/epub/1998/pg1998-images.html#link2H_4_0006"
+    }
+  ]
+}

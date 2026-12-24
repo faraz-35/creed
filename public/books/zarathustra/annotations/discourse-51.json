@@ -1,0 +1,56 @@
+{
+  "chapter": "discourse-51.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "quote": "newspapers",
+      "anchor": "p7",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The old practice of making paper from rags gives the mockery of the city’s public language a literal basis."
+    },
+    {
+      "id": "n02",
+      "quote": "mine ape",
+      "anchor": "p32",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The fool imitates Zarathustra’s style of contempt. His imitation forces the teacher to distinguish their motives."
+    },
+    {
+      "id": "n03",
+      "quote": "VENGEANCE",
+      "anchor": "p34",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The fool’s hatred comes from being denied the recognition he wanted from the city."
+    },
+    {
+      "id": "n04",
+      "quote": "PASS BY",
+      "anchor": "p40",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The alternative to endless denunciation is to move on when one can no longer love the place."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Nietzsche · German text",
+      "url": "https://www.nietzschesource.org/eKGWB/Za-III"
+    },
+    {
+      "label": "Thomas Common · English text",
+      "url": "https://www.gutenberg.org/cache/epub/1998/pg1998-images.html#link2H_4_0058"
+    }
+  ]
+}

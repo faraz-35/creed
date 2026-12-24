@@ -1,0 +1,56 @@
+{
+  "chapter": "discourse-11.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "quote": "coldest",
+      "anchor": "p3",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The state speaks in the voice of a living people while claiming their loyalty for an institution."
+    },
+    {
+      "id": "n02",
+      "quote": "stolen teeth",
+      "anchor": "p9",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Borrowed moral language gives the state a way to threaten those whose values it claims to represent."
+    },
+    {
+      "id": "n03",
+      "quote": "regulating finger of God",
+      "anchor": "p13",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The state claims divine authority for its own commands. The title’s idol asks to be worshipped like a god."
+    },
+    {
+      "id": "n04",
+      "quote": "CEASETH",
+      "anchor": "p33",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The rainbow beyond the state marks a possible passage to other ways of living."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Nietzsche · German text",
+      "url": "https://www.nietzschesource.org/eKGWB/Za-I"
+    },
+    {
+      "label": "Thomas Common · English text",
+      "url": "https://www.gutenberg.org/cache/epub/1998/pg1998-images.html#link2H_4_0016"
+    }
+  ]
+}

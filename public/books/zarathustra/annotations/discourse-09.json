@@ -1,0 +1,56 @@
+{
+  "chapter": "discourse-09.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "quote": "yellow ones",
+      "anchor": "p3",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "likely",
+      "spoiler": false,
+      "note": "The colors evoke the saffron robes of Buddhist monks and the black clothing of Christian clergy. Zarathustra also finds the same attitude outside religious life."
+    },
+    {
+      "id": "n02",
+      "quote": "consumptive",
+      "anchor": "p6",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Wasting away, especially from tuberculosis. The term becomes a metaphor for a spirit losing its appetite for life."
+    },
+    {
+      "id": "n03",
+      "quote": "Life is only suffering",
+      "anchor": "p13",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A polemical echo of Buddhist teaching about suffering and of Schopenhauer’s pessimism. The formulation belongs to the preacher in this passage."
+    },
+    {
+      "id": "n04",
+      "quote": "rough labour",
+      "anchor": "p20",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Constant activity can serve the same purpose as withdrawal by leaving no time to experience life attentively."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Nietzsche · German text",
+      "url": "https://www.nietzschesource.org/eKGWB/Za-I"
+    },
+    {
+      "label": "Thomas Common · English text",
+      "url": "https://www.gutenberg.org/cache/epub/1998/pg1998-images.html#link2H_4_0014"
+    }
+  ]
+}

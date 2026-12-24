@@ -1,0 +1,88 @@
+{
+  "chapter": "prologue-01.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "quote": "Zarathustra",
+      "anchor": "p1",
+      "placement": "page",
+      "type": "context",
+      "confidence": "certain",
+      "spoiler": false,
+      "title": "The name of the prophet",
+      "note": "Zarathustra is the Iranian name of the religious teacher known in Greek as Zoroaster. Nietzsche borrows his name for a fictional speaker who challenges inherited ideas of good and evil.\n\nIn Ecce Homo, Nietzsche explains the choice by crediting the ancient prophet with making moral conflict central to the cosmos. He imagines that same prophet leading the reversal."
+    },
+    {
+      "id": "n02",
+      "quote": "thirty years old",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Luke 3 describes Jesus as about thirty when he begins his public work. Zarathustra begins a decade of solitude at that age."
+    },
+    {
+      "id": "n03",
+      "quote": "spake",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Spoke. Common uses the rhythms and older English forms of the King James Bible throughout the book."
+    },
+    {
+      "id": "n04",
+      "quote": "overflow",
+      "anchor": "p4",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The sun’s abundance needs someone to receive it. Zarathustra discovers the same need in himself."
+    },
+    {
+      "id": "n05",
+      "quote": "fain",
+      "anchor": "p6",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Gladly or willingly."
+    },
+    {
+      "id": "n06",
+      "quote": "nether-world",
+      "anchor": "p7",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The world below, traditionally the realm of the dead. The setting sun lights a place hidden from the observer."
+    },
+    {
+      "id": "n07",
+      "quote": "down-going",
+      "anchor": "p12",
+      "placement": "page",
+      "type": "context",
+      "confidence": "certain",
+      "spoiler": false,
+      "title": "The double meaning of descent",
+      "note": "The German Untergang can mean a sunset, a descent or a downfall. Zarathustra leaves the heights to meet people below and risks losing the life he has made for himself.\n\nThe image returns in the prologue’s fourth section, where going down becomes part of crossing over."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Nietzsche · German text",
+      "url": "https://www.nietzschesource.org/eKGWB/Za-I"
+    },
+    {
+      "label": "Thomas Common · English text",
+      "url": "https://www.gutenberg.org/cache/epub/1998/pg1998-images.html#link2H_4_0004"
+    }
+  ]
+}
