@@ -12,12 +12,312 @@
       "spoiler": false
     },
     {
+      "id": "a10",
+      "quote": "forlorn",
+      "anchor": "l1",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Abandoned, lonely or miserable.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a11",
+      "quote": "Ye",
+      "anchor": "l2",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "You, originally plural.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a12",
+      "quote": "behoves",
+      "anchor": "l5",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Was or is necessary, proper or fitting.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a9",
+      "quote": "Bolgia",
+      "anchor": "l6",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "One ditch or pouch of Malebolge. The plural is bolge.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a13",
+      "quote": "abide",
+      "anchor": "l6",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Remain, wait or endure.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a14",
+      "quote": "crag",
+      "anchor": "l8",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A steep, rugged rock.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a15",
+      "quote": "o’er",
+      "anchor": "l9",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Over.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a16",
+      "quote": "plumb",
+      "anchor": "l9",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Straight down vertically, as measured by a weighted line.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a17",
+      "quote": "art",
+      "anchor": "l10",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Are, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a18",
+      "quote": "thou",
+      "anchor": "l10",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "You, when addressing one person.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a19",
+      "quote": "showest",
+      "anchor": "l10",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Show, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a20",
+      "quote": "doth",
+      "anchor": "l12",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Does.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a21",
+      "quote": "thy",
+      "anchor": "l12",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Your or yours, addressing one person.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a22",
+      "quote": "livid",
+      "anchor": "l14",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Bluish or bruised in colour, or furious.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
       "id": "a1",
       "quote": "Saint John",
       "anchor": "l17",
       "placement": "inline",
       "type": "allusion",
       "note": "Florence’s Baptistery. Holes for baptism give Dante a familiar measure for the pits occupied headfirst by churchmen.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a23",
+      "quote": "undeceive",
+      "anchor": "l21",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Free someone from a mistaken belief.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a24",
+      "quote": "transgressor",
+      "anchor": "l23",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A violation of a law or a person who violates it.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a25",
+      "quote": "Wherefore",
+      "anchor": "l26",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Why or for what reason.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a26",
+      "quote": "asunder",
+      "anchor": "l27",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Apart, into separate pieces.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a27",
+      "quote": "wont",
+      "anchor": "l28",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Accustomed or customary.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a28",
+      "quote": "wilt",
+      "anchor": "l34",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Will, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a29",
+      "quote": "thee",
+      "anchor": "l34",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "You, as the object of an action or preposition.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a30",
+      "quote": "knowest",
+      "anchor": "l38",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Know.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a31",
+      "quote": "knowest",
+      "anchor": "l39",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Know.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a32",
+      "quote": "Straightway",
+      "anchor": "l40",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Immediately.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a33",
+      "quote": "haunch",
+      "anchor": "l43",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "The hip and upper thigh.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a34",
+      "quote": "Whoe’er",
+      "anchor": "l46",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Whoever.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a35",
+      "quote": "standest",
+      "anchor": "l46",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Stand, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a36",
+      "quote": "doleful",
+      "anchor": "l47",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Grief, sorrow or mournfulness.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a37",
+      "quote": "canst",
+      "anchor": "l48",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Can, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a38",
+      "quote": "Dost",
+      "anchor": "l52",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Do, with “thou.”",
       "confidence": "certain",
       "spoiler": false
     },
@@ -32,12 +332,372 @@
       "spoiler": false
     },
     {
+      "id": "a39",
+      "quote": "satiate",
+      "anchor": "l55",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Satisfy fully, especially an appetite.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a40",
+      "quote": "didst",
+      "anchor": "l56",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Did, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a41",
+      "quote": "woe",
+      "anchor": "l57",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Great sorrow or misery.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a42",
+      "quote": "bemocked",
+      "anchor": "l60",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Made a laughingstock.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a43",
+      "quote": "straightway",
+      "anchor": "l61",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Immediately.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a44",
+      "quote": "thinkest",
+      "anchor": "l62",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Think, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a45",
+      "quote": "Whereat",
+      "anchor": "l64",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "At which or in response to which.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a46",
+      "quote": "lamentation",
+      "anchor": "l65",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "To mourn or an expression of grief.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a47",
+      "quote": "wantest",
+      "anchor": "l66",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Want, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a48",
+      "quote": "carest",
+      "anchor": "l67",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Care, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a49",
+      "quote": "hast",
+      "anchor": "l68",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Have, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a6",
+      "quote": "She-bear",
+      "anchor": "l70",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "The Orsini family name recalls the Italian word for bear. Pope Nicholas III describes his pursuit of wealth for his relatives.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a50",
+      "quote": "simony",
+      "anchor": "l74",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Buying or selling sacred offices or privileges.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a51",
+      "quote": "fissure",
+      "anchor": "l75",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A narrow split or crack.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a52",
+      "quote": "wast",
+      "anchor": "l77",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Was, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a53",
+      "quote": "tow’rds",
+      "anchor": "l83",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Towards.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a54",
+      "quote": "befits",
+      "anchor": "l84",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Is proper or suitable for.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a5",
+      "quote": "New Jason",
+      "anchor": "l85",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "In 2 Maccabees Jason bought the high priesthood. Dante compares him to Clement V, elected with French support.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a55",
+      "quote": "pliant",
+      "anchor": "l86",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Flexible or easily bent.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a7",
+      "quote": "Matthias",
+      "anchor": "l94",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "The apostle chosen by lot to replace Judas in Acts 1.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a56",
+      "quote": "Unto",
+      "anchor": "l96",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "To or towards.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a8",
+      "quote": "Charles",
+      "anchor": "l99",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Charles of Anjou. Pope Nicholas III was said to have opposed him after a failed marriage negotiation.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a57",
+      "quote": "valiant",
+      "anchor": "l99",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Brave or courage.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a58",
+      "quote": "reverence",
+      "anchor": "l101",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Deep respect or honour.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a59",
+      "quote": "hadst",
+      "anchor": "l102",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Had, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a60",
+      "quote": "gladsome",
+      "anchor": "l102",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Joyful.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a61",
+      "quote": "avarice",
+      "anchor": "l104",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Excessive desire to acquire or keep wealth.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a62",
+      "quote": "afflicts",
+      "anchor": "l104",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Causes suffering or distress.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a4",
+      "quote": "Evangelist",
+      "anchor": "l106",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "John, traditionally credited with Revelation. The woman seated on the waters in Revelation 17 becomes an image of church corruption.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a63",
+      "quote": "sitteth",
+      "anchor": "l107",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Sits.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a64",
+      "quote": "idolater",
+      "anchor": "l113",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Someone who worships an idol.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
       "id": "a3",
       "quote": "Constantine",
       "anchor": "l115",
       "placement": "inline",
       "type": "allusion",
       "note": "A document known as the Donation of Constantine purported to give the western empire to the papacy. Dante accepted its authenticity. It was later exposed as a forgery.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a65",
+      "quote": "dower",
+      "anchor": "l116",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Property or wealth connected with marriage.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a66",
+      "quote": "sooth",
+      "anchor": "l121",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Truth. “In sooth” means “in truth.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a67",
+      "quote": "burden",
+      "anchor": "l130",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A load to carry.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a68",
+      "quote": "crag",
+      "anchor": "l131",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A steep, rugged rock.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a69",
+      "quote": "Thence",
+      "anchor": "l133",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "From that place or time.",
       "confidence": "certain",
       "spoiler": false
     }

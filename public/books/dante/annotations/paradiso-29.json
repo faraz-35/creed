@@ -12,6 +12,126 @@
       "spoiler": false
     },
     {
+      "id": "a8",
+      "quote": "Ram",
+      "anchor": "l2",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Aries, opposite Libra, the Scales. The two signs mark the balance between day and night.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a9",
+      "quote": "zenith",
+      "anchor": "l4",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "The point directly overhead.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a10",
+      "quote": "equipoise",
+      "anchor": "l5",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A state of balance.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a11",
+      "quote": "girdle",
+      "anchor": "l5",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Encircle or fasten. A girdle is a belt.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a12",
+      "quote": "o’ercome",
+      "anchor": "l9",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Overcame or overcome.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a13",
+      "quote": "thou",
+      "anchor": "l11",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "You, when addressing one person.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a14",
+      "quote": "dost",
+      "anchor": "l11",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Do, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a7",
+      "quote": "Ubi",
+      "anchor": "l12",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Latin for “where.” Here it signifies the place or fixed point that holds the heavens together.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a15",
+      "quote": "unto",
+      "anchor": "l13",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "To or towards.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a3",
+      "quote": "Subsisto",
+      "anchor": "l15",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Latin for “I subsist” or “I exist in my own right.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a16",
+      "quote": "resplendency",
+      "anchor": "l15",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Brilliance or shining splendidly.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a17",
+      "quote": "torpid",
+      "anchor": "l19",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Inactive or sluggish.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
       "id": "a1",
       "quote": "Form",
       "anchor": "l22",
@@ -22,12 +142,552 @@
       "spoiler": false
     },
     {
+      "id": "a18",
+      "quote": "E’en",
+      "anchor": "l24",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Even.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a19",
+      "quote": "triform",
+      "anchor": "l28",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Having three forms or divided into three parts.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a20",
+      "quote": "wherein",
+      "anchor": "l33",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "In which or in what respect.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a21",
+      "quote": "potentiality",
+      "anchor": "l34",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "The capacity to become something.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a22",
+      "quote": "potentiality",
+      "anchor": "l35",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "The capacity to become something.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a23",
+      "quote": "Shalt",
+      "anchor": "l42",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Shall, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a24",
+      "quote": "lookest",
+      "anchor": "l42",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Look, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a25",
+      "quote": "thereat",
+      "anchor": "l42",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "At that or in response to it.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a26",
+      "quote": "seeth",
+      "anchor": "l43",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Sees.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a27",
+      "quote": "thy",
+      "anchor": "l48",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Your or yours, addressing one person.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a28",
+      "quote": "art",
+      "anchor": "l52",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A skill, craft or technique.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a29",
+      "quote": "discernest",
+      "anchor": "l53",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Discern, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a30",
+      "quote": "accursed",
+      "anchor": "l55",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Under a curse or condemned.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a31",
+      "quote": "hast",
+      "anchor": "l56",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Have, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a32",
+      "quote": "burden",
+      "anchor": "l57",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A load to carry.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a33",
+      "quote": "beholdest",
+      "anchor": "l58",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "See or look upon.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a34",
+      "quote": "steadfast",
+      "anchor": "l63",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Firm and unwavering.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a35",
+      "quote": "thee",
+      "anchor": "l64",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "You, as the object of an action or preposition.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a36",
+      "quote": "consistory",
+      "anchor": "l67",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A formal council, especially of church officials.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a37",
+      "quote": "mayst",
+      "anchor": "l68",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "May, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a38",
+      "quote": "doth",
+      "anchor": "l72",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Does.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a39",
+      "quote": "countenance",
+      "anchor": "l76",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Face or expression. As a verb, allow.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a40",
+      "quote": "jocund",
+      "anchor": "l77",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Cheerful and merry.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a41",
+      "quote": "wherefrom",
+      "anchor": "l78",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "From which place or source.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a42",
+      "quote": "transporteth",
+      "anchor": "l86",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Transports.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a43",
+      "quote": "thereof",
+      "anchor": "l87",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Of it or of them.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a44",
+      "quote": "disdain",
+      "anchor": "l89",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Contempt or to regard as beneath consideration.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a45",
+      "quote": "striveth",
+      "anchor": "l94",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Strives.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
       "id": "a2",
       "quote": "preachers",
       "anchor": "l96",
       "placement": "inline",
       "type": "idea",
       "note": "Beatrice turns from angels to people who claim to teach about them. Entertaining inventions can crowd out the Gospel.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a46",
+      "quote": "Evangel",
+      "anchor": "l96",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "The Gospel or relating to it.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a47",
+      "quote": "sayeth",
+      "anchor": "l97",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Says.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a48",
+      "quote": "interpose",
+      "anchor": "l98",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Put between or intervene.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a49",
+      "quote": "whence",
+      "anchor": "l101",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "From where or from what source.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a6",
+      "quote": "Lapi",
+      "anchor": "l103",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Lapo and Bindo were common Florentine names. Beatrice compares their abundance with the number of fanciful stories told from pulpits.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a50",
+      "quote": "pulpit",
+      "anchor": "l105",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A raised stand for a preacher.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a51",
+      "quote": "enkindle",
+      "anchor": "l113",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Set alight or arouse.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a52",
+      "quote": "Evangel",
+      "anchor": "l114",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "The Gospel or relating to it.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a53",
+      "quote": "cowl",
+      "anchor": "l118",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A monk’s hood.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a4",
+      "quote": "Anthony",
+      "anchor": "l124",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Saint Anthony the Abbot. The pig refers to the practice of raising animals for the religious order named for him.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a54",
+      "quote": "thine",
+      "anchor": "l128",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Your or yours, addressing one person.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a55",
+      "quote": "forthwith",
+      "anchor": "l128",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Immediately.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a56",
+      "quote": "notest",
+      "anchor": "l133",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Note, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a5",
+      "quote": "Daniel",
+      "anchor": "l134",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Daniel 7 describes thousands serving God. Beatrice explains the number as an expression of immense magnitude.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a57",
+      "quote": "wilt",
+      "anchor": "l134",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Will, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a58",
+      "quote": "determinate",
+      "anchor": "l135",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Clearly defined or fixed.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a59",
+      "quote": "therein",
+      "anchor": "l137",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "In that place or thing.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a60",
+      "quote": "wherewith",
+      "anchor": "l138",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "With which or by what means.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a61",
+      "quote": "inasmuch",
+      "anchor": "l139",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "To the extent that or since.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a62",
+      "quote": "conceptive",
+      "anchor": "l139",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Capable of conceiving or forming an idea.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a63",
+      "quote": "followeth",
+      "anchor": "l140",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Follows.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a65",
+      "quote": "fervid",
+      "anchor": "l141",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Intensely passionate.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a66",
+      "quote": "tepid",
+      "anchor": "l141",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Lukewarm.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a67",
+      "quote": "behold",
+      "anchor": "l142",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Saw, see or look at.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a68",
+      "quote": "amplitude",
+      "anchor": "l142",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Breadth, size or extent.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a69",
+      "quote": "hath",
+      "anchor": "l143",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Has.",
       "confidence": "certain",
       "spoiler": false
     }

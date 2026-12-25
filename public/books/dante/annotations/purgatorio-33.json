@@ -2,12 +2,532 @@
   "chapter": "purgatorio-33.json",
   "annotations": [
     {
+      "id": "a10",
+      "quote": "psalmody",
+      "anchor": "l2",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "The singing of psalms.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a11",
+      "quote": "countenance",
+      "anchor": "l5",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Face or expression. As a verb, allow.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a12",
+      "quote": "uprisen",
+      "anchor": "l8",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Risen or rose up.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a4",
+      "quote": "Modicum",
+      "anchor": "l10",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "“A little while and you will not see me, and again a little while and you will see me.” Christ’s promise in John 16:16.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a13",
+      "quote": "predilect",
+      "anchor": "l11",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Especially loved or favoured.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a14",
+      "quote": "beckoning",
+      "anchor": "l14",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Signalled by a gesture to come closer.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a15",
+      "quote": "sage",
+      "anchor": "l15",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A wise person, often Virgil in this poem.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a16",
+      "quote": "smote",
+      "anchor": "l18",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Struck or afflicted.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a17",
+      "quote": "thee",
+      "anchor": "l20",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "You, as the object of an action or preposition.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a18",
+      "quote": "thou",
+      "anchor": "l21",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "You, when addressing one person.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a19",
+      "quote": "mayst",
+      "anchor": "l21",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "May, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a20",
+      "quote": "dost",
+      "anchor": "l23",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Do, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a21",
+      "quote": "unto",
+      "anchor": "l25",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "To or towards.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a22",
+      "quote": "befell",
+      "anchor": "l28",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Happened to someone.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a23",
+      "quote": "thereunto",
+      "anchor": "l30",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "To that.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a24",
+      "quote": "Henceforward",
+      "anchor": "l32",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "From now on.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a25",
+      "quote": "sop",
+      "anchor": "l36",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A morsel dipped in liquid. A Florentine belief held that eating such a morsel on a victim’s grave could protect the killer from revenge. Beatrice rejects the idea.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a26",
+      "quote": "Whence",
+      "anchor": "l39",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "From where or from what source.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
       "id": "a0",
       "quote": "Five-hundred",
       "anchor": "l43",
       "placement": "inline",
       "type": "idea",
       "note": "The Roman numerals DXV can be rearranged as DVX, Latin for leader. The identity of the promised reformer is uncertain.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a27",
+      "quote": "slay",
+      "anchor": "l44",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Killed or kill.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a28",
+      "quote": "peradventure",
+      "anchor": "l46",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Perhaps.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a6",
+      "quote": "Themis",
+      "anchor": "l47",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "The goddess of justice whose oracle told the survivors of a flood to cast their mother’s bones behind them.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a7",
+      "quote": "Sphinx",
+      "anchor": "l47",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "The monster who challenged travellers to solve a riddle and killed those who failed.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a29",
+      "quote": "intellect",
+      "anchor": "l48",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "The faculty of understanding or reasoning.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a3",
+      "quote": "Naiades",
+      "anchor": "l49",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Water nymphs. Dante follows a variant of Ovid in which they solve the Sphinx’s riddle.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a30",
+      "quote": "whene’er",
+      "anchor": "l55",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Whenever.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a31",
+      "quote": "writest",
+      "anchor": "l55",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Write.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a32",
+      "quote": "hast",
+      "anchor": "l56",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Have, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a33",
+      "quote": "blasphemy",
+      "anchor": "l59",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Insulting what is sacred.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a34",
+      "quote": "offendeth",
+      "anchor": "l59",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Offends.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a35",
+      "quote": "Thy",
+      "anchor": "l64",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Your or yours, addressing one person.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a36",
+      "quote": "deem",
+      "anchor": "l64",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Think or judge.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a9",
+      "quote": "Elsa",
+      "anchor": "l68",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "A Tuscan river whose mineral deposits can form a crust around objects.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a5",
+      "quote": "Pyramus",
+      "anchor": "l69",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "In Ovid the blood of the lovers darkens the fruit of a mulberry tree.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a37",
+      "quote": "interdict",
+      "anchor": "l71",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A prohibition, especially a church ban.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a38",
+      "quote": "wouldst",
+      "anchor": "l72",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Would, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a39",
+      "quote": "thine",
+      "anchor": "l73",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Your or yours, addressing one person.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a40",
+      "quote": "intellect",
+      "anchor": "l73",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "The faculty of understanding or reasoning.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a41",
+      "quote": "doth",
+      "anchor": "l75",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Does.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a42",
+      "quote": "cinct",
+      "anchor": "l78",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Girded or encircled.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a43",
+      "quote": "borne",
+      "anchor": "l78",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Carried or endured.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a44",
+      "quote": "signet",
+      "anchor": "l79",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A small seal, often in a ring.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a45",
+      "quote": "wherefore",
+      "anchor": "l82",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Why or for what reason.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a46",
+      "quote": "behold",
+      "anchor": "l88",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Saw, see or look at.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a47",
+      "quote": "art",
+      "anchor": "l94",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Are, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a8",
+      "quote": "Lethe",
+      "anchor": "l96",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "The river of forgetfulness. Its waters belong to a different part of Dante’s universe.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a48",
+      "quote": "oblivion",
+      "anchor": "l98",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Forgetfulness.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a49",
+      "quote": "befitting",
+      "anchor": "l101",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Is proper or suitable for.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a50",
+      "quote": "coruscant",
+      "anchor": "l103",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Sparkling, to flash or a flash of light.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a51",
+      "quote": "meridian",
+      "anchor": "l104",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "The north–south line through a place, used to determine local noon.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a52",
+      "quote": "cometh",
+      "anchor": "l106",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Comes.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a53",
+      "quote": "escort",
+      "anchor": "l107",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A guide or companion who goes with someone.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a54",
+      "quote": "frigid",
+      "anchor": "l111",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Extremely cold.",
       "confidence": "certain",
       "spoiler": false
     },
@@ -22,12 +542,122 @@
       "spoiler": false
     },
     {
+      "id": "a55",
+      "quote": "Methought",
+      "anchor": "l113",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "It seemed to me.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a56",
+      "quote": "’twas",
+      "anchor": "l118",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "It was.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a57",
+      "quote": "oftentimes",
+      "anchor": "l125",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Often.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
       "id": "a2",
       "quote": "Eunoe",
       "anchor": "l127",
       "placement": "inline",
       "type": "allusion",
       "note": "A name formed from Greek words for good and mind. The water revives the memory of good deeds before the ascent.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a59",
+      "quote": "yonder",
+      "anchor": "l127",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Over there, at some distance.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a60",
+      "quote": "rises",
+      "anchor": "l127",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Rises.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a61",
+      "quote": "maketh",
+      "anchor": "l130",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Makes.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a62",
+      "quote": "draught",
+      "anchor": "l138",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A drink, a pull or a current of air.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a63",
+      "quote": "ne’er",
+      "anchor": "l138",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Never.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a64",
+      "quote": "satiate",
+      "anchor": "l138",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Satisfy fully, especially an appetite.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a65",
+      "quote": "inasmuch",
+      "anchor": "l139",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "To the extent that or since.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a66",
+      "quote": "canticle",
+      "anchor": "l140",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A song or a major division of this poem.",
       "confidence": "certain",
       "spoiler": false
     }

@@ -2,12 +2,12 @@
   "chapter": "purgatorio-21.json",
   "annotations": [
     {
-      "id": "a0",
-      "quote": "Titus",
-      "anchor": "l82",
+      "id": "a7",
+      "quote": "ne’er",
+      "anchor": "l1",
       "placement": "inline",
-      "type": "allusion",
-      "note": "The Roman commander whose army destroyed Jerusalem’s Temple in 70 CE. His name dates the speaker’s earthly life.",
+      "type": "vocab",
+      "note": "Never.",
       "confidence": "certain",
       "spoiler": false
     },
@@ -22,6 +22,176 @@
       "spoiler": false
     },
     {
+      "id": "a8",
+      "quote": "besought",
+      "anchor": "l3",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Beg or plead earnestly. Besought is the past tense.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a9",
+      "quote": "travail",
+      "anchor": "l4",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Hard labour or suffering, especially in childbirth.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a10",
+      "quote": "writeth",
+      "anchor": "l7",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Writes.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a11",
+      "quote": "sepulchral",
+      "anchor": "l9",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Relating to a tomb, a tomb or burial.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a12",
+      "quote": "shade",
+      "anchor": "l10",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A spirit of the dead, or a shadow.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a13",
+      "quote": "prostrate",
+      "anchor": "l11",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Lying face down, often in worship.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a14",
+      "quote": "spake",
+      "anchor": "l12",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Spoke.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a15",
+      "quote": "thereto",
+      "anchor": "l15",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "To that.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a16",
+      "quote": "Thereon",
+      "anchor": "l16",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "On that.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a17",
+      "quote": "Thee",
+      "anchor": "l17",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "You, as the object of an action or preposition.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a18",
+      "quote": "doth",
+      "anchor": "l18",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Does.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a19",
+      "quote": "ye",
+      "anchor": "l20",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "You, originally plural.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a20",
+      "quote": "shades",
+      "anchor": "l20",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A spirit of the dead, or a shadow.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a21",
+      "quote": "thou",
+      "anchor": "l22",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "You, when addressing one person.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a22",
+      "quote": "shalt",
+      "anchor": "l24",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Shall, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a23",
+      "quote": "spinneth",
+      "anchor": "l25",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Spins.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a24",
+      "quote": "distaff",
+      "anchor": "l26",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A rod holding fibres for spinning thread.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
       "id": "a2",
       "quote": "Clotho",
       "anchor": "l27",
@@ -32,12 +202,412 @@
       "spoiler": false
     },
     {
+      "id": "a25",
+      "quote": "thy",
+      "anchor": "l28",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Your or yours, addressing one person.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a26",
+      "quote": "Whence",
+      "anchor": "l31",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "From where or from what source.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a27",
+      "quote": "knowest",
+      "anchor": "l34",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Know.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a28",
+      "quote": "Erewhile",
+      "anchor": "l35",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A little while ago.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a29",
+      "quote": "Naught",
+      "anchor": "l40",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Nothing.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a30",
+      "quote": "aught",
+      "anchor": "l42",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Anything.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a31",
+      "quote": "receiveth",
+      "anchor": "l44",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Receives.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a33",
+      "quote": "hoar-frost",
+      "anchor": "l47",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "White crystals of ice deposited on a cold surface.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a6",
+      "quote": "Thaumas",
+      "anchor": "l50",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Father of Iris, the personification of the rainbow. The comparison concerns the appearance of a sign in the sky.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a34",
+      "quote": "coruscation",
+      "anchor": "l50",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Sparkling, to flash or a flash of light.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a35",
+      "quote": "rises",
+      "anchor": "l52",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Rises.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a36",
+      "quote": "spake",
+      "anchor": "l53",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Spoke.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a37",
+      "quote": "Whereon",
+      "anchor": "l54",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "On which.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a38",
+      "quote": "Vicar",
+      "anchor": "l54",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A representative acting with another’s authority.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a39",
+      "quote": "perchance",
+      "anchor": "l55",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Perhaps.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a40",
+      "quote": "aloft",
+      "anchor": "l60",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Up in the air or high above.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a41",
+      "quote": "volition",
+      "anchor": "l69",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "The act or power of choosing.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a42",
+      "quote": "Unto",
+      "anchor": "l72",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "To or towards.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a43",
+      "quote": "wherefore",
+      "anchor": "l78",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Why or for what reason.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a44",
+      "quote": "wast",
+      "anchor": "l79",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Was, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a45",
+      "quote": "hast",
+      "anchor": "l80",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Have, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a0",
+      "quote": "Titus",
+      "anchor": "l82",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "The Roman commander whose army destroyed Jerusalem’s Temple in 70 CE. His name dates the speaker’s earthly life.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a4",
+      "quote": "Thoulousian",
+      "anchor": "l89",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Dante thought Statius came from Toulouse. The Roman poet was born in Naples.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a46",
+      "quote": "myrtle",
+      "anchor": "l90",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A fragrant evergreen sacred to Venus.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a5",
+      "quote": "Achilles",
+      "anchor": "l92",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "The Greek warrior of the Iliad. Medieval accounts describe his death through a plot involving love for the Trojan princess Polyxena.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a47",
+      "quote": "burden",
+      "anchor": "l93",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A load to carry.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a48",
+      "quote": "ardour",
+      "anchor": "l94",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Intense eagerness or passion.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a49",
+      "quote": "Whereby",
+      "anchor": "l96",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "By which means.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
       "id": "a3",
       "quote": "Aeneid",
       "anchor": "l97",
       "placement": "inline",
       "type": "allusion",
       "note": "The speaker is Statius, author of the Thebaid. He calls Virgil’s epic the source of his own poetic life without recognizing its author.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a50",
+      "quote": "ere",
+      "anchor": "l102",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Before.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a51",
+      "quote": "Whereat",
+      "anchor": "l110",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "At which or in response to which.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a52",
+      "quote": "mayst",
+      "anchor": "l112",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "May, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a53",
+      "quote": "consummate",
+      "anchor": "l112",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Complete or bring to fulfilment.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a55",
+      "quote": "solicitude",
+      "anchor": "l120",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Anxious concern or attentive care.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a56",
+      "quote": "peradventure",
+      "anchor": "l121",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Perhaps.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a57",
+      "quote": "marvellest",
+      "anchor": "l121",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Marvell, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a58",
+      "quote": "didst",
+      "anchor": "l125",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Did, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a59",
+      "quote": "art",
+      "anchor": "l132",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Are, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a60",
+      "quote": "beholdest",
+      "anchor": "l132",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "See or look upon.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a61",
+      "quote": "canst",
+      "anchor": "l133",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Can, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a62",
+      "quote": "disremember",
+      "anchor": "l135",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Forget.",
       "confidence": "certain",
       "spoiler": false
     }

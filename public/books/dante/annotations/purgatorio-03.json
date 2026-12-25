@@ -2,6 +2,126 @@
   "chapter": "purgatorio-03.json",
   "annotations": [
     {
+      "id": "a10",
+      "quote": "Inasmuch",
+      "anchor": "l1",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "To the extent that or since.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a11",
+      "quote": "asunder",
+      "anchor": "l2",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Apart, into separate pieces.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a12",
+      "quote": "o’er",
+      "anchor": "l2",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Over.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a13",
+      "quote": "whither",
+      "anchor": "l3",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "To what place or destination.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a14",
+      "quote": "unto",
+      "anchor": "l4",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "To or towards.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a15",
+      "quote": "thee",
+      "anchor": "l9",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "You, as the object of an action or preposition.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a16",
+      "quote": "hitherto",
+      "anchor": "l12",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Up to this point.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a17",
+      "quote": "tow’rds",
+      "anchor": "l15",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Towards.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a18",
+      "quote": "beheld",
+      "anchor": "l20",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Saw, see or look at.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a5",
+      "quote": "Comforter",
+      "anchor": "l22",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Virgil. The single shadow on the ground has made Dante fear that his companion has disappeared.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a19",
+      "quote": "dost",
+      "anchor": "l22",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Do, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a20",
+      "quote": "thou",
+      "anchor": "l22",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "You, when addressing one person.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
       "id": "a0",
       "quote": "Naples",
       "anchor": "l27",
@@ -12,12 +132,432 @@
       "spoiler": false
     },
     {
+      "id": "a3",
+      "quote": "Brundusium",
+      "anchor": "l27",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Brindisi, where Virgil died in 19 BCE. His remains were taken to Naples.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a21",
+      "quote": "ta’en",
+      "anchor": "l27",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Taken.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a22",
+      "quote": "impedeth",
+      "anchor": "l30",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Obstructs.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a23",
+      "quote": "hopeth",
+      "anchor": "l34",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Hopes.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a24",
+      "quote": "illimitable",
+      "anchor": "l35",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Without limits.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a25",
+      "quote": "Substance",
+      "anchor": "l36",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "In medieval philosophy, a thing that exists in its own right, underlying its properties.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a9",
+      "quote": "Quia",
+      "anchor": "l37",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Latin for “that” or “because.” Virgil asks mortals to accept that something is so when they cannot explain why.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a26",
+      "quote": "ye",
+      "anchor": "l38",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "You, originally plural.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a8",
+      "quote": "Plato",
+      "anchor": "l43",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Student of Socrates and teacher of Aristotle. His dialogues explore knowledge, virtue and the soul.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a7",
+      "quote": "Lerici",
+      "anchor": "l49",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Lerici and La Turbie mark the ends of a rugged coastal stretch of the Italian and French Riviera.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a27",
+      "quote": "’Twixt",
+      "anchor": "l49",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Between.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a28",
+      "quote": "knoweth",
+      "anchor": "l52",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Knows.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a29",
+      "quote": "goeth",
+      "anchor": "l54",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Goes.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a30",
+      "quote": "throng",
+      "anchor": "l58",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A crowd or to crowd around.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a31",
+      "quote": "thine",
+      "anchor": "l61",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Your or yours, addressing one person.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a32",
+      "quote": "Behold",
+      "anchor": "l62",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Saw, see or look at.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a33",
+      "quote": "steadfast",
+      "anchor": "l66",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Firm and unwavering.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a34",
+      "quote": "thy",
+      "anchor": "l66",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Your or yours, addressing one person.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a35",
+      "quote": "wherefore",
+      "anchor": "l84",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Why or for what reason.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a36",
+      "quote": "thereupon",
+      "anchor": "l85",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Immediately after that or as a result.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a37",
+      "quote": "gait",
+      "anchor": "l87",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A way of walking.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a39",
+      "quote": "Whereby",
+      "anchor": "l96",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "By which means.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a40",
+      "quote": "cleft",
+      "anchor": "l96",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A split or opening.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a41",
+      "quote": "thereat",
+      "anchor": "l97",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "At that or in response to it.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a42",
+      "quote": "Doth",
+      "anchor": "l99",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Does.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a43",
+      "quote": "surmount",
+      "anchor": "l99",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Overcome or climb over.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a44",
+      "quote": "Whoe’er",
+      "anchor": "l103",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Whoever.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a45",
+      "quote": "art",
+      "anchor": "l103",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Are, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a46",
+      "quote": "e’er",
+      "anchor": "l105",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Ever.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a47",
+      "quote": "tow’rds",
+      "anchor": "l106",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Towards.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
       "id": "a1",
       "quote": "Manfredi",
       "anchor": "l112",
       "placement": "inline",
       "type": "allusion",
       "note": "Manfred, son of Frederick II, died fighting papal forces at Benevento in 1266. Excommunication did not prevent his final repentance.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a49",
+      "quote": "returnest",
+      "anchor": "l114",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Return, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a50",
+      "quote": "beseech",
+      "anchor": "l114",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Beg or plead earnestly. Besought is the past tense.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a51",
+      "quote": "aught",
+      "anchor": "l117",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Anything.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a52",
+      "quote": "hath",
+      "anchor": "l122",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Has.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a6",
+      "quote": "Clement",
+      "anchor": "l125",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Pope Clement IV. Manfred says the pope sent the bishop of Cosenza to remove his body.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a4",
+      "quote": "Benevento",
+      "anchor": "l128",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "The battle of 1266 where Manfred fell to the forces of Charles of Anjou.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a53",
+      "quote": "cairn",
+      "anchor": "l129",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A pile of stones marking a place.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a54",
+      "quote": "moveth",
+      "anchor": "l130",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Moves.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a55",
+      "quote": "malison",
+      "anchor": "l133",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Accursed or a curse.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a56",
+      "quote": "contumacy",
+      "anchor": "l136",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Stubborn defiance of authority.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a57",
+      "quote": "penitent",
+      "anchor": "l137",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A person who regrets wrongdoing and seeks forgiveness.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a58",
+      "quote": "hast",
+      "anchor": "l142",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Have, with “thou.”",
       "confidence": "certain",
       "spoiler": false
     },

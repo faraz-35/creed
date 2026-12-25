@@ -2,22 +2,122 @@
   "chapter": "inferno-33.json",
   "annotations": [
     {
-      "id": "a0",
-      "quote": "Branca",
-      "anchor": "l137",
+      "id": "a17",
+      "quote": "repast",
+      "anchor": "l1",
       "placement": "inline",
-      "type": "allusion",
-      "note": "A Genoese noble accused of arranging the death of his father-in-law at a feast. His apparent life on earth tests Alberigo’s explanation of this zone.",
+      "type": "vocab",
+      "note": "A meal.",
       "confidence": "certain",
       "spoiler": false
     },
     {
-      "id": "a1",
-      "quote": "hunger did",
-      "anchor": "l75",
+      "id": "a18",
+      "quote": "Thou",
+      "anchor": "l4",
       "placement": "inline",
-      "type": "allusion",
-      "note": "Ugolino’s last sentence can mean that starvation killed him where grief had failed. It has also prompted a darker reading about eating the dead. He never spells out which.",
+      "type": "vocab",
+      "note": "You, when addressing one person.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a19",
+      "quote": "wilt",
+      "anchor": "l4",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Will, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a20",
+      "quote": "ere",
+      "anchor": "l6",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Before.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a21",
+      "quote": "infamy",
+      "anchor": "l8",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Disgrace or a reputation for wrongdoing.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a22",
+      "quote": "gnaw",
+      "anchor": "l8",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Bite repeatedly.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a23",
+      "quote": "shalt",
+      "anchor": "l9",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Shall, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a24",
+      "quote": "art",
+      "anchor": "l10",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Are, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a25",
+      "quote": "hast",
+      "anchor": "l11",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Have, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a26",
+      "quote": "Florentine",
+      "anchor": "l11",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A person from Florence or belonging to Florence.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a27",
+      "quote": "seemest",
+      "anchor": "l12",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Seem, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a28",
+      "quote": "thee",
+      "anchor": "l12",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "You, as the object of an action or preposition.",
       "confidence": "certain",
       "spoiler": false
     },
@@ -32,6 +132,36 @@
       "spoiler": false
     },
     {
+      "id": "a9",
+      "quote": "Ruggieri",
+      "anchor": "l14",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Archbishop Ruggieri degli Ubaldini of Pisa. He turned against Ugolino and imprisoned him with his family.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a29",
+      "quote": "canst",
+      "anchor": "l19",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Can, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a30",
+      "quote": "mew",
+      "anchor": "l22",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A cage for hawks. Here it is the tower where the prisoners were confined.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
       "id": "a3",
       "quote": "Famine",
       "anchor": "l23",
@@ -42,12 +172,392 @@
       "spoiler": false
     },
     {
-      "id": "a4",
-      "quote": "Ptolomaea",
-      "anchor": "l124",
+      "id": "a31",
+      "quote": "rent",
+      "anchor": "l27",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Tear or torn apart. Rent can also mean payment for use of property.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a32",
+      "quote": "Pisans",
+      "anchor": "l30",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "People from Pisa in Tuscany.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a33",
+      "quote": "gaunt",
+      "anchor": "l31",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Very thin and drawn.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a7",
+      "quote": "Lanfianchi",
+      "anchor": "l32",
       "placement": "inline",
       "type": "allusion",
-      "note": "The zone of treachery to guests. A likely namesake is the Ptolemy who murdered Simon and his sons at a banquet in 1 Maccabees 16.",
+      "note": "A Pisan family involved in the plot against Ugolino, named with the Sismondi and Gualandi.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a8",
+      "quote": "Sismondi",
+      "anchor": "l32",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "One of three Pisan families named as allies of Archbishop Ruggieri against Ugolino.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a34",
+      "quote": "unto",
+      "anchor": "l34",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "To or towards.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a35",
+      "quote": "forespent",
+      "anchor": "l34",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Exhausted or worn out.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a36",
+      "quote": "morrow",
+      "anchor": "l37",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "The following day.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a37",
+      "quote": "weep’st",
+      "anchor": "l42",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Weep.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a38",
+      "quote": "wont",
+      "anchor": "l42",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Accustomed or customary.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a39",
+      "quote": "nigh",
+      "anchor": "l43",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Near or almost.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a40",
+      "quote": "whereat",
+      "anchor": "l47",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "At which or in response to which.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a14",
+      "quote": "Anselm",
+      "anchor": "l50",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "One of Ugolino’s grandsons, imprisoned with him.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a41",
+      "quote": "dost",
+      "anchor": "l51",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Do, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a42",
+      "quote": "doth",
+      "anchor": "l51",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Does.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a43",
+      "quote": "ail",
+      "anchor": "l51",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Trouble or cause pain.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a44",
+      "quote": "thereafter",
+      "anchor": "l53",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "After that.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a45",
+      "quote": "uprose",
+      "anchor": "l60",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Risen or rose up.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a46",
+      "quote": "’twill",
+      "anchor": "l61",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "It will.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a47",
+      "quote": "didst",
+      "anchor": "l62",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Did, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a48",
+      "quote": "obdurate",
+      "anchor": "l66",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Stubborn resistance or hard-heartedness.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a49",
+      "quote": "wherefore",
+      "anchor": "l66",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Why or for what reason.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a50",
+      "quote": "didst",
+      "anchor": "l66",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Did, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a16",
+      "quote": "Gaddo",
+      "anchor": "l67",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "One of Ugolino’s sons. He calls out to his father as he dies.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a51",
+      "quote": "seest",
+      "anchor": "l70",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "See.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a52",
+      "quote": "whence",
+      "anchor": "l72",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "From where or from what source.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a53",
+      "quote": "betook",
+      "anchor": "l72",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Gone or went to a place.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a1",
+      "quote": "hunger did",
+      "anchor": "l75",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Ugolino’s last sentence can mean that starvation killed him where grief had failed. It has also prompted a darker reading about eating the dead. He never spells out which.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a54",
+      "quote": "opprobrium",
+      "anchor": "l79",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Public disgrace or condemnation.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a55",
+      "quote": "thy",
+      "anchor": "l81",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Your or yours, addressing one person.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a11",
+      "quote": "Capraia",
+      "anchor": "l82",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "An island off Tuscany. Dante imagines it and Gorgona blocking the mouth of the Arno.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a56",
+      "quote": "shouldst",
+      "anchor": "l87",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Should, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a12",
+      "quote": "Brigata",
+      "anchor": "l89",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Nino, called the Brigata, was another of Ugolino’s grandsons. Uguccione was a son.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a57",
+      "quote": "visor",
+      "anchor": "l98",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "The face guard of a helmet.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a58",
+      "quote": "Thine",
+      "anchor": "l107",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Your or yours, addressing one person.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a59",
+      "quote": "raineth",
+      "anchor": "l108",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Rains.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a60",
+      "quote": "e’er",
+      "anchor": "l114",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Ever.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a61",
+      "quote": "wouldst",
+      "anchor": "l115",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Would, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a62",
+      "quote": "wast",
+      "anchor": "l116",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Was, with “thou.”",
       "confidence": "certain",
       "spoiler": false
     },
@@ -62,12 +572,202 @@
       "spoiler": false
     },
     {
+      "id": "a4",
+      "quote": "Ptolomaea",
+      "anchor": "l124",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "The zone of treachery to guests. A likely namesake is the Ptolemy who murdered Simon and his sons at a banquet in 1 Maccabees 16.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a63",
+      "quote": "oftentimes",
+      "anchor": "l125",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Often.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a64",
+      "quote": "descendeth",
+      "anchor": "l125",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Descends.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
       "id": "a6",
       "quote": "Atropos",
       "anchor": "l126",
       "placement": "inline",
       "type": "allusion",
       "note": "The Fate who cuts the thread of life. Alberigo claims a soul can arrive here before its earthly thread is cut.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a65",
+      "quote": "mayest",
+      "anchor": "l127",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "May, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a66",
+      "quote": "countenance",
+      "anchor": "l128",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Face or expression. As a verb, allow.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a68",
+      "quote": "cistern",
+      "anchor": "l133",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A tank for storing water.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a69",
+      "quote": "perchance",
+      "anchor": "l134",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Perhaps.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a70",
+      "quote": "yonder",
+      "anchor": "l135",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Over there, at some distance.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a71",
+      "quote": "shade",
+      "anchor": "l135",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A spirit of the dead, or a shadow.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a0",
+      "quote": "Branca",
+      "anchor": "l137",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "A Genoese noble accused of arranging the death of his father-in-law at a feast. His apparent life on earth tests Alberigo’s explanation of this zone.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a13",
+      "quote": "Zanche",
+      "anchor": "l144",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Michael Zanche, a Sardinian official associated with Logudoro. His son-in-law Branca d’Oria was accused of murdering him.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a15",
+      "quote": "Michel",
+      "anchor": "l144",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Michael Zanche, the Sardinian official said to have been murdered by Branca d’Oria.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a72",
+      "quote": "stead",
+      "anchor": "l145",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Place or position.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a73",
+      "quote": "kin",
+      "anchor": "l146",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Acquaintances and relatives respectively.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a74",
+      "quote": "hitherward",
+      "anchor": "l148",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "To or towards this place.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a75",
+      "quote": "forthwith",
+      "anchor": "l148",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Immediately.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a76",
+      "quote": "ye",
+      "anchor": "l151",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "You, originally plural.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a77",
+      "quote": "variance",
+      "anchor": "l151",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Disagreement or difference.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a10",
+      "quote": "Cocytus",
+      "anchor": "l156",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "The last infernal river, forming the frozen lake at the bottom of Hell.",
       "confidence": "certain",
       "spoiler": false
     }

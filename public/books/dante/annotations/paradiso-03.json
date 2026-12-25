@@ -2,12 +2,422 @@
   "chapter": "paradiso-03.json",
   "annotations": [
     {
+      "id": "a5",
+      "quote": "erst",
+      "anchor": "l1",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Formerly or before now.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a6",
+      "quote": "bosom",
+      "anchor": "l1",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Chest or heart.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a7",
+      "quote": "beauteous",
+      "anchor": "l2",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Beautiful.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a8",
+      "quote": "unto",
+      "anchor": "l2",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "To or towards.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a9",
+      "quote": "befitting",
+      "anchor": "l5",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Is proper or suitable for.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a10",
+      "quote": "’twixt",
+      "anchor": "l18",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Between.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a11",
+      "quote": "thou",
+      "anchor": "l25",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "You, when addressing one person.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a12",
+      "quote": "thy",
+      "anchor": "l26",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Your or yours, addressing one person.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a13",
+      "quote": "puerile",
+      "anchor": "l26",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Childish.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a14",
+      "quote": "conceit",
+      "anchor": "l26",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A thought, image or conception. It can also mean excessive self-regard.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a15",
+      "quote": "thee",
+      "anchor": "l28",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "You, as the object of an action or preposition.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a16",
+      "quote": "wont",
+      "anchor": "l28",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Accustomed or customary.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a17",
+      "quote": "beholdest",
+      "anchor": "l29",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "See or look upon.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a18",
+      "quote": "giveth",
+      "anchor": "l32",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Gives.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a19",
+      "quote": "shade",
+      "anchor": "l34",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A spirit of the dead, or a shadow.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a20",
+      "quote": "dost",
+      "anchor": "l38",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Do, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a21",
+      "quote": "ne’er",
+      "anchor": "l39",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Never.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a22",
+      "quote": "’twill",
+      "anchor": "l40",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "It will.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a23",
+      "quote": "Whereat",
+      "anchor": "l42",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "At which or in response to which.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a24",
+      "quote": "doth",
+      "anchor": "l43",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Does.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
       "id": "a0",
       "quote": "Piccarda",
       "anchor": "l49",
       "placement": "inline",
       "type": "allusion",
       "note": "Sister of Forese Donati. Removed by force from a convent, she appears among those whose vows were interrupted.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a25",
+      "quote": "shalt",
+      "anchor": "l49",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Shall, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a26",
+      "quote": "Whence",
+      "anchor": "l58",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "From where or from what source.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a27",
+      "quote": "tellest",
+      "anchor": "l62",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Tell, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a28",
+      "quote": "ye",
+      "anchor": "l64",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "You, originally plural.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a29",
+      "quote": "shades",
+      "anchor": "l67",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A spirit of the dead, or a shadow.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a30",
+      "quote": "Thereafter",
+      "anchor": "l68",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "After that.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a31",
+      "quote": "Discordant",
+      "anchor": "l74",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Conflict or lack of harmony.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a32",
+      "quote": "needful",
+      "anchor": "l77",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Necessary.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a33",
+      "quote": "lookest",
+      "anchor": "l78",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Look, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a34",
+      "quote": "Nay",
+      "anchor": "l79",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "No, or a correction of what was just said.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a35",
+      "quote": "blest",
+      "anchor": "l79",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Blessed.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a36",
+      "quote": "Whereby",
+      "anchor": "l81",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "By which means.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a37",
+      "quote": "E’en",
+      "anchor": "l94",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Even.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a38",
+      "quote": "wherein",
+      "anchor": "l95",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "In which or in what respect.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a39",
+      "quote": "o’er",
+      "anchor": "l98",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Over.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a2",
+      "quote": "Spouse",
+      "anchor": "l101",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Christ, to whom a nun understood herself to be joined by her vows.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a40",
+      "quote": "conformeth",
+      "anchor": "l102",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Conforms.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a41",
+      "quote": "cloister",
+      "anchor": "l107",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A monastery or its covered courtyard walk.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a42",
+      "quote": "enkindled",
+      "anchor": "l110",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Set alight or arouse.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a43",
+      "quote": "ta’en",
+      "anchor": "l114",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Taken.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a44",
+      "quote": "wimple",
+      "anchor": "l114",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A cloth covering the head and neck.",
       "confidence": "certain",
       "spoiler": false
     },
@@ -22,12 +432,52 @@
       "spoiler": false
     },
     {
-      "id": "a2",
-      "quote": "Spouse",
-      "anchor": "l101",
+      "id": "a45",
+      "quote": "effulgence",
+      "anchor": "l118",
       "placement": "inline",
       "type": "vocab",
-      "note": "Christ, to whom a nun understood herself to be joined by her vows.",
+      "note": "Brilliant radiance or shining brightly.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a4",
+      "quote": "Suabia",
+      "anchor": "l119",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Swabia, homeland of the Hohenstaufen emperors. Constance married Henry VI and bore Frederick II.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a46",
+      "quote": "puissance",
+      "anchor": "l120",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Power or might.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a47",
+      "quote": "spake",
+      "anchor": "l121",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Spoke.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a3",
+      "quote": "Ave Maria",
+      "anchor": "l122",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "“Hail Mary.” The prayer opens with Gabriel’s greeting in Luke 1.",
       "confidence": "certain",
       "spoiler": false
     }

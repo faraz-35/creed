@@ -2,12 +2,342 @@
   "chapter": "paradiso-11.json",
   "annotations": [
     {
+      "id": "a11",
+      "quote": "Thou",
+      "anchor": "l1",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "You, when addressing one person.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a12",
+      "quote": "insensate",
+      "anchor": "l1",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Without feeling or understanding.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a13",
+      "quote": "thee",
+      "anchor": "l3",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "You, as the object of an action or preposition.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a14",
+      "quote": "thy",
+      "anchor": "l3",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Your or yours, addressing one person.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a15",
+      "quote": "sophistry",
+      "anchor": "l6",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Misleading reasoning that sounds convincing.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a16",
+      "quote": "unto",
+      "anchor": "l13",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "To or towards.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a17",
+      "quote": "effulgence",
+      "anchor": "l16",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Brilliant radiance or shining brightly.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a18",
+      "quote": "apprehend",
+      "anchor": "l21",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Grasp or understand. The noun can also mean anxious anticipation.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a19",
+      "quote": "doubtest",
+      "anchor": "l22",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Doubt, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a20",
+      "quote": "wouldst",
+      "anchor": "l22",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Would, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a21",
+      "quote": "needful",
+      "anchor": "l27",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Necessary.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a22",
+      "quote": "governeth",
+      "anchor": "l28",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Governs.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a23",
+      "quote": "wherein",
+      "anchor": "l29",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "In which or in what respect.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a24",
+      "quote": "ere",
+      "anchor": "l30",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Before.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a25",
+      "quote": "consecrated",
+      "anchor": "l33",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Set apart as sacred.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a26",
+      "quote": "ordain",
+      "anchor": "l35",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Decree, arrange or confer holy orders.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a27",
+      "quote": "behoof",
+      "anchor": "l35",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Benefit or advantage.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a28",
+      "quote": "seraphical",
+      "anchor": "l37",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "An angel of the highest order or relating to one.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a29",
+      "quote": "ardour",
+      "anchor": "l37",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Intense eagerness or passion.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a30",
+      "quote": "cherubical",
+      "anchor": "l39",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Relating to cherubs, a high order of angels.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a10",
+      "quote": "Tupino",
+      "anchor": "l43",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "The Topino river. The landscape between it and a stream associated with the hermit Ubaldo locates Assisi.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a8",
+      "quote": "Perugia",
+      "anchor": "l46",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "The Umbrian city west of Assisi. The hills around Assisi divide its weather from that of nearby towns.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a31",
+      "quote": "yoke",
+      "anchor": "l48",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A wooden bar joining working animals, figuratively a burden or rule.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a32",
+      "quote": "breaketh",
+      "anchor": "l49",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Breaks.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a33",
+      "quote": "speaketh",
+      "anchor": "l52",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Speaks.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
       "id": "a0",
       "quote": "Ascesi",
       "anchor": "l53",
       "placement": "inline",
       "type": "allusion",
       "note": "Assisi, birthplace of Francis. Thomas turns the town into an eastern horizon from which a new sun rises.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a34",
+      "quote": "wrath",
+      "anchor": "l58",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Intense anger.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a35",
+      "quote": "doth",
+      "anchor": "l60",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Does.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a36",
+      "quote": "reft",
+      "anchor": "l64",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Robbed of or torn away.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a37",
+      "quote": "suitor",
+      "anchor": "l66",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Someone seeking a favour or a person’s hand in marriage.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a7",
+      "quote": "Amyclas",
+      "anchor": "l67",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "The poor boatman in Lucan who could sleep safely through civil war because he had nothing to lose.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a38",
+      "quote": "Naught",
+      "anchor": "l67",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Nothing.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a39",
+      "quote": "availed",
+      "anchor": "l67",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Be of use or help.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a41",
+      "quote": "availed",
+      "anchor": "l70",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Be of use or help.",
       "confidence": "certain",
       "spoiler": false
     },
@@ -22,12 +352,262 @@
       "spoiler": false
     },
     {
+      "id": "a42",
+      "quote": "henceforward",
+      "anchor": "l75",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "From now on.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a43",
+      "quote": "concord",
+      "anchor": "l76",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Harmony or agreement.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a9",
+      "quote": "Bernard",
+      "anchor": "l79",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Bernard of Quintavalle, one of the first companions of Francis of Assisi.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a44",
+      "quote": "venerable",
+      "anchor": "l79",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Deserving respect, especially through age.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a45",
+      "quote": "veritable",
+      "anchor": "l82",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Genuine or truth.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a5",
+      "quote": "Sylvester",
+      "anchor": "l83",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "An early companion of Francis who followed his example of renunciation.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a4",
+      "quote": "Bernardone",
+      "anchor": "l89",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Pietro Bernardone, the father whose wealth Francis publicly renounced.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
       "id": "a2",
       "quote": "Innocent",
       "anchor": "l92",
       "placement": "inline",
       "type": "allusion",
       "note": "Pope Innocent III gave early approval to the Franciscan way of life.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a46",
+      "quote": "mendicant",
+      "anchor": "l94",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A beggar or a friar who lives on alms.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a6",
+      "quote": "Honorius",
+      "anchor": "l98",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Pope Honorius III confirmed the Franciscan rule in 1223.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a3",
+      "quote": "Archimandrite",
+      "anchor": "l99",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "A monastic superior. Here the title describes Francis as the leader of his order.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a47",
+      "quote": "Sultan",
+      "anchor": "l101",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A Muslim sovereign. Dante also uses the title for an ancient eastern ruler.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a48",
+      "quote": "tarry",
+      "anchor": "l104",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Delay or remain.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a49",
+      "quote": "’twixt",
+      "anchor": "l106",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Between.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a50",
+      "quote": "bade",
+      "anchor": "l114",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Tell, command or invite. Bade is the past tense.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a51",
+      "quote": "bosom",
+      "anchor": "l115",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Chest or heart.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a52",
+      "quote": "bier",
+      "anchor": "l117",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A frame carrying a corpse.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a53",
+      "quote": "bark",
+      "anchor": "l120",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A small ship or sailing vessel.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a54",
+      "quote": "vagabond",
+      "anchor": "l128",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A wanderer without a settled home.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a55",
+      "quote": "furnish",
+      "anchor": "l132",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Supply or provide.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a56",
+      "quote": "thine",
+      "anchor": "l134",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Your or yours, addressing one person.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a57",
+      "quote": "hath",
+      "anchor": "l134",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Has.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a58",
+      "quote": "shalt",
+      "anchor": "l137",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Shall, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a59",
+      "quote": "rebuke",
+      "anchor": "l138",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A sharp expression of disapproval.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a60",
+      "quote": "lieth",
+      "anchor": "l138",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Lies.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a61",
+      "quote": "strayeth",
+      "anchor": "l139",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Strays.",
       "confidence": "certain",
       "spoiler": false
     }

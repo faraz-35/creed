@@ -2,12 +2,242 @@
   "chapter": "inferno-29.json",
   "annotations": [
     {
+      "id": "a11",
+      "quote": "dost",
+      "anchor": "l4",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Do, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a12",
+      "quote": "thou",
+      "anchor": "l4",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "You, when addressing one person.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a13",
+      "quote": "thy",
+      "anchor": "l5",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Your or yours, addressing one person.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a14",
+      "quote": "shades",
+      "anchor": "l6",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A spirit of the dead, or a shadow.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a15",
+      "quote": "hast",
+      "anchor": "l7",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Have, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a16",
+      "quote": "believest",
+      "anchor": "l8",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Believe, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a17",
+      "quote": "Henceforth",
+      "anchor": "l11",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "From this time on.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a18",
+      "quote": "seest",
+      "anchor": "l12",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "See.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a19",
+      "quote": "hadst",
+      "anchor": "l13",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Had, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a20",
+      "quote": "thereupon",
+      "anchor": "l13",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Immediately after that or as a result.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a21",
+      "quote": "wouldst",
+      "anchor": "l15",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Would, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a22",
+      "quote": "thee",
+      "anchor": "l26",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "You, as the object of an action or preposition.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
       "id": "a0",
       "quote": "Geri",
       "anchor": "l27",
       "placement": "inline",
       "type": "allusion",
       "note": "A relative of Dante whose violent death remained unavenged. The encounter brings the competing demands of family honour and divine judgment very close.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a23",
+      "quote": "wast",
+      "anchor": "l28",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Was, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a5",
+      "quote": "Altaforte",
+      "anchor": "l29",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Hautefort, Bertran de Born’s castle. The name identifies his region.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a24",
+      "quote": "didst",
+      "anchor": "l30",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Did, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a25",
+      "quote": "Conductor",
+      "anchor": "l31",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A guide or leader.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a26",
+      "quote": "disdainful",
+      "anchor": "l34",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Showing contempt.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a27",
+      "quote": "whence",
+      "anchor": "l34",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "From where or from what source.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a28",
+      "quote": "crag",
+      "anchor": "l38",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A steep, rugged rock.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a29",
+      "quote": "cloister",
+      "anchor": "l40",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A monastery or its covered courtyard walk.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a30",
+      "quote": "unto",
+      "anchor": "l42",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "To or towards.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a31",
+      "quote": "barbed",
+      "anchor": "l44",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A backward-facing point that catches when pulled out.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a32",
+      "quote": "Whereat",
+      "anchor": "l45",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "At which or in response to which.",
       "confidence": "certain",
       "spoiler": false
     },
@@ -22,6 +252,66 @@
       "spoiler": false
     },
     {
+      "id": "a33",
+      "quote": "’twixt",
+      "anchor": "l47",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Between.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a34",
+      "quote": "putrescent",
+      "anchor": "l51",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Rotting or decayed.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a35",
+      "quote": "wont",
+      "anchor": "l51",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Accustomed or customary.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a36",
+      "quote": "crag",
+      "anchor": "l53",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A steep, rugged rock.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a37",
+      "quote": "tow’rds",
+      "anchor": "l55",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Towards.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a38",
+      "quote": "infallible",
+      "anchor": "l56",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Incapable of error.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
       "id": "a2",
       "quote": "Aegina",
       "anchor": "l59",
@@ -32,12 +322,332 @@
       "spoiler": false
     },
     {
+      "id": "a39",
+      "quote": "pestilence",
+      "anchor": "l60",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A deadly epidemic.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a40",
+      "quote": "behold",
+      "anchor": "l65",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Saw, see or look at.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a41",
+      "quote": "bespotted",
+      "anchor": "l75",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Marked with spots or stains.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a42",
+      "quote": "o’er",
+      "anchor": "l75",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Over.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a43",
+      "quote": "succour",
+      "anchor": "l81",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Aid or relief in distress.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a44",
+      "quote": "bream",
+      "anchor": "l83",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A freshwater fish.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a45",
+      "quote": "dismail",
+      "anchor": "l85",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Strip off armour.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a46",
+      "quote": "makest",
+      "anchor": "l87",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Make, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a47",
+      "quote": "Latian",
+      "anchor": "l88",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Italian, from the Latin name for the region of Rome.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a48",
+      "quote": "herein",
+      "anchor": "l89",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "In this thing or matter.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a49",
+      "quote": "Latians",
+      "anchor": "l91",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Italian or a person from Italy, from Latium.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a51",
+      "quote": "art",
+      "anchor": "l93",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Are, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a52",
+      "quote": "questionest",
+      "anchor": "l93",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Question, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a53",
+      "quote": "whate’er",
+      "anchor": "l101",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Whatever.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a54",
+      "quote": "wishest",
+      "anchor": "l101",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Wish, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a55",
+      "quote": "’neath",
+      "anchor": "l105",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Beneath.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a56",
+      "quote": "ye",
+      "anchor": "l106",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "You, originally plural.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a57",
+      "quote": "loathsome",
+      "anchor": "l107",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Repulsive.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a10",
+      "quote": "Albert",
+      "anchor": "l110",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Alberto da Siena, said to have had Griffolino burned after being mocked over the promise of flight.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a58",
+      "quote": "conceit",
+      "anchor": "l114",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A thought, image or conception. It can also mean excessive self-regard.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
       "id": "a3",
       "quote": "Daedalus",
       "anchor": "l116",
       "placement": "inline",
       "type": "allusion",
       "note": "The inventor who made wings. Griffolino of Arezzo says he was burnt for failing to teach flight but is punished here for alchemy.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a9",
+      "quote": "Bolgia",
+      "anchor": "l118",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "One ditch or pouch of Malebolge. The plural is bolge.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a59",
+      "quote": "Sienese",
+      "anchor": "l122",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A person from Siena or belonging to Siena.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a7",
+      "quote": "Stricca",
+      "anchor": "l125",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "A Sienese associated with extravagant spending. The praise of his thrift is ironic.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a8",
+      "quote": "Niccolo",
+      "anchor": "l127",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Niccolò dei Salimbeni, credited with extravagant use of cloves in cookery.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a4",
+      "quote": "Abbagliato",
+      "anchor": "l132",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "A nickname meaning dazzled. The speaker names another member of the Sienese circle reputed for lavish spending.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a61",
+      "quote": "doth",
+      "anchor": "l133",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Does.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a63",
+      "quote": "thine",
+      "anchor": "l134",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Your or yours, addressing one person.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a64",
+      "quote": "Tow’rds",
+      "anchor": "l135",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Towards.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a6",
+      "quote": "Capocchio",
+      "anchor": "l136",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "A Florentine alchemist burned at Siena. His skill lay in imitating natural things.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a65",
+      "quote": "shalt",
+      "anchor": "l136",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Shall, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a66",
+      "quote": "shade",
+      "anchor": "l136",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A spirit of the dead, or a shadow.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a67",
+      "quote": "descry",
+      "anchor": "l138",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Make out something at a distance.",
       "confidence": "certain",
       "spoiler": false
     }

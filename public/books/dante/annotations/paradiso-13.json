@@ -2,12 +2,352 @@
   "chapter": "paradiso-13.json",
   "annotations": [
     {
+      "id": "a9",
+      "quote": "steadfast",
+      "anchor": "l3",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Firm and unwavering.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
       "id": "a0",
       "quote": "Wain",
       "anchor": "l7",
       "placement": "inline",
       "type": "allusion",
       "note": "The seven bright stars of the Great Bear, seen as a wagon. Dante builds an imaginary constellation to suggest the two circles.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a10",
+      "quote": "unto",
+      "anchor": "l7",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "To or towards.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a11",
+      "quote": "sufficeth",
+      "anchor": "l8",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Is sufficient.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a12",
+      "quote": "beginneth",
+      "anchor": "l11",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Begins.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a13",
+      "quote": "wont",
+      "anchor": "l22",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Accustomed or customary.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a14",
+      "quote": "Moveth",
+      "anchor": "l24",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Moves.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a15",
+      "quote": "concordant",
+      "anchor": "l31",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Harmony or agreement.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a16",
+      "quote": "mendicant",
+      "anchor": "l33",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A beggar or a friar who lives on alms.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a17",
+      "quote": "trodden",
+      "anchor": "l34",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Stepped or walked on.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a18",
+      "quote": "thresh",
+      "anchor": "l36",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Separate grain from stalks. The floor is where this is done.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a19",
+      "quote": "bosom",
+      "anchor": "l37",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Chest or heart.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a20",
+      "quote": "thou",
+      "anchor": "l37",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "You, when addressing one person.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a21",
+      "quote": "believest",
+      "anchor": "l37",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Believe, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a22",
+      "quote": "whence",
+      "anchor": "l37",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "From where or from what source.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a23",
+      "quote": "beauteous",
+      "anchor": "l38",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Beautiful.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a24",
+      "quote": "Whate’er",
+      "anchor": "l43",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Whatever.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a25",
+      "quote": "dost",
+      "anchor": "l46",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Do, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a26",
+      "quote": "ope",
+      "anchor": "l49",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Open.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a27",
+      "quote": "thine",
+      "anchor": "l49",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Your or yours, addressing one person.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a28",
+      "quote": "thee",
+      "anchor": "l49",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "You, as the object of an action or preposition.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a29",
+      "quote": "shalt",
+      "anchor": "l50",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Shall, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a30",
+      "quote": "thy",
+      "anchor": "l50",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Your or yours, addressing one person.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a31",
+      "quote": "dieth",
+      "anchor": "l52",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Dies.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a32",
+      "quote": "fount",
+      "anchor": "l55",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A spring or source.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a33",
+      "quote": "Effulgent",
+      "anchor": "l56",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Brilliant radiance or shining brightly.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a34",
+      "quote": "Thence",
+      "anchor": "l61",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "From that place or time.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a35",
+      "quote": "immutable",
+      "anchor": "l68",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Unable to change.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a36",
+      "quote": "signet",
+      "anchor": "l69",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A small seal, often in a ring.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a37",
+      "quote": "selfsame",
+      "anchor": "l70",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Exactly the same.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a38",
+      "quote": "ye",
+      "anchor": "l72",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "You, originally plural.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a39",
+      "quote": "art",
+      "anchor": "l78",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A skill, craft or technique.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a40",
+      "quote": "fervent",
+      "anchor": "l79",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Intense passion or zeal.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a7",
+      "quote": "Virgin",
+      "anchor": "l84",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Mary. The Incarnation is one of the events the speaker uses to distinguish perfect divine work from ordinary creation.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a41",
+      "quote": "canst",
+      "anchor": "l94",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Can, with “thou.”",
       "confidence": "certain",
       "spoiler": false
     },
@@ -22,12 +362,212 @@
       "spoiler": false
     },
     {
+      "id": "a42",
+      "quote": "’Twas",
+      "anchor": "l97",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "It was.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a43",
+      "quote": "contingent",
+      "anchor": "l99",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Dependent on circumstances, capable of happening otherwise.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a44",
+      "quote": "e’er",
+      "anchor": "l99",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Ever.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a45",
+      "quote": "primum motum",
+      "anchor": "l100",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A question from medieval philosophy. Can there be a first motion? Thomas gives examples of problems Solomon did not ask to solve.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a46",
+      "quote": "notest",
+      "anchor": "l103",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Note, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a47",
+      "quote": "prudence",
+      "anchor": "l104",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Practical wisdom or sound judgment.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a48",
+      "quote": "turnest",
+      "anchor": "l106",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Turn, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a49",
+      "quote": "seest",
+      "anchor": "l114",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "See.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a50",
+      "quote": "intellect",
+      "anchor": "l120",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "The faculty of understanding or reasoning.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a51",
+      "quote": "returneth",
+      "anchor": "l122",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Returns.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a52",
+      "quote": "thereof",
+      "anchor": "l124",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Of it or of them.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a3",
+      "quote": "Parmenides",
+      "anchor": "l125",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "A Greek philosopher who argued for the unchanging unity of being. Melissus developed similar arguments.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a6",
+      "quote": "Brissus",
+      "anchor": "l125",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Bryson, a Greek thinker associated with attempts to square the circle.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a53",
+      "quote": "whither",
+      "anchor": "l126",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "To what place or destination.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a5",
+      "quote": "Sabellius",
+      "anchor": "l127",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "A teacher who treated the three persons of the Trinity as modes of one God. Arius denied the Son’s full equality with the Father.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a8",
+      "quote": "Arius",
+      "anchor": "l127",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Arius taught that the Son was subordinate to the Father. His teaching was condemned at Nicaea in 325.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a54",
+      "quote": "doth",
+      "anchor": "l131",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Does.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a55",
+      "quote": "o’er",
+      "anchor": "l137",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Over.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
       "id": "a2",
       "quote": "Dame Bertha",
       "anchor": "l139",
       "placement": "inline",
       "type": "allusion",
       "note": "A conventional ordinary woman paired with Ser Martin. Neither can know another person’s final destiny from one visible deed.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a4",
+      "quote": "Ser Martin",
+      "anchor": "l139",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "A conventional name for an ordinary man. His companion Dame Bertha is equally unqualified to judge another soul’s destiny.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a56",
+      "quote": "arbitrament",
+      "anchor": "l141",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A decision or judgment settling a dispute.",
       "confidence": "certain",
       "spoiler": false
     }

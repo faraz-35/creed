@@ -2,22 +2,92 @@
   "chapter": "inferno-18.json",
   "annotations": [
     {
-      "id": "a0",
-      "quote": "Venedico",
-      "anchor": "l50",
-      "placement": "inline",
-      "type": "allusion",
-      "note": "A Bolognese noble whom Dante accuses of procuring his sister Ghisola for a marquis of Este.",
-      "confidence": "certain",
-      "spoiler": false
-    },
-    {
       "id": "a1",
       "quote": "Malebolge",
       "anchor": "l1",
       "placement": "inline",
       "type": "vocab",
       "note": "Evil pouches. Ten concentric trenches for kinds of fraud occupy the eighth circle, crossed by ridges like spokes.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a14",
+      "quote": "Unto",
+      "anchor": "l15",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "To or towards.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a15",
+      "quote": "precipice",
+      "anchor": "l16",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A steep cliff or sudden drop.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a16",
+      "quote": "crags",
+      "anchor": "l16",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A steep, rugged rock.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a11",
+      "quote": "Geryon",
+      "anchor": "l20",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "The monster that brought the travellers to this circle, a living image of fraud.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a17",
+      "quote": "beheld",
+      "anchor": "l22",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Saw, see or look at.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a9",
+      "quote": "Bolgia",
+      "anchor": "l24",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "One ditch or pouch of Malebolge. The plural is bolge.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a18",
+      "quote": "Wherewith",
+      "anchor": "l24",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "With which or by what means.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a19",
+      "quote": "replete",
+      "anchor": "l24",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Filled or fully supplied.",
       "confidence": "certain",
       "spoiler": false
     },
@@ -32,6 +102,326 @@
       "spoiler": false
     },
     {
+      "id": "a20",
+      "quote": "livid",
+      "anchor": "l34",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Bluish or bruised in colour, or furious.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a22",
+      "quote": "sooth",
+      "anchor": "l38",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Truth. “In sooth” means “in truth.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a23",
+      "quote": "assented",
+      "anchor": "l45",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Agreement or consent.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a24",
+      "quote": "availed",
+      "anchor": "l47",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Be of use or help.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a25",
+      "quote": "Thou",
+      "anchor": "l48",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "You, when addressing one person.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a26",
+      "quote": "castest",
+      "anchor": "l48",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Cast, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a27",
+      "quote": "thine",
+      "anchor": "l48",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Your or yours, addressing one person.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a28",
+      "quote": "bearest",
+      "anchor": "l49",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Bear, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a0",
+      "quote": "Venedico",
+      "anchor": "l50",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "A Bolognese noble whom Dante accuses of procuring his sister Ghisola for a marquis of Este.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a29",
+      "quote": "art",
+      "anchor": "l50",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Are, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a30",
+      "quote": "doth",
+      "anchor": "l51",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Does.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a31",
+      "quote": "thee",
+      "anchor": "l51",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "You, as the object of an action or preposition.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a8",
+      "quote": "Ghisola",
+      "anchor": "l55",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "The sister of Venedico Caccianemico, whom he claims to have procured for a marquis.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a32",
+      "quote": "Howe’er",
+      "anchor": "l57",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "However.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a33",
+      "quote": "Bolognese",
+      "anchor": "l58",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A person from Bologna or belonging to Bologna.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a34",
+      "quote": "Nay",
+      "anchor": "l59",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "No, or a correction of what was just said.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a13",
+      "quote": "Reno",
+      "anchor": "l61",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "The Reno and Savena rivers mark the territory of Bologna.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a35",
+      "quote": "’Twixt",
+      "anchor": "l61",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Between.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a36",
+      "quote": "sipa",
+      "anchor": "l61",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Bolognese dialect for “yes,” used to identify the speaker’s region.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a37",
+      "quote": "thereof",
+      "anchor": "l62",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Of it or of them.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a38",
+      "quote": "wishest",
+      "anchor": "l62",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Wish, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a39",
+      "quote": "thy",
+      "anchor": "l63",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Your or yours, addressing one person.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a40",
+      "quote": "avaricious",
+      "anchor": "l63",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Excessive desire to acquire or keep wealth.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a41",
+      "quote": "scourge",
+      "anchor": "l64",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A whip, punishment or cause of suffering.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a42",
+      "quote": "smote",
+      "anchor": "l65",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Struck or afflicted.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a43",
+      "quote": "Pander",
+      "anchor": "l66",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Someone who arranges sexual encounters for profit.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a44",
+      "quote": "Escort",
+      "anchor": "l67",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A guide or companion who goes with someone.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a45",
+      "quote": "Thereafterward",
+      "anchor": "l68",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Afterwards.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a46",
+      "quote": "crag",
+      "anchor": "l69",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A steep, rugged rock.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a47",
+      "quote": "hast",
+      "anchor": "l77",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Have, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a49",
+      "quote": "tow’rds",
+      "anchor": "l80",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Towards.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a50",
+      "quote": "smite",
+      "anchor": "l81",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Strike hard.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
       "id": "a3",
       "quote": "Jason",
       "anchor": "l86",
@@ -42,12 +432,242 @@
       "spoiler": false
     },
     {
+      "id": "a51",
+      "quote": "cunning",
+      "anchor": "l86",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Skill or cleverness, sometimes deceit.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a5",
+      "quote": "Colchians",
+      "anchor": "l87",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "People of Colchis on the Black Sea, where Jason sought the Golden Fleece.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a52",
+      "quote": "destitute",
+      "anchor": "l87",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Lacking or deprived of something.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a10",
+      "quote": "Lemnos",
+      "anchor": "l88",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "The island where Jason left Queen Hypsipyle pregnant after winning her love.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a53",
+      "quote": "pitiless",
+      "anchor": "l89",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Without mercy.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a6",
+      "quote": "Hypsipyle",
+      "anchor": "l92",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "The queen of Lemnos, abandoned by Jason after she bore him children.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a54",
+      "quote": "forlorn",
+      "anchor": "l94",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Abandoned, lonely or miserable.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a12",
+      "quote": "Medea",
+      "anchor": "l96",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "The princess of Colchis who helped Jason win the fleece. He later abandoned her for another bride.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a55",
+      "quote": "athwart",
+      "anchor": "l101",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Across or crosswise.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a56",
+      "quote": "Thence",
+      "anchor": "l103",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "From that place or time.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a57",
+      "quote": "crag",
+      "anchor": "l111",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A steep, rugged rock.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a58",
+      "quote": "Thither",
+      "anchor": "l112",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "To or towards that place.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a60",
+      "quote": "ordure",
+      "anchor": "l116",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Excrement.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a61",
+      "quote": "Wherefore",
+      "anchor": "l118",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Why or for what reason.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a7",
+      "quote": "Alessio",
+      "anchor": "l122",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Alessio Interminei of Lucca, a nobleman whom Dante presents as a habitual flatterer.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a62",
+      "quote": "thou’rt",
+      "anchor": "l122",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "You are.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a63",
+      "quote": "thereon",
+      "anchor": "l124",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "On that.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a64",
+      "quote": "belabouring",
+      "anchor": "l124",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Beating repeatedly.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a66",
+      "quote": "visage",
+      "anchor": "l128",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A face or facial expression.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a67",
+      "quote": "drab",
+      "anchor": "l130",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A dull colour or an old insult for a woman.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
       "id": "a4",
       "quote": "Thais",
       "anchor": "l133",
       "placement": "inline",
       "type": "allusion",
       "note": "The courtesan from Terence’s Eunuch. Dante associates her with a wildly exaggerated compliment, the currency of this ditch.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a68",
+      "quote": "harlot",
+      "anchor": "l133",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A prostitute. In allegory, a figure of corruption.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a69",
+      "quote": "paramour",
+      "anchor": "l134",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A lover, especially outside marriage.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a70",
+      "quote": "herewith",
+      "anchor": "l136",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "At this point or with this.",
       "confidence": "certain",
       "spoiler": false
     }

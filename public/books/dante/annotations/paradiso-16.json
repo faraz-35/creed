@@ -2,12 +2,182 @@
   "chapter": "paradiso-16.json",
   "annotations": [
     {
+      "id": "a7",
+      "quote": "thou",
+      "anchor": "l1",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "You, when addressing one person.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a8",
+      "quote": "dost",
+      "anchor": "l2",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Do, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a9",
+      "quote": "thee",
+      "anchor": "l2",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "You, as the object of an action or preposition.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a10",
+      "quote": "ne’er",
+      "anchor": "l4",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Never.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a11",
+      "quote": "appetite",
+      "anchor": "l5",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A desire or natural inclination towards something.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a12",
+      "quote": "art",
+      "anchor": "l7",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Are, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a13",
+      "quote": "goeth",
+      "anchor": "l9",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Goes.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a14",
+      "quote": "Wherein",
+      "anchor": "l11",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "In which or in what respect.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a15",
+      "quote": "Whence",
+      "anchor": "l13",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "From where or from what source.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a16",
+      "quote": "unto",
+      "anchor": "l14",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "To or towards.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
       "id": "a0",
       "quote": "Guenever",
       "anchor": "l15",
       "placement": "inline",
       "type": "allusion",
       "note": "Guinevere. A lady coughs at a revealing moment in a Lancelot romance. Beatrice’s smile similarly registers a social slip.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a17",
+      "quote": "hardihood",
+      "anchor": "l17",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Boldness or daring.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a18",
+      "quote": "sheepfold",
+      "anchor": "l25",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "An enclosure for sheep.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a19",
+      "quote": "beheld",
+      "anchor": "l29",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Saw, see or look at.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a20",
+      "quote": "resplendent",
+      "anchor": "l30",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Brilliance or shining splendidly.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a21",
+      "quote": "burden",
+      "anchor": "l36",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A load to carry.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a22",
+      "quote": "runneth",
+      "anchor": "l42",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Runs.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a23",
+      "quote": "thither",
+      "anchor": "l44",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "To or towards that place.",
       "confidence": "certain",
       "spoiler": false
     },
@@ -22,12 +192,322 @@
       "spoiler": false
     },
     {
+      "id": "a6",
+      "quote": "Mars",
+      "anchor": "l47",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "The Roman god of war, remembered as the earlier patron of Florence before John the Baptist.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
       "id": "a2",
       "quote": "Certaldo",
       "anchor": "l50",
       "placement": "inline",
       "type": "allusion",
       "note": "One of several surrounding towns invoked in a partisan lament over migration into Florence.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a24",
+      "quote": "artisan",
+      "anchor": "l51",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A skilled craft worker.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a25",
+      "quote": "’twere",
+      "anchor": "l52",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "It were or it would be.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a26",
+      "quote": "churl",
+      "anchor": "l56",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A rude or mean person.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a27",
+      "quote": "benignant",
+      "anchor": "l60",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Kind, gracious or benevolent.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a5",
+      "quote": "Cerchi",
+      "anchor": "l65",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "The family that led the White Guelfs, originally from the countryside outside Florence.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a3",
+      "quote": "Buondelmonti",
+      "anchor": "l66",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "The family of Buondelmonte, whose broken marriage agreement led to his murder and a celebrated Florentine feud.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a28",
+      "quote": "malady",
+      "anchor": "l68",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "An illness.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a29",
+      "quote": "headlong",
+      "anchor": "l70",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Head first or recklessly.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a4",
+      "quote": "Soldanier",
+      "anchor": "l93",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Gianni de’ Soldanieri changed political sides during a Florentine uprising.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a30",
+      "quote": "jetsam",
+      "anchor": "l96",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Cargo thrown overboard.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a31",
+      "quote": "bark",
+      "anchor": "l96",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A small ship or sailing vessel.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a32",
+      "quote": "whoe’er",
+      "anchor": "l98",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Whoever.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a33",
+      "quote": "hath",
+      "anchor": "l99",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Has.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a34",
+      "quote": "hilt",
+      "anchor": "l102",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "The handle of a sword.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a35",
+      "quote": "pommel",
+      "anchor": "l102",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "The knob of a sword handle or raised part of a saddle.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a36",
+      "quote": "bushel",
+      "anchor": "l105",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A measure of dry goods, such as grain.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a37",
+      "quote": "curule",
+      "anchor": "l108",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Pertaining to a Roman official’s ceremonial seat.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a39",
+      "quote": "consistory",
+      "anchor": "l114",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A formal council, especially of church officials.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a40",
+      "quote": "kin",
+      "anchor": "l120",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Acquaintances and relatives respectively.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a41",
+      "quote": "circuit",
+      "anchor": "l125",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A journey around something or a complete turn.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a42",
+      "quote": "escutcheon",
+      "anchor": "l127",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A shield displaying a coat of arms.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a43",
+      "quote": "renown",
+      "anchor": "l128",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Fame or distinction.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a44",
+      "quote": "keepeth",
+      "anchor": "l129",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Keeps.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a45",
+      "quote": "lamentation",
+      "anchor": "l136",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "To mourn or an expression of grief.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a46",
+      "quote": "disdain",
+      "anchor": "l137",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Contempt or to regard as beneath consideration.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a47",
+      "quote": "fled’st",
+      "anchor": "l141",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Fled.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a48",
+      "quote": "camest",
+      "anchor": "l144",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Came.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a49",
+      "quote": "behoved",
+      "anchor": "l145",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Was or is necessary, proper or fitting.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a51",
+      "quote": "repose",
+      "anchor": "l149",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Rest or peace.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a53",
+      "quote": "vermilion",
+      "anchor": "l154",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Bright red.",
       "confidence": "certain",
       "spoiler": false
     }

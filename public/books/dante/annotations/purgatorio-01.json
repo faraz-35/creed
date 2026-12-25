@@ -2,12 +2,102 @@
   "chapter": "purgatorio-01.json",
   "annotations": [
     {
+      "id": "a8",
+      "quote": "o’er",
+      "anchor": "l1",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Over.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a9",
+      "quote": "Wherein",
+      "anchor": "l5",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "In which or in what respect.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a10",
+      "quote": "doth",
+      "anchor": "l5",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Does.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a11",
+      "quote": "becometh",
+      "anchor": "l6",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Becomes.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a12",
+      "quote": "Poesy",
+      "anchor": "l7",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Poetry.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
       "id": "a0",
       "quote": "Calliope",
       "anchor": "l9",
       "placement": "inline",
       "type": "allusion",
       "note": "Muse of epic song. Dante calls for a new poetic voice as the air clears.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a13",
+      "quote": "Unto",
+      "anchor": "l16",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "To or towards.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a14",
+      "quote": "beauteous",
+      "anchor": "l19",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Beautiful.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a5",
+      "quote": "Fishes",
+      "anchor": "l21",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Pisces, the constellation rising in the east before dawn.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a15",
+      "quote": "escort",
+      "anchor": "l21",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A guide or companion who goes with someone.",
       "confidence": "certain",
       "spoiler": false
     },
@@ -22,6 +112,236 @@
       "spoiler": false
     },
     {
+      "id": "a16",
+      "quote": "Ne’er",
+      "anchor": "l24",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Never.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a17",
+      "quote": "thou",
+      "anchor": "l26",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "You, when addressing one person.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a18",
+      "quote": "septentrional",
+      "anchor": "l26",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Northern.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a19",
+      "quote": "art",
+      "anchor": "l27",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Are, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a7",
+      "quote": "Wain",
+      "anchor": "l30",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "The Great Bear, visible in the northern sky. The travellers are now far to the south.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a20",
+      "quote": "reverence",
+      "anchor": "l32",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Deep respect or honour.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a21",
+      "quote": "semblance",
+      "anchor": "l35",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "An outward appearance or likeness.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a22",
+      "quote": "consecrated",
+      "anchor": "l37",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Set apart as sacred.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a23",
+      "quote": "countenance",
+      "anchor": "l38",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Face or expression. As a verb, allow.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a24",
+      "quote": "ye",
+      "anchor": "l40",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "You, originally plural.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a25",
+      "quote": "venerable",
+      "anchor": "l42",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Deserving respect, especially through age.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a26",
+      "quote": "abyss",
+      "anchor": "l46",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A chasm of seemingly bottomless depth.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a27",
+      "quote": "crags",
+      "anchor": "l48",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A steep, rugged rock.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a28",
+      "quote": "thy",
+      "anchor": "l55",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Your or yours, addressing one person.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a29",
+      "quote": "thee",
+      "anchor": "l57",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "You, as the object of an action or preposition.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a30",
+      "quote": "betaken",
+      "anchor": "l63",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Gone or went to a place.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a31",
+      "quote": "perdition",
+      "anchor": "l64",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Eternal ruin or damnation.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a32",
+      "quote": "descendeth",
+      "anchor": "l68",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Descends.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a33",
+      "quote": "behold",
+      "anchor": "l69",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Saw, see or look at.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a34",
+      "quote": "vouchsafe",
+      "anchor": "l70",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Grant as a favour or condescend to give.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a35",
+      "quote": "seeketh",
+      "anchor": "l71",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Seeks.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a36",
+      "quote": "knoweth",
+      "anchor": "l72",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Knows.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a37",
+      "quote": "know’st",
+      "anchor": "l73",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Know.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
       "id": "a2",
       "quote": "Utica",
       "anchor": "l74",
@@ -32,12 +352,262 @@
       "spoiler": false
     },
     {
+      "id": "a38",
+      "quote": "didst",
+      "anchor": "l74",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Did, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a39",
+      "quote": "vesture",
+      "anchor": "l75",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Clothing or a covering.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a6",
+      "quote": "Minos",
+      "anchor": "l77",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "The judge of the dead in Hell. Virgil explains that his own dwelling is outside the judge’s jurisdiction.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a40",
+      "quote": "chaste",
+      "anchor": "l78",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Sexually pure or restrained.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a4",
+      "quote": "Marcia",
+      "anchor": "l79",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Cato’s wife. Virgil tries to win his sympathy by recalling her devotion.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a41",
+      "quote": "thine",
+      "anchor": "l80",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Your or yours, addressing one person.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a42",
+      "quote": "deignest",
+      "anchor": "l84",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Consent.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a43",
+      "quote": "dost",
+      "anchor": "l92",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Do, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a44",
+      "quote": "needful",
+      "anchor": "l92",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Necessary.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a45",
+      "quote": "gird",
+      "anchor": "l94",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Encircle or fasten. A girdle is a belt.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
       "id": "a3",
       "quote": "rush",
       "anchor": "l95",
       "placement": "inline",
       "type": "idea",
       "note": "A reed bends without breaking. It replaces the cord Dante surrendered in Hell.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a46",
+      "quote": "therefrom",
+      "anchor": "l96",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "From that.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a47",
+      "quote": "’twere",
+      "anchor": "l97",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "It were or it would be.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a48",
+      "quote": "o’ercast",
+      "anchor": "l97",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Overcast or covered.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a49",
+      "quote": "yonder",
+      "anchor": "l101",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Over there, at some distance.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a50",
+      "quote": "billow",
+      "anchor": "l101",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A large rolling wave.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a51",
+      "quote": "washy",
+      "anchor": "l102",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Watery or soaked.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a52",
+      "quote": "putteth",
+      "anchor": "l103",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Puts.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a53",
+      "quote": "indurate",
+      "anchor": "l104",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Harden.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a54",
+      "quote": "yieldeth",
+      "anchor": "l105",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Yields.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a55",
+      "quote": "Thereafter",
+      "anchor": "l106",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "After that.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a56",
+      "quote": "matin",
+      "anchor": "l115",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Morning or a morning prayer.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a57",
+      "quote": "afar",
+      "anchor": "l116",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "At or from a distance.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a58",
+      "quote": "Whence",
+      "anchor": "l126",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "From where or from what source.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a59",
+      "quote": "hue",
+      "anchor": "l129",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Colour or shade.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a60",
+      "quote": "begirt",
+      "anchor": "l133",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Encircles or surrounds.",
       "confidence": "certain",
       "spoiler": false
     }

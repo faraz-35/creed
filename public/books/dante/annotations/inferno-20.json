@@ -2,12 +2,42 @@
   "chapter": "inferno-20.json",
   "annotations": [
     {
-      "id": "a0",
-      "quote": "Michael Scott",
-      "anchor": "l116",
+      "id": "a16",
+      "quote": "behoves",
+      "anchor": "l1",
       "placement": "inline",
-      "type": "allusion",
-      "note": "A translator and astrologer associated with the court of Frederick II. His learning acquired a reputation for magic.",
+      "type": "vocab",
+      "note": "Was or is necessary, proper or fitting.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a17",
+      "quote": "twentieth",
+      "anchor": "l2",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Number twenty in a sequence.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a18",
+      "quote": "tow’rds",
+      "anchor": "l13",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Towards.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a19",
+      "quote": "countenance",
+      "anchor": "l13",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Face or expression. As a verb, allow.",
       "confidence": "certain",
       "spoiler": false
     },
@@ -22,12 +52,292 @@
       "spoiler": false
     },
     {
+      "id": "a20",
+      "quote": "behoved",
+      "anchor": "l14",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Was or is necessary, proper or fitting.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a21",
+      "quote": "Perchance",
+      "anchor": "l16",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Perhaps.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a22",
+      "quote": "palsy",
+      "anchor": "l16",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Paralysis or uncontrolled trembling.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a23",
+      "quote": "awry",
+      "anchor": "l17",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Crooked or off course.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a24",
+      "quote": "ne’er",
+      "anchor": "l18",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Never.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a25",
+      "quote": "thee",
+      "anchor": "l19",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "You, as the object of an action or preposition.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a26",
+      "quote": "thy",
+      "anchor": "l20",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Your or yours, addressing one person.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a27",
+      "quote": "beheld",
+      "anchor": "l22",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Saw, see or look at.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a28",
+      "quote": "fissure",
+      "anchor": "l24",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A narrow split or crack.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a29",
+      "quote": "crag",
+      "anchor": "l26",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A steep, rugged rock.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a30",
+      "quote": "Escort",
+      "anchor": "l26",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A guide or companion who goes with someone.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a31",
+      "quote": "Art",
+      "anchor": "l27",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Are, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a32",
+      "quote": "thou",
+      "anchor": "l27",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "You, when addressing one person.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a33",
+      "quote": "reprobate",
+      "anchor": "l29",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Condemned or the act of rejecting or condemning.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a34",
+      "quote": "Wherefore",
+      "anchor": "l33",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Why or for what reason.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a35",
+      "quote": "Whither",
+      "anchor": "l33",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "To what place or destination.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a36",
+      "quote": "rushest",
+      "anchor": "l33",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Rush, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a37",
+      "quote": "dost",
+      "anchor": "l34",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Do, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a38",
+      "quote": "amain",
+      "anchor": "l35",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "With full force or at great speed.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a39",
+      "quote": "bosom",
+      "anchor": "l37",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Chest or heart.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
       "id": "a2",
       "quote": "Tiresias",
       "anchor": "l40",
       "placement": "inline",
       "type": "allusion",
       "note": "The Theban seer in Ovid who changed sex twice after striking mating snakes with a staff.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a40",
+      "quote": "Behold",
+      "anchor": "l40",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Saw, see or look at.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a41",
+      "quote": "semblance",
+      "anchor": "l40",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "An outward appearance or likeness.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a42",
+      "quote": "Ere",
+      "anchor": "l45",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Before.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a12",
+      "quote": "Aruns",
+      "anchor": "l46",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "An Etruscan diviner who reads signs of civil war in Lucan’s poem.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a15",
+      "quote": "Luni",
+      "anchor": "l47",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "An ancient town near the marble quarries of Carrara.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a43",
+      "quote": "abode",
+      "anchor": "l50",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A dwelling or place of residence.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a44",
+      "quote": "whence",
+      "anchor": "l50",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "From where or from what source.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a46",
+      "quote": "beholdest",
+      "anchor": "l53",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "See or look upon.",
       "confidence": "certain",
       "spoiler": false
     },
@@ -42,12 +352,402 @@
       "spoiler": false
     },
     {
+      "id": "a47",
+      "quote": "tarried",
+      "anchor": "l56",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Delayed or waited.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a48",
+      "quote": "Whereof",
+      "anchor": "l57",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Of which or about what.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a49",
+      "quote": "beauteous",
+      "anchor": "l61",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Beautiful.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
       "id": "a4",
       "quote": "Benaco",
       "anchor": "l63",
       "placement": "inline",
       "type": "allusion",
       "note": "Lake Garda in northern Italy. Its outlet becomes the Mincio, which spreads into lakes around Mantua.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a50",
+      "quote": "’Twixt",
+      "anchor": "l65",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Between.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a51",
+      "quote": "Sitteth",
+      "anchor": "l70",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Sits.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a52",
+      "quote": "descendeth",
+      "anchor": "l72",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Descends.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a53",
+      "quote": "bosom",
+      "anchor": "l74",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Chest or heart.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a54",
+      "quote": "verdant",
+      "anchor": "l75",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Green with vegetation or green foliage.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a55",
+      "quote": "doth",
+      "anchor": "l76",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Does.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a11",
+      "quote": "Mincio",
+      "anchor": "l77",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "The river flowing out of Lake Garda past Mantua into the Po.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a56",
+      "quote": "oft",
+      "anchor": "l81",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Often.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a57",
+      "quote": "wont",
+      "anchor": "l81",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Accustomed or customary.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a58",
+      "quote": "pitiless",
+      "anchor": "l82",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Without mercy.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a59",
+      "quote": "fen",
+      "anchor": "l83",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A marsh or wetland.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a60",
+      "quote": "intercourse",
+      "anchor": "l85",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Communication or dealings between people.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a61",
+      "quote": "thereafter",
+      "anchor": "l88",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "After that.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a10",
+      "quote": "Mantua",
+      "anchor": "l93",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Virgil’s home region in northern Italy. Its name is linked to the seer Manto.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a62",
+      "quote": "omen",
+      "anchor": "l93",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "An event taken to foretell the future.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a6",
+      "quote": "Casalodi",
+      "anchor": "l95",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Count Alberto da Casalodi lost control of Mantua after following the advice of Pinamonte Bonacolsi.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a5",
+      "quote": "Pinamonte",
+      "anchor": "l96",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Pinamonte Bonacolsi persuaded Alberto da Casalodi to expel powerful families, leaving himself free to seize Mantua.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a63",
+      "quote": "e’er",
+      "anchor": "l97",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Ever.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a64",
+      "quote": "hearest",
+      "anchor": "l97",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Hear.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a65",
+      "quote": "verity",
+      "anchor": "l99",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Genuine or truth.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a66",
+      "quote": "unto",
+      "anchor": "l102",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "To or towards.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a68",
+      "quote": "swarthy",
+      "anchor": "l107",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Dark in complexion.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a7",
+      "quote": "Calchas",
+      "anchor": "l110",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "The Greek seer who advised the fleet assembled at Aulis. Dante’s speaker is Eurypylus.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a69",
+      "quote": "augur",
+      "anchor": "l110",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A reader of omens. Auguries are signs of future events.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a13",
+      "quote": "Aulis",
+      "anchor": "l111",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "The Greek fleet assembled here to sail for Troy. The seers chose the moment of departure.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a70",
+      "quote": "knowest",
+      "anchor": "l114",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Know.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a0",
+      "quote": "Michael Scott",
+      "anchor": "l116",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "A translator and astrologer associated with the court of Frederick II. His learning acquired a reputation for magic.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a71",
+      "quote": "verity",
+      "anchor": "l116",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Genuine or truth.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a8",
+      "quote": "Bonatti",
+      "anchor": "l118",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Guido Bonatti, an astrologer who advised Italian military leaders.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a9",
+      "quote": "Asdente",
+      "anchor": "l118",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "A shoemaker from Parma famous for predicting events.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a74",
+      "quote": "fain",
+      "anchor": "l120",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Gladly or willingly.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a76",
+      "quote": "wrought",
+      "anchor": "l123",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Made, worked or brought about.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a14",
+      "quote": "Cain",
+      "anchor": "l126",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "The man carrying thorns in the moon. The position of the setting moon gives the time of day.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a77",
+      "quote": "yesternight",
+      "anchor": "l127",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Yesterday morning or last night.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a78",
+      "quote": "shouldst",
+      "anchor": "l128",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Should, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a79",
+      "quote": "spake",
+      "anchor": "l130",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Spoke.",
       "confidence": "certain",
       "spoiler": false
     }

@@ -2,12 +2,402 @@
   "chapter": "purgatorio-08.json",
   "annotations": [
     {
+      "id": "a9",
+      "quote": "’Twas",
+      "anchor": "l1",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "It was.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a10",
+      "quote": "turneth",
+      "anchor": "l1",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Turns.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a11",
+      "quote": "doth",
+      "anchor": "l5",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Does.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a12",
+      "quote": "seemeth",
+      "anchor": "l6",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Seems.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a13",
+      "quote": "deplore",
+      "anchor": "l6",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Regret deeply.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a14",
+      "quote": "avail",
+      "anchor": "l7",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Be of use or help.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a15",
+      "quote": "Uprisen",
+      "anchor": "l9",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Risen or rose up.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a16",
+      "quote": "Naught",
+      "anchor": "l12",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Nothing.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a3",
+      "quote": "Te lucis ante",
+      "anchor": "l13",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "“Before the end of daylight.” A hymn for Compline, the final prayer of the day, asking protection through the night.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a17",
+      "quote": "dulcet",
+      "anchor": "l14",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Sweet and soothing to the ear.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a18",
+      "quote": "supernal",
+      "anchor": "l18",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Heavenly or from above.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a19",
+      "quote": "thine",
+      "anchor": "l19",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Your or yours, addressing one person.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a20",
+      "quote": "subtile",
+      "anchor": "l20",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Fine, delicate or penetrating. Subtilty is an older spelling of subtlety.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a21",
+      "quote": "Thereafterward",
+      "anchor": "l23",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Afterwards.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a22",
+      "quote": "verdant",
+      "anchor": "l29",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Green with vegetation or green foliage.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a23",
+      "quote": "bosom",
+      "anchor": "l37",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Chest or heart.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a24",
+      "quote": "anon",
+      "anchor": "l39",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Soon, presently or straight away.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a25",
+      "quote": "Whereupon",
+      "anchor": "l40",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "After which or in consequence.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a26",
+      "quote": "’Mid",
+      "anchor": "l44",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Amid, in the middle of.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a27",
+      "quote": "shades",
+      "anchor": "l44",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A spirit of the dead, or a shadow.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a28",
+      "quote": "fain",
+      "anchor": "l48",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Gladly or willingly.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a29",
+      "quote": "Tow’rds",
+      "anchor": "l52",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Towards.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a30",
+      "quote": "tow’rds",
+      "anchor": "l52",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Towards.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
       "id": "a0",
       "quote": "Nino",
       "anchor": "l53",
       "placement": "inline",
       "type": "allusion",
       "note": "Nino Visconti, ruler of Gallura in Sardinia and a friend of Dante. His title of judge denotes political authority.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a31",
+      "quote": "beheld",
+      "anchor": "l54",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Saw, see or look at.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a32",
+      "quote": "thee",
+      "anchor": "l54",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "You, as the object of an action or preposition.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a33",
+      "quote": "thou",
+      "anchor": "l56",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "You, when addressing one person.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a34",
+      "quote": "camest",
+      "anchor": "l56",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Came.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a35",
+      "quote": "O’er",
+      "anchor": "l57",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Over.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a36",
+      "quote": "morn",
+      "anchor": "l59",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Morning or the following day.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a37",
+      "quote": "Albeit",
+      "anchor": "l60",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Although.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a6",
+      "quote": "Currado",
+      "anchor": "l65",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Corrado Malaspina, whose family later sheltered Dante during his exile.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a38",
+      "quote": "behold",
+      "anchor": "l66",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Saw, see or look at.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a39",
+      "quote": "owest",
+      "anchor": "l68",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Owe.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a40",
+      "quote": "unto",
+      "anchor": "l68",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "To or towards.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a41",
+      "quote": "wherefore",
+      "anchor": "l69",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Why or for what reason.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a42",
+      "quote": "shalt",
+      "anchor": "l70",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Shall, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a5",
+      "quote": "Giovanna",
+      "anchor": "l71",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Nino’s daughter, whom he asks Dante to remind to pray for him.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a43",
+      "quote": "wimple",
+      "anchor": "l74",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A cloth covering the head and neck.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a44",
+      "quote": "hatchment",
+      "anchor": "l79",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A display of heraldic arms.",
       "confidence": "certain",
       "spoiler": false
     },
@@ -22,12 +412,322 @@
       "spoiler": false
     },
     {
+      "id": "a7",
+      "quote": "Cock",
+      "anchor": "l81",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "The rooster on the arms of Gallura contrasts with the serpent of Milan.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a45",
+      "quote": "spake",
+      "anchor": "l82",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Spoke.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a46",
+      "quote": "zeal",
+      "anchor": "l83",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Eager devotion.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a47",
+      "quote": "burneth",
+      "anchor": "l84",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Burns.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a48",
+      "quote": "Conductor",
+      "anchor": "l88",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A guide or leader.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a49",
+      "quote": "dost",
+      "anchor": "l88",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Do, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a50",
+      "quote": "hither",
+      "anchor": "l90",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "To or towards this place.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a51",
+      "quote": "resplendent",
+      "anchor": "l91",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Brilliance or shining splendidly.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a52",
+      "quote": "sawest",
+      "anchor": "l92",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Saw.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a53",
+      "quote": "yonder",
+      "anchor": "l92",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Over there, at some distance.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a54",
+      "quote": "thither",
+      "anchor": "l96",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "To or towards that place.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a55",
+      "quote": "hath",
+      "anchor": "l98",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Has.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a56",
+      "quote": "perchance",
+      "anchor": "l98",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Perhaps.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a57",
+      "quote": "’Twixt",
+      "anchor": "l100",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Between.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a58",
+      "quote": "cleft",
+      "anchor": "l106",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A split or opening.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a59",
+      "quote": "verdant",
+      "anchor": "l106",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Green with vegetation or green foliage.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a60",
+      "quote": "shade",
+      "anchor": "l109",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A spirit of the dead, or a shadow.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a61",
+      "quote": "leadeth",
+      "anchor": "l112",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Leads.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a62",
+      "quote": "needful",
+      "anchor": "l114",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Necessary.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a63",
+      "quote": "azure",
+      "anchor": "l114",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Bright sky blue.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a64",
+      "quote": "intelligence",
+      "anchor": "l115",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "In the celestial spheres, an immaterial being that moves a heaven.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a4",
+      "quote": "Valdimagra",
+      "anchor": "l116",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "The valley of the Magra river, territory of the Malaspina family.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a65",
+      "quote": "knowest",
+      "anchor": "l117",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Know.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
       "id": "a2",
       "quote": "Malaspina",
       "anchor": "l118",
       "placement": "inline",
       "type": "allusion",
       "note": "A family of the Lunigiana whose hospitality Dante would know during exile.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a66",
+      "quote": "refineth",
+      "anchor": "l120",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Refines or purifies.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a67",
+      "quote": "doeth",
+      "anchor": "l124",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Does.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a68",
+      "quote": "ne’er",
+      "anchor": "l126",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Never.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a70",
+      "quote": "abates",
+      "anchor": "l128",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Become less intense or make something less intense.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a8",
+      "quote": "Ram",
+      "anchor": "l134",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Aries, the zodiac sign in which the sun stands during the journey.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a71",
+      "quote": "bestrides",
+      "anchor": "l135",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Sit or stand with a leg on each side.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a72",
+      "quote": "thy",
+      "anchor": "l137",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Your or yours, addressing one person.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a73",
+      "quote": "standeth",
+      "anchor": "l139",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Stands.",
       "confidence": "certain",
       "spoiler": false
     }

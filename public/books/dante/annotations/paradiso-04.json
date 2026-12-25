@@ -2,12 +2,232 @@
   "chapter": "paradiso-04.json",
   "annotations": [
     {
+      "id": "a11",
+      "quote": "Ere",
+      "anchor": "l3",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Before.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a12",
+      "quote": "unto",
+      "anchor": "l3",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "To or towards.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a13",
+      "quote": "Impelled",
+      "anchor": "l8",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Drive or urge forward.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a14",
+      "quote": "fervent",
+      "anchor": "l12",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Intense passion or zeal.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
       "id": "a0",
       "quote": "Daniel",
       "anchor": "l13",
       "placement": "inline",
       "type": "allusion",
       "note": "In Daniel 2 the prophet tells the king both his dream and its meaning. Beatrice similarly reads unspoken questions.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a3",
+      "quote": "Nebuchadnezzar",
+      "anchor": "l14",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "The king of Babylon whose forgotten dream Daniel recovered and interpreted.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a15",
+      "quote": "wrath",
+      "anchor": "l14",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Intense anger.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a16",
+      "quote": "attracteth",
+      "anchor": "l16",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Attracts.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a17",
+      "quote": "thee",
+      "anchor": "l16",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "You, as the object of an action or preposition.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a18",
+      "quote": "thy",
+      "anchor": "l17",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Your or yours, addressing one person.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a19",
+      "quote": "Thou",
+      "anchor": "l19",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "You, when addressing one person.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a20",
+      "quote": "arguest",
+      "anchor": "l19",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Argue, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a21",
+      "quote": "Doth",
+      "anchor": "l21",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Does.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a22",
+      "quote": "furnish",
+      "anchor": "l22",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Supply or provide.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a10",
+      "quote": "Plato",
+      "anchor": "l24",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Student of Socrates and teacher of Aristotle. His dialogues explore knowledge, virtue and the soul.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a23",
+      "quote": "hath",
+      "anchor": "l27",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Has.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a24",
+      "quote": "gall",
+      "anchor": "l27",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Bile, associated with bitterness and anger.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a9",
+      "quote": "Moses",
+      "anchor": "l29",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "The leader who brought the Israelites out of Egypt and received the Law at Sinai.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a25",
+      "quote": "mayst",
+      "anchor": "l30",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "May, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a26",
+      "quote": "apprehendeth",
+      "anchor": "l41",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Grasp or understand. The noun can also mean anxious anticipation.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a27",
+      "quote": "intellect",
+      "anchor": "l42",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "The faculty of understanding or reasoning.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a6",
+      "quote": "Michael",
+      "anchor": "l47",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "The archangel Michael. Beatrice explains why Scripture gives bodily images to spiritual beings.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a7",
+      "quote": "Tobias",
+      "anchor": "l48",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "In the Book of Tobit the angel Raphael accompanies Tobias and helps him heal his father’s blindness.",
       "confidence": "certain",
       "spoiler": false
     },
@@ -22,12 +242,392 @@
       "spoiler": false
     },
     {
+      "id": "a28",
+      "quote": "thence",
+      "anchor": "l53",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "From that place or time.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a29",
+      "quote": "guise",
+      "anchor": "l55",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Appearance or manner.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a30",
+      "quote": "astray",
+      "anchor": "l62",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Off the right path.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a31",
+      "quote": "disquiet",
+      "anchor": "l64",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Unease or anxiety.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a32",
+      "quote": "malevolence",
+      "anchor": "l65",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Ill will or wishing harm.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a33",
+      "quote": "otherwhere",
+      "anchor": "l66",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Elsewhere.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a34",
+      "quote": "heretical",
+      "anchor": "l69",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Contrary to accepted religious doctrine.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a35",
+      "quote": "verity",
+      "anchor": "l71",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Genuine or truth.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a36",
+      "quote": "desirest",
+      "anchor": "l72",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Desire.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a37",
+      "quote": "yieldeth",
+      "anchor": "l79",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Yields.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
       "id": "a2",
       "quote": "Lawrence",
       "anchor": "l83",
       "placement": "inline",
       "type": "allusion",
       "note": "A martyr traditionally said to have endured roasting on a gridiron. He illustrates a will that never yields under pressure.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a38",
+      "quote": "gridiron",
+      "anchor": "l83",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A metal grate for cooking over a fire.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a8",
+      "quote": "Mutius",
+      "anchor": "l84",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Mucius Scaevola, who held his hand in a fire to show an enemy king his resolve.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a39",
+      "quote": "Whence",
+      "anchor": "l86",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "From where or from what source.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a40",
+      "quote": "hast",
+      "anchor": "l88",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Have, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a41",
+      "quote": "shouldst",
+      "anchor": "l89",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Should, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a42",
+      "quote": "thine",
+      "anchor": "l92",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Your or yours, addressing one person.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a43",
+      "quote": "couldst",
+      "anchor": "l93",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Could, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a44",
+      "quote": "wouldst",
+      "anchor": "l93",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Would, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a45",
+      "quote": "beatified",
+      "anchor": "l95",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Made blessed or admitted to heavenly happiness.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a5",
+      "quote": "Piccarda",
+      "anchor": "l97",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "The nun whose interrupted vows prompted Dante’s questions about the will.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a46",
+      "quote": "might’st",
+      "anchor": "l97",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Might, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a47",
+      "quote": "seemeth",
+      "anchor": "l99",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Seems.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a48",
+      "quote": "peril",
+      "anchor": "l101",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Serious danger.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a4",
+      "quote": "Alcmaeon",
+      "anchor": "l103",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Alcmaeon killed his mother at his father’s command. Filial duty and the prohibition against murder come into conflict.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a49",
+      "quote": "E’en",
+      "anchor": "l103",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Even.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a50",
+      "quote": "Thereto",
+      "anchor": "l104",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "To that.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a51",
+      "quote": "slew",
+      "anchor": "l104",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Killed or kill.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a52",
+      "quote": "pitiless",
+      "anchor": "l105",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Without mercy.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a53",
+      "quote": "consenteth",
+      "anchor": "l109",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Consents.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a54",
+      "quote": "consenteth",
+      "anchor": "l110",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Consents.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a55",
+      "quote": "meaneth",
+      "anchor": "l113",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Means.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a56",
+      "quote": "fount",
+      "anchor": "l116",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A spring or source.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a57",
+      "quote": "forthwith",
+      "anchor": "l119",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Immediately.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a58",
+      "quote": "thereto",
+      "anchor": "l123",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "To that.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a59",
+      "quote": "intellect",
+      "anchor": "l125",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "The faculty of understanding or reasoning.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a60",
+      "quote": "illume",
+      "anchor": "l125",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Light up.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a61",
+      "quote": "therein",
+      "anchor": "l127",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "In that place or thing.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a62",
+      "quote": "reverence",
+      "anchor": "l134",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Deep respect or honour.",
       "confidence": "certain",
       "spoiler": false
     }

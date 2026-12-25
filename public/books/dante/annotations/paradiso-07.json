@@ -12,12 +12,432 @@
       "spoiler": false
     },
     {
+      "id": "a3",
+      "quote": "Osanna sanctus",
+      "anchor": "l1",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "“Hosanna, holy God of hosts.” The song mixes Latin and Hebrew in praise of the light surrounding Justinian.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a4",
+      "quote": "malahoth",
+      "anchor": "l3",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "The song celebrates the blessed fires of the heavenly realms. The final word is a Hebrew-derived form associated with kingdoms.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a6",
+      "quote": "substance",
+      "anchor": "l5",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "In medieval philosophy, a thing that exists in its own right, underlying its properties.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a7",
+      "quote": "reverence",
+      "anchor": "l13",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Deep respect or honour.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a8",
+      "quote": "doth",
+      "anchor": "l13",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Does.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a5",
+      "quote": "ICE",
+      "anchor": "l14",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Dante breaks Beatrice’s name into fragments. Even part of her name inspires reverence.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a9",
+      "quote": "unto",
+      "anchor": "l15",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "To or towards.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a10",
+      "quote": "infallible",
+      "anchor": "l19",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Incapable of error.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a11",
+      "quote": "advisement",
+      "anchor": "l19",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Deliberate consideration or advice.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a12",
+      "quote": "thee",
+      "anchor": "l21",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "You, as the object of an action or preposition.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a13",
+      "quote": "thy",
+      "anchor": "l22",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Your or yours, addressing one person.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a14",
+      "quote": "unloose",
+      "anchor": "l22",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Release or untie.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a15",
+      "quote": "thou",
+      "anchor": "l23",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "You, when addressing one person.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a16",
+      "quote": "ne’er",
+      "anchor": "l26",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Never.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a17",
+      "quote": "progeny",
+      "anchor": "l27",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Offspring or descendants.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a18",
+      "quote": "Whereby",
+      "anchor": "l28",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "By which means.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
       "id": "a1",
       "quote": "Word",
       "anchor": "l30",
       "placement": "inline",
       "type": "idea",
       "note": "The divine Logos of John’s Gospel, understood as the Son who assumed human nature.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a19",
+      "quote": "behold",
+      "anchor": "l52",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Saw, see or look at.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a20",
+      "quote": "sayest",
+      "anchor": "l55",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Says or say.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a21",
+      "quote": "discern",
+      "anchor": "l55",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Perceive clearly or distinguish one thing from another.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a22",
+      "quote": "redemption",
+      "anchor": "l57",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Deliverance from sin or an obligation.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a23",
+      "quote": "remaineth",
+      "anchor": "l58",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Remains.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a24",
+      "quote": "inasmuch",
+      "anchor": "l61",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "To the extent that or since.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a25",
+      "quote": "Wherefore",
+      "anchor": "l63",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Why or for what reason.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a26",
+      "quote": "spurn",
+      "anchor": "l64",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Reject contemptuously.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a27",
+      "quote": "Whate’er",
+      "anchor": "l67",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Whatever.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a28",
+      "quote": "Whate’er",
+      "anchor": "l70",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Whatever.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a29",
+      "quote": "thereto",
+      "anchor": "l73",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "To that.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a30",
+      "quote": "blest",
+      "anchor": "l74",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Blessed.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a31",
+      "quote": "ardour",
+      "anchor": "l74",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Intense eagerness or passion.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a32",
+      "quote": "transgression",
+      "anchor": "l83",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A violation of a law or a person who violates it.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a33",
+      "quote": "notest",
+      "anchor": "l88",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Note, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a34",
+      "quote": "subtilty",
+      "anchor": "l89",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Fine, delicate or penetrating. Subtilty is an older spelling of subtlety.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a35",
+      "quote": "clemency",
+      "anchor": "l91",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Mercy in punishment.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a36",
+      "quote": "thine",
+      "anchor": "l94",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Your or yours, addressing one person.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a37",
+      "quote": "abyss",
+      "anchor": "l94",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A chasm of seemingly bottomless depth.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a38",
+      "quote": "behoved",
+      "anchor": "l103",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Was or is necessary, proper or fitting.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a39",
+      "quote": "’twixt",
+      "anchor": "l112",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Between.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a40",
+      "quote": "incarnate",
+      "anchor": "l120",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Embodied in flesh.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a41",
+      "quote": "elucidate",
+      "anchor": "l122",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Make clear.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a42",
+      "quote": "mayst",
+      "anchor": "l123",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "May, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a43",
+      "quote": "art",
+      "anchor": "l131",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Are, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a44",
+      "quote": "hast",
+      "anchor": "l133",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Have, with “thou.”",
       "confidence": "certain",
       "spoiler": false
     },

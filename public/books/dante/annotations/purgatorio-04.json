@@ -2,12 +2,482 @@
   "chapter": "purgatorio-04.json",
   "annotations": [
     {
+      "id": "a6",
+      "quote": "seemeth",
+      "anchor": "l4",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Seems.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a7",
+      "quote": "aught",
+      "anchor": "l7",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Anything.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a8",
+      "quote": "uprisen",
+      "anchor": "l15",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Risen or rose up.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a9",
+      "quote": "unto",
+      "anchor": "l18",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "To or towards.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a4",
+      "quote": "Sanleo",
+      "anchor": "l25",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "San Leo, Noli and Bismantova were known for steep approaches. Here the climb is steeper still.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a10",
+      "quote": "thine",
+      "anchor": "l37",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Your or yours, addressing one person.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a11",
+      "quote": "thy",
+      "anchor": "l38",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Your or yours, addressing one person.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a12",
+      "quote": "sage",
+      "anchor": "l39",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A wise person, often Virgil in this poem.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a13",
+      "quote": "escort",
+      "anchor": "l39",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A guide or companion who goes with someone.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a14",
+      "quote": "thee",
+      "anchor": "l44",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "You, as the object of an action or preposition.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a15",
+      "quote": "behold",
+      "anchor": "l44",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Saw, see or look at.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a16",
+      "quote": "thou",
+      "anchor": "l45",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "You, when addressing one person.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a17",
+      "quote": "yonder",
+      "anchor": "l46",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Over there, at some distance.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a18",
+      "quote": "Thereon",
+      "anchor": "l52",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "On that.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a19",
+      "quote": "smitten",
+      "anchor": "l57",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Struck or afflicted.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a20",
+      "quote": "’twixt",
+      "anchor": "l60",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Between.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a5",
+      "quote": "Pollux",
+      "anchor": "l61",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "The twin of Castor. Together they represent Gemini.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a21",
+      "quote": "Whereon",
+      "anchor": "l61",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "On which.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a22",
+      "quote": "conducteth",
+      "anchor": "l63",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Conducts.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a23",
+      "quote": "wouldst",
+      "anchor": "l64",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Would, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
       "id": "a0",
       "quote": "Zion",
       "anchor": "l68",
       "placement": "inline",
       "type": "allusion",
       "note": "Jerusalem lies directly opposite the mountain on Dante’s globe. The travellers see the sun to their north.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a25",
+      "quote": "whereby",
+      "anchor": "l71",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "By which means.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a26",
+      "quote": "intelligence",
+      "anchor": "l75",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "In the celestial spheres, an immaterial being that moves a heaven.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a27",
+      "quote": "discern",
+      "anchor": "l77",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Perceive clearly or distinguish one thing from another.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a28",
+      "quote": "supernal",
+      "anchor": "l79",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Heavenly or from above.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a29",
+      "quote": "art",
+      "anchor": "l80",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A skill, craft or technique.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a30",
+      "quote": "sayest",
+      "anchor": "l82",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Says or say.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a31",
+      "quote": "departeth",
+      "anchor": "l82",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Departs.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a3",
+      "quote": "Hebrews",
+      "anchor": "l83",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "The people of Israel. Jerusalem and the mountain stand on opposite sides of the globe.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a32",
+      "quote": "Tow’rds",
+      "anchor": "l83",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Towards.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a33",
+      "quote": "Beheld",
+      "anchor": "l84",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Saw, see or look at.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a34",
+      "quote": "tow’rds",
+      "anchor": "l84",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Towards.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a35",
+      "quote": "pleaseth",
+      "anchor": "l85",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Pleases.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a36",
+      "quote": "fain",
+      "anchor": "l85",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Gladly or willingly.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a37",
+      "quote": "rises",
+      "anchor": "l86",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Rises.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a38",
+      "quote": "wilt",
+      "anchor": "l94",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Will, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a39",
+      "quote": "repose",
+      "anchor": "l95",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Rest or peace.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a40",
+      "quote": "Peradventure",
+      "anchor": "l98",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Perhaps.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a41",
+      "quote": "ere",
+      "anchor": "l99",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Before.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a42",
+      "quote": "thereof",
+      "anchor": "l100",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Of it or of them.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a43",
+      "quote": "Thither",
+      "anchor": "l103",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "To or towards that place.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a44",
+      "quote": "indolence",
+      "anchor": "l105",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Laziness or inactivity.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a45",
+      "quote": "wont",
+      "anchor": "l105",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Accustomed or customary.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a2",
+      "quote": "Sloth",
+      "anchor": "l111",
+      "placement": "inline",
+      "type": "idea",
+      "note": "The joke concerns the seated man’s posture. The actual terrace of sloth lies higher up.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a46",
+      "quote": "valiant",
+      "anchor": "l114",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Brave or courage.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a47",
+      "quote": "quicken",
+      "anchor": "l116",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Give life to or make more active.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a48",
+      "quote": "Hast",
+      "anchor": "l119",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Have, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a49",
+      "quote": "O’er",
+      "anchor": "l120",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Over.",
       "confidence": "certain",
       "spoiler": false
     },
@@ -22,12 +492,72 @@
       "spoiler": false
     },
     {
-      "id": "a2",
-      "quote": "Sloth",
-      "anchor": "l111",
+      "id": "a50",
+      "quote": "henceforth",
+      "anchor": "l124",
       "placement": "inline",
-      "type": "idea",
-      "note": "The joke concerns the seated man’s posture. The actual terrace of sloth lies higher up.",
+      "type": "vocab",
+      "note": "From this time on.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a51",
+      "quote": "wherefore",
+      "anchor": "l124",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Why or for what reason.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a52",
+      "quote": "Waitest",
+      "anchor": "l125",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Wait, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a53",
+      "quote": "sitteth",
+      "anchor": "l129",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Sits.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a55",
+      "quote": "e’er",
+      "anchor": "l133",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Ever.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a56",
+      "quote": "rises",
+      "anchor": "l134",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Rises.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a57",
+      "quote": "Meridian",
+      "anchor": "l138",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "The north–south line through a place, used to determine local noon.",
       "confidence": "certain",
       "spoiler": false
     }

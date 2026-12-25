@@ -2,12 +2,442 @@
   "chapter": "paradiso-22.json",
   "annotations": [
     {
+      "id": "a9",
+      "quote": "stupor",
+      "anchor": "l1",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A dazed state with little awareness.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a10",
+      "quote": "unto",
+      "anchor": "l1",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "To or towards.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a11",
+      "quote": "confideth",
+      "anchor": "l3",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Confides.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a12",
+      "quote": "straightway",
+      "anchor": "l4",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Immediately.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a13",
+      "quote": "wont",
+      "anchor": "l6",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Accustomed or customary.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a14",
+      "quote": "Knowest",
+      "anchor": "l7",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Know.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a15",
+      "quote": "thou",
+      "anchor": "l7",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "You, when addressing one person.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a16",
+      "quote": "art",
+      "anchor": "l7",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Are, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a17",
+      "quote": "knowest",
+      "anchor": "l8",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Know.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a18",
+      "quote": "cometh",
+      "anchor": "l9",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Comes.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a19",
+      "quote": "zeal",
+      "anchor": "l9",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Eager devotion.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a20",
+      "quote": "thee",
+      "anchor": "l10",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "You, as the object of an action or preposition.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a21",
+      "quote": "canst",
+      "anchor": "l11",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Can, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a22",
+      "quote": "hadst",
+      "anchor": "l13",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Had, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a23",
+      "quote": "shalt",
+      "anchor": "l15",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Shall, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a24",
+      "quote": "diest",
+      "anchor": "l15",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Die.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a25",
+      "quote": "smiteth",
+      "anchor": "l16",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Strikes.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a26",
+      "quote": "howe’er",
+      "anchor": "l17",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "However.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a27",
+      "quote": "thy",
+      "anchor": "l21",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Your or yours, addressing one person.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a28",
+      "quote": "directest",
+      "anchor": "l21",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Direct, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a29",
+      "quote": "feareth",
+      "anchor": "l27",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Fears.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a30",
+      "quote": "luculent",
+      "anchor": "l28",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Bright, shining or clear.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a31",
+      "quote": "couldst",
+      "anchor": "l31",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Could, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a32",
+      "quote": "mayst",
+      "anchor": "l34",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "May, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a33",
+      "quote": "chary",
+      "anchor": "l36",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Cautious or sparing.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
       "id": "a0",
       "quote": "Cassino",
       "anchor": "l37",
       "placement": "inline",
       "type": "allusion",
       "note": "Monte Cassino, where Benedict established a monastery on a former site of pagan worship.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a34",
+      "quote": "thither",
+      "anchor": "l40",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "To or towards that place.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a35",
+      "quote": "sublimateth",
+      "anchor": "l42",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Raises or refines.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a36",
+      "quote": "Contemplative",
+      "anchor": "l47",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Devoted to sustained reflection or prayer.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a37",
+      "quote": "enkindled",
+      "anchor": "l47",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Set alight or arouse.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a38",
+      "quote": "maketh",
+      "anchor": "l48",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Makes.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a3",
+      "quote": "Romualdus",
+      "anchor": "l49",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Romuald of Ravenna, founder of the Camaldolese order.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a4",
+      "quote": "Macarius",
+      "anchor": "l49",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "An early desert ascetic. Romuald founded the Camaldolese monastic community.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a39",
+      "quote": "brethren",
+      "anchor": "l50",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Brothers or fellow members.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a40",
+      "quote": "steadfast",
+      "anchor": "l51",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Firm and unwavering.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a41",
+      "quote": "showest",
+      "anchor": "l52",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Show, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a42",
+      "quote": "countenance",
+      "anchor": "l53",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Face or expression. As a verb, allow.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a43",
+      "quote": "behold",
+      "anchor": "l54",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Saw, see or look at.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a44",
+      "quote": "ardours",
+      "anchor": "l54",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Intense eagerness or passion.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a45",
+      "quote": "doth",
+      "anchor": "l56",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Does.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a46",
+      "quote": "hath",
+      "anchor": "l57",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Has.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a48",
+      "quote": "countenance",
+      "anchor": "l60",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Face or expression. As a verb, allow.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a49",
+      "quote": "thereupon",
+      "anchor": "l61",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Immediately after that or as a result.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a50",
+      "quote": "Whence",
+      "anchor": "l69",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "From where or from what source.",
       "confidence": "certain",
       "spoiler": false
     },
@@ -22,12 +452,412 @@
       "spoiler": false
     },
     {
+      "id": "a51",
+      "quote": "supernal",
+      "anchor": "l71",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Heavenly or from above.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
       "id": "a2",
       "quote": "Rule",
       "anchor": "l74",
       "placement": "inline",
       "type": "allusion",
       "note": "Benedict’s instructions for communal monastic life. He laments the distance between copying them and observing them.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a52",
+      "quote": "remaineth",
+      "anchor": "l75",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Remains.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a53",
+      "quote": "usury",
+      "anchor": "l79",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A lender at interest. In Dante’s moral vocabulary usury means taking interest on a loan.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a54",
+      "quote": "maketh",
+      "anchor": "l81",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Makes.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a55",
+      "quote": "orison",
+      "anchor": "l89",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A prayer.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a56",
+      "quote": "abstinence",
+      "anchor": "l89",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Deliberately going without a pleasure, especially food.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a57",
+      "quote": "lookest",
+      "anchor": "l91",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Look, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a58",
+      "quote": "regardest",
+      "anchor": "l92",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Regard.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a59",
+      "quote": "whither",
+      "anchor": "l92",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "To what place or destination.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a61",
+      "quote": "verity",
+      "anchor": "l94",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Genuine or truth.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a63",
+      "quote": "succour",
+      "anchor": "l96",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Aid or relief in distress.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a64",
+      "quote": "rapt",
+      "anchor": "l99",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Carried away in intense delight or contemplation.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a65",
+      "quote": "o’er",
+      "anchor": "l101",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Over.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a66",
+      "quote": "e’er",
+      "anchor": "l104",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Ever.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a67",
+      "quote": "devout",
+      "anchor": "l106",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Deeply religious.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a68",
+      "quote": "hadst",
+      "anchor": "l109",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Had, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a69",
+      "quote": "whatsoe’er",
+      "anchor": "l114",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Whatever.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a70",
+      "quote": "Tuscan",
+      "anchor": "l117",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "From Tuscany, the Italian region containing Florence.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a71",
+      "quote": "salvation",
+      "anchor": "l124",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Deliverance from sin and its consequences.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a72",
+      "quote": "oughtest",
+      "anchor": "l125",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Ought.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a73",
+      "quote": "thine",
+      "anchor": "l126",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Your or yours, addressing one person.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a74",
+      "quote": "ere",
+      "anchor": "l127",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Before.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a75",
+      "quote": "hast",
+      "anchor": "l129",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Have, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a76",
+      "quote": "jocund",
+      "anchor": "l130",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Cheerful and merry.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a77",
+      "quote": "throng",
+      "anchor": "l131",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A crowd or to crowd around.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a78",
+      "quote": "ether",
+      "anchor": "l132",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "The celestial substance believed to fill the heavens.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a79",
+      "quote": "beheld",
+      "anchor": "l134",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Saw, see or look at.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a80",
+      "quote": "ignoble",
+      "anchor": "l135",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Dishonourable or of low rank.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a81",
+      "quote": "semblance",
+      "anchor": "l135",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "An outward appearance or likeness.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a6",
+      "quote": "Latona",
+      "anchor": "l139",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Mother of Apollo and Diana, who represent the sun and moon. Here Dante looks down on the moon.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a5",
+      "quote": "Hyperion",
+      "anchor": "l142",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Father of the Sun in Greek myth. Dante addresses him through the image of his son’s light.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a7",
+      "quote": "Dione",
+      "anchor": "l144",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Mother of Venus in Homer. Cupid, god of desire, is the son of Venus.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a8",
+      "quote": "Maia",
+      "anchor": "l144",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Mother of Mercury. Dione is the mother of Venus in Homer.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a82",
+      "quote": "Thence",
+      "anchor": "l145",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "From that place or time.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a83",
+      "quote": "’Twixt",
+      "anchor": "l146",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Between.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a84",
+      "quote": "whereabout",
+      "anchor": "l147",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "About which or in what place.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a85",
+      "quote": "eke",
+      "anchor": "l149",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Also, or to add to something.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a86",
+      "quote": "threshing-floor",
+      "anchor": "l151",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Separate grain from stalks. The floor is where this is done.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a87",
+      "quote": "maketh",
+      "anchor": "l151",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Makes.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a88",
+      "quote": "beauteous",
+      "anchor": "l154",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Beautiful.",
       "confidence": "certain",
       "spoiler": false
     }

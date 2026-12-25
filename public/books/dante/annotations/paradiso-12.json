@@ -2,12 +2,352 @@
   "chapter": "paradiso-12.json",
   "annotations": [
     {
+      "id": "a15",
+      "quote": "gyre",
+      "anchor": "l4",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Circular movement or a revolving ring.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a16",
+      "quote": "doth",
+      "anchor": "l7",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Does.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a17",
+      "quote": "dulcet",
+      "anchor": "l8",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Sweet and soothing to the ear.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a18",
+      "quote": "athwart",
+      "anchor": "l10",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Across or crosswise.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a13",
+      "quote": "Juno",
+      "anchor": "l12",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "The Roman queen of the gods, whose jealousy of Semele brings ruin on her family.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a19",
+      "quote": "handmaid",
+      "anchor": "l12",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A female servant or attendant.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a20",
+      "quote": "vagrant",
+      "anchor": "l14",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A wanderer without a settled home.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a12",
+      "quote": "Noah",
+      "anchor": "l17",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "The builder of the ark who survived the flood with his family in Genesis.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a21",
+      "quote": "presageful",
+      "anchor": "l17",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Giving a sign of what is to come.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a22",
+      "quote": "sempiternal",
+      "anchor": "l19",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Lasting forever.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a23",
+      "quote": "twain",
+      "anchor": "l20",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Two.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a24",
+      "quote": "Effulgence",
+      "anchor": "l24",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Brilliant radiance or shining brightly.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a25",
+      "quote": "effulgence",
+      "anchor": "l24",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Brilliant radiance or shining brightly.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a26",
+      "quote": "blithe",
+      "anchor": "l24",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Cheerful and carefree.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a27",
+      "quote": "volition",
+      "anchor": "l26",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "The act or power of choosing.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a28",
+      "quote": "thitherward",
+      "anchor": "l30",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "To or towards that place.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a29",
+      "quote": "soldiery",
+      "anchor": "l37",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Soldiers collectively.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a30",
+      "quote": "reigneth",
+      "anchor": "l40",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Reigns.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a31",
+      "quote": "peril",
+      "anchor": "l41",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Serious danger.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a32",
+      "quote": "succour",
+      "anchor": "l43",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Aid or relief in distress.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a33",
+      "quote": "twain",
+      "anchor": "l44",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Two.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a34",
+      "quote": "Rises",
+      "anchor": "l47",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Rises.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a35",
+      "quote": "wherewith",
+      "anchor": "l47",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "With which or by what means.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
       "id": "a0",
       "quote": "Calahorra",
       "anchor": "l52",
       "placement": "inline",
       "type": "allusion",
       "note": "The Spanish diocese containing Caleruega, birthplace of Dominic, founder of the Order of Preachers.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a36",
+      "quote": "situate",
+      "anchor": "l52",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Situated or placed.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a37",
+      "quote": "Therein",
+      "anchor": "l55",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "In that place or thing.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a38",
+      "quote": "amorous",
+      "anchor": "l55",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Moved by love or sexual desire.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a39",
+      "quote": "paramour",
+      "anchor": "l55",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A lover, especially outside marriage.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a40",
+      "quote": "consecrate",
+      "anchor": "l56",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Set apart as sacred.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a41",
+      "quote": "foes",
+      "anchor": "l57",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "An enemy.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a42",
+      "quote": "Replete",
+      "anchor": "l59",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Filled or fully supplied.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a43",
+      "quote": "assent",
+      "anchor": "l64",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Agreement or consent.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a44",
+      "quote": "husbandman",
+      "anchor": "l71",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A farmer or cultivator of soil.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a45",
+      "quote": "Envoy",
+      "anchor": "l73",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A messenger or representative.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a46",
+      "quote": "sooth",
+      "anchor": "l73",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Truth. “In sooth” means “in truth.”",
       "confidence": "certain",
       "spoiler": false
     },
@@ -22,12 +362,362 @@
       "spoiler": false
     },
     {
+      "id": "a47",
+      "quote": "thou",
+      "anchor": "l79",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "You, when addressing one person.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a11",
+      "quote": "Joanna",
+      "anchor": "l80",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Dominic’s mother. Her name is read as a sign of divine favour.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a48",
+      "quote": "toil",
+      "anchor": "l82",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Hard labour.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a6",
+      "quote": "Ostiense",
+      "anchor": "l83",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Henry of Susa, a canon lawyer. Taddeo is usually identified as Taddeo Alderotti, a physician. Both stand for profitable studies.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a49",
+      "quote": "manna",
+      "anchor": "l84",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Food miraculously provided to the Israelites in the wilderness.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a50",
+      "quote": "fadeth",
+      "anchor": "l87",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Fades.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a51",
+      "quote": "benignant",
+      "anchor": "l88",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Kind, gracious or benevolent.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a52",
+      "quote": "Unto",
+      "anchor": "l89",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "To or towards.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a53",
+      "quote": "errant",
+      "anchor": "l94",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Wandering or straying.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a54",
+      "quote": "thee",
+      "anchor": "l96",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "You, as the object of an action or preposition.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a55",
+      "quote": "apostolical",
+      "anchor": "l98",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Relating to the apostles or their authority.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a56",
+      "quote": "heretical",
+      "anchor": "l100",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Contrary to accepted religious doctrine.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a57",
+      "quote": "impetus",
+      "anchor": "l101",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A force that sets something in motion.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a58",
+      "quote": "smote",
+      "anchor": "l101",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Struck or afflicted.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a59",
+      "quote": "thereafter",
+      "anchor": "l103",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "After that.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a60",
+      "quote": "Whereby",
+      "anchor": "l104",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "By which means.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a14",
+      "quote": "Biga",
+      "anchor": "l106",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "A two-wheeled chariot. The Franciscan and Dominican orders are its two wheels.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a61",
+      "quote": "derelict",
+      "anchor": "l113",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Abandoned or forsaken.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a62",
+      "quote": "husbandry",
+      "anchor": "l119",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Farming or careful management.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a63",
+      "quote": "granary",
+      "anchor": "l120",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A storehouse for grain.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a64",
+      "quote": "searcheth",
+      "anchor": "l121",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Searches.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a65",
+      "quote": "wont",
+      "anchor": "l123",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Accustomed or customary.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a3",
+      "quote": "Acquasparta",
+      "anchor": "l124",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Matthew of Acquasparta and Ubertino of Casale represent opposing tendencies in the Franciscan order.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a66",
+      "quote": "’Twill",
+      "anchor": "l124",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "It will.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a67",
+      "quote": "whence",
+      "anchor": "l125",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "From where or from what source.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
       "id": "a2",
       "quote": "Bagnoregio",
       "anchor": "l127",
       "placement": "inline",
       "type": "allusion",
       "note": "Home of Bonaventure. A Franciscan praises Dominic in answer to the Dominican Thomas’s praise of Francis.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a68",
+      "quote": "sinister",
+      "anchor": "l129",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "On the left side, or ominous.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a4",
+      "quote": "Illuminato",
+      "anchor": "l130",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Illuminato of Rieti and Augustine were early followers of Francis.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a8",
+      "quote": "Agostino",
+      "anchor": "l130",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Augustine of Assisi, an early companion of Francis.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a5",
+      "quote": "Mangiador",
+      "anchor": "l134",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Peter Comestor, whose surname means eater, wrote a widely used biblical history.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a69",
+      "quote": "seer",
+      "anchor": "l136",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A prophet or visionary.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a7",
+      "quote": "Anselmus",
+      "anchor": "l137",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Anselm of Canterbury, a theologian known for arguments about God and the Incarnation.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a70",
+      "quote": "art",
+      "anchor": "l138",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A skill, craft or technique.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a9",
+      "quote": "Rabanus",
+      "anchor": "l139",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Rabanus Maurus, a ninth-century Benedictine scholar and archbishop of Mainz.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a10",
+      "quote": "Joachim",
+      "anchor": "l140",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Joachim of Fiore, a Calabrian abbot known for interpreting history through biblical prophecy.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a71",
+      "quote": "paladin",
+      "anchor": "l142",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A heroic knight, especially one of Charlemagne’s companions.",
       "confidence": "certain",
       "spoiler": false
     }

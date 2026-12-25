@@ -2,12 +2,62 @@
   "chapter": "inferno-31.json",
   "annotations": [
     {
-      "id": "a0",
-      "quote": "Ephialtes",
-      "anchor": "l94",
+      "id": "a16",
+      "quote": "selfsame",
+      "anchor": "l1",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Exactly the same.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a8",
+      "quote": "Achilles",
+      "anchor": "l4",
       "placement": "inline",
       "type": "allusion",
-      "note": "One of the giants who attempted to storm heaven. His arms, once raised against the gods, are bound to his body.",
+      "note": "The Greek warrior of the Iliad. Medieval accounts describe his death through a plot involving love for the Trojan princess Polyxena.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a17",
+      "quote": "boon",
+      "anchor": "l6",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A favour or blessing.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a18",
+      "quote": "discomfiture",
+      "anchor": "l16",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Embarrassment or defeat.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a6",
+      "quote": "Charlemagne",
+      "anchor": "l17",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "The Frankish emperor whose rear guard was ambushed at Roncesvalles in the Song of Roland.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a19",
+      "quote": "emprise",
+      "anchor": "l17",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A bold undertaking.",
       "confidence": "certain",
       "spoiler": false
     },
@@ -22,12 +72,302 @@
       "spoiler": false
     },
     {
+      "id": "a20",
+      "quote": "thitherward",
+      "anchor": "l19",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "To or towards that place.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
       "id": "a2",
       "quote": "towers",
       "anchor": "l20",
       "placement": "inline",
       "type": "idea",
       "note": "At a distance a ring of giant torsos looks like a fortified town. The change of scale tells us how far down the next circle lies.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a21",
+      "quote": "Whereat",
+      "anchor": "l21",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "At which or in response to which.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a22",
+      "quote": "thou",
+      "anchor": "l22",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "You, when addressing one person.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a23",
+      "quote": "peerest",
+      "anchor": "l22",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Peer, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a24",
+      "quote": "Athwart",
+      "anchor": "l23",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Across or crosswise.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a25",
+      "quote": "errest",
+      "anchor": "l24",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Err, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a26",
+      "quote": "thy",
+      "anchor": "l24",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Your or yours, addressing one person.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a27",
+      "quote": "shalt",
+      "anchor": "l25",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Shall, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a28",
+      "quote": "arrivest",
+      "anchor": "l25",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Arrive, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a29",
+      "quote": "spur",
+      "anchor": "l27",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A pointed device on a rider’s heel or a stimulus.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a30",
+      "quote": "thee",
+      "anchor": "l27",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "You, as the object of an action or preposition.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a31",
+      "quote": "doth",
+      "anchor": "l35",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Does.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a32",
+      "quote": "Whate’er",
+      "anchor": "l36",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Whatever.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a33",
+      "quote": "darksome",
+      "anchor": "l37",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Dark or gloomy.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a34",
+      "quote": "tow’rd",
+      "anchor": "l38",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Towards.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a35",
+      "quote": "verge",
+      "anchor": "l38",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "An edge or boundary.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a36",
+      "quote": "E’en",
+      "anchor": "l42",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Even.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a37",
+      "quote": "whosoever",
+      "anchor": "l53",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Whoever.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a38",
+      "quote": "looketh",
+      "anchor": "l53",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Looks.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a39",
+      "quote": "intellect",
+      "anchor": "l55",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "The faculty of understanding or reasoning.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a40",
+      "quote": "unto",
+      "anchor": "l56",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "To or towards.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a41",
+      "quote": "rampart",
+      "anchor": "l57",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A defensive wall or bank.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a5",
+      "quote": "Frieslanders",
+      "anchor": "l64",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "People from the North Sea coast, reputed in medieval accounts to be unusually tall.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a42",
+      "quote": "beheld",
+      "anchor": "l65",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Saw, see or look at.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a13",
+      "quote": "Raphael",
+      "anchor": "l67",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "The giant Nimrod’s cry is deliberately unintelligible. Dante links his inability to communicate to the confusion of languages at Babel.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a43",
+      "quote": "clamour",
+      "anchor": "l68",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A loud outcry or ringing noise.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a44",
+      "quote": "befitting",
+      "anchor": "l69",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Is proper or suitable for.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a45",
+      "quote": "wrath",
+      "anchor": "l72",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Intense anger.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a46",
+      "quote": "wilt",
+      "anchor": "l73",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Will, with “thou.”",
       "confidence": "certain",
       "spoiler": false
     },
@@ -42,12 +382,242 @@
       "spoiler": false
     },
     {
+      "id": "a47",
+      "quote": "oft",
+      "anchor": "l83",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Often.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a48",
+      "quote": "begirt",
+      "anchor": "l88",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Encircles or surrounds.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a49",
+      "quote": "gyre",
+      "anchor": "l90",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Circular movement or a revolving ring.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a50",
+      "quote": "whence",
+      "anchor": "l93",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "From where or from what source.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a51",
+      "quote": "guerdon",
+      "anchor": "l93",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A reward or recompense.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a0",
+      "quote": "Ephialtes",
+      "anchor": "l94",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "One of the giants who attempted to storm heaven. His arms, once raised against the gods, are bound to his body.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a11",
+      "quote": "Briareus",
+      "anchor": "l98",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "A hundred-handed giant of Greek mythology.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
       "id": "a4",
       "quote": "Antaeus",
       "anchor": "l100",
       "placement": "inline",
       "type": "allusion",
       "note": "A giant strengthened by contact with earth. Hercules defeated him by lifting him clear of it. Here the travellers need those enormous arms.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a52",
+      "quote": "behold",
+      "anchor": "l100",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Saw, see or look at.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a53",
+      "quote": "yon",
+      "anchor": "l103",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "That one over there.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a54",
+      "quote": "wouldst",
+      "anchor": "l103",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Would, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a55",
+      "quote": "needful",
+      "anchor": "l110",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Necessary.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a14",
+      "quote": "Scipio",
+      "anchor": "l116",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "The Roman commander who defeated Hannibal at Zama in North Africa.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a9",
+      "quote": "Hannibal",
+      "anchor": "l117",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "The Carthaginian general who invaded Italy across the Alps.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a57",
+      "quote": "brought’st",
+      "anchor": "l118",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Brought.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a58",
+      "quote": "hadst",
+      "anchor": "l119",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Had, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a59",
+      "quote": "disdainful",
+      "anchor": "l122",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Showing contempt.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a12",
+      "quote": "Cocytus",
+      "anchor": "l123",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "The last infernal river, forming the frozen lake at the bottom of Hell.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a10",
+      "quote": "Typhoeus",
+      "anchor": "l124",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "A monstrous opponent of Jupiter, traditionally buried beneath volcanic land.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a15",
+      "quote": "Tityus",
+      "anchor": "l124",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "A giant punished in the classical underworld for attacking the mother of Apollo and Diana.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a60",
+      "quote": "nigh",
+      "anchor": "l134",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Near or almost.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a7",
+      "quote": "Carisenda",
+      "anchor": "l136",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "The leaning Garisenda tower in Bologna. Moving clouds make the tower seem to fall.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a62",
+      "quote": "abyss",
+      "anchor": "l142",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A chasm of seemingly bottomless depth.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a63",
+      "quote": "uprose",
+      "anchor": "l145",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Risen or rose up.",
       "confidence": "certain",
       "spoiler": false
     }

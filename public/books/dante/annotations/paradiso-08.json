@@ -2,12 +2,332 @@
   "chapter": "paradiso-08.json",
   "annotations": [
     {
+      "id": "a16",
+      "quote": "peril",
+      "anchor": "l1",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Serious danger.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
       "id": "a0",
       "quote": "Cypria",
       "anchor": "l2",
       "placement": "inline",
       "type": "allusion",
       "note": "Venus, named for Cyprus, a centre of her worship. The planet gives this sphere its association with love.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a17",
+      "quote": "epicycle",
+      "anchor": "l3",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A small circle whose centre moves around a larger circle in medieval astronomy.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a18",
+      "quote": "Wherefore",
+      "anchor": "l4",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Why or for what reason.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a19",
+      "quote": "unto",
+      "anchor": "l4",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "To or towards.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a20",
+      "quote": "votive",
+      "anchor": "l5",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Offered in fulfilment of a vow.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a12",
+      "quote": "Dione",
+      "anchor": "l7",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Mother of Venus in Homer. Cupid, god of desire, is the son of Venus.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a13",
+      "quote": "Cupid",
+      "anchor": "l7",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "In the Aeneid Cupid takes the form of Aeneas’s son to make Dido fall in love with his father.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a11",
+      "quote": "Dido’s",
+      "anchor": "l9",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Queen Dido of Carthage. In the Aeneid Cupid sat in her lap disguised as the son of Aeneas.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a21",
+      "quote": "whence",
+      "anchor": "l10",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "From where or from what source.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a22",
+      "quote": "denomination",
+      "anchor": "l11",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A name or designation.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a23",
+      "quote": "beauteous",
+      "anchor": "l15",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Beautiful.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a24",
+      "quote": "steadfast",
+      "anchor": "l18",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Firm and unwavering.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a25",
+      "quote": "beheld",
+      "anchor": "l19",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Saw, see or look at.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a26",
+      "quote": "laggard",
+      "anchor": "l24",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Someone who falls behind.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a27",
+      "quote": "gyration",
+      "anchor": "l26",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Circular movement or a revolving ring.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a28",
+      "quote": "thy",
+      "anchor": "l33",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Your or yours, addressing one person.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a29",
+      "quote": "thou",
+      "anchor": "l33",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "You, when addressing one person.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a30",
+      "quote": "gyre",
+      "anchor": "l35",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Circular movement or a revolving ring.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a31",
+      "quote": "gyration",
+      "anchor": "l35",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Circular movement or a revolving ring.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a32",
+      "quote": "didst",
+      "anchor": "l36",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Did, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a33",
+      "quote": "Ye",
+      "anchor": "l37",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "You, originally plural.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a34",
+      "quote": "thee",
+      "anchor": "l38",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "You, as the object of an action or preposition.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a35",
+      "quote": "art",
+      "anchor": "l44",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Are, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a37",
+      "quote": "keepeth",
+      "anchor": "l52",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Keeps.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a38",
+      "quote": "rayeth",
+      "anchor": "l53",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Shines.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a39",
+      "quote": "doth",
+      "anchor": "l53",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Does.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a40",
+      "quote": "swathed",
+      "anchor": "l54",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Wrap tightly in cloth.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a41",
+      "quote": "didst",
+      "anchor": "l55",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Did, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a42",
+      "quote": "hadst",
+      "anchor": "l55",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Had, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a6",
+      "quote": "Ausonia",
+      "anchor": "l61",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "An ancient poetic name for Italy.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a43",
+      "quote": "disgorge",
+      "anchor": "l63",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Expel or vomit out.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a44",
+      "quote": "dominion",
+      "anchor": "l65",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Rule or territory under a ruler.",
       "confidence": "certain",
       "spoiler": false
     },
@@ -22,12 +342,392 @@
       "spoiler": false
     },
     {
+      "id": "a7",
+      "quote": "Pachino",
+      "anchor": "l68",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "A cape in southeastern Sicily. Peloro is the northeastern cape facing the Italian mainland.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a9",
+      "quote": "Peloro",
+      "anchor": "l68",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Cape Peloro in Sicily, used with the Alps to mark the length of Italy.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a45",
+      "quote": "’Twixt",
+      "anchor": "l68",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Between.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a46",
+      "quote": "scath",
+      "anchor": "l69",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Damage or harm.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a4",
+      "quote": "Typhoeus",
+      "anchor": "l70",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "A monstrous opponent of Jupiter, traditionally buried beneath volcanic land.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a47",
+      "quote": "nascent",
+      "anchor": "l70",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Just coming into existence.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
       "id": "a2",
       "quote": "Charles",
       "anchor": "l72",
       "placement": "inline",
       "type": "allusion",
       "note": "Charles here is Charles II of Anjou. His son Charles Martel of Anjou knew Dante in Florence. A prince whose future was cut short asks why children differ from their parents.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a8",
+      "quote": "Rudolph",
+      "anchor": "l72",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Rudolf of Habsburg, father of Charles Martel’s wife Clemence.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a48",
+      "quote": "molest",
+      "anchor": "l78",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Trouble or disturb.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a49",
+      "quote": "needful",
+      "anchor": "l79",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Necessary.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a50",
+      "quote": "bark",
+      "anchor": "l80",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A small ship or sailing vessel.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a51",
+      "quote": "soldiery",
+      "anchor": "l83",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Soldiers collectively.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a52",
+      "quote": "seest",
+      "anchor": "l88",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "See.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a53",
+      "quote": "dost",
+      "anchor": "l90",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Do, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a54",
+      "quote": "discern",
+      "anchor": "l90",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Perceive clearly or distinguish one thing from another.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a55",
+      "quote": "hast",
+      "anchor": "l91",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Have, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a56",
+      "quote": "askest",
+      "anchor": "l95",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Ask, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a57",
+      "quote": "maketh",
+      "anchor": "l98",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Makes.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a58",
+      "quote": "Intelligences",
+      "anchor": "l109",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "In the celestial spheres, an immaterial being that moves a heaven.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a59",
+      "quote": "Wilt",
+      "anchor": "l112",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Will, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a60",
+      "quote": "needful",
+      "anchor": "l114",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Necessary.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a61",
+      "quote": "writeth",
+      "anchor": "l120",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Writes.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a62",
+      "quote": "behoves",
+      "anchor": "l122",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Was or is necessary, proper or fitting.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a10",
+      "quote": "Xerxes",
+      "anchor": "l124",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "The Persian king who led a massive invasion of Greece in 480 BCE.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a14",
+      "quote": "Solon",
+      "anchor": "l124",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "An Athenian lawgiver. The contrasting examples of ruler, priest and inventor illustrate the diversity of human gifts.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a3",
+      "quote": "Melchisedec",
+      "anchor": "l125",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "The priest-king of Salem in Genesis 14. He represents the vocation of a priest.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a63",
+      "quote": "signet",
+      "anchor": "l127",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A small seal, often in a ring.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a15",
+      "quote": "Esau",
+      "anchor": "l130",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "The twin brother of Jacob. Their different characters illustrate how children of the same parents can differ.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a64",
+      "quote": "Thence",
+      "anchor": "l130",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "From that place or time.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a65",
+      "quote": "differeth",
+      "anchor": "l130",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Differs.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a5",
+      "quote": "Quirinus",
+      "anchor": "l131",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Romulus, legendary founder of Rome and son of Mars, worshipped under the name Quirinus.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a66",
+      "quote": "sire",
+      "anchor": "l132",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Father or a respectful form of address.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a67",
+      "quote": "vile",
+      "anchor": "l132",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Base or morally contemptible.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a68",
+      "quote": "corollary",
+      "anchor": "l138",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A consequence that follows from a statement.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a69",
+      "quote": "Discordant",
+      "anchor": "l140",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Conflict or lack of harmony.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a70",
+      "quote": "maketh",
+      "anchor": "l141",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Makes.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a71",
+      "quote": "thrift",
+      "anchor": "l141",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Prosperity or careful use of resources.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a72",
+      "quote": "’twould",
+      "anchor": "l144",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "It would.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a73",
+      "quote": "gird",
+      "anchor": "l146",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Encircle or fasten. A girdle is a belt.",
       "confidence": "certain",
       "spoiler": false
     }

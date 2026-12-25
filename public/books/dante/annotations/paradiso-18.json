@@ -2,12 +2,162 @@
   "chapter": "paradiso-18.json",
   "annotations": [
     {
-      "id": "a0",
-      "quote": "Maccabee",
-      "anchor": "l40",
+      "id": "a14",
+      "quote": "beatified",
+      "anchor": "l2",
       "placement": "inline",
-      "type": "allusion",
-      "note": "Judas Maccabeus led a Jewish revolt against Seleucid rule in the second century BCE.",
+      "type": "vocab",
+      "note": "Made blessed or admitted to heavenly happiness.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a15",
+      "quote": "thy",
+      "anchor": "l5",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Your or yours, addressing one person.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a16",
+      "quote": "unto",
+      "anchor": "l6",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "To or towards.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a17",
+      "quote": "beholding",
+      "anchor": "l14",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Saw, see or look at.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a18",
+      "quote": "thee",
+      "anchor": "l20",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "You, as the object of an action or preposition.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a19",
+      "quote": "behold",
+      "anchor": "l22",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Saw, see or look at.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a20",
+      "quote": "wrapt",
+      "anchor": "l24",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Wrapped or absorbed in thought.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a21",
+      "quote": "effulgence",
+      "anchor": "l25",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Brilliant radiance or shining brightly.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a22",
+      "quote": "therein",
+      "anchor": "l26",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "In that place or thing.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a23",
+      "quote": "liveth",
+      "anchor": "l29",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Lives.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a24",
+      "quote": "ere",
+      "anchor": "l31",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Before.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a25",
+      "quote": "renown",
+      "anchor": "l32",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Fame or distinction.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a26",
+      "quote": "therewith",
+      "anchor": "l33",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "With that or at the same time.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a27",
+      "quote": "thou",
+      "anchor": "l34",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "You, when addressing one person.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a28",
+      "quote": "doth",
+      "anchor": "l36",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Does.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a29",
+      "quote": "athwart",
+      "anchor": "l37",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Across or crosswise.",
       "confidence": "certain",
       "spoiler": false
     },
@@ -22,6 +172,16 @@
       "spoiler": false
     },
     {
+      "id": "a0",
+      "quote": "Maccabee",
+      "anchor": "l40",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Judas Maccabeus led a Jewish revolt against Seleucid rule in the second century BCE.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
       "id": "a2",
       "quote": "Orlando",
       "anchor": "l43",
@@ -32,12 +192,412 @@
       "spoiler": false
     },
     {
+      "id": "a6",
+      "quote": "Charlemagne",
+      "anchor": "l43",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "The Frankish king crowned emperor in Rome in 800. He appears among warriors of the faith.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a30",
+      "quote": "followeth",
+      "anchor": "l45",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Follows.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a8",
+      "quote": "Renouard",
+      "anchor": "l46",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "A warrior of French epic who fights with a heavy club.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a31",
+      "quote": "thereafterward",
+      "anchor": "l46",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Afterwards.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a10",
+      "quote": "Godfrey",
+      "anchor": "l47",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Godfrey of Bouillon, a leader of the First Crusade.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a13",
+      "quote": "Duke",
+      "anchor": "l47",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Duke Godfrey of Bouillon, one of the leaders of the First Crusade.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a9",
+      "quote": "Guiscard",
+      "anchor": "l48",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Robert Guiscard, the Norman conqueror of southern Italy, among warriors of the faith.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a32",
+      "quote": "’twas",
+      "anchor": "l51",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "It was.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a34",
+      "quote": "beheld",
+      "anchor": "l55",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Saw, see or look at.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a35",
+      "quote": "countenance",
+      "anchor": "l56",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Face or expression. As a verb, allow.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a36",
+      "quote": "wont",
+      "anchor": "l57",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Accustomed or customary.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a37",
+      "quote": "delectation",
+      "anchor": "l58",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Delight or enjoyment.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a38",
+      "quote": "gyration",
+      "anchor": "l61",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Circular movement or a revolving ring.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a40",
+      "quote": "unladen",
+      "anchor": "l66",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Free of a load.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
       "id": "a3",
       "quote": "Jovial torch",
       "anchor": "l70",
       "placement": "inline",
       "type": "allusion",
       "note": "Jupiter, traditionally associated with justice. The souls make writing visible by arranging themselves into script.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a43",
+      "quote": "Delineate",
+      "anchor": "l72",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Draw or describe precisely.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a44",
+      "quote": "uprisen",
+      "anchor": "l73",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Risen or rose up.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a45",
+      "quote": "o’er",
+      "anchor": "l74",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Over.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a11",
+      "quote": "Pegasea",
+      "anchor": "l82",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "The Muse, named for Pegasus, the winged horse whose hoof opened a spring of poetic inspiration.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a46",
+      "quote": "Dost",
+      "anchor": "l83",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Do, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a47",
+      "quote": "Illume",
+      "anchor": "l85",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Light up.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a5",
+      "quote": "Diligite justitiam",
+      "anchor": "l91",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "“Love justice.” The first words of the Book of Wisdom, formed by the lights of Jupiter.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a4",
+      "quote": "Qui judicatis terram",
+      "anchor": "l93",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "“You who judge the earth.” The rest of the opening sentence of Wisdom 1.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a48",
+      "quote": "Thereafter",
+      "anchor": "l94",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "After that.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a12",
+      "quote": "Jupiter",
+      "anchor": "l95",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "The planet associated with justice. Its lights form an eagle whose individual members speak as one.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a49",
+      "quote": "Whence",
+      "anchor": "l102",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "From where or from what source.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a51",
+      "quote": "auguries",
+      "anchor": "l102",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A reader of omens. Auguries are signs of future events.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a52",
+      "quote": "thence",
+      "anchor": "l103",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "From that place or time.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a54",
+      "quote": "beatitude",
+      "anchor": "l112",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Blessedness. The Beatitudes are blessings pronounced by Jesus in Matthew 5.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a55",
+      "quote": "ingemmest",
+      "anchor": "l117",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Adorn with jewels.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a56",
+      "quote": "Wherefore",
+      "anchor": "l118",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Why or for what reason.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a57",
+      "quote": "wroth",
+      "anchor": "l121",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Angry.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a58",
+      "quote": "soldiery",
+      "anchor": "l124",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Soldiers collectively.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a59",
+      "quote": "Implore",
+      "anchor": "l125",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Beg earnestly.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a60",
+      "quote": "astray",
+      "anchor": "l126",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Off the right path.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a61",
+      "quote": "’twas",
+      "anchor": "l127",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "It was.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a62",
+      "quote": "writest",
+      "anchor": "l130",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Write.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a63",
+      "quote": "art",
+      "anchor": "l132",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Are, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a64",
+      "quote": "canst",
+      "anchor": "l133",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Can, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a65",
+      "quote": "steadfast",
+      "anchor": "l133",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Firm and unwavering.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a7",
+      "quote": "Fisherman",
+      "anchor": "l136",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Saint Peter, the fisherman entrusted with the keys of heaven.",
       "confidence": "certain",
       "spoiler": false
     }

@@ -2,12 +2,202 @@
   "chapter": "inferno-30.json",
   "annotations": [
     {
+      "id": "a18",
+      "quote": "Juno",
+      "anchor": "l1",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "The Roman queen of the gods, whose jealousy of Semele brings ruin on her family.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a19",
+      "quote": "’Twas",
+      "anchor": "l1",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "It was.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a12",
+      "quote": "Semele",
+      "anchor": "l2",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Mother of Bacchus. She died after seeing Jupiter in his divine splendour.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a10",
+      "quote": "Athamas",
+      "anchor": "l4",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "The king driven mad by Juno who mistook his wife and children for wild animals.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a20",
+      "quote": "reft",
+      "anchor": "l4",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Robbed of or torn away.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a21",
+      "quote": "twain",
+      "anchor": "l5",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Two.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a7",
+      "quote": "Learchus",
+      "anchor": "l10",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "The child Athamas killed while mad.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a22",
+      "quote": "burthen",
+      "anchor": "l12",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A load to carry.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a15",
+      "quote": "Hecuba",
+      "anchor": "l16",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "The queen of Troy, who lost her daughter Polyxena and found her son Polydorus dead. In Ovid grief turns her into a dog.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a23",
+      "quote": "disconsolate",
+      "anchor": "l16",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Inconsolably sad.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a8",
+      "quote": "Polyxena",
+      "anchor": "l17",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "A daughter of Priam sacrificed at the tomb of Achilles.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a24",
+      "quote": "beheld",
+      "anchor": "l17",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Saw, see or look at.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a6",
+      "quote": "Polydorus",
+      "anchor": "l18",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "The son of Priam and Hecuba, murdered for his treasure by the Thracian king Polymnestor.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a26",
+      "quote": "sty",
+      "anchor": "l27",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A pigpen.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a4",
+      "quote": "Capocchio",
+      "anchor": "l28",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "A Florentine alchemist burned at Siena. His skill lay in imitating natural things.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a27",
+      "quote": "nape",
+      "anchor": "l28",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "The back of the neck.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
       "id": "a0",
       "quote": "Gianni Schicchi",
       "anchor": "l32",
       "placement": "inline",
       "type": "allusion",
       "note": "A Florentine said to have impersonated a dying man to dictate a fraudulent will. Puccini later turned the story into an opera.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a28",
+      "quote": "sprite",
+      "anchor": "l32",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A spirit or supernatural being.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a29",
+      "quote": "thee",
+      "anchor": "l35",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "You, as the object of an action or preposition.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a30",
+      "quote": "ere",
+      "anchor": "l36",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Before.",
       "confidence": "certain",
       "spoiler": false
     },
@@ -22,6 +212,106 @@
       "spoiler": false
     },
     {
+      "id": "a31",
+      "quote": "goeth",
+      "anchor": "l42",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Goes.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a32",
+      "quote": "yonder",
+      "anchor": "l42",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Over there, at some distance.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a16",
+      "quote": "Buoso",
+      "anchor": "l44",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Buoso Donati, the dead man whose voice Gianni Schicchi allegedly imitated to dictate a will.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a33",
+      "quote": "lute",
+      "anchor": "l49",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A plucked string instrument with a rounded body.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a34",
+      "quote": "dropsy",
+      "anchor": "l52",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Swollen with retained fluid. Dropsy is an older term for oedema.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a35",
+      "quote": "hectic",
+      "anchor": "l56",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Feverish, especially with a wasting illness.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a36",
+      "quote": "tow’rds",
+      "anchor": "l57",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Towards.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a37",
+      "quote": "ye",
+      "anchor": "l58",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "You, originally plural.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a38",
+      "quote": "woe",
+      "anchor": "l59",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Great sorrow or misery.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a39",
+      "quote": "behold",
+      "anchor": "l60",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Saw, see or look at.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
       "id": "a2",
       "quote": "Master Adam",
       "anchor": "l61",
@@ -32,12 +322,432 @@
       "spoiler": false
     },
     {
+      "id": "a40",
+      "quote": "Unto",
+      "anchor": "l61",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "To or towards.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a41",
+      "quote": "verdant",
+      "anchor": "l64",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Green with vegetation or green foliage.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a42",
+      "quote": "doth",
+      "anchor": "l68",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Does.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a43",
+      "quote": "Draweth",
+      "anchor": "l71",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Draws.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a14",
+      "quote": "Romena",
+      "anchor": "l73",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "A castle in the Casentino where Master Adam says the Guidi counts induced him to counterfeit florins.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a11",
+      "quote": "Baptist",
+      "anchor": "l74",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "John the Baptist appeared on the gold florin of Florence, opposite the city’s lily.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a44",
+      "quote": "tristful",
+      "anchor": "l76",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Sad or mournful.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a9",
+      "quote": "Branda’s",
+      "anchor": "l78",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Fonte Branda, a spring. The reference may be to the famous fountain of Siena or a spring near Romena.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a45",
+      "quote": "fount",
+      "anchor": "l78",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A spring or source.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a46",
+      "quote": "Shades",
+      "anchor": "l80",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A spirit of the dead, or a shadow.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a47",
+      "quote": "avails",
+      "anchor": "l81",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Be of use or help.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a48",
+      "quote": "squalid",
+      "anchor": "l85",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Filthy and miserable or the condition of extreme dirt and poverty.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a49",
+      "quote": "circuit",
+      "anchor": "l86",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A journey around something or a complete turn.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a50",
+      "quote": "florins",
+      "anchor": "l89",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A gold coin of Florence, marked with a lily.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a51",
+      "quote": "thy",
+      "anchor": "l93",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Your or yours, addressing one person.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a52",
+      "quote": "chasm",
+      "anchor": "l95",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A deep gap or cleft.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a13",
+      "quote": "Joseph",
+      "anchor": "l97",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "In Genesis 39 Potiphar’s wife falsely accuses Joseph after he refuses her advances.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
       "id": "a3",
       "quote": "Sinon",
       "anchor": "l98",
       "placement": "inline",
       "type": "allusion",
       "note": "The Greek who persuaded the Trojans to take the wooden horse inside their walls. He and Adam dispute the relative cost of different kinds of falsehood.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a53",
+      "quote": "peradventure",
+      "anchor": "l101",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Perhaps.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a54",
+      "quote": "Smote",
+      "anchor": "l102",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Struck or afflicted.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a55",
+      "quote": "paunch",
+      "anchor": "l102",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "The belly.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a17",
+      "quote": "Adam",
+      "anchor": "l104",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "The first human being in Genesis. Dante often uses his name for humanity as a whole.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a57",
+      "quote": "Whereat",
+      "anchor": "l109",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "At which or in response to which.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a58",
+      "quote": "thou",
+      "anchor": "l109",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "You, when addressing one person.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a59",
+      "quote": "didst",
+      "anchor": "l109",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Did, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a60",
+      "quote": "hadst",
+      "anchor": "l110",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Had, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a61",
+      "quote": "hadst",
+      "anchor": "l111",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Had, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a62",
+      "quote": "wast",
+      "anchor": "l111",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Was, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a63",
+      "quote": "dropsical",
+      "anchor": "l112",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Swollen with retained fluid. Dropsy is an older term for oedema.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a64",
+      "quote": "sayest",
+      "anchor": "l112",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Says or say.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a65",
+      "quote": "spake",
+      "anchor": "l115",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Spoke.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a66",
+      "quote": "perjurer",
+      "anchor": "l118",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Someone who lies under oath.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a67",
+      "quote": "wherewith",
+      "anchor": "l121",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "With which or by what means.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a68",
+      "quote": "putrid",
+      "anchor": "l122",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Rotting or decayed.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a69",
+      "quote": "paunch",
+      "anchor": "l123",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "The belly.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a70",
+      "quote": "thine",
+      "anchor": "l123",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Your or yours, addressing one person.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a71",
+      "quote": "false-coiner",
+      "anchor": "l124",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A maker of counterfeit money.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a72",
+      "quote": "wont",
+      "anchor": "l125",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Accustomed or customary.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a73",
+      "quote": "hast",
+      "anchor": "l127",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Have, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a5",
+      "quote": "Narcissus",
+      "anchor": "l128",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "A youth who fell in love with his reflection in water.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a74",
+      "quote": "wouldst",
+      "anchor": "l129",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Would, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a75",
+      "quote": "disburden",
+      "anchor": "l144",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Relieve of a burden.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a76",
+      "quote": "e’er",
+      "anchor": "l146",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Ever.",
       "confidence": "certain",
       "spoiler": false
     }

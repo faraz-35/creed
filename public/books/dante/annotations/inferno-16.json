@@ -2,12 +2,162 @@
   "chapter": "inferno-16.json",
   "annotations": [
     {
+      "id": "a11",
+      "quote": "thou",
+      "anchor": "l8",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "You, when addressing one person.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a12",
+      "quote": "thy",
+      "anchor": "l8",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Your or yours, addressing one person.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a13",
+      "quote": "garb",
+      "anchor": "l8",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Clothing or outward appearance.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a14",
+      "quote": "seemest",
+      "anchor": "l8",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Seem, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a15",
+      "quote": "Unto",
+      "anchor": "l13",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "To or towards.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a16",
+      "quote": "thee",
+      "anchor": "l18",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "You, as the object of an action or preposition.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a17",
+      "quote": "wont",
+      "anchor": "l22",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Accustomed or customary.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a18",
+      "quote": "visage",
+      "anchor": "l25",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A face or facial expression.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a19",
+      "quote": "disdain",
+      "anchor": "l29",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Contempt or to regard as beneath consideration.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a20",
+      "quote": "renown",
+      "anchor": "l31",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Fame or distinction.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a21",
+      "quote": "art",
+      "anchor": "l32",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Are, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a22",
+      "quote": "dost",
+      "anchor": "l33",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Do, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
       "id": "a0",
       "quote": "Gualdrada",
       "anchor": "l37",
       "placement": "inline",
       "type": "allusion",
       "note": "A Florentine remembered for her modesty. Her grandson Guido Guerra is identified by his ancestry before his military achievements.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a5",
+      "quote": "Guidoguerra",
+      "anchor": "l38",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Guido Guerra, a Florentine noble and military leader of the Guelfs.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a6",
+      "quote": "Aldobrandi",
+      "anchor": "l41",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Tegghiaio Aldobrandi, whose advice against battle went unheeded before Montaperti.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a9",
+      "quote": "Tegghiaio",
+      "anchor": "l41",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Tegghiaio Aldobrandi, a Florentine remembered for advising against the campaign that ended in defeat at Montaperti.",
       "confidence": "certain",
       "spoiler": false
     },
@@ -22,6 +172,86 @@
       "spoiler": false
     },
     {
+      "id": "a23",
+      "quote": "aught",
+      "anchor": "l45",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Anything.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a24",
+      "quote": "doth",
+      "anchor": "l45",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Does.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a26",
+      "quote": "gall",
+      "anchor": "l61",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Bile, associated with bitterness and anger.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a27",
+      "quote": "thine",
+      "anchor": "l65",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Your or yours, addressing one person.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a28",
+      "quote": "renown",
+      "anchor": "l66",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Fame or distinction.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a29",
+      "quote": "Valour",
+      "anchor": "l67",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Brave or courage.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a10",
+      "quote": "Borsier",
+      "anchor": "l70",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Guglielmo Borsiere, a courtly figure who brought news of Florence to the dead.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a30",
+      "quote": "mortify",
+      "anchor": "l72",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Subdue bodily desires or cause shame.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
       "id": "a2",
       "quote": "new inhabitants",
       "anchor": "l73",
@@ -32,12 +262,262 @@
       "spoiler": false
     },
     {
+      "id": "a31",
+      "quote": "weep’st",
+      "anchor": "l75",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Weep.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a32",
+      "quote": "thereat",
+      "anchor": "l75",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "At that or in response to it.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a33",
+      "quote": "beauteous",
+      "anchor": "l83",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Beautiful.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a34",
+      "quote": "Wherefore",
+      "anchor": "l90",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Why or for what reason.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a35",
+      "quote": "deemed",
+      "anchor": "l90",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Think or judge.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a36",
+      "quote": "holdeth",
+      "anchor": "l94",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Holds.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a7",
+      "quote": "Monte Veso",
+      "anchor": "l95",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Monte Viso, the peak near the source of the Po.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a37",
+      "quote": "tow’rds",
+      "anchor": "l95",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Towards.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a8",
+      "quote": "Acquacheta",
+      "anchor": "l97",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "The upper course of the Montone, whose waterfall near San Benedetto supplies a sound comparison.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a38",
+      "quote": "ere",
+      "anchor": "l97",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Before.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a39",
+      "quote": "descendeth",
+      "anchor": "l98",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Descends.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a4",
+      "quote": "San Benedetto",
+      "anchor": "l100",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "The monastery of San Benedetto in Alpe, near the waterfall of the Acquacheta.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
       "id": "a3",
       "quote": "cord",
       "anchor": "l106",
       "placement": "inline",
       "type": "idea",
       "note": "A belt Dante once thought might catch the spotted beast. Virgil uses the same object to signal down into the abyss.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a40",
+      "quote": "girt",
+      "anchor": "l106",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Encircle or fasten. A girdle is a belt.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a41",
+      "quote": "therewithal",
+      "anchor": "l107",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Together with that or at the same time.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a42",
+      "quote": "whilom",
+      "anchor": "l107",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Formerly, once upon a time.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a43",
+      "quote": "Conductor",
+      "anchor": "l110",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A guide or leader.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a44",
+      "quote": "Whereat",
+      "anchor": "l112",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "At which or in response to which.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a45",
+      "quote": "verge",
+      "anchor": "l113",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "An edge or boundary.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a46",
+      "quote": "abyss",
+      "anchor": "l114",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A chasm of seemingly bottomless depth.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a47",
+      "quote": "behold",
+      "anchor": "l119",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Saw, see or look at.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a48",
+      "quote": "Athwart",
+      "anchor": "l130",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Across or crosswise.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a49",
+      "quote": "darksome",
+      "anchor": "l130",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Dark or gloomy.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a50",
+      "quote": "steadfast",
+      "anchor": "l132",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Firm and unwavering.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a51",
+      "quote": "goeth",
+      "anchor": "l133",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Goes.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a52",
+      "quote": "aught",
+      "anchor": "l135",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Anything.",
       "confidence": "certain",
       "spoiler": false
     }

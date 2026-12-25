@@ -2,12 +2,212 @@
   "chapter": "purgatorio-10.json",
   "annotations": [
     {
+      "id": "a6",
+      "quote": "behoves",
+      "anchor": "l10",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Was or is necessary, proper or fitting.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a7",
+      "quote": "art",
+      "anchor": "l10",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A skill, craft or technique.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a8",
+      "quote": "rises",
+      "anchor": "l23",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Rises.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a9",
+      "quote": "cornice",
+      "anchor": "l27",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A projecting ledge.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a10",
+      "quote": "Thereon",
+      "anchor": "l28",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "On that.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
       "id": "a0",
       "quote": "Polycletus",
       "anchor": "l32",
       "placement": "inline",
       "type": "allusion",
       "note": "A Greek sculptor renowned for ideal proportions. The carvings exceed even the art of antiquity.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a11",
+      "quote": "interdict",
+      "anchor": "l36",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A prohibition, especially a church ban.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a12",
+      "quote": "effigy",
+      "anchor": "l41",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A likeness or sculpted figure.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a13",
+      "quote": "ope",
+      "anchor": "l42",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Open.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a14",
+      "quote": "mien",
+      "anchor": "l43",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A person’s appearance or manner.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a3",
+      "quote": "Ecce ancilla Dei",
+      "anchor": "l44",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "“Behold the handmaid of God.” Mary’s answer to Gabriel in Luke 1. The carving seems to speak.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a15",
+      "quote": "thy",
+      "anchor": "l46",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Your or yours, addressing one person.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a16",
+      "quote": "Whereat",
+      "anchor": "l49",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "At which or in response to which.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a17",
+      "quote": "beheld",
+      "anchor": "l49",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Saw, see or look at.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a5",
+      "quote": "Mary",
+      "anchor": "l50",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "The Annunciation. Mary’s response to Gabriel provides the first example of humility.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a18",
+      "quote": "Wherefore",
+      "anchor": "l53",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Why or for what reason.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a19",
+      "quote": "oxen",
+      "anchor": "l56",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Plural of ox, cattle used for pulling loads.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a21",
+      "quote": "unto",
+      "anchor": "l61",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "To or towards.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a22",
+      "quote": "frankincense",
+      "anchor": "l61",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Fragrant resin burned as incense.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a23",
+      "quote": "discordant",
+      "anchor": "l63",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Conflict or lack of harmony.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a24",
+      "quote": "benedight",
+      "anchor": "l64",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Blessed.",
       "confidence": "certain",
       "spoiler": false
     },
@@ -22,12 +222,282 @@
       "spoiler": false
     },
     {
+      "id": "a25",
+      "quote": "afflicted",
+      "anchor": "l69",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Causes suffering or distress.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a4",
+      "quote": "Gregory",
+      "anchor": "l75",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Pope Gregory the Great was said to have interceded for Trajan after hearing of the emperor’s justice.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
       "id": "a2",
       "quote": "Trajan",
       "anchor": "l76",
       "placement": "inline",
       "type": "allusion",
       "note": "A legend tells how the Roman emperor stopped his army to hear a widow’s plea for justice.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a26",
+      "quote": "bridle",
+      "anchor": "l77",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Headgear for controlling a horse. Figuratively, restraint.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a27",
+      "quote": "shouldst",
+      "anchor": "l87",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Should, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a28",
+      "quote": "thou",
+      "anchor": "l87",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "You, when addressing one person.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a29",
+      "quote": "thee",
+      "anchor": "l89",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "You, as the object of an action or preposition.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a30",
+      "quote": "thine",
+      "anchor": "l90",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Your or yours, addressing one person.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a31",
+      "quote": "Whence",
+      "anchor": "l91",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "From where or from what source.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a32",
+      "quote": "behoves",
+      "anchor": "l91",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Was or is necessary, proper or fitting.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a33",
+      "quote": "ere",
+      "anchor": "l92",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Before.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a34",
+      "quote": "doth",
+      "anchor": "l93",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Does.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a35",
+      "quote": "Behold",
+      "anchor": "l100",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Saw, see or look at.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a36",
+      "quote": "beholding",
+      "anchor": "l103",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Saw, see or look at.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a37",
+      "quote": "swerve",
+      "anchor": "l106",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Turn aside suddenly.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a38",
+      "quote": "hearest",
+      "anchor": "l107",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Hear.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a39",
+      "quote": "ordaineth",
+      "anchor": "l108",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Ordains.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a41",
+      "quote": "cometh",
+      "anchor": "l119",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Comes.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a42",
+      "quote": "canst",
+      "anchor": "l120",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Can, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a43",
+      "quote": "stricken",
+      "anchor": "l120",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Struck or afflicted.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a44",
+      "quote": "ye",
+      "anchor": "l121",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "You, originally plural.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a45",
+      "quote": "infirm",
+      "anchor": "l122",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Weak or unwell.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a46",
+      "quote": "backsliding",
+      "anchor": "l123",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Returning to former misconduct.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a47",
+      "quote": "flieth",
+      "anchor": "l126",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Flies.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a48",
+      "quote": "aloft",
+      "anchor": "l127",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Up in the air or high above.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a49",
+      "quote": "corbel",
+      "anchor": "l131",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A projecting support in a wall.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a50",
+      "quote": "oftentimes",
+      "anchor": "l131",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Often.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a52",
+      "quote": "ta’en",
+      "anchor": "l135",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Taken.",
       "confidence": "certain",
       "spoiler": false
     }

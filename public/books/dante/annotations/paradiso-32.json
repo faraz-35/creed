@@ -2,12 +2,52 @@
   "chapter": "paradiso-32.json",
   "annotations": [
     {
+      "id": "a10",
+      "quote": "contemplator",
+      "anchor": "l1",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Devoted to sustained reflection or prayer.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a11",
+      "quote": "anointed",
+      "anchor": "l4",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Consecrated by applying oil.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
       "id": "a0",
       "quote": "Rachel",
       "anchor": "l8",
       "placement": "inline",
       "type": "allusion",
       "note": "The contemplative figure from the mountain dream sits beside Beatrice in the rose.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a12",
+      "quote": "thou",
+      "anchor": "l9",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "You, when addressing one person.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a13",
+      "quote": "seest",
+      "anchor": "l9",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "See.",
       "confidence": "certain",
       "spoiler": false
     },
@@ -22,12 +62,562 @@
       "spoiler": false
     },
     {
+      "id": "a7",
+      "quote": "Rebecca",
+      "anchor": "l10",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Wife of Isaac and mother of Jacob and Esau. Her sons struggled in the womb in Genesis 25.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a14",
+      "quote": "Ancestress",
+      "anchor": "l11",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A female ancestor.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a15",
+      "quote": "dole",
+      "anchor": "l11",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Grief, sorrow or mournfulness.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a16",
+      "quote": "Miserere",
+      "anchor": "l12",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Latin for “have mercy.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a17",
+      "quote": "Canst",
+      "anchor": "l13",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Can, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a18",
+      "quote": "behold",
+      "anchor": "l13",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Saw, see or look at.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a19",
+      "quote": "gradation",
+      "anchor": "l14",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A series of small steps or degrees.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
       "id": "a2",
       "quote": "John",
       "anchor": "l31",
       "placement": "inline",
       "type": "allusion",
       "note": "John the Baptist faces Mary across the rose. Their positions help the eye follow the divisions of the assembly.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a20",
+      "quote": "doth",
+      "anchor": "l31",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Does.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a4",
+      "quote": "Augustine",
+      "anchor": "l35",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Augustine of Hippo is seated with other founders and teachers of religious life.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a5",
+      "quote": "Benedict",
+      "anchor": "l35",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Benedict of Nursia, author of the rule that shaped Western monasticism.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a22",
+      "quote": "assoiled",
+      "anchor": "l44",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Absolved or freed from guilt.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a23",
+      "quote": "puerile",
+      "anchor": "l47",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Childish.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a24",
+      "quote": "hearken",
+      "anchor": "l48",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Listen attentively.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a25",
+      "quote": "doubtest",
+      "anchor": "l49",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Doubt, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a26",
+      "quote": "art",
+      "anchor": "l49",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Are, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a27",
+      "quote": "thee",
+      "anchor": "l50",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "You, as the object of an action or preposition.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a28",
+      "quote": "thy",
+      "anchor": "l51",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Your or yours, addressing one person.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a29",
+      "quote": "subtile",
+      "anchor": "l51",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Fine, delicate or penetrating. Subtilty is an older spelling of subtlety.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a30",
+      "quote": "amplitude",
+      "anchor": "l52",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Breadth, size or extent.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a31",
+      "quote": "beholdest",
+      "anchor": "l56",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "See or look upon.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a32",
+      "quote": "festinate",
+      "anchor": "l58",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Hasten or hurry.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a33",
+      "quote": "Unto",
+      "anchor": "l59",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "To or towards.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a34",
+      "quote": "ventureth",
+      "anchor": "l63",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Ventures.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a35",
+      "quote": "Consenteth",
+      "anchor": "l72",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Consents.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a36",
+      "quote": "acuteness",
+      "anchor": "l75",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Sharpness of mind or perception.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a37",
+      "quote": "salvation",
+      "anchor": "l77",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Deliverance from sin and its consequences.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a38",
+      "quote": "Behoved",
+      "anchor": "l80",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Was or is necessary, proper or fitting.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a39",
+      "quote": "Hath",
+      "anchor": "l86",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Has.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a41",
+      "quote": "borne",
+      "anchor": "l89",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Carried or endured.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a42",
+      "quote": "similitude",
+      "anchor": "l93",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A likeness or comparison.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a3",
+      "quote": "Ave Maria",
+      "anchor": "l95",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "“Hail Mary.” The prayer opens with Gabriel’s greeting in Luke 1.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a43",
+      "quote": "canticle",
+      "anchor": "l97",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A song or a major division of this poem.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a44",
+      "quote": "beatified",
+      "anchor": "l98",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Made blessed or admitted to heavenly happiness.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a45",
+      "quote": "endurest",
+      "anchor": "l100",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Endure, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a46",
+      "quote": "sittest",
+      "anchor": "l102",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Sit, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a47",
+      "quote": "Enamoured",
+      "anchor": "l105",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Make someone fall in love or become captivated.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a48",
+      "quote": "fain",
+      "anchor": "l111",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Gladly or willingly.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a49",
+      "quote": "burden",
+      "anchor": "l114",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A load to carry.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a50",
+      "quote": "thine",
+      "anchor": "l115",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Your or yours, addressing one person.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a51",
+      "quote": "enrapture",
+      "anchor": "l118",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Entranced or fill with delight.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a8",
+      "quote": "Augusta",
+      "anchor": "l119",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Mary, addressed with a title of imperial dignity.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a52",
+      "quote": "audacious",
+      "anchor": "l122",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Bold to the point of recklessness.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a54",
+      "quote": "beheld",
+      "anchor": "l127",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Saw, see or look at.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a55",
+      "quote": "beauteous",
+      "anchor": "l128",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Beautiful.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a56",
+      "quote": "manna",
+      "anchor": "l131",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Food miraculously provided to the Israelites in the wilderness.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a57",
+      "quote": "ingrate",
+      "anchor": "l132",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "An ungrateful person.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a9",
+      "quote": "Anna",
+      "anchor": "l133",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Saint Anne, traditionally the mother of Mary.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a6",
+      "quote": "Hosanna",
+      "anchor": "l135",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "A cry of praise originally meaning “save us,” heard at Christ’s entry into Jerusalem.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a59",
+      "quote": "didst",
+      "anchor": "l138",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Did, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a60",
+      "quote": "effulgence",
+      "anchor": "l144",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Brilliant radiance or shining brightly.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a61",
+      "quote": "lest",
+      "anchor": "l145",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "For fear that or to prevent something.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a62",
+      "quote": "peradventure",
+      "anchor": "l145",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Perhaps.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a63",
+      "quote": "behoves",
+      "anchor": "l147",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Was or is necessary, proper or fitting.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a64",
+      "quote": "shalt",
+      "anchor": "l149",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Shall, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a65",
+      "quote": "orison",
+      "anchor": "l151",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A prayer.",
       "confidence": "certain",
       "spoiler": false
     }

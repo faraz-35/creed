@@ -2,12 +2,282 @@
   "chapter": "paradiso-23.json",
   "annotations": [
     {
+      "id": "a5",
+      "quote": "’mid",
+      "anchor": "l1",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Amid, in the middle of.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a6",
+      "quote": "brood",
+      "anchor": "l2",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A group of offspring or to think anxiously.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a7",
+      "quote": "hideth",
+      "anchor": "l3",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Hides.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a8",
+      "quote": "behold",
+      "anchor": "l4",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Saw, see or look at.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a9",
+      "quote": "wherewith",
+      "anchor": "l5",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "With which or by what means.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a10",
+      "quote": "ardent",
+      "anchor": "l8",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Intense eagerness or passion.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a11",
+      "quote": "beholding",
+      "anchor": "l13",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Saw, see or look at.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a12",
+      "quote": "wistful",
+      "anchor": "l13",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Longing with sadness.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a13",
+      "quote": "welkin",
+      "anchor": "l18",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "The sky or vault of heaven.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a14",
+      "quote": "resplendent",
+      "anchor": "l18",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Brilliance or shining splendidly.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
       "id": "a0",
       "quote": "Trivia",
       "anchor": "l26",
       "placement": "inline",
       "type": "allusion",
       "note": "A name for the moon goddess. The moon among stars supplies an image for a single light outshining many.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a16",
+      "quote": "firmament",
+      "anchor": "l27",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "The vault of the heavens.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a17",
+      "quote": "enkindled",
+      "anchor": "l29",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Set alight or arouse.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a18",
+      "quote": "E’en",
+      "anchor": "l30",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Even.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a19",
+      "quote": "doth",
+      "anchor": "l30",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Does.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a20",
+      "quote": "supernal",
+      "anchor": "l30",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Heavenly or from above.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a21",
+      "quote": "lucent",
+      "anchor": "l32",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Bright, shining or clear.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a22",
+      "quote": "substance",
+      "anchor": "l32",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "In medieval philosophy, a thing that exists in its own right, underlying its properties.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a23",
+      "quote": "thou",
+      "anchor": "l34",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "You, when addressing one person.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a24",
+      "quote": "thee",
+      "anchor": "l35",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "You, as the object of an action or preposition.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a25",
+      "quote": "naught",
+      "anchor": "l36",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Nothing.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a26",
+      "quote": "’twixt",
+      "anchor": "l38",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Between.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a27",
+      "quote": "erst",
+      "anchor": "l39",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Formerly or before now.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a28",
+      "quote": "therein",
+      "anchor": "l41",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "In that place or thing.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a29",
+      "quote": "aliments",
+      "anchor": "l43",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Food or nourishment.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a30",
+      "quote": "thine",
+      "anchor": "l46",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Your or yours, addressing one person.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a31",
+      "quote": "hast",
+      "anchor": "l47",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Have, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a32",
+      "quote": "beheld",
+      "anchor": "l47",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Saw, see or look at.",
       "confidence": "certain",
       "spoiler": false
     },
@@ -22,12 +292,452 @@
       "spoiler": false
     },
     {
+      "id": "a33",
+      "quote": "lubrical",
+      "anchor": "l57",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Slippery or unstable.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a34",
+      "quote": "perforce",
+      "anchor": "l62",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Of necessity, by force of circumstances.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a35",
+      "quote": "whoso",
+      "anchor": "l64",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Whoever.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a36",
+      "quote": "thinketh",
+      "anchor": "l64",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Thinks.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a37",
+      "quote": "audacious",
+      "anchor": "l68",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Bold to the point of recklessness.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a38",
+      "quote": "prow",
+      "anchor": "l68",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "The front of a ship.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a39",
+      "quote": "enamour",
+      "anchor": "l70",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Make someone fall in love or become captivated.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a40",
+      "quote": "turnest",
+      "anchor": "l71",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Turn, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
       "id": "a2",
       "quote": "Rose",
       "anchor": "l73",
       "placement": "inline",
       "type": "allusion",
       "note": "Mary, invoked through a flower that opens to receive light. Gabriel’s circling movement recalls the Annunciation.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a41",
+      "quote": "incarnate",
+      "anchor": "l74",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Embodied in flesh.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a42",
+      "quote": "betook",
+      "anchor": "l77",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Gone or went to a place.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a43",
+      "quote": "Unto",
+      "anchor": "l78",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "To or towards.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a44",
+      "quote": "ere",
+      "anchor": "l80",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Before.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a45",
+      "quote": "o’er",
+      "anchor": "l81",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Over.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a46",
+      "quote": "manifold",
+      "anchor": "l82",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Many and varied.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a48",
+      "quote": "effulgence",
+      "anchor": "l84",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Brilliant radiance or shining brightly.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a49",
+      "quote": "benignant",
+      "anchor": "l85",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Kind, gracious or benevolent.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a50",
+      "quote": "dost",
+      "anchor": "l85",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Do, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a51",
+      "quote": "didst",
+      "anchor": "l86",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Did, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a52",
+      "quote": "e’er",
+      "anchor": "l88",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Ever.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a53",
+      "quote": "invoke",
+      "anchor": "l88",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Call on for help or appeal to.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a54",
+      "quote": "excelleth",
+      "anchor": "l93",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Excells.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a55",
+      "quote": "Athwart",
+      "anchor": "l94",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Across or crosswise.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a56",
+      "quote": "coronal",
+      "anchor": "l95",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A crown or wreath.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a57",
+      "quote": "soundeth",
+      "anchor": "l97",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Sounds.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a58",
+      "quote": "rent",
+      "anchor": "l99",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Tear or torn apart. Rent can also mean payment for use of property.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a59",
+      "quote": "asunder",
+      "anchor": "l99",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Apart, into separate pieces.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a60",
+      "quote": "lyre",
+      "anchor": "l100",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "An ancient stringed instrument with a crossbar.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a62",
+      "quote": "hue",
+      "anchor": "l102",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Colour or shade.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a63",
+      "quote": "sublime",
+      "anchor": "l104",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Exalted or awe-inspiring.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a64",
+      "quote": "hostelry",
+      "anchor": "l105",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "An inn or lodging house.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a65",
+      "quote": "followest",
+      "anchor": "l107",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Follow, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a66",
+      "quote": "thy",
+      "anchor": "l107",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Your or yours, addressing one person.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a67",
+      "quote": "mak’st",
+      "anchor": "l107",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Make.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a68",
+      "quote": "diviner",
+      "anchor": "l107",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Someone claiming to discover hidden things or predict the future.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a69",
+      "quote": "enterest",
+      "anchor": "l108",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Enter, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a70",
+      "quote": "fervid",
+      "anchor": "l113",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Intensely passionate.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a71",
+      "quote": "semblance",
+      "anchor": "l116",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "An outward appearance or likeness.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a72",
+      "quote": "Thereafter",
+      "anchor": "l127",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "After that.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a4",
+      "quote": "Regina",
+      "anchor": "l128",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "“Queen.” The blessed sing the Easter hymn Regina caeli in honour of Mary.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a73",
+      "quote": "ne’er",
+      "anchor": "l129",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Never.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a74",
+      "quote": "husbandmen",
+      "anchor": "l132",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A farmer or cultivator of soil.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a3",
+      "quote": "Babylon",
+      "anchor": "l135",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "The earthly world viewed as a place of exile from the heavenly city.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a75",
+      "quote": "wherein",
+      "anchor": "l135",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "In which or in what respect.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a76",
+      "quote": "triumpheth",
+      "anchor": "l136",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Triumphs.",
       "confidence": "certain",
       "spoiler": false
     }

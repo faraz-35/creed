@@ -2,12 +2,282 @@
   "chapter": "inferno-14.json",
   "annotations": [
     {
+      "id": "a14",
+      "quote": "beheld",
+      "anchor": "l6",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Saw, see or look at.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a15",
+      "quote": "rejecteth",
+      "anchor": "l9",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Rejects.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a16",
+      "quote": "garland",
+      "anchor": "l10",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A wreath of leaves or flowers.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a12",
+      "quote": "Cato",
+      "anchor": "l15",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "The Roman commander Cato of Utica led his troops through the Libyan desert in Lucan’s Civil War.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a17",
+      "quote": "oughtest",
+      "anchor": "l16",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Ought.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a18",
+      "quote": "thou",
+      "anchor": "l16",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "You, when addressing one person.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a19",
+      "quote": "doth",
+      "anchor": "l17",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Does.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a20",
+      "quote": "unto",
+      "anchor": "l18",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "To or towards.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a22",
+      "quote": "Supine",
+      "anchor": "l22",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Lying face upwards.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a23",
+      "quote": "lamentation",
+      "anchor": "l27",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "To mourn or an expression of grief.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a24",
+      "quote": "O’er",
+      "anchor": "l28",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Over.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
       "id": "a0",
       "quote": "Alexander",
       "anchor": "l31",
       "placement": "inline",
       "type": "allusion",
       "note": "Accounts of Alexander the Great’s Indian expedition include a rain of fire. Dante borrows a technique for fighting it before it can spread.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a25",
+      "quote": "torrid",
+      "anchor": "l31",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Scorchingly hot.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a27",
+      "quote": "Whence",
+      "anchor": "l34",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "From where or from what source.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a28",
+      "quote": "Whereby",
+      "anchor": "l38",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "By which means.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a29",
+      "quote": "tinder",
+      "anchor": "l38",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Dry material that catches fire easily.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a30",
+      "quote": "dole",
+      "anchor": "l39",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Grief, sorrow or mournfulness.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a31",
+      "quote": "repose",
+      "anchor": "l40",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Rest or peace.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a32",
+      "quote": "overcomest",
+      "anchor": "l43",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Overcome, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a33",
+      "quote": "dire",
+      "anchor": "l44",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Terrible or fearful.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a34",
+      "quote": "lieth",
+      "anchor": "l47",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Lies.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a35",
+      "quote": "disdainful",
+      "anchor": "l47",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Showing contempt.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a36",
+      "quote": "Wherewith",
+      "anchor": "l54",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "With which or by what means.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a37",
+      "quote": "smitten",
+      "anchor": "l54",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Struck or afflicted.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a5",
+      "quote": "Mongibello",
+      "anchor": "l56",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Mount Etna in Sicily, traditionally the site of Vulcan’s forge.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a38",
+      "quote": "swarthy",
+      "anchor": "l56",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Dark in complexion.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a10",
+      "quote": "Vulcan",
+      "anchor": "l57",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "The Roman smith god who forged thunderbolts for Jupiter.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a8",
+      "quote": "Phlegra",
+      "anchor": "l58",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "The mythical battleground where the giants fought the gods.",
       "confidence": "certain",
       "spoiler": false
     },
@@ -22,6 +292,96 @@
       "spoiler": false
     },
     {
+      "id": "a39",
+      "quote": "Thine",
+      "anchor": "l64",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Your or yours, addressing one person.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a40",
+      "quote": "art",
+      "anchor": "l64",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Are, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a41",
+      "quote": "thy",
+      "anchor": "l66",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Your or yours, addressing one person.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a4",
+      "quote": "Seven Kings",
+      "anchor": "l68",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "The seven champions who attacked Thebes in the war between the sons of Oedipus.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a42",
+      "quote": "disdain",
+      "anchor": "l70",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Contempt or to regard as beneath consideration.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a43",
+      "quote": "rivulet",
+      "anchor": "l77",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A small stream.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a6",
+      "quote": "Bulicame",
+      "anchor": "l79",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "A hot spring near Viterbo. Its channels resemble the stream crossing the burning sand.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a44",
+      "quote": "brooklet",
+      "anchor": "l79",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A little bird, branch or stream respectively.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a45",
+      "quote": "thee",
+      "anchor": "l85",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "You, as the object of an action or preposition.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
       "id": "a2",
       "quote": "Crete",
       "anchor": "l95",
@@ -32,12 +392,242 @@
       "spoiler": false
     },
     {
+      "id": "a46",
+      "quote": "thereafterward",
+      "anchor": "l95",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Afterwards.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a47",
+      "quote": "chaste",
+      "anchor": "l96",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Sexually pure or restrained.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a13",
+      "quote": "Ida",
+      "anchor": "l98",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "The mountain in Crete where the infant Jupiter was hidden from his father Saturn.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a48",
+      "quote": "Whene’er",
+      "anchor": "l102",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Whenever.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a7",
+      "quote": "Damietta",
+      "anchor": "l104",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "An Egyptian city near the mouth of the Nile. The statue faces west towards Rome.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a49",
+      "quote": "tow’rds",
+      "anchor": "l104",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Towards.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a50",
+      "quote": "fissure",
+      "anchor": "l112",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A narrow split or crack.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a51",
+      "quote": "Asunder",
+      "anchor": "l113",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Apart, into separate pieces.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a52",
+      "quote": "cleft",
+      "anchor": "l113",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A split or opening.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
       "id": "a3",
       "quote": "Phlegethon",
       "anchor": "l116",
       "placement": "inline",
       "type": "allusion",
-      "note": "The burning river seen above. A channel carries it across the sand and the vapour shields its banks from falling fire.",
+      "note": "The river of boiling blood seen above. A channel carries it across the sand and the vapour shields its banks from falling fire.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a53",
+      "quote": "sluice",
+      "anchor": "l117",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A channel or gate controlling water.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a9",
+      "quote": "Cocytus",
+      "anchor": "l119",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "The last infernal river, forming the frozen lake at the bottom of Hell.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a54",
+      "quote": "shalt",
+      "anchor": "l120",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Shall, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a55",
+      "quote": "behold",
+      "anchor": "l120",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Saw, see or look at.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a56",
+      "quote": "runnel",
+      "anchor": "l121",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A small stream.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a57",
+      "quote": "verge",
+      "anchor": "l123",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "An edge or boundary.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a58",
+      "quote": "knowest",
+      "anchor": "l124",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Know.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a59",
+      "quote": "hast",
+      "anchor": "l125",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Have, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a11",
+      "quote": "Lethe",
+      "anchor": "l131",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "The river of forgetfulness. Its waters belong to a different part of Dante’s universe.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a60",
+      "quote": "thou’rt",
+      "anchor": "l131",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "You are.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a61",
+      "quote": "sayest",
+      "anchor": "l132",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Says or say.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a62",
+      "quote": "dost",
+      "anchor": "l133",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Do, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a63",
+      "quote": "makest",
+      "anchor": "l135",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Make, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a64",
+      "quote": "lave",
+      "anchor": "l137",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Wash or bathe.",
       "confidence": "certain",
       "spoiler": false
     }

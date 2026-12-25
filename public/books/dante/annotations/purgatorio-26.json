@@ -2,6 +2,166 @@
   "chapter": "purgatorio-26.json",
   "annotations": [
     {
+      "id": "a12",
+      "quote": "brink",
+      "anchor": "l1",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "The very edge.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a13",
+      "quote": "oft",
+      "anchor": "l2",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Often.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a14",
+      "quote": "thou",
+      "anchor": "l3",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "You, when addressing one person.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a15",
+      "quote": "thee",
+      "anchor": "l3",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "You, as the object of an action or preposition.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a16",
+      "quote": "smote",
+      "anchor": "l4",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Struck or afflicted.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a17",
+      "quote": "azure",
+      "anchor": "l6",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Bright sky blue.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a18",
+      "quote": "Shades",
+      "anchor": "l9",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A spirit of the dead, or a shadow.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a19",
+      "quote": "goest",
+      "anchor": "l16",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Go.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a20",
+      "quote": "thine",
+      "anchor": "l19",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Your or yours, addressing one person.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a21",
+      "quote": "needful",
+      "anchor": "l19",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Necessary.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a22",
+      "quote": "makest",
+      "anchor": "l22",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Make, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a23",
+      "quote": "unto",
+      "anchor": "l23",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "To or towards.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a24",
+      "quote": "hadst",
+      "anchor": "l23",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Had, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a25",
+      "quote": "Perchance",
+      "anchor": "l36",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Perhaps.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a5",
+      "quote": "Gomorrah",
+      "anchor": "l40",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "The city destroyed with Sodom in Genesis 19.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a11",
+      "quote": "Sodom",
+      "anchor": "l40",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "The voices invoke the destruction of Sodom and Gomorrah in Genesis 19 as a warning against sexual wrongdoing.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
       "id": "a0",
       "quote": "Pasiphae",
       "anchor": "l41",
@@ -12,12 +172,382 @@
       "spoiler": false
     },
     {
+      "id": "a7",
+      "quote": "Riphaean",
+      "anchor": "l43",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "The legendary mountains of the far north, associated with bitter cold.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a26",
+      "quote": "befitteth",
+      "anchor": "l48",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Is proper or suitable for.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a27",
+      "quote": "countenance",
+      "anchor": "l51",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Face or expression. As a verb, allow.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a28",
+      "quote": "Whene’er",
+      "anchor": "l54",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Whenever.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a29",
+      "quote": "Whereby",
+      "anchor": "l60",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "By which means.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a30",
+      "quote": "rustic",
+      "anchor": "l69",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Rural or rough in manners.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a31",
+      "quote": "shade",
+      "anchor": "l70",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A spirit of the dead, or a shadow.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a32",
+      "quote": "stupor",
+      "anchor": "l71",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A dazed state with little awareness.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a33",
+      "quote": "freightest",
+      "anchor": "l75",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Load.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a9",
+      "quote": "Caesar",
+      "anchor": "l77",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Julius Caesar. His soldiers’ mockery alludes to a rumoured affair with Nicomedes of Bithynia.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a34",
+      "quote": "hast",
+      "anchor": "l80",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Have, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a35",
+      "quote": "transgression",
+      "anchor": "l82",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A violation of a law or a person who violates it.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a36",
+      "quote": "appetite",
+      "anchor": "l84",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A desire or natural inclination towards something.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a37",
+      "quote": "opprobrium",
+      "anchor": "l85",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Public disgrace or condemnation.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a38",
+      "quote": "bestialized",
+      "anchor": "l87",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Animal-like conduct, especially brutal or uncontrolled behaviour.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a39",
+      "quote": "knowest",
+      "anchor": "l88",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Know.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a40",
+      "quote": "Wouldst",
+      "anchor": "l89",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Would, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a42",
+      "quote": "Thy",
+      "anchor": "l91",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Your or yours, addressing one person.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a43",
+      "quote": "sooth",
+      "anchor": "l91",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Truth. “In sooth” means “in truth.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
       "id": "a1",
       "quote": "Guinicelli",
       "anchor": "l92",
       "placement": "inline",
       "type": "allusion",
       "note": "Guido Guinicelli of Bologna, a poetic predecessor whom Dante calls father for his influence on writers of love poetry.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a44",
+      "quote": "ere",
+      "anchor": "l93",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Before.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a6",
+      "quote": "Lycurgus",
+      "anchor": "l94",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "King of Nemea. In the Thebaid the sons of Hypsipyle rush to her when she faces punishment for a child’s death.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a45",
+      "quote": "beholding",
+      "anchor": "l95",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Saw, see or look at.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a47",
+      "quote": "leavest",
+      "anchor": "l106",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Leave, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a10",
+      "quote": "Lethe",
+      "anchor": "l108",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "The river of forgetfulness. Its waters belong to a different part of Dante’s universe.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a48",
+      "quote": "efface",
+      "anchor": "l108",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Erase or wipe away.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a49",
+      "quote": "displayest",
+      "anchor": "l110",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Display, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a50",
+      "quote": "holdest",
+      "anchor": "l111",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Hold, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a51",
+      "quote": "dulcet",
+      "anchor": "l112",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Sweet and soothing to the ear.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a8",
+      "quote": "Lemosin",
+      "anchor": "l120",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Limousin, associated with the troubadour language. The poet praised here is Arnaut Daniel.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a52",
+      "quote": "clamour",
+      "anchor": "l121",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A loud outcry or ringing noise.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a53",
+      "quote": "art",
+      "anchor": "l123",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A skill, craft or technique.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a4",
+      "quote": "Guittone",
+      "anchor": "l124",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Guittone d’Arezzo, an influential poet of an older school of Italian verse.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a54",
+      "quote": "cloister",
+      "anchor": "l128",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A monastery or its covered courtyard walk.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a55",
+      "quote": "Wherein",
+      "anchor": "l129",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "In which or in what respect.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a3",
+      "quote": "Paternoster",
+      "anchor": "l130",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "“Our Father,” the opening of the Lord’s Prayer in Latin.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a56",
+      "quote": "needful",
+      "anchor": "l131",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Necessary.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a58",
+      "quote": "tow’rds",
+      "anchor": "l136",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Towards.",
       "confidence": "certain",
       "spoiler": false
     },

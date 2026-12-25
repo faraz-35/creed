@@ -2,12 +2,402 @@
   "chapter": "inferno-08.json",
   "annotations": [
     {
+      "id": "a4",
+      "quote": "afar",
+      "anchor": "l5",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "At or from a distance.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a5",
+      "quote": "discernment",
+      "anchor": "l7",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Perceive clearly or distinguish one thing from another.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a6",
+      "quote": "sayeth",
+      "anchor": "l8",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Says.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a7",
+      "quote": "respondeth",
+      "anchor": "l8",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Responds.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a8",
+      "quote": "turbid",
+      "anchor": "l10",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Cloudy with suspended matter or confused.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a9",
+      "quote": "thou",
+      "anchor": "l11",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "You, when addressing one person.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a10",
+      "quote": "canst",
+      "anchor": "l11",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Can, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a11",
+      "quote": "discern",
+      "anchor": "l11",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Perceive clearly or distinguish one thing from another.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a12",
+      "quote": "athwart",
+      "anchor": "l14",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Across or crosswise.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a13",
+      "quote": "beheld",
+      "anchor": "l15",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Saw, see or look at.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a14",
+      "quote": "o’er",
+      "anchor": "l16",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Over.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a15",
+      "quote": "tow’rds",
+      "anchor": "l16",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Towards.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a16",
+      "quote": "art",
+      "anchor": "l18",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Are, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
       "id": "a0",
       "quote": "Phlegyas",
       "anchor": "l19",
       "placement": "inline",
       "type": "allusion",
       "note": "A figure of violent anger in classical myth who burned Apollo’s temple. Here he pilots the boat across Styx.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a17",
+      "quote": "criest",
+      "anchor": "l19",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Cry.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a18",
+      "quote": "shalt",
+      "anchor": "l20",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Shall, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a19",
+      "quote": "slough",
+      "anchor": "l21",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A swamp or something shed, such as skin.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a20",
+      "quote": "wrath",
+      "anchor": "l24",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Intense anger.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a21",
+      "quote": "prow",
+      "anchor": "l29",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "The front of a ship.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a22",
+      "quote": "wont",
+      "anchor": "l30",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Accustomed or customary.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a23",
+      "quote": "Uprose",
+      "anchor": "l32",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Risen or rose up.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a24",
+      "quote": "mire",
+      "anchor": "l32",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Deep mud or muddy.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a25",
+      "quote": "comest",
+      "anchor": "l33",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Come.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a26",
+      "quote": "ere",
+      "anchor": "l33",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Before.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a27",
+      "quote": "hast",
+      "anchor": "l35",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Have, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a28",
+      "quote": "squalid",
+      "anchor": "l35",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Filthy and miserable or the condition of extreme dirt and poverty.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a29",
+      "quote": "seest",
+      "anchor": "l36",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "See.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a30",
+      "quote": "maledict",
+      "anchor": "l38",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Accursed or a curse.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a31",
+      "quote": "thee",
+      "anchor": "l39",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "You, as the object of an action or preposition.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a32",
+      "quote": "defiled",
+      "anchor": "l39",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Make unclean or dishonour.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a33",
+      "quote": "unto",
+      "anchor": "l40",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "To or towards.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a34",
+      "quote": "Whereat",
+      "anchor": "l41",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "At which or in response to which.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a35",
+      "quote": "Thereafter",
+      "anchor": "l43",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "After that.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a36",
+      "quote": "Disdainful",
+      "anchor": "l44",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Showing contempt.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a37",
+      "quote": "bosom",
+      "anchor": "l45",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Chest or heart.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a38",
+      "quote": "shade",
+      "anchor": "l48",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A spirit of the dead, or a shadow.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a39",
+      "quote": "swine",
+      "anchor": "l50",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Pigs.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a40",
+      "quote": "mire",
+      "anchor": "l50",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Deep mud or muddy.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a41",
+      "quote": "shouldst",
+      "anchor": "l57",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Should, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a42",
+      "quote": "mire",
+      "anchor": "l59",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Deep mud or muddy.",
       "confidence": "certain",
       "spoiler": false
     },
@@ -22,6 +412,46 @@
       "spoiler": false
     },
     {
+      "id": "a43",
+      "quote": "Florentine",
+      "anchor": "l62",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A person from Florence or belonging to Florence.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a44",
+      "quote": "smote",
+      "anchor": "l65",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Struck or afflicted.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a45",
+      "quote": "lamentation",
+      "anchor": "l65",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "To mourn or an expression of grief.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a46",
+      "quote": "Whence",
+      "anchor": "l66",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "From where or from what source.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
       "id": "a2",
       "quote": "Dis",
       "anchor": "l68",
@@ -32,12 +462,242 @@
       "spoiler": false
     },
     {
+      "id": "a47",
+      "quote": "draweth",
+      "anchor": "l68",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Draws.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a48",
+      "quote": "throng",
+      "anchor": "l69",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A crowd or to crowd around.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a49",
+      "quote": "discern",
+      "anchor": "l71",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Perceive clearly or distinguish one thing from another.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a50",
+      "quote": "Vermilion",
+      "anchor": "l72",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Bright red.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a51",
+      "quote": "beholdest",
+      "anchor": "l75",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "See or look upon.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a52",
+      "quote": "nether",
+      "anchor": "l75",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Lower or farther down.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a53",
+      "quote": "circumvallate",
+      "anchor": "l77",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Surround with a defensive wall.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a54",
+      "quote": "disconsolate",
+      "anchor": "l77",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Inconsolably sad.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a55",
+      "quote": "circuit",
+      "anchor": "l79",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A journey around something or a complete turn.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a56",
+      "quote": "Debark",
+      "anchor": "l81",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Get off a boat.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a57",
+      "quote": "sagacious",
+      "anchor": "l86",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Wise and discerning.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a58",
+      "quote": "disdain",
+      "anchor": "l88",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Contempt or to regard as beneath consideration.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
       "id": "a3",
       "quote": "Reader",
       "anchor": "l94",
       "placement": "inline",
       "type": "idea",
       "note": "Dante turns from his guide to us at a moment when the guide’s authority is suddenly in doubt.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a59",
+      "quote": "accursed",
+      "anchor": "l95",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Under a curse or condemned.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a60",
+      "quote": "peril",
+      "anchor": "l99",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Serious danger.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a61",
+      "quote": "thitherward",
+      "anchor": "l103",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "To or towards that place.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a62",
+      "quote": "thy",
+      "anchor": "l106",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Your or yours, addressing one person.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a63",
+      "quote": "nether",
+      "anchor": "l108",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Lower or farther down.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a64",
+      "quote": "contend",
+      "anchor": "l111",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Struggle or argue.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a65",
+      "quote": "shorn",
+      "anchor": "l118",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Cut or clipped off.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a66",
+      "quote": "dolesome",
+      "anchor": "l120",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Grief, sorrow or mournfulness.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a67",
+      "quote": "didst",
+      "anchor": "l127",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Did, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a68",
+      "quote": "behold",
+      "anchor": "l127",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Saw, see or look at.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a69",
+      "quote": "escort",
+      "anchor": "l129",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A guide or companion who goes with someone.",
       "confidence": "certain",
       "spoiler": false
     }

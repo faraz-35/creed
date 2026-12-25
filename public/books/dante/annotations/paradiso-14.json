@@ -2,12 +2,412 @@
   "chapter": "paradiso-14.json",
   "annotations": [
     {
+      "id": "a7",
+      "quote": "unto",
+      "anchor": "l1",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "To or towards.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a5",
+      "quote": "Thomas",
+      "anchor": "l6",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Thomas Aquinas, one of the lights in the circle of teachers.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a8",
+      "quote": "wherewith",
+      "anchor": "l13",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "With which or by what means.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a9",
+      "quote": "substance",
+      "anchor": "l14",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "In medieval philosophy, a thing that exists in its own right, underlying its properties.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a10",
+      "quote": "ye",
+      "anchor": "l17",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "You, originally plural.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a11",
+      "quote": "quicken",
+      "anchor": "l21",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Give life to or make more active.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a12",
+      "quote": "orison",
+      "anchor": "l22",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A prayer.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a13",
+      "quote": "devout",
+      "anchor": "l22",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Deeply religious.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a14",
+      "quote": "Whoso",
+      "anchor": "l25",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Whoever.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a15",
+      "quote": "lamenteth",
+      "anchor": "l25",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Laments.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a16",
+      "quote": "liveth",
+      "anchor": "l28",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Lives.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a17",
+      "quote": "reigneth",
+      "anchor": "l29",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Reigns.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a18",
+      "quote": "lustre",
+      "anchor": "l34",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Shine or brilliance.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a19",
+      "quote": "vesture",
+      "anchor": "l39",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Clothing or a covering.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a20",
+      "quote": "ardour",
+      "anchor": "l40",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Intense eagerness or passion.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a21",
+      "quote": "ardour",
+      "anchor": "l41",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Intense eagerness or passion.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a22",
+      "quote": "whate’er",
+      "anchor": "l46",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Whatever.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a23",
+      "quote": "bestows",
+      "anchor": "l46",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Gives or grants.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a24",
+      "quote": "perforce",
+      "anchor": "l49",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Of necessity, by force of circumstances.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a25",
+      "quote": "ardour",
+      "anchor": "l50",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Intense eagerness or passion.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a26",
+      "quote": "effulgence",
+      "anchor": "l55",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Brilliant radiance or shining brightly.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a27",
+      "quote": "doth",
+      "anchor": "l57",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Does.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a28",
+      "quote": "hath",
+      "anchor": "l60",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Has.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
       "id": "a0",
       "quote": "Amen",
       "anchor": "l62",
       "placement": "inline",
       "type": "vocab",
       "note": "A word of assent. The souls welcome the prospect of bodily resurrection and reunion with those they loved.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a30",
+      "quote": "welkin",
+      "anchor": "l71",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "The sky or vault of heaven.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a31",
+      "quote": "incandescent",
+      "anchor": "l77",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Glowing with heat or brilliance.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a32",
+      "quote": "beheld",
+      "anchor": "l83",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Saw, see or look at.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a33",
+      "quote": "salvation",
+      "anchor": "l84",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Deliverance from sin and its consequences.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a34",
+      "quote": "enkindled",
+      "anchor": "l86",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Set alight or arouse.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a35",
+      "quote": "ruddy",
+      "anchor": "l87",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Reddish in colour.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a36",
+      "quote": "wont",
+      "anchor": "l87",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Accustomed or customary.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a37",
+      "quote": "beseemed",
+      "anchor": "l90",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Was or is fitting or appropriate.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a38",
+      "quote": "bosom",
+      "anchor": "l91",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Chest or heart.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a39",
+      "quote": "ardour",
+      "anchor": "l92",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Intense eagerness or passion.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a40",
+      "quote": "auspicious",
+      "anchor": "l93",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Promising a favourable outcome.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a3",
+      "quote": "Helios",
+      "anchor": "l96",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "The Greek personification of the sun.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a42",
+      "quote": "dost",
+      "anchor": "l96",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Do, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a4",
+      "quote": "Galaxy",
+      "anchor": "l99",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "The Milky Way. Its band of stars gives Dante a picture of the dense light of the cross.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a43",
+      "quote": "maketh",
+      "anchor": "l99",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Makes.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a6",
+      "quote": "Mars",
+      "anchor": "l100",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "The red planet. Here the lights of warriors of faith gather in the form of a cross.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a44",
+      "quote": "venerable",
+      "anchor": "l101",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Deserving respect, especially through age.",
       "confidence": "certain",
       "spoiler": false
     },
@@ -28,6 +428,166 @@
       "placement": "inline",
       "type": "vocab",
       "note": "Lightning. The flash is so sudden that memory can retain little of what appeared.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a45",
+      "quote": "ensample",
+      "anchor": "l105",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "An example or model.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a46",
+      "quote": "’twixt",
+      "anchor": "l109",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Between.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a47",
+      "quote": "aslant",
+      "anchor": "l112",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "At an angle.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a48",
+      "quote": "behold",
+      "anchor": "l113",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Saw, see or look at.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a50",
+      "quote": "shade",
+      "anchor": "l116",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A spirit of the dead, or a shadow.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a51",
+      "quote": "cunning",
+      "anchor": "l117",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Skill or cleverness, sometimes deceit.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a52",
+      "quote": "art",
+      "anchor": "l117",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A skill, craft or technique.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a53",
+      "quote": "lute",
+      "anchor": "l118",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A plucked string instrument with a rounded body.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a54",
+      "quote": "accordant",
+      "anchor": "l118",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "In agreement or harmony.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a55",
+      "quote": "dulcet",
+      "anchor": "l119",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Sweet and soothing to the ear.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a56",
+      "quote": "rapt",
+      "anchor": "l123",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Carried away in intense delight or contemplation.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a57",
+      "quote": "laud",
+      "anchor": "l124",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Praise or worthy of praise.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a58",
+      "quote": "enamoured",
+      "anchor": "l127",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Make someone fall in love or become captivated.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a59",
+      "quote": "therewith",
+      "anchor": "l127",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "With that or at the same time.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a60",
+      "quote": "e’er",
+      "anchor": "l129",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Ever.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a61",
+      "quote": "bethinks",
+      "anchor": "l133",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Remembers or considers.",
       "confidence": "certain",
       "spoiler": false
     }

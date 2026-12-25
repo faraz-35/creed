@@ -2,12 +2,12 @@
   "chapter": "inferno-02.json",
   "annotations": [
     {
-      "id": "a0",
-      "quote": "Beatrice",
-      "anchor": "l70",
+      "id": "a10",
+      "quote": "woe",
+      "anchor": "l5",
       "placement": "inline",
-      "type": "allusion",
-      "note": "The woman celebrated in Dante’s Vita nuova, who died in 1290. The voice now speaking is Virgil’s recollection of her words to him.",
+      "type": "vocab",
+      "note": "Great sorrow or misery.",
       "confidence": "certain",
       "spoiler": false
     },
@@ -22,12 +22,172 @@
       "spoiler": false
     },
     {
+      "id": "a11",
+      "quote": "didst",
+      "anchor": "l8",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Did, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a12",
+      "quote": "thy",
+      "anchor": "l9",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Your or yours, addressing one person.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a13",
+      "quote": "guidest",
+      "anchor": "l10",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Guide, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a14",
+      "quote": "Ere",
+      "anchor": "l12",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Before.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a15",
+      "quote": "arduous",
+      "anchor": "l12",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Requiring great effort.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a16",
+      "quote": "thou",
+      "anchor": "l12",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "You, when addressing one person.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a17",
+      "quote": "dost",
+      "anchor": "l12",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Do, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
       "id": "a2",
       "quote": "Silvius",
       "anchor": "l13",
       "placement": "inline",
       "type": "allusion",
       "note": "Aeneas was the father of Silvius. In the underworld Aeneas saw the future of his descendants in Rome.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a18",
+      "quote": "sayest",
+      "anchor": "l13",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Says or say.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a19",
+      "quote": "unto",
+      "anchor": "l14",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "To or towards.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a20",
+      "quote": "intellect",
+      "anchor": "l19",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "The faculty of understanding or reasoning.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a21",
+      "quote": "unmeet",
+      "anchor": "l19",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Unsuitable or improper.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a22",
+      "quote": "empyreal",
+      "anchor": "l21",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Of the highest heaven, beyond the moving spheres.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a23",
+      "quote": "wherein",
+      "anchor": "l23",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "In which or in what respect.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a24",
+      "quote": "whence",
+      "anchor": "l25",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "From where or from what source.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a25",
+      "quote": "givest",
+      "anchor": "l25",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Give.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a26",
+      "quote": "vaunt",
+      "anchor": "l25",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Boast or praise loudly.",
       "confidence": "certain",
       "spoiler": false
     },
@@ -42,6 +202,356 @@
       "spoiler": false
     },
     {
+      "id": "a27",
+      "quote": "Thither",
+      "anchor": "l28",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "To or towards that place.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a28",
+      "quote": "thence",
+      "anchor": "l29",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "From that place or time.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a29",
+      "quote": "salvation",
+      "anchor": "l30",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Deliverance from sin and its consequences.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a7",
+      "quote": "Aeneas",
+      "anchor": "l32",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "The Trojan hero of Virgil’s Aeneid. His journey to Italy prepares the way for Rome.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a9",
+      "quote": "Paul",
+      "anchor": "l32",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "The apostle whose account of a visit to paradise provides a precedent for Dante’s journey.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a30",
+      "quote": "Thou’rt",
+      "anchor": "l36",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "You are.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a31",
+      "quote": "knowest",
+      "anchor": "l36",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Know.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a32",
+      "quote": "doth",
+      "anchor": "l38",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Does.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a33",
+      "quote": "emprise",
+      "anchor": "l41",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A bold undertaking.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a34",
+      "quote": "shade",
+      "anchor": "l44",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A spirit of the dead, or a shadow.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a35",
+      "quote": "Magnanimous",
+      "anchor": "l44",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Great-hearted or noble in spirit.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a36",
+      "quote": "attainted",
+      "anchor": "l45",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Stained, disgraced or condemned.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a37",
+      "quote": "mayst",
+      "anchor": "l49",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "May, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a38",
+      "quote": "thee",
+      "anchor": "l49",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "You, as the object of an action or preposition.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a39",
+      "quote": "apprehension",
+      "anchor": "l49",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Grasp or understand. The noun can also mean anxious anticipation.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a40",
+      "quote": "besought",
+      "anchor": "l54",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Beg or plead earnestly. Besought is the past tense.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a6",
+      "quote": "Mantua",
+      "anchor": "l58",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Virgil’s home region in northern Italy. Its name is linked to the seer Manto.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a41",
+      "quote": "succour",
+      "anchor": "l65",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Aid or relief in distress.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a42",
+      "quote": "Bestir",
+      "anchor": "l67",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Rouse oneself to action.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a43",
+      "quote": "needful",
+      "anchor": "l68",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Necessary.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a0",
+      "quote": "Beatrice",
+      "anchor": "l70",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "The woman celebrated in Dante’s Vita nuova, who died in 1290. The voice now speaking is Virgil’s recollection of her words to him.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a44",
+      "quote": "bid",
+      "anchor": "l70",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Tell, command or invite. Bade is the past tense.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a45",
+      "quote": "fain",
+      "anchor": "l71",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Gladly or willingly.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a46",
+      "quote": "compelleth",
+      "anchor": "l72",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Compels or forces.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a47",
+      "quote": "thereafter",
+      "anchor": "l75",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "After that.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a48",
+      "quote": "exceedeth",
+      "anchor": "l77",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Exceeds.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a49",
+      "quote": "’twere",
+      "anchor": "l80",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "It were or it would be.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a50",
+      "quote": "need’st",
+      "anchor": "l81",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Need.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a51",
+      "quote": "ope",
+      "anchor": "l81",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Open.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a52",
+      "quote": "shun",
+      "anchor": "l82",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Deliberately avoid.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a53",
+      "quote": "burnest",
+      "anchor": "l84",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Burn, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a54",
+      "quote": "wouldst",
+      "anchor": "l85",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Would, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a56",
+      "quote": "discern",
+      "anchor": "l85",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Perceive clearly or distinguish one thing from another.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a57",
+      "quote": "assails",
+      "anchor": "l93",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Attacked or pressed hard.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a58",
+      "quote": "impediment",
+      "anchor": "l95",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "An obstacle.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
       "id": "a4",
       "quote": "Lucia",
       "anchor": "l97",
@@ -52,12 +562,182 @@
       "spoiler": false
     },
     {
+      "id": "a59",
+      "quote": "entreaty",
+      "anchor": "l97",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Ask earnestly or an urgent plea.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a61",
+      "quote": "foe",
+      "anchor": "l100",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "An enemy.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
       "id": "a5",
       "quote": "Rachel",
       "anchor": "l102",
       "placement": "inline",
       "type": "allusion",
       "note": "Jacob’s wife in Genesis. Medieval readers associated her with contemplation and her sister Leah with active work.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a62",
+      "quote": "succourest",
+      "anchor": "l104",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Succour, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a63",
+      "quote": "vulgar",
+      "anchor": "l105",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Common or vernacular, as in the everyday language of a people.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a64",
+      "quote": "plaint",
+      "anchor": "l106",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A lament or complaint.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a65",
+      "quote": "vaunt",
+      "anchor": "l108",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Boast or praise loudly.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a66",
+      "quote": "weal",
+      "anchor": "l110",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Well-being or prosperity.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a68",
+      "quote": "hither",
+      "anchor": "l112",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "To or towards this place.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a69",
+      "quote": "Whereby",
+      "anchor": "l117",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "By which means.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a70",
+      "quote": "baseness",
+      "anchor": "l122",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Moral lowness or dishonour.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a71",
+      "quote": "hardihood",
+      "anchor": "l123",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Boldness or daring.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a72",
+      "quote": "hast",
+      "anchor": "l123",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Have, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a8",
+      "quote": "Ladies",
+      "anchor": "l124",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Mary, Lucy and Beatrice. The first remains unnamed, but her intercession sets the others in motion.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a73",
+      "quote": "benedight",
+      "anchor": "l124",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Blessed.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a74",
+      "quote": "nocturnal",
+      "anchor": "l127",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Belonging to the night.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a75",
+      "quote": "intrepid",
+      "anchor": "l132",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Fearless.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a76",
+      "quote": "thine",
+      "anchor": "l137",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Your or yours, addressing one person.",
       "confidence": "certain",
       "spoiler": false
     }

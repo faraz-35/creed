@@ -2,12 +2,372 @@
   "chapter": "purgatorio-29.json",
   "annotations": [
     {
+      "id": "a13",
+      "quote": "unto",
+      "anchor": "l1",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "To or towards.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a14",
+      "quote": "enamoured",
+      "anchor": "l1",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Make someone fall in love or become captivated.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a3",
+      "quote": "Beati quorum",
+      "anchor": "l3",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "“Blessed are those whose sins are covered.” The line comes from Psalm 32.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a15",
+      "quote": "sylvan",
+      "anchor": "l5",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Wooded or belonging to a forest.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a16",
+      "quote": "abreast",
+      "anchor": "l8",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Side by side.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a17",
+      "quote": "lustre",
+      "anchor": "l16",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Shine or brilliance.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a18",
+      "quote": "athwart",
+      "anchor": "l17",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Across or crosswise.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a19",
+      "quote": "whence",
+      "anchor": "l23",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "From where or from what source.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a20",
+      "quote": "zeal",
+      "anchor": "l23",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Eager devotion.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a21",
+      "quote": "rebuke",
+      "anchor": "l24",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A sharp expression of disapproval.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a22",
+      "quote": "hardihood",
+      "anchor": "l24",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Boldness or daring.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a23",
+      "quote": "’neath",
+      "anchor": "l27",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Beneath.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a24",
+      "quote": "Ineffable",
+      "anchor": "l30",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Too great to express in words.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a25",
+      "quote": "’mid",
+      "anchor": "l31",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Amid, in the middle of.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a26",
+      "quote": "manifold",
+      "anchor": "l31",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Many and varied.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a27",
+      "quote": "enrapt",
+      "anchor": "l32",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Entranced or fill with delight.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a28",
+      "quote": "enkindled",
+      "anchor": "l34",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Set alight or arouse.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a29",
+      "quote": "verdant",
+      "anchor": "l35",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Green with vegetation or green foliage.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a30",
+      "quote": "boughs",
+      "anchor": "l35",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A large tree branch.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a31",
+      "quote": "sacrosanct",
+      "anchor": "l37",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Treated as inviolable or sacred.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a7",
+      "quote": "Helicon",
+      "anchor": "l40",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "A mountain in Greece associated with the Muses and poetic inspiration.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
       "id": "a0",
       "quote": "Urania",
       "anchor": "l41",
       "placement": "inline",
       "type": "allusion",
       "note": "Muse of astronomy. Dante asks for help describing a spectacle whose figures come from several biblical visions.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a32",
+      "quote": "semblance",
+      "anchor": "l44",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "An outward appearance or likeness.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a33",
+      "quote": "apprehend",
+      "anchor": "l50",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Grasp or understand. The noun can also mean anxious anticipation.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a6",
+      "quote": "Hosanna",
+      "anchor": "l51",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "A cry of praise originally meaning “save us,” heard at Christ’s entry into Jerusalem.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a34",
+      "quote": "visage",
+      "anchor": "l57",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A face or facial expression.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a35",
+      "quote": "chid",
+      "anchor": "l61",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Rebuked or scold.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a36",
+      "quote": "dost",
+      "anchor": "l61",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Do, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a37",
+      "quote": "thou",
+      "anchor": "l61",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "You, when addressing one person.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a38",
+      "quote": "resplendent",
+      "anchor": "l67",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Brilliance or shining splendidly.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a39",
+      "quote": "E’en",
+      "anchor": "l69",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Even.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a40",
+      "quote": "therein",
+      "anchor": "l69",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "In that place or thing.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a41",
+      "quote": "repose",
+      "anchor": "l72",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Rest or peace.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a42",
+      "quote": "beheld",
+      "anchor": "l73",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Saw, see or look at.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a43",
+      "quote": "semblance",
+      "anchor": "l75",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "An outward appearance or likeness.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a9",
+      "quote": "Delia",
+      "anchor": "l78",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Diana, born on Delos. Her girdle is the halo around the moon.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a44",
+      "quote": "girdle",
+      "anchor": "l78",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Encircle or fasten. A girdle is a belt.",
       "confidence": "certain",
       "spoiler": false
     },
@@ -22,12 +382,312 @@
       "spoiler": false
     },
     {
+      "id": "a45",
+      "quote": "incoronate",
+      "anchor": "l84",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Crown.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a46",
+      "quote": "flower-de-luce",
+      "anchor": "l84",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "The fleur-de-lis, a stylized lily used in heraldry.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a11",
+      "quote": "Adam",
+      "anchor": "l86",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "The first human being in Genesis. Dante often uses his name for humanity as a whole.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a47",
+      "quote": "art",
+      "anchor": "l86",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A skill, craft or technique.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a48",
+      "quote": "thy",
+      "anchor": "l87",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Your or yours, addressing one person.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a49",
+      "quote": "followeth",
+      "anchor": "l91",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Follows.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a50",
+      "quote": "Incoronate",
+      "anchor": "l93",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Crown.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a51",
+      "quote": "verdant",
+      "anchor": "l93",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Green with vegetation or green foliage.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a10",
+      "quote": "Argus",
+      "anchor": "l95",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "The many-eyed guard who fell asleep listening to Mercury’s story of Syrinx.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a52",
+      "quote": "plumage",
+      "anchor": "l95",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A bird’s feathers.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a53",
+      "quote": "prodigal",
+      "anchor": "l99",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Wastefully extravagant.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a8",
+      "quote": "Ezekiel",
+      "anchor": "l100",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "The prophet’s vision of four living beings in Ezekiel 1 supplies a model for the procession.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a54",
+      "quote": "depicteth",
+      "anchor": "l100",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Depicts.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a56",
+      "quote": "shalt",
+      "anchor": "l103",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Shall, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a57",
+      "quote": "plumage",
+      "anchor": "l104",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A bird’s feathers.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a58",
+      "quote": "differeth",
+      "anchor": "l105",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Differs.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
       "id": "a2",
       "quote": "Griffin",
       "anchor": "l108",
       "placement": "inline",
       "type": "allusion",
       "note": "Part eagle and part lion, the creature drawing the chariot figures the divine and human natures of Christ.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a59",
+      "quote": "vermilion",
+      "anchor": "l114",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Bright red.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a5",
+      "quote": "Africanus",
+      "anchor": "l116",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Scipio Africanus, victorious over Carthage. His triumph and Augustus’s fall short of the chariot’s splendour.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a60",
+      "quote": "E’er",
+      "anchor": "l116",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Ever.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a61",
+      "quote": "importunate",
+      "anchor": "l119",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Insistently demanding.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a62",
+      "quote": "orison",
+      "anchor": "l119",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A prayer.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a12",
+      "quote": "Jove",
+      "anchor": "l120",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Jupiter’s eagle. The comparison evokes the bird’s power of looking directly at the sun.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a64",
+      "quote": "gait",
+      "anchor": "l135",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A way of walking.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a4",
+      "quote": "Hippocrates",
+      "anchor": "l137",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "The Greek physician associated with the beginnings of systematic medicine.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a65",
+      "quote": "Thereafter",
+      "anchor": "l142",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "After that.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a66",
+      "quote": "countenance",
+      "anchor": "l144",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Face or expression. As a verb, allow.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a67",
+      "quote": "flower-de-luce",
+      "anchor": "l146",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "The fleur-de-lis, a stylized lily used in heraldry.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a68",
+      "quote": "garland",
+      "anchor": "l147",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A wreath of leaves or flowers.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a69",
+      "quote": "vermilion",
+      "anchor": "l148",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Bright red.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a70",
+      "quote": "vanward",
+      "anchor": "l154",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "At or towards the front.",
       "confidence": "certain",
       "spoiler": false
     }

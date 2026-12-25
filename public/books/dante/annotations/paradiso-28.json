@@ -2,6 +2,396 @@
   "chapter": "paradiso-28.json",
   "annotations": [
     {
+      "id": "a9",
+      "quote": "doth",
+      "anchor": "l3",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Does.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a10",
+      "quote": "imparadise",
+      "anchor": "l3",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Bring into paradise or fill with bliss.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a11",
+      "quote": "taper",
+      "anchor": "l4",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A slender candle.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a12",
+      "quote": "Therewith",
+      "anchor": "l9",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "With that or at the same time.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a13",
+      "quote": "recollecteth",
+      "anchor": "l10",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Remembers.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a14",
+      "quote": "gyre",
+      "anchor": "l15",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Circular movement or a revolving ring.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a2",
+      "quote": "point",
+      "anchor": "l16",
+      "placement": "inline",
+      "type": "idea",
+      "note": "In this vision power increases towards the centre. In the physical heavens the greatest sphere lies farthest from earth.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a15",
+      "quote": "beheld",
+      "anchor": "l16",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Saw, see or look at.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a16",
+      "quote": "perforce",
+      "anchor": "l18",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Of necessity, by force of circumstances.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a17",
+      "quote": "acuteness",
+      "anchor": "l18",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Sharpness of mind or perception.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a18",
+      "quote": "circumcinct",
+      "anchor": "l28",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Girded or encircled.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a19",
+      "quote": "thereupon",
+      "anchor": "l31",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Immediately after that or as a result.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a7",
+      "quote": "Juno",
+      "anchor": "l32",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "The Roman queen of the gods, whose jealousy of Semele brings ruin on her family.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a21",
+      "quote": "Behold",
+      "anchor": "l43",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Saw, see or look at.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a22",
+      "quote": "thou",
+      "anchor": "l44",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "You, when addressing one person.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a23",
+      "quote": "whereby",
+      "anchor": "l45",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "By which means.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a24",
+      "quote": "yonder",
+      "anchor": "l47",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Over there, at some distance.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a25",
+      "quote": "diviner",
+      "anchor": "l50",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Someone claiming to discover hidden things or predict the future.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a26",
+      "quote": "Wherefore",
+      "anchor": "l52",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Why or for what reason.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a27",
+      "quote": "behoves",
+      "anchor": "l55",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Was or is necessary, proper or fitting.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a28",
+      "quote": "exemplar",
+      "anchor": "l56",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A model or example.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a29",
+      "quote": "thine",
+      "anchor": "l58",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Your or yours, addressing one person.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a30",
+      "quote": "unto",
+      "anchor": "l58",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "To or towards.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a31",
+      "quote": "hath",
+      "anchor": "l60",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Has.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a32",
+      "quote": "thee",
+      "anchor": "l62",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "You, as the object of an action or preposition.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a33",
+      "quote": "wouldst",
+      "anchor": "l62",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Would, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a34",
+      "quote": "thy",
+      "anchor": "l63",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Your or yours, addressing one person.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a35",
+      "quote": "corporal",
+      "anchor": "l64",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Bodily or physical.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a36",
+      "quote": "weal",
+      "anchor": "l67",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Well-being or prosperity.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a38",
+      "quote": "sublime",
+      "anchor": "l71",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Exalted or awe-inspiring.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a39",
+      "quote": "wilt",
+      "anchor": "l76",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Will, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a41",
+      "quote": "Intelligence",
+      "anchor": "l78",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "In the celestial spheres, an immaterial being that moves a heaven.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a42",
+      "quote": "remaineth",
+      "anchor": "l79",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Remains.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a6",
+      "quote": "Boreas",
+      "anchor": "l80",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "The north wind, imagined clearing the sky of cloud.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a43",
+      "quote": "erst",
+      "anchor": "l83",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Formerly or before now.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a44",
+      "quote": "welkin",
+      "anchor": "l83",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "The sky or vault of heaven.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a45",
+      "quote": "scintillate",
+      "anchor": "l89",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Sparkle or flash.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a46",
+      "quote": "coruscation",
+      "anchor": "l91",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Sparkling, to flash or a flash of light.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a8",
+      "quote": "Ubi",
+      "anchor": "l95",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Latin for “where.” Here it signifies the place or fixed point that holds the heavens together.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
       "id": "a0",
       "quote": "Seraphim",
       "anchor": "l99",
@@ -22,12 +412,102 @@
       "spoiler": false
     },
     {
-      "id": "a2",
-      "quote": "point",
-      "anchor": "l16",
+      "id": "a47",
+      "quote": "countenance",
+      "anchor": "l104",
       "placement": "inline",
-      "type": "idea",
-      "note": "In this vision power increases towards the centre. In the physical heavens the greatest sphere lies farthest from earth.",
+      "type": "vocab",
+      "note": "Face or expression. As a verb, allow.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a48",
+      "quote": "shouldst",
+      "anchor": "l106",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Should, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a49",
+      "quote": "intellect",
+      "anchor": "l108",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "The faculty of understanding or reasoning.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a50",
+      "quote": "sempiternal",
+      "anchor": "l116",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Lasting forever.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a51",
+      "quote": "nocturnal",
+      "anchor": "l117",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Belonging to the night.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a4",
+      "quote": "Dominions",
+      "anchor": "l122",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Dominions, Virtues and Powers form the second group of three angelic orders. Principalities, Archangels and Angels form the third.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a52",
+      "quote": "twain",
+      "anchor": "l124",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Two.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a53",
+      "quote": "penultimate",
+      "anchor": "l124",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Next to last.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a3",
+      "quote": "Dionysius",
+      "anchor": "l130",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "The author known as Pseudo-Dionysius, whose Celestial Hierarchy arranges the angels in nine orders.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a5",
+      "quote": "Gregory",
+      "anchor": "l133",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Pope Gregory the Great gave a different ordering of the angels. Dante imagines him discovering his error in heaven.",
       "confidence": "certain",
       "spoiler": false
     }

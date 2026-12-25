@@ -2,32 +2,32 @@
   "chapter": "inferno-05.json",
   "annotations": [
     {
-      "id": "a0",
-      "quote": "Galeotto",
-      "anchor": "l137",
+      "id": "a13",
+      "quote": "begirds",
+      "anchor": "l2",
       "placement": "inline",
-      "type": "allusion",
-      "note": "Galehaut helped Lancelot and Guinevere acknowledge their love. Francesca gives his name to the book that brought her and Paolo together.",
+      "type": "vocab",
+      "note": "Encircles or surrounds.",
       "confidence": "certain",
       "spoiler": false
     },
     {
-      "id": "a1",
-      "quote": "Tristan",
-      "anchor": "l67",
+      "id": "a14",
+      "quote": "dole",
+      "anchor": "l3",
       "placement": "inline",
-      "type": "allusion",
-      "note": "The lover of Isolde, wife of King Mark. A medieval romance enters a procession dominated by ancient figures.",
+      "type": "vocab",
+      "note": "Grief, sorrow or mournfulness.",
       "confidence": "certain",
       "spoiler": false
     },
     {
-      "id": "a2",
-      "quote": "Semiramis",
-      "anchor": "l58",
+      "id": "a15",
+      "quote": "goads",
+      "anchor": "l3",
       "placement": "inline",
-      "type": "allusion",
-      "note": "A legendary Assyrian queen. Virgil draws on a hostile tradition that accused her of changing the law to justify her desires.",
+      "type": "vocab",
+      "note": "A pointed stick for driving animals or a stimulus.",
       "confidence": "certain",
       "spoiler": false
     },
@@ -42,12 +42,512 @@
       "spoiler": false
     },
     {
+      "id": "a16",
+      "quote": "standeth",
+      "anchor": "l4",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Stands.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a17",
+      "quote": "Cometh",
+      "anchor": "l8",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Comes.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a18",
+      "quote": "Seeth",
+      "anchor": "l10",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Sees.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a19",
+      "quote": "unto",
+      "anchor": "l14",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "To or towards.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a20",
+      "quote": "thou",
+      "anchor": "l16",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "You, when addressing one person.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a21",
+      "quote": "hostelry",
+      "anchor": "l16",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "An inn or lodging house.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a22",
+      "quote": "Comest",
+      "anchor": "l17",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Come.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a23",
+      "quote": "enterest",
+      "anchor": "l19",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Enter, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a24",
+      "quote": "trustest",
+      "anchor": "l19",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Trust, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a25",
+      "quote": "amplitude",
+      "anchor": "l20",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Breadth, size or extent.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a26",
+      "quote": "thee",
+      "anchor": "l20",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "You, as the object of an action or preposition.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a27",
+      "quote": "criest",
+      "anchor": "l21",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Cry.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a28",
+      "quote": "ordained",
+      "anchor": "l22",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Decree, arrange or confer holy orders.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a29",
+      "quote": "dolesome",
+      "anchor": "l25",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Grief, sorrow or mournfulness.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a30",
+      "quote": "lamentation",
+      "anchor": "l27",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "To mourn or an expression of grief.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
       "id": "a4",
       "quote": "hurricane",
       "anchor": "l31",
       "placement": "inline",
       "type": "idea",
       "note": "Desire once swept these people along. Now a wind determines where their bodies go. Such a correspondence is called contrapasso.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a31",
+      "quote": "rapine",
+      "anchor": "l32",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Violent robbery or plunder.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a32",
+      "quote": "precipice",
+      "anchor": "l34",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A steep cliff or sudden drop.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a33",
+      "quote": "blaspheme",
+      "anchor": "l36",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Insulting what is sacred.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a34",
+      "quote": "puissance",
+      "anchor": "l36",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Power or might.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a35",
+      "quote": "carnal",
+      "anchor": "l38",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Bodily, especially sexual.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a36",
+      "quote": "subjugate",
+      "anchor": "l39",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Bring under control by force.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a37",
+      "quote": "appetite",
+      "anchor": "l39",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A desire or natural inclination towards something.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a38",
+      "quote": "doth",
+      "anchor": "l42",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Does.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a39",
+      "quote": "maledict",
+      "anchor": "l42",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Accursed or a curse.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a40",
+      "quote": "hither",
+      "anchor": "l43",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "To or towards this place.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a41",
+      "quote": "thither",
+      "anchor": "l43",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "To or towards that place.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a42",
+      "quote": "repose",
+      "anchor": "l45",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Rest or peace.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a43",
+      "quote": "borne",
+      "anchor": "l49",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Carried or endured.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a44",
+      "quote": "Whereupon",
+      "anchor": "l50",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "After which or in consequence.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a45",
+      "quote": "intelligence",
+      "anchor": "l52",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "In the celestial spheres, an immaterial being that moves a heaven.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a46",
+      "quote": "fain",
+      "anchor": "l53",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Gladly or willingly.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a47",
+      "quote": "wouldst",
+      "anchor": "l53",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Would, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a48",
+      "quote": "lustful",
+      "anchor": "l56",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Driven by sexual desire.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a49",
+      "quote": "licit",
+      "anchor": "l56",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Lawful or permitted.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a2",
+      "quote": "Semiramis",
+      "anchor": "l58",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "A legendary Assyrian queen. Virgil draws on a hostile tradition that accused her of changing the law to justify her desires.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a11",
+      "quote": "Ninus",
+      "anchor": "l59",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Legendary king of Assyria, husband of Semiramis.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a50",
+      "quote": "Sultan",
+      "anchor": "l60",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A Muslim sovereign. Dante also uses the title for an ancient eastern ruler.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a10",
+      "quote": "Sichaeus",
+      "anchor": "l62",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Sychaeus, Dido’s dead husband. Her love for Aeneas breaks her vow to remain faithful to him.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a8",
+      "quote": "Cleopatra",
+      "anchor": "l63",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "The Egyptian queen whose alliance with Mark Antony ended in defeat by Octavian.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a9",
+      "quote": "Achilles",
+      "anchor": "l65",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "The Greek warrior of the Iliad. Medieval accounts describe his death through a plot involving love for the Trojan princess Polyxena.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a1",
+      "quote": "Tristan",
+      "anchor": "l67",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "The lover of Isolde, wife of King Mark. A medieval romance enters a procession dominated by ancient figures.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a12",
+      "quote": "Paris",
+      "anchor": "l67",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "The Trojan prince whose taking of Helen from Sparta brought the Greek army to Troy.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a51",
+      "quote": "Shades",
+      "anchor": "l68",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A spirit of the dead, or a shadow.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a52",
+      "quote": "eld",
+      "anchor": "l71",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Old age or ancient times.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a53",
+      "quote": "nigh",
+      "anchor": "l72",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Near or almost.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a54",
+      "quote": "implore",
+      "anchor": "l77",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Beg earnestly.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a55",
+      "quote": "leadeth",
+      "anchor": "l78",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Leads.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a56",
+      "quote": "ye",
+      "anchor": "l80",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "You, originally plural.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a57",
+      "quote": "volition",
+      "anchor": "l84",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "The act or power of choosing.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a58",
+      "quote": "borne",
+      "anchor": "l84",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Carried or endured.",
       "confidence": "certain",
       "spoiler": false
     },
@@ -62,6 +562,156 @@
       "spoiler": false
     },
     {
+      "id": "a59",
+      "quote": "athwart",
+      "anchor": "l86",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Across or crosswise.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a60",
+      "quote": "benignant",
+      "anchor": "l88",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Kind, gracious or benevolent.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a61",
+      "quote": "goest",
+      "anchor": "l89",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Go.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a62",
+      "quote": "incarnadine",
+      "anchor": "l90",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Blood red or to stain red.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a63",
+      "quote": "hast",
+      "anchor": "l93",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Have, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a64",
+      "quote": "woe",
+      "anchor": "l93",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Great sorrow or misery.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a65",
+      "quote": "Sitteth",
+      "anchor": "l97",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Sits.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a66",
+      "quote": "wherein",
+      "anchor": "l97",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "In which or in what respect.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a67",
+      "quote": "retinue",
+      "anchor": "l99",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A group of attendants.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a68",
+      "quote": "ta’en",
+      "anchor": "l102",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Taken.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a69",
+      "quote": "seest",
+      "anchor": "l105",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "See.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a70",
+      "quote": "waiteth",
+      "anchor": "l107",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Waits.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a71",
+      "quote": "borne",
+      "anchor": "l108",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Carried or endured.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a72",
+      "quote": "thinkest",
+      "anchor": "l111",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Think, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a73",
+      "quote": "spake",
+      "anchor": "l115",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Spoke.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
       "id": "a6",
       "quote": "Francesca",
       "anchor": "l116",
@@ -72,12 +722,92 @@
       "spoiler": false
     },
     {
+      "id": "a74",
+      "quote": "Thine",
+      "anchor": "l116",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Your or yours, addressing one person.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a75",
+      "quote": "thy",
+      "anchor": "l123",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Your or yours, addressing one person.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
       "id": "a7",
       "quote": "Launcelot",
       "anchor": "l128",
       "placement": "inline",
       "type": "allusion",
       "note": "The knight falls in love with Guinevere, King Arthur’s queen. The lovers are reading about another pair crossing the boundary of a marriage.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a76",
+      "quote": "enthral",
+      "anchor": "l128",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Captivate or enslave.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a77",
+      "quote": "o’ercame",
+      "anchor": "l132",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Overcame or overcome.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a78",
+      "quote": "ne’er",
+      "anchor": "l135",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Never.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a0",
+      "quote": "Galeotto",
+      "anchor": "l137",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Galehaut helped Lancelot and Guinevere acknowledge their love. Francesca gives his name to the book that brought her and Paolo together.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a79",
+      "quote": "therein",
+      "anchor": "l138",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "In that place or thing.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a80",
+      "quote": "swooned",
+      "anchor": "l141",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Faint or lose consciousness.",
       "confidence": "certain",
       "spoiler": false
     }

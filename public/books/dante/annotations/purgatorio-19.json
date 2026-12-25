@@ -2,12 +2,132 @@
   "chapter": "purgatorio-19.json",
   "annotations": [
     {
+      "id": "a8",
+      "quote": "diurnal",
+      "anchor": "l1",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Daily or belonging to daytime.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a9",
+      "quote": "peradventure",
+      "anchor": "l3",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Perhaps.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a4",
+      "quote": "Fortuna Major",
+      "anchor": "l4",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "A pattern of dots in medieval divination, recognized here in a group of stars near dawn.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a10",
+      "quote": "sallow",
+      "anchor": "l9",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Sickly yellow or pale.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a11",
+      "quote": "hue",
+      "anchor": "l9",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Colour or shade.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a12",
+      "quote": "frigid",
+      "anchor": "l11",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Extremely cold.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a13",
+      "quote": "benumbs",
+      "anchor": "l11",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Makes numb or dulls sensation.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a14",
+      "quote": "voluble",
+      "anchor": "l12",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Speaking readily or rapidly.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a15",
+      "quote": "thereafter",
+      "anchor": "l13",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "After that.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a16",
+      "quote": "countenance",
+      "anchor": "l14",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Face or expression. As a verb, allow.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
       "id": "a0",
       "quote": "Siren",
       "anchor": "l19",
       "placement": "inline",
       "type": "allusion",
       "note": "The dreamer’s gaze makes a distorted figure attractive. The song promises a satisfaction that would end the journey.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a17",
+      "quote": "mariners",
+      "anchor": "l20",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A sailor.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a18",
+      "quote": "unman",
+      "anchor": "l20",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Deprive of courage or self-control.",
       "confidence": "certain",
       "spoiler": false
     },
@@ -22,12 +142,512 @@
       "spoiler": false
     },
     {
+      "id": "a19",
+      "quote": "Unto",
+      "anchor": "l23",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "To or towards.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a20",
+      "quote": "thrice",
+      "anchor": "l35",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Three times.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a21",
+      "quote": "thee",
+      "anchor": "l35",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "You, as the object of an action or preposition.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a22",
+      "quote": "thou",
+      "anchor": "l36",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "You, when addressing one person.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a23",
+      "quote": "mayst",
+      "anchor": "l36",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "May, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a24",
+      "quote": "benign",
+      "anchor": "l44",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Kind, gracious or benevolent.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a25",
+      "quote": "spake",
+      "anchor": "l47",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Spoke.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a26",
+      "quote": "lugent",
+      "anchor": "l50",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Mourning or sorrowful.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a27",
+      "quote": "aileth",
+      "anchor": "l52",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Trouble or cause pain.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a28",
+      "quote": "gazest",
+      "anchor": "l52",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Gaze, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a29",
+      "quote": "Didst",
+      "anchor": "l58",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Did, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a30",
+      "quote": "behold",
+      "anchor": "l58",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Saw, see or look at.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a31",
+      "quote": "henceforth",
+      "anchor": "l59",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "From this time on.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a32",
+      "quote": "Didst",
+      "anchor": "l60",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Did, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a34",
+      "quote": "smite",
+      "anchor": "l61",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Strike hard.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a35",
+      "quote": "thy",
+      "anchor": "l61",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Your or yours, addressing one person.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a36",
+      "quote": "Thine",
+      "anchor": "l62",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Your or yours, addressing one person.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a37",
+      "quote": "thither",
+      "anchor": "l66",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "To or towards that place.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a38",
+      "quote": "doth",
+      "anchor": "l69",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Does.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a3",
+      "quote": "Adhaesit pavimento",
+      "anchor": "l73",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "“My soul clings to the dust.” Psalm 119 gives the prostrate souls words for their attachment to earth.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a39",
+      "quote": "ye",
+      "anchor": "l76",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "You, originally plural.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a40",
+      "quote": "prostration",
+      "anchor": "l79",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Lying face down, often in worship.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a41",
+      "quote": "whence",
+      "anchor": "l83",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "From where or from what source.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a42",
+      "quote": "assented",
+      "anchor": "l86",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Agreement or consent.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a43",
+      "quote": "wast",
+      "anchor": "l94",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Was, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a44",
+      "quote": "wouldst",
+      "anchor": "l95",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Would, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a45",
+      "quote": "Wherefore",
+      "anchor": "l97",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Why or for what reason.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a46",
+      "quote": "shalt",
+      "anchor": "l98",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Shall, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
       "id": "a2",
       "quote": "Petri",
       "anchor": "l99",
       "placement": "inline",
       "type": "allusion",
       "note": "Latin for “of Peter.” The former pope Adrian V identifies himself through the office of Peter’s successor.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a5",
+      "quote": "Scias quod",
+      "anchor": "l99",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Latin for “know that.” The pope begins his identification in the language of the Church.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a6",
+      "quote": "Siestri",
+      "anchor": "l100",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Sestri Levante and Chiavari on the Ligurian coast. The river between them gives the Fieschi counts their title.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a47",
+      "quote": "mire",
+      "anchor": "l104",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Deep mud or muddy.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a48",
+      "quote": "woe",
+      "anchor": "l106",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Great sorrow or misery.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a49",
+      "quote": "Whereby",
+      "anchor": "l111",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "By which means.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a50",
+      "quote": "avaricious",
+      "anchor": "l113",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Excessive desire to acquire or keep wealth.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a51",
+      "quote": "seest",
+      "anchor": "l114",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "See.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a52",
+      "quote": "avarice",
+      "anchor": "l115",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Excessive desire to acquire or keep wealth.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a53",
+      "quote": "purgation",
+      "anchor": "l116",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Purification or removal of impurities.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a54",
+      "quote": "Aloft",
+      "anchor": "l119",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Up in the air or high above.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a55",
+      "quote": "avarice",
+      "anchor": "l121",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Excessive desire to acquire or keep wealth.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a57",
+      "quote": "prostrate",
+      "anchor": "l126",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Lying face down, often in worship.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a58",
+      "quote": "reverence",
+      "anchor": "l129",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Deep respect or honour.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a59",
+      "quote": "e’er",
+      "anchor": "l136",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Ever.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a60",
+      "quote": "evangelic",
+      "anchor": "l136",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "The Gospel or relating to it.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a61",
+      "quote": "sayeth",
+      "anchor": "l137",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Says.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a62",
+      "quote": "nubent",
+      "anchor": "l137",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Marrying or about to marry.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a63",
+      "quote": "hast",
+      "anchor": "l137",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Have, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a64",
+      "quote": "canst",
+      "anchor": "l138",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Can, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a65",
+      "quote": "incommode",
+      "anchor": "l140",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Inconvenience or trouble.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a7",
+      "quote": "Alagia",
+      "anchor": "l142",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Alagia Fieschi, niece of Pope Adrian V, whose prayers he hopes will help him.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a66",
+      "quote": "Malevolent",
+      "anchor": "l144",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Ill will or wishing harm.",
       "confidence": "certain",
       "spoiler": false
     }

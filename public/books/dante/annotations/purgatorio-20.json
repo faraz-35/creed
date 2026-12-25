@@ -2,12 +2,162 @@
   "chapter": "purgatorio-20.json",
   "annotations": [
     {
-      "id": "a0",
-      "quote": "Thomas",
-      "anchor": "l69",
+      "id": "a10",
+      "quote": "battlements",
+      "anchor": "l6",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A defensive parapet with gaps for firing from a wall.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a11",
+      "quote": "malady",
+      "anchor": "l8",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "An illness.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a12",
+      "quote": "verge",
+      "anchor": "l9",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "An edge or boundary.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a13",
+      "quote": "Accursed",
+      "anchor": "l10",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Under a curse or condemned.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a14",
+      "quote": "mayst",
+      "anchor": "l10",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "May, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a15",
+      "quote": "thou",
+      "anchor": "l10",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "You, when addressing one person.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a16",
+      "quote": "hast",
+      "anchor": "l11",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Have, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a17",
+      "quote": "shades",
+      "anchor": "l17",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A spirit of the dead, or a shadow.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a18",
+      "quote": "bemoaning",
+      "anchor": "l18",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Lament or complain of.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a9",
+      "quote": "Mary",
+      "anchor": "l19",
       "placement": "inline",
       "type": "allusion",
-      "note": "Thomas Aquinas. The allegation that Charles of Anjou caused his death reflects a rumour, not an established account.",
+      "note": "Mary’s poverty at the birth of Jesus is the first example of freedom from greed.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a19",
+      "quote": "peradventure",
+      "anchor": "l19",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Perhaps.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a20",
+      "quote": "wast",
+      "anchor": "l22",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Was, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a21",
+      "quote": "hostelry",
+      "anchor": "l23",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "An inn or lodging house.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a22",
+      "quote": "didst",
+      "anchor": "l24",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Did, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a23",
+      "quote": "thy",
+      "anchor": "l24",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Your or yours, addressing one person.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a24",
+      "quote": "burden",
+      "anchor": "l24",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A load to carry.",
       "confidence": "certain",
       "spoiler": false
     },
@@ -22,6 +172,96 @@
       "spoiler": false
     },
     {
+      "id": "a25",
+      "quote": "Thereafterward",
+      "anchor": "l25",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Afterwards.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a26",
+      "quote": "didst",
+      "anchor": "l26",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Did, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a27",
+      "quote": "whence",
+      "anchor": "l30",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "From where or from what source.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a5",
+      "quote": "Nicholas",
+      "anchor": "l32",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Saint Nicholas rescued three poor girls from destitution by secretly supplying their dowries.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a28",
+      "quote": "unto",
+      "anchor": "l32",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "To or towards.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a29",
+      "quote": "dost",
+      "anchor": "l34",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Do, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a30",
+      "quote": "recompense",
+      "anchor": "l37",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Repayment or reward.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a31",
+      "quote": "thee",
+      "anchor": "l40",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "You, as the object of an action or preposition.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a32",
+      "quote": "art",
+      "anchor": "l42",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Are, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
       "id": "a2",
       "quote": "Capet",
       "anchor": "l49",
@@ -32,12 +272,482 @@
       "spoiler": false
     },
     {
+      "id": "a33",
+      "quote": "contrite",
+      "anchor": "l54",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Sincerely repentant.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a34",
+      "quote": "acquest",
+      "anchor": "l57",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Something gained or acquired.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a35",
+      "quote": "diadem",
+      "anchor": "l58",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A royal crown or headband.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a36",
+      "quote": "consecrated",
+      "anchor": "l60",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Set apart as sacred.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a37",
+      "quote": "dowry",
+      "anchor": "l61",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Property or wealth connected with marriage.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a38",
+      "quote": "’Twas",
+      "anchor": "l63",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "It was.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a39",
+      "quote": "rapine",
+      "anchor": "l65",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Violent robbery or plunder.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a40",
+      "quote": "thereafter",
+      "anchor": "l65",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "After that.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a7",
+      "quote": "Charles",
+      "anchor": "l67",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Charles of Anjou, who defeated Manfred and Conradin and secured the kingdom of Sicily.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a6",
+      "quote": "Conradin",
+      "anchor": "l68",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "The last Hohenstaufen claimant to Sicily, executed by Charles of Anjou in 1268.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a0",
+      "quote": "Thomas",
+      "anchor": "l69",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Thomas Aquinas. The allegation that Charles of Anjou caused his death reflects a rumour, not an established account.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a4",
+      "quote": "another Charles",
+      "anchor": "l71",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Charles of Valois, whose intervention in Florence helped the Black Guelfs take power.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a41",
+      "quote": "draweth",
+      "anchor": "l71",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Draws.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a8",
+      "quote": "Judas",
+      "anchor": "l74",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "The apostle who betrayed Christ for money. The French king’s greed invites comparison.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a42",
+      "quote": "paunch",
+      "anchor": "l75",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "The belly.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a43",
+      "quote": "thence",
+      "anchor": "l76",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "From that place or time.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a44",
+      "quote": "infamy",
+      "anchor": "l76",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Disgrace or a reputation for wrongdoing.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a45",
+      "quote": "ta’en",
+      "anchor": "l79",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Taken.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a46",
+      "quote": "chaffer",
+      "anchor": "l80",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Bargain or haggle.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a47",
+      "quote": "Avarice",
+      "anchor": "l82",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Excessive desire to acquire or keep wealth.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a48",
+      "quote": "canst",
+      "anchor": "l82",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Can, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a49",
+      "quote": "careth",
+      "anchor": "l84",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Cares.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
       "id": "a3",
       "quote": "Alagna",
       "anchor": "l86",
       "placement": "inline",
       "type": "allusion",
       "note": "Anagni, where agents of Philip IV seized Boniface VIII in 1303. Dante condemns the assault even on a pope he opposed.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a50",
+      "quote": "flower-de-luce",
+      "anchor": "l86",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "The fleur-de-lis, a stylized lily used in heraldry.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a51",
+      "quote": "Vicar",
+      "anchor": "l87",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A representative acting with another’s authority.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a52",
+      "quote": "gall",
+      "anchor": "l89",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Bile, associated with bitterness and anger.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a53",
+      "quote": "slain",
+      "anchor": "l90",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Killed or kill.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a54",
+      "quote": "sate",
+      "anchor": "l92",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Satisfy fully.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a55",
+      "quote": "decretal",
+      "anchor": "l92",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A pope’s ruling on church law.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a56",
+      "quote": "sordid",
+      "anchor": "l93",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Foul, degrading or morally contemptible.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a57",
+      "quote": "thine",
+      "anchor": "l96",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Your or yours, addressing one person.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a58",
+      "quote": "ordained",
+      "anchor": "l100",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Decree, arrange or confer holy orders.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a59",
+      "quote": "thereof",
+      "anchor": "l102",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Of it or of them.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a60",
+      "quote": "parricide",
+      "anchor": "l104",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "The killing of a parent or close relative.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a61",
+      "quote": "insatiable",
+      "anchor": "l105",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Impossible to satisfy.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a62",
+      "quote": "avaricious",
+      "anchor": "l106",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Excessive desire to acquire or keep wealth.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a63",
+      "quote": "inordinate",
+      "anchor": "l107",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Excessive or out of proper order.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a64",
+      "quote": "wrath",
+      "anchor": "l110",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Intense anger.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a65",
+      "quote": "laud",
+      "anchor": "l113",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Praise or worthy of praise.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a66",
+      "quote": "infamy",
+      "anchor": "l114",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Disgrace or a reputation for wrongdoing.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a67",
+      "quote": "Erewhile",
+      "anchor": "l122",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A little while ago.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a68",
+      "quote": "o’ercome",
+      "anchor": "l125",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Overcame or overcome.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a69",
+      "quote": "therein",
+      "anchor": "l131",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "In that place or thing.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a70",
+      "quote": "plaint",
+      "anchor": "l144",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A lament or complaint.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a71",
+      "quote": "strife",
+      "anchor": "l145",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Conflict or bitter disagreement.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a72",
+      "quote": "importunate",
+      "anchor": "l146",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Insistently demanding.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a73",
+      "quote": "erreth",
+      "anchor": "l147",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Errs.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a74",
+      "quote": "aught",
+      "anchor": "l150",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Anything.",
       "confidence": "certain",
       "spoiler": false
     }

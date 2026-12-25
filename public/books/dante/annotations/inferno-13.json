@@ -2,32 +2,12 @@
   "chapter": "inferno-13.json",
   "annotations": [
     {
-      "id": "a0",
-      "quote": "keys",
-      "anchor": "l58",
+      "id": "a12",
+      "quote": "dusky",
+      "anchor": "l4",
       "placement": "inline",
-      "type": "allusion",
-      "note": "Pier claims he could open and close Frederick’s heart. His language borrows the emblem of power entrusted to Saint Peter.",
-      "confidence": "certain",
-      "spoiler": false
-    },
-    {
-      "id": "a1",
-      "quote": "Harpies",
-      "anchor": "l10",
-      "placement": "inline",
-      "type": "allusion",
-      "note": "Birds with women’s faces. In the Aeneid they foul the Trojans’ meal and prophesy hunger.",
-      "confidence": "certain",
-      "spoiler": false
-    },
-    {
-      "id": "a2",
-      "quote": "Frederick",
-      "anchor": "l59",
-      "placement": "inline",
-      "type": "allusion",
-      "note": "The speaker is Pier delle Vigne, an imperial official who fell from Frederick II’s favour. The keys describe his control of access to the emperor.",
+      "type": "vocab",
+      "note": "Dim or dark in colour.",
       "confidence": "certain",
       "spoiler": false
     },
@@ -42,12 +22,592 @@
       "spoiler": false
     },
     {
+      "id": "a13",
+      "quote": "’Twixt",
+      "anchor": "l9",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Between.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a1",
+      "quote": "Harpies",
+      "anchor": "l10",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Birds with women’s faces. In the Aeneid they foul the Trojans’ meal and prophesy hunger.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a5",
+      "quote": "Strophades",
+      "anchor": "l11",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Islands in the Ionian Sea where the Harpies attacked the Trojans in the Aeneid.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a14",
+      "quote": "Ere",
+      "anchor": "l16",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Before.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a15",
+      "quote": "thou",
+      "anchor": "l16",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "You, when addressing one person.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a16",
+      "quote": "art",
+      "anchor": "l17",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Are, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a17",
+      "quote": "shalt",
+      "anchor": "l18",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Shall, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a18",
+      "quote": "comest",
+      "anchor": "l19",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Come.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a19",
+      "quote": "credence",
+      "anchor": "l21",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Belief or trust.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a20",
+      "quote": "unto",
+      "anchor": "l21",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "To or towards.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a21",
+      "quote": "beheld",
+      "anchor": "l23",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Saw, see or look at.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a22",
+      "quote": "Whence",
+      "anchor": "l24",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "From where or from what source.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a23",
+      "quote": "hast",
+      "anchor": "l30",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Have, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a24",
+      "quote": "branchlet",
+      "anchor": "l32",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A little bird, branch or stream respectively.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a25",
+      "quote": "dost",
+      "anchor": "l33",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Do, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a26",
+      "quote": "rend",
+      "anchor": "l35",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Tear or torn apart. Rent can also mean payment for use of property.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a27",
+      "quote": "thy",
+      "anchor": "l38",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Your or yours, addressing one person.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a28",
+      "quote": "whereat",
+      "anchor": "l44",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "At which or in response to which.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a29",
+      "quote": "Sage",
+      "anchor": "l47",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A wise person, often Virgil in this poem.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a30",
+      "quote": "thee",
+      "anchor": "l49",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "You, as the object of an action or preposition.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a31",
+      "quote": "grieveth",
+      "anchor": "l51",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Grieves.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a32",
+      "quote": "wast",
+      "anchor": "l52",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Was, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a33",
+      "quote": "vexed",
+      "anchor": "l56",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Trouble or distress.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a0",
+      "quote": "keys",
+      "anchor": "l58",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Pier claims he could open and close Frederick’s heart. His language borrows the emblem of power entrusted to Saint Peter.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a2",
+      "quote": "Frederick",
+      "anchor": "l59",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "The speaker is Pier delle Vigne, an imperial official who fell from Frederick II’s favour. The keys describe his control of access to the emperor.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a34",
+      "quote": "Fidelity",
+      "anchor": "l62",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Faithfulness or loyalty.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a35",
+      "quote": "courtesan",
+      "anchor": "l64",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A woman supported by wealthy lovers.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a8",
+      "quote": "Caesar",
+      "anchor": "l65",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "A title for Emperor Frederick II, whose confidence Pier delle Vigne enjoyed.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a36",
+      "quote": "strumpet",
+      "anchor": "l65",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "An insulting term for a prostitute.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a37",
+      "quote": "disdainful",
+      "anchor": "l70",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Showing contempt.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a38",
+      "quote": "exultation",
+      "anchor": "l70",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Great joy or triumph.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a39",
+      "quote": "disdain",
+      "anchor": "l71",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Contempt or to regard as beneath consideration.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a40",
+      "quote": "unwonted",
+      "anchor": "l73",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Unusual or unfamiliar.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a41",
+      "quote": "prostrate",
+      "anchor": "l78",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Lying face down, often in worship.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a42",
+      "quote": "canst",
+      "anchor": "l89",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Can, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a43",
+      "quote": "e’er",
+      "anchor": "l90",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Ever.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a44",
+      "quote": "amain",
+      "anchor": "l91",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "With full force or at great speed.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a45",
+      "quote": "brevity",
+      "anchor": "l93",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Shortness.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a46",
+      "quote": "rent",
+      "anchor": "l95",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Tear or torn apart. Rent can also mean payment for use of property.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a47",
+      "quote": "abyss",
+      "anchor": "l96",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A chasm of seemingly bottomless depth.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a48",
+      "quote": "revest",
+      "anchor": "l104",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Clothe again.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a49",
+      "quote": "shade",
+      "anchor": "l108",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A spirit of the dead, or a shadow.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a50",
+      "quote": "tumult",
+      "anchor": "l111",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A noisy disturbance.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a51",
+      "quote": "behold",
+      "anchor": "l115",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Saw, see or look at.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a10",
+      "quote": "Lano",
+      "anchor": "l120",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "A Sienese remembered for squandering his fortune and dying in battle at the ford of Toppo.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a9",
+      "quote": "Toppo",
+      "anchor": "l121",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "A ford where Sienese troops were ambushed in 1288. Lano is said to have sought death there.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a52",
+      "quote": "thine",
+      "anchor": "l121",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Your or yours, addressing one person.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a53",
+      "quote": "perchance",
+      "anchor": "l122",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Perhaps.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a54",
+      "quote": "Thereafter",
+      "anchor": "l129",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "After that.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a55",
+      "quote": "Thereat",
+      "anchor": "l130",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "At that or in response to it.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a56",
+      "quote": "Escort",
+      "anchor": "l130",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A guide or companion who goes with someone.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a6",
+      "quote": "Jacopo",
+      "anchor": "l133",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Jacopo da Sant’Andrea, a Paduan notorious for destroying his own wealth.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a57",
+      "quote": "hither",
+      "anchor": "l139",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "To or towards this place.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a58",
+      "quote": "rent",
+      "anchor": "l141",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Tear or torn apart. Rent can also mean payment for use of property.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
       "id": "a4",
       "quote": "Baptist",
       "anchor": "l143",
       "placement": "inline",
       "type": "allusion",
       "note": "John the Baptist, patron of Florence. The unnamed Florentine contrasts him with Mars, the city’s legendary earlier patron.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a59",
+      "quote": "wherefore",
+      "anchor": "l144",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Why or for what reason.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a11",
+      "quote": "Arno",
+      "anchor": "l146",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "The river of Florence. Its bridge once held a fragment of a statue that local tradition identified as Mars.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a7",
+      "quote": "Attila",
+      "anchor": "l149",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "A medieval legend wrongly attributed the destruction of Florence to Attila. Other versions named the Gothic king Totila.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a60",
+      "quote": "gibbet",
+      "anchor": "l151",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A structure for hanging or displaying a body.",
       "confidence": "certain",
       "spoiler": false
     }

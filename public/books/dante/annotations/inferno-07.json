@@ -2,12 +2,212 @@
   "chapter": "inferno-07.json",
   "annotations": [
     {
+      "id": "a4",
+      "quote": "Pape Satan",
+      "anchor": "l1",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Plutus’s cry. Satan is recognizable, but the meaning of the whole line remains disputed.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a6",
+      "quote": "Aleppe",
+      "anchor": "l1",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "The final word of Plutus’s cry. Proposed readings include an invocation of the Hebrew letter aleph. The phrase remains uncertain.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
       "id": "a0",
       "quote": "Plutus",
       "anchor": "l2",
       "placement": "inline",
       "type": "allusion",
       "note": "A figure associated with wealth. His alarming opening words have resisted a generally accepted translation.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a7",
+      "quote": "benignant",
+      "anchor": "l3",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Kind, gracious or benevolent.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a8",
+      "quote": "Sage",
+      "anchor": "l3",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A wise person, often Virgil in this poem.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a9",
+      "quote": "thy",
+      "anchor": "l4",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Your or yours, addressing one person.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a10",
+      "quote": "thee",
+      "anchor": "l5",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "You, as the object of an action or preposition.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a11",
+      "quote": "crag",
+      "anchor": "l6",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A steep, rugged rock.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a12",
+      "quote": "unto",
+      "anchor": "l7",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "To or towards.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a13",
+      "quote": "thou",
+      "anchor": "l8",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "You, when addressing one person.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a14",
+      "quote": "accursed",
+      "anchor": "l8",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Under a curse or condemned.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a15",
+      "quote": "thine",
+      "anchor": "l9",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Your or yours, addressing one person.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a16",
+      "quote": "abyss",
+      "anchor": "l10",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A chasm of seemingly bottomless depth.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a5",
+      "quote": "Michael",
+      "anchor": "l11",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "The archangel who fights the dragon in Revelation 12.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a17",
+      "quote": "wrought",
+      "anchor": "l11",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Made, worked or brought about.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a18",
+      "quote": "chasm",
+      "anchor": "l16",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A deep gap or cleft.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a19",
+      "quote": "dolesome",
+      "anchor": "l17",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Grief, sorrow or mournfulness.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a20",
+      "quote": "woe",
+      "anchor": "l18",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Great sorrow or misery.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a21",
+      "quote": "beheld",
+      "anchor": "l20",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Saw, see or look at.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a22",
+      "quote": "doth",
+      "anchor": "l21",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Does.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a23",
+      "quote": "transgression",
+      "anchor": "l21",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A violation of a law or a person who violates it.",
       "confidence": "certain",
       "spoiler": false
     },
@@ -22,6 +222,236 @@
       "spoiler": false
     },
     {
+      "id": "a24",
+      "quote": "billow",
+      "anchor": "l22",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A large rolling wave.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a25",
+      "quote": "roundelay",
+      "anchor": "l24",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A song with a recurring refrain.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a26",
+      "quote": "retrograde",
+      "anchor": "l29",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Moving backwards.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a27",
+      "quote": "keepest",
+      "anchor": "l30",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Keep, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a28",
+      "quote": "squanderest",
+      "anchor": "l30",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Squander.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a29",
+      "quote": "lurid",
+      "anchor": "l31",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Ghastly or unnaturally bright.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a30",
+      "quote": "joust",
+      "anchor": "l35",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A contest between mounted knights with lances.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a31",
+      "quote": "asquint",
+      "anchor": "l40",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "With a sideways glance.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a32",
+      "quote": "intellect",
+      "anchor": "l41",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "The faculty of understanding or reasoning.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a33",
+      "quote": "bark",
+      "anchor": "l43",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "To cry out like a dog.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a34",
+      "quote": "Whene’er",
+      "anchor": "l44",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Whenever.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a35",
+      "quote": "Avarice",
+      "anchor": "l48",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Excessive desire to acquire or keep wealth.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a36",
+      "quote": "forsooth",
+      "anchor": "l50",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Indeed or in truth.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a37",
+      "quote": "entertainest",
+      "anchor": "l52",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Entertain, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a38",
+      "quote": "sordid",
+      "anchor": "l53",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Foul, degrading or morally contemptible.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a39",
+      "quote": "discernment",
+      "anchor": "l54",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Perceive clearly or distinguish one thing from another.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a40",
+      "quote": "sepulchre",
+      "anchor": "l56",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Relating to a tomb, a tomb or burial.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a41",
+      "quote": "shorn",
+      "anchor": "l57",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Cut or clipped off.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a42",
+      "quote": "ta’en",
+      "anchor": "l59",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Taken.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a43",
+      "quote": "Whate’er",
+      "anchor": "l60",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Whatever.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a44",
+      "quote": "canst",
+      "anchor": "l61",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Can, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a45",
+      "quote": "behold",
+      "anchor": "l61",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Saw, see or look at.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a46",
+      "quote": "transient",
+      "anchor": "l61",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Lasting only a short time.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
       "id": "a2",
       "quote": "Fortune",
       "anchor": "l62",
@@ -32,12 +462,322 @@
       "spoiler": false
     },
     {
+      "id": "a47",
+      "quote": "buffet",
+      "anchor": "l63",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Strike repeatedly or a blow.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a48",
+      "quote": "repose",
+      "anchor": "l66",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Rest or peace.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a49",
+      "quote": "speakest",
+      "anchor": "l68",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Speak, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a50",
+      "quote": "imbecile",
+      "anchor": "l70",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Weak or feeble in ability.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a51",
+      "quote": "beset",
+      "anchor": "l71",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Surrounded or troubled on all sides.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a52",
+      "quote": "omniscience",
+      "anchor": "l73",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Knowledge of everything.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a53",
+      "quote": "mundane",
+      "anchor": "l77",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Belonging to the earthly world.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a54",
+      "quote": "Ordained",
+      "anchor": "l78",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Decree, arrange or confer holy orders.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a55",
+      "quote": "counterstand",
+      "anchor": "l85",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Resistance or opposition.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a56",
+      "quote": "cometh",
+      "anchor": "l90",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Comes.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a57",
+      "quote": "amiss",
+      "anchor": "l93",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Wrong, out of order or mistaken.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a58",
+      "quote": "gladsome",
+      "anchor": "l95",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Joyful.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a60",
+      "quote": "fount",
+      "anchor": "l101",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A spring or source.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a61",
+      "quote": "perse",
+      "anchor": "l103",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A dark purplish blue.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a62",
+      "quote": "dusky",
+      "anchor": "l104",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Dim or dark in colour.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a63",
+      "quote": "uncouth",
+      "anchor": "l105",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Strange or unfamiliar, sometimes rude.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
       "id": "a3",
       "quote": "Styx",
       "anchor": "l106",
       "placement": "inline",
       "type": "allusion",
       "note": "The second infernal river spreads into a marsh. Rage breaks the surface while the sullen can barely make themselves heard beneath it.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a64",
+      "quote": "tristful",
+      "anchor": "l107",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Sad or mournful.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a65",
+      "quote": "brooklet",
+      "anchor": "l107",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A little bird, branch or stream respectively.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a66",
+      "quote": "beholding",
+      "anchor": "l109",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Saw, see or look at.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a67",
+      "quote": "mud-besprent",
+      "anchor": "l110",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Spattered with mud.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a68",
+      "quote": "smote",
+      "anchor": "l112",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Struck or afflicted.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a69",
+      "quote": "beholdest",
+      "anchor": "l115",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "See or look upon.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a70",
+      "quote": "wheresoe’er",
+      "anchor": "l120",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Wherever.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a71",
+      "quote": "mire",
+      "anchor": "l121",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Deep mud or muddy.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a72",
+      "quote": "sullen",
+      "anchor": "l121",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Gloomy, resentful or withdrawn.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a73",
+      "quote": "sullen",
+      "anchor": "l124",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Gloomy, resentful or withdrawn.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a74",
+      "quote": "sable",
+      "anchor": "l124",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Black, especially in heraldry.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a75",
+      "quote": "mire",
+      "anchor": "l124",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Deep mud or muddy.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a76",
+      "quote": "fen",
+      "anchor": "l127",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A marsh or wetland.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a77",
+      "quote": "’twixt",
+      "anchor": "l128",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Between.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a78",
+      "quote": "mire",
+      "anchor": "l129",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Deep mud or muddy.",
       "confidence": "certain",
       "spoiler": false
     }

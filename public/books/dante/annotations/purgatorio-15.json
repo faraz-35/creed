@@ -2,12 +2,512 @@
   "chapter": "purgatorio-15.json",
   "annotations": [
     {
+      "id": "a5",
+      "quote": "’twixt",
+      "anchor": "l1",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Between.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a6",
+      "quote": "appeareth",
+      "anchor": "l2",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Appears.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a7",
+      "quote": "’twas",
+      "anchor": "l6",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "It was.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a8",
+      "quote": "smote",
+      "anchor": "l7",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Struck or afflicted.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a9",
+      "quote": "stupor",
+      "anchor": "l12",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A dazed state with little awareness.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a10",
+      "quote": "Whereat",
+      "anchor": "l13",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "At which or in response to which.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a11",
+      "quote": "visor",
+      "anchor": "l14",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "The face guard of a helmet.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
       "id": "a0",
       "quote": "mirror",
       "anchor": "l16",
       "placement": "inline",
       "type": "idea",
       "note": "A reflected ray explains the dazzling approach of an angel. Mirrors later explain how love multiplies among souls.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a12",
+      "quote": "unto",
+      "anchor": "l17",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "To or towards.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a13",
+      "quote": "selfsame",
+      "anchor": "l18",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Exactly the same.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a14",
+      "quote": "art",
+      "anchor": "l21",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A skill, craft or technique.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a2",
+      "quote": "light",
+      "anchor": "l22",
+      "placement": "inline",
+      "type": "idea",
+      "note": "The discussion distinguishes possessions diminished by sharing from goods whose enjoyment increases with company.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a15",
+      "quote": "smitten",
+      "anchor": "l23",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Struck or afflicted.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a16",
+      "quote": "avail",
+      "anchor": "l26",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Be of use or help.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a17",
+      "quote": "thou",
+      "anchor": "l28",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "You, when addressing one person.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a18",
+      "quote": "thee",
+      "anchor": "l28",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "You, as the object of an action or preposition.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a19",
+      "quote": "behold",
+      "anchor": "l31",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Saw, see or look at.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a20",
+      "quote": "benedight",
+      "anchor": "l34",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Blessed.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a21",
+      "quote": "thence",
+      "anchor": "l37",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "From that place or time.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a3",
+      "quote": "Beati misericordes",
+      "anchor": "l38",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "“Blessed are the merciful.” The Beatitude from Matthew 5 answers envy.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a22",
+      "quote": "o’ercomest",
+      "anchor": "l39",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Overcomes or overcome.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a23",
+      "quote": "interdict",
+      "anchor": "l45",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A prohibition, especially a church ban.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a24",
+      "quote": "Whence",
+      "anchor": "l46",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "From where or from what source.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a25",
+      "quote": "reprove",
+      "anchor": "l48",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Rebuke or express disapproval.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a26",
+      "quote": "rue",
+      "anchor": "l48",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Regret bitterly.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a27",
+      "quote": "thither",
+      "anchor": "l49",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "To or towards that place.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a28",
+      "quote": "doth",
+      "anchor": "l51",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Does.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a29",
+      "quote": "supernal",
+      "anchor": "l52",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Heavenly or from above.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a30",
+      "quote": "cloister",
+      "anchor": "l57",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A monastery or its covered courtyard walk.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a31",
+      "quote": "boon",
+      "anchor": "l61",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A favour or blessing.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a32",
+      "quote": "Therein",
+      "anchor": "l63",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "In that place or thing.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a33",
+      "quote": "fixest",
+      "anchor": "l64",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Fix.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a34",
+      "quote": "Thy",
+      "anchor": "l65",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Your or yours, addressing one person.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a35",
+      "quote": "pluckest",
+      "anchor": "l66",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Pluck, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a36",
+      "quote": "ineffable",
+      "anchor": "l67",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Too great to express in words.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a37",
+      "quote": "runneth",
+      "anchor": "l68",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Runs.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a38",
+      "quote": "lucid",
+      "anchor": "l69",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Bright, shining or clear.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a39",
+      "quote": "ardour",
+      "anchor": "l70",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Intense eagerness or passion.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a40",
+      "quote": "O’er",
+      "anchor": "l72",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Over.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a41",
+      "quote": "valour",
+      "anchor": "l72",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Brave or courage.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a42",
+      "quote": "thitherward",
+      "anchor": "l73",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "To or towards that place.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a43",
+      "quote": "shalt",
+      "anchor": "l77",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Shall, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a44",
+      "quote": "dost",
+      "anchor": "l82",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Do, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a45",
+      "quote": "rapt",
+      "anchor": "l86",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Carried away in intense delight or contemplation.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a46",
+      "quote": "hast",
+      "anchor": "l90",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Have, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a47",
+      "quote": "beheld",
+      "anchor": "l94",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Saw, see or look at.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a48",
+      "quote": "Adown",
+      "anchor": "l95",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Down or downwards.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a49",
+      "quote": "disdain",
+      "anchor": "l96",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Contempt or to regard as beneath consideration.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a50",
+      "quote": "strife",
+      "anchor": "l98",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Conflict or bitter disagreement.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a51",
+      "quote": "scintillate",
+      "anchor": "l99",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Sparkle or flash.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a52",
+      "quote": "audacious",
+      "anchor": "l100",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Bold to the point of recklessness.",
       "confidence": "certain",
       "spoiler": false
     },
@@ -22,12 +522,212 @@
       "spoiler": false
     },
     {
-      "id": "a2",
-      "quote": "light",
-      "anchor": "l22",
+      "id": "a53",
+      "quote": "benign",
+      "anchor": "l102",
       "placement": "inline",
-      "type": "idea",
-      "note": "The discussion distinguishes possessions diminished by sharing from goods whose enjoyment increases with company.",
+      "type": "vocab",
+      "note": "Kind, gracious or benevolent.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a54",
+      "quote": "wrath",
+      "anchor": "l106",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Intense anger.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a4",
+      "quote": "Kill him",
+      "anchor": "l108",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "The crowd demanding the death of Stephen in Acts 7. The dying man prays for his attackers.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a55",
+      "quote": "strife",
+      "anchor": "l112",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Conflict or bitter disagreement.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a56",
+      "quote": "ails",
+      "anchor": "l120",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Trouble or cause pain.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a57",
+      "quote": "canst",
+      "anchor": "l120",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Can, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a58",
+      "quote": "thine",
+      "anchor": "l122",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Your or yours, addressing one person.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a59",
+      "quote": "guise",
+      "anchor": "l123",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Appearance or manner.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a60",
+      "quote": "ta’en",
+      "anchor": "l126",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Taken.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a61",
+      "quote": "shouldst",
+      "anchor": "l127",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Should, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a62",
+      "quote": "howsoever",
+      "anchor": "l129",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "However.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a63",
+      "quote": "mayst",
+      "anchor": "l130",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "May, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a64",
+      "quote": "ope",
+      "anchor": "l131",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Open.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a65",
+      "quote": "ails",
+      "anchor": "l133",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Trouble or cause pain.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a66",
+      "quote": "looketh",
+      "anchor": "l134",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Looks.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a67",
+      "quote": "bereft",
+      "anchor": "l135",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Deprived of something or someone.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a68",
+      "quote": "athwart",
+      "anchor": "l139",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Across or crosswise.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a69",
+      "quote": "serotine",
+      "anchor": "l141",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Late, belonging to evening.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a70",
+      "quote": "lucent",
+      "anchor": "l141",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Bright, shining or clear.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a71",
+      "quote": "therefrom",
+      "anchor": "l144",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "From that.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a72",
+      "quote": "bereft",
+      "anchor": "l145",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Deprived of something or someone.",
       "confidence": "certain",
       "spoiler": false
     }

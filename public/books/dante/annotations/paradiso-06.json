@@ -2,12 +2,42 @@
   "chapter": "paradiso-06.json",
   "annotations": [
     {
-      "id": "a0",
-      "quote": "Romeo",
-      "anchor": "l128",
+      "id": "a5",
+      "quote": "Constantine",
+      "anchor": "l1",
       "placement": "inline",
       "type": "allusion",
-      "note": "Romeo of Villeneuve served the count of Provence. The story of a loyal administrator driven out by suspicion echoes the poet’s own exile.",
+      "note": "Constantine moved the imperial capital east to Constantinople, reversing the westward path of Aeneas.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a14",
+      "quote": "Lavinia",
+      "anchor": "l3",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "The wife of Aeneas. Their marriage locates the beginning of the Roman line in Italy.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a28",
+      "quote": "whence",
+      "anchor": "l6",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "From where or from what source.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a29",
+      "quote": "alighted",
+      "anchor": "l9",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Landed, settled or got down.",
       "confidence": "certain",
       "spoiler": false
     },
@@ -22,6 +52,36 @@
       "spoiler": false
     },
     {
+      "id": "a23",
+      "quote": "Caesar",
+      "anchor": "l10",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "An imperial title. Justinian distinguishes his former public office from his enduring personal identity.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a30",
+      "quote": "ere",
+      "anchor": "l13",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Before.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a31",
+      "quote": "unto",
+      "anchor": "l13",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "To or towards.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
       "id": "a2",
       "quote": "Agapetus",
       "anchor": "l16",
@@ -32,12 +92,672 @@
       "spoiler": false
     },
     {
+      "id": "a32",
+      "quote": "thou",
+      "anchor": "l20",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "You, when addressing one person.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a33",
+      "quote": "seest",
+      "anchor": "l20",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "See.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a6",
+      "quote": "Belisarius",
+      "anchor": "l25",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Justinian’s general, credited with reconquering large parts of the former western empire.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a34",
+      "quote": "repose",
+      "anchor": "l27",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Rest or peace.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a35",
+      "quote": "thereof",
+      "anchor": "l29",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Of it or of them.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a36",
+      "quote": "sacrosanct",
+      "anchor": "l32",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Treated as inviolable or sacred.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a37",
+      "quote": "Behold",
+      "anchor": "l34",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Saw, see or look at.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a38",
+      "quote": "reverence",
+      "anchor": "l35",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Deep respect or honour.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
       "id": "a3",
       "quote": "Pallas",
       "anchor": "l36",
       "placement": "inline",
       "type": "allusion",
       "note": "An ally of Aeneas killed in Italy. The eagle’s history reaches back before Rome itself existed.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a26",
+      "quote": "Alba",
+      "anchor": "l37",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Alba Longa, the legendary mother city of Rome. The Roman eagle rests there before passing to Rome.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a39",
+      "quote": "knowest",
+      "anchor": "l37",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Know.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a40",
+      "quote": "abode",
+      "anchor": "l37",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A dwelling or place of residence.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a20",
+      "quote": "Sabine",
+      "anchor": "l40",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "The Roman seizure of the Sabine women belongs to the traditional account of the city’s early growth.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a41",
+      "quote": "knowest",
+      "anchor": "l40",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Know.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a7",
+      "quote": "Lucretia’s",
+      "anchor": "l41",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "The assault on Lucretia by the king’s son led to the expulsion of the Tarquins and the end of Roman monarchy.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a42",
+      "quote": "knowest",
+      "anchor": "l43",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Know.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a43",
+      "quote": "borne",
+      "anchor": "l43",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Carried or endured.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a13",
+      "quote": "Brennus",
+      "anchor": "l44",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "The Gallic leader who captured Rome in the early fourth century BCE.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a17",
+      "quote": "Pyrrhus",
+      "anchor": "l44",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "The king of Epirus who fought Rome in the third century BCE. His victories came at such cost that his name survives in “Pyrrhic victory.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a9",
+      "quote": "Quinctius",
+      "anchor": "l46",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Cincinnatus, the Roman farmer who took emergency command and returned to his fields after victory.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a44",
+      "quote": "thence",
+      "anchor": "l46",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "From that place or time.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a25",
+      "quote": "Decii",
+      "anchor": "l47",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "The Decii and Fabii were Roman families celebrated for military self-sacrifice.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a11",
+      "quote": "Hannibal",
+      "anchor": "l50",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "The Carthaginian general who invaded Italy across the Alps.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a45",
+      "quote": "glidest",
+      "anchor": "l51",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Glide.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a19",
+      "quote": "Scipio",
+      "anchor": "l53",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "The Roman commander who defeated Hannibal at Zama in North Africa.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a46",
+      "quote": "wast",
+      "anchor": "l54",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Was, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a47",
+      "quote": "beheld",
+      "anchor": "l59",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Saw, see or look at.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a15",
+      "quote": "Rubicon",
+      "anchor": "l62",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "The river Julius Caesar crossed in 49 BCE, bringing his army into Italy and beginning civil war.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a10",
+      "quote": "Pharsalia",
+      "anchor": "l65",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "The battle in Thessaly where Julius Caesar defeated Pompey in 48 BCE.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a48",
+      "quote": "smote",
+      "anchor": "l65",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Struck or afflicted.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a49",
+      "quote": "calid",
+      "anchor": "l66",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Hot.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a22",
+      "quote": "Simois",
+      "anchor": "l67",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "A river near Troy. Caesar visited the site of the city after defeating Pompey.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a18",
+      "quote": "Hector",
+      "anchor": "l68",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "The eldest son of Priam and defender of Troy, killed by Achilles in the Iliad.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a12",
+      "quote": "Ptolemy",
+      "anchor": "l69",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "The Alexandrian astronomer whose earth-centred model helped shape medieval cosmology.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a27",
+      "quote": "Juba",
+      "anchor": "l70",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "A king of Numidia allied with Pompey’s supporters, defeated during Caesar’s African campaign.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a51",
+      "quote": "clarion",
+      "anchor": "l72",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A clear, high-sounding trumpet.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a52",
+      "quote": "wrought",
+      "anchor": "l73",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Made, worked or brought about.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a53",
+      "quote": "standard-bearer",
+      "anchor": "l73",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "The person carrying an army’s flag.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a24",
+      "quote": "Brutus",
+      "anchor": "l74",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Brutus and Cassius, assassins of Julius Caesar, were defeated at Philippi by Antony and Octavian.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a16",
+      "quote": "Perugia",
+      "anchor": "l75",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Octavian besieged Lucius Antonius here during the civil wars. The city suffered starvation and destruction.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a21",
+      "quote": "Modena",
+      "anchor": "l75",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "The fighting against Mark Antony near Mutina, modern Modena, in 43 BCE. The eagle is now in the hands of the future emperor Octavian.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a54",
+      "quote": "dolent",
+      "anchor": "l75",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Sorrowful or grieving. Modena suffered in the fighting against Mark Antony and Perugia endured a siege against his brother Lucius.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a8",
+      "quote": "Cleopatra",
+      "anchor": "l76",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "The Egyptian queen whose alliance with Mark Antony ended in defeat by Octavian.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a55",
+      "quote": "doth",
+      "anchor": "l76",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Does.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a57",
+      "quote": "adder",
+      "anchor": "l78",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A venomous snake.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a58",
+      "quote": "Becometh",
+      "anchor": "l85",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Becomes.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a4",
+      "quote": "third Caesar",
+      "anchor": "l86",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Tiberius, emperor at the time of Christ’s crucifixion. Dante counts Julius Caesar and Augustus before him.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a59",
+      "quote": "wrath",
+      "anchor": "l90",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Intense anger.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a60",
+      "quote": "thee",
+      "anchor": "l91",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "You, as the object of an action or preposition.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a61",
+      "quote": "succor",
+      "anchor": "l96",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Aid or relief in distress.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a62",
+      "quote": "hast",
+      "anchor": "l97",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Have, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a63",
+      "quote": "e’er",
+      "anchor": "l106",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Ever.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a64",
+      "quote": "oftentimes",
+      "anchor": "l109",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Often.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a65",
+      "quote": "scutcheon",
+      "anchor": "l111",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A shield bearing heraldic arms.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a66",
+      "quote": "whensoever",
+      "anchor": "l115",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Whenever.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a67",
+      "quote": "thither",
+      "anchor": "l115",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "To or towards that place.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a68",
+      "quote": "perforce",
+      "anchor": "l116",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Of necessity, by force of circumstances.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a69",
+      "quote": "commensuration",
+      "anchor": "l118",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Proportionate or the act of measuring in proportion.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a70",
+      "quote": "Herein",
+      "anchor": "l121",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "In this thing or matter.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a71",
+      "quote": "warp",
+      "anchor": "l123",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "The lengthwise threads of a loom and the threads woven across them.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a72",
+      "quote": "iniquity",
+      "anchor": "l123",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Wickedness or injustice.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a0",
+      "quote": "Romeo",
+      "anchor": "l128",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Romeo of Villeneuve served the count of Provence. The story of a loyal administrator driven out by suspicion echoes the poet’s own exile.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a73",
+      "quote": "Shineth",
+      "anchor": "l128",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Shines.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a74",
+      "quote": "sheen",
+      "anchor": "l128",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A soft shine.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a75",
+      "quote": "beauteous",
+      "anchor": "l129",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Beautiful.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a77",
+      "quote": "stricken",
+      "anchor": "l139",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Struck or afflicted.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a78",
+      "quote": "laud",
+      "anchor": "l142",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Praise or worthy of praise.",
       "confidence": "certain",
       "spoiler": false
     }

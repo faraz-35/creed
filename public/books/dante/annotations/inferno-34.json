@@ -2,16 +2,6 @@
   "chapter": "inferno-34.json",
   "annotations": [
     {
-      "id": "a0",
-      "quote": "Brutus",
-      "anchor": "l65",
-      "placement": "inline",
-      "type": "allusion",
-      "note": "Marcus Brutus and Cassius helped assassinate Julius Caesar in 44 BCE. Dante regarded Rome’s imperial mission as providential.",
-      "confidence": "certain",
-      "spoiler": false
-    },
-    {
       "id": "a1",
       "quote": "Inferni",
       "anchor": "l1",
@@ -22,12 +12,222 @@
       "spoiler": false
     },
     {
-      "id": "a2",
-      "quote": "Judecca",
-      "anchor": "l117",
+      "id": "a6",
+      "quote": "Vexilla Regis",
+      "anchor": "l1",
       "placement": "inline",
       "type": "allusion",
-      "note": "The innermost zone of Cocytus, named after Judas. The bodies here are completely sealed inside the ice.",
+      "note": "“The banners of the King advance.” The Latin hymn by Venantius Fortunatus celebrates the Cross. Virgil adds “of Hell.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a11",
+      "quote": "thee",
+      "anchor": "l2",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "You, as the object of an action or preposition.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a12",
+      "quote": "thou",
+      "anchor": "l3",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "You, when addressing one person.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a13",
+      "quote": "discernest",
+      "anchor": "l3",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Discern, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a14",
+      "quote": "Methought",
+      "anchor": "l7",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "It seemed to me.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a15",
+      "quote": "shades",
+      "anchor": "l11",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A spirit of the dead, or a shadow.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a16",
+      "quote": "unto",
+      "anchor": "l12",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "To or towards.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a17",
+      "quote": "beauteous",
+      "anchor": "l18",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Beautiful.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a18",
+      "quote": "semblance",
+      "anchor": "l18",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "An outward appearance or likeness.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a10",
+      "quote": "Dis",
+      "anchor": "l20",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Lucifer, named after the Roman god of the underworld. The fortified city of Dis shares his name.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a19",
+      "quote": "Behold",
+      "anchor": "l20",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Saw, see or look at.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a21",
+      "quote": "fortitude",
+      "anchor": "l21",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Courage in the face of hardship.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a22",
+      "quote": "hast",
+      "anchor": "l26",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Have, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a23",
+      "quote": "aught",
+      "anchor": "l26",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Anything.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a24",
+      "quote": "tribulation",
+      "anchor": "l36",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Severe hardship or distress.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a25",
+      "quote": "beheld",
+      "anchor": "l38",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Saw, see or look at.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a26",
+      "quote": "vermilion",
+      "anchor": "l39",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Bright red.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a27",
+      "quote": "’twixt",
+      "anchor": "l43",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Between.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a28",
+      "quote": "befitting",
+      "anchor": "l47",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Is proper or suitable for.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a29",
+      "quote": "therefrom",
+      "anchor": "l51",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "From that.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a8",
+      "quote": "Cocytus",
+      "anchor": "l52",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "The last infernal river, forming the frozen lake at the bottom of Hell.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a30",
+      "quote": "naught",
+      "anchor": "l58",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Nothing.",
       "confidence": "certain",
       "spoiler": false
     },
@@ -42,6 +242,96 @@
       "spoiler": false
     },
     {
+      "id": "a0",
+      "quote": "Brutus",
+      "anchor": "l65",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Marcus Brutus and Cassius helped assassinate Julius Caesar in 44 BCE. Dante regarded Rome’s imperial mission as providential.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a31",
+      "quote": "jowl",
+      "anchor": "l65",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "The cheek or lower jaw.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a9",
+      "quote": "Cassius",
+      "anchor": "l67",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Gaius Cassius Longinus, one of the conspirators who assassinated Julius Caesar.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a32",
+      "quote": "stalwart",
+      "anchor": "l67",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Strong, brave or dependable.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a33",
+      "quote": "haunch",
+      "anchor": "l77",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "The hip and upper thigh.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a34",
+      "quote": "thy",
+      "anchor": "l82",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Your or yours, addressing one person.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a35",
+      "quote": "perforce",
+      "anchor": "l84",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Of necessity, by force of circumstances.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a36",
+      "quote": "tow’rds",
+      "anchor": "l87",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Towards.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a38",
+      "quote": "stolid",
+      "anchor": "l92",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Showing little emotion.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
       "id": "a4",
       "quote": "point",
       "anchor": "l93",
@@ -52,12 +342,222 @@
       "spoiler": false
     },
     {
+      "id": "a39",
+      "quote": "middle-tierce",
+      "anchor": "l96",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "The middle of the morning period around the third hour after sunrise.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a40",
+      "quote": "Ere",
+      "anchor": "l100",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Before.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a41",
+      "quote": "abyss",
+      "anchor": "l100",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A chasm of seemingly bottomless depth.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a42",
+      "quote": "morn",
+      "anchor": "l105",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Morning or the following day.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a43",
+      "quote": "imaginest",
+      "anchor": "l106",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Imagine, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a44",
+      "quote": "art",
+      "anchor": "l107",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Are, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a45",
+      "quote": "wast",
+      "anchor": "l109",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Was, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a46",
+      "quote": "didst",
+      "anchor": "l110",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Did, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a47",
+      "quote": "’neath",
+      "anchor": "l114",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Beneath.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a2",
+      "quote": "Judecca",
+      "anchor": "l117",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "The innermost zone of Cocytus, named after Judas. The bodies here are completely sealed inside the ice.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a49",
+      "quote": "remaineth",
+      "anchor": "l120",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Remains.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a50",
+      "quote": "whilom",
+      "anchor": "l122",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Formerly, once upon a time.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a51",
+      "quote": "peradventure",
+      "anchor": "l124",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Perhaps.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a7",
+      "quote": "Beelzebub",
+      "anchor": "l127",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "A biblical name for the prince of demons, used here for Lucifer.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a52",
+      "quote": "rivulet",
+      "anchor": "l130",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A small stream.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a53",
+      "quote": "descendeth",
+      "anchor": "l130",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Descends.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a54",
+      "quote": "chasm",
+      "anchor": "l131",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A deep gap or cleft.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a56",
+      "quote": "aperture",
+      "anchor": "l137",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "An opening or gap.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a57",
+      "quote": "beauteous",
+      "anchor": "l138",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Beautiful.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a58",
+      "quote": "doth",
+      "anchor": "l138",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Does.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
       "id": "a5",
       "quote": "stars",
       "anchor": "l139",
       "placement": "inline",
       "type": "idea",
       "note": "Each of the three canticles closes with the Italian word stelle. Here the stars are the first sign of an open sky.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a59",
+      "quote": "Thence",
+      "anchor": "l139",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "From that place or time.",
       "confidence": "certain",
       "spoiler": false
     }

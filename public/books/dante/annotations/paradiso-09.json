@@ -2,6 +2,106 @@
   "chapter": "paradiso-09.json",
   "annotations": [
     {
+      "id": "a4",
+      "quote": "Clemence",
+      "anchor": "l1",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Probably Charles Martel’s daughter, who became queen of France. His wife bore the same name.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a15",
+      "quote": "thy",
+      "anchor": "l1",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Your or yours, addressing one person.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a16",
+      "quote": "lamentation",
+      "anchor": "l5",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "To mourn or an expression of grief.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a17",
+      "quote": "sufficeth",
+      "anchor": "l9",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Is sufficient.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a18",
+      "quote": "behold",
+      "anchor": "l13",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Saw, see or look at.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a19",
+      "quote": "assent",
+      "anchor": "l17",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Agreement or consent.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a20",
+      "quote": "Thou",
+      "anchor": "l20",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "You, when addressing one person.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a21",
+      "quote": "thee",
+      "anchor": "l21",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "You, as the object of an action or preposition.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a22",
+      "quote": "Whereat",
+      "anchor": "l22",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "At which or in response to which.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a23",
+      "quote": "whence",
+      "anchor": "l23",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "From where or from what source.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
       "id": "a0",
       "quote": "Rialto",
       "anchor": "l26",
@@ -12,12 +112,472 @@
       "spoiler": false
     },
     {
+      "id": "a6",
+      "quote": "Brenta",
+      "anchor": "l27",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "A river in northern Italy whose banks needed protection from floodwater.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a24",
+      "quote": "Rises",
+      "anchor": "l28",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Rises.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a25",
+      "quote": "Wherefrom",
+      "anchor": "l29",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "From which place or source.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a26",
+      "quote": "o’ercame",
+      "anchor": "l33",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Overcame or overcome.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a27",
+      "quote": "unto",
+      "anchor": "l36",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "To or towards.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a28",
+      "quote": "vulgar",
+      "anchor": "l36",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Common or vernacular, as in the everyday language of a people.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a29",
+      "quote": "luculent",
+      "anchor": "l37",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Bright, shining or clear.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a30",
+      "quote": "ere",
+      "anchor": "l39",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Before.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a10",
+      "quote": "Adige",
+      "anchor": "l44",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "The river flowing through the Alps past Trent. A landslide above it supplies the image of the broken slope.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a31",
+      "quote": "penitent",
+      "anchor": "l45",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A person who regrets wrongdoing and seeks forgiveness.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a32",
+      "quote": "’twill",
+      "anchor": "l46",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "It will.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a33",
+      "quote": "lordeth",
+      "anchor": "l50",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Rules.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a34",
+      "quote": "e’en",
+      "anchor": "l51",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Even.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a11",
+      "quote": "Malta",
+      "anchor": "l54",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "A prison, often identified with the papal dungeon at Bolsena, invoked to measure an official’s cruelty.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a35",
+      "quote": "vat",
+      "anchor": "l55",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A large container for liquid.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a36",
+      "quote": "semblance",
+      "anchor": "l64",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "An outward appearance or likeness.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a37",
+      "quote": "elsewhither",
+      "anchor": "l65",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "To some other place.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a38",
+      "quote": "transplendent",
+      "anchor": "l68",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Shining with extraordinary brilliance.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a39",
+      "quote": "smitten",
+      "anchor": "l69",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Struck or afflicted.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a40",
+      "quote": "effulgence",
+      "anchor": "l70",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Brilliant radiance or shining brightly.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a41",
+      "quote": "shade",
+      "anchor": "l71",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A spirit of the dead, or a shadow.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a42",
+      "quote": "seeth",
+      "anchor": "l73",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Sees.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a43",
+      "quote": "blest",
+      "anchor": "l73",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Blessed.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a44",
+      "quote": "cowl",
+      "anchor": "l78",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A monk’s hood.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a45",
+      "quote": "Wherefore",
+      "anchor": "l79",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Why or for what reason.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a46",
+      "quote": "art",
+      "anchor": "l81",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Are, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a47",
+      "quote": "forthwith",
+      "anchor": "l83",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Immediately.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a48",
+      "quote": "discordant",
+      "anchor": "l85",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Conflict or lack of harmony.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a49",
+      "quote": "meridian",
+      "anchor": "l86",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "The north–south line through a place, used to determine local noon.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a50",
+      "quote": "wont",
+      "anchor": "l87",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Accustomed or customary.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a51",
+      "quote": "’Twixt",
+      "anchor": "l89",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Between.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a52",
+      "quote": "Doth",
+      "anchor": "l90",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Does.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a53",
+      "quote": "Tuscan",
+      "anchor": "l90",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "From Tuscany, the Italian region containing Florence.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a7",
+      "quote": "Buggia",
+      "anchor": "l92",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Béjaïa in present-day Algeria, used here to locate Folco’s birthplace across the Mediterranean.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a13",
+      "quote": "Folco",
+      "anchor": "l94",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Folquet of Marseille, a troubadour who became bishop of Toulouse and supported the campaign against the Cathars.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a12",
+      "quote": "Belus",
+      "anchor": "l97",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Dido’s father, king of Tyre.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
       "id": "a1",
       "quote": "Sichaeus",
       "anchor": "l98",
       "placement": "inline",
       "type": "allusion",
-      "note": "The murdered husband of Dido, queen of Carthage. The troubadour Folco measures the intensity of his former passions against famous lovers.",
+      "note": "Sychaeus, Dido’s dead husband. Dido’s love for Aeneas breaks her vow of fidelity to him, while he leaves behind the memory of his wife Creusa.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a8",
+      "quote": "Creusa",
+      "anchor": "l98",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Aeneas’s first wife, lost during the flight from Troy.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a3",
+      "quote": "Rodophean",
+      "anchor": "l100",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Phyllis of Thrace, associated with Mount Rhodope. Demophon deserted her after promising to return.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a5",
+      "quote": "Alcides",
+      "anchor": "l101",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Hercules, named for his ancestor Alcaeus. His love for Iole is the third example of overpowering passion.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a14",
+      "quote": "Iole",
+      "anchor": "l102",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "The woman loved by Hercules. His wife Deianira sent him the poisoned garment that killed him.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a55",
+      "quote": "Whereby",
+      "anchor": "l108",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "By which means.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a56",
+      "quote": "mayst",
+      "anchor": "l109",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "May, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a57",
+      "quote": "behoveth",
+      "anchor": "l111",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Was or is necessary, proper or fitting.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a58",
+      "quote": "fain",
+      "anchor": "l112",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Gladly or willingly.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a59",
+      "quote": "wouldst",
+      "anchor": "l112",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Would, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a60",
+      "quote": "limpid",
+      "anchor": "l114",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Clear and transparent.",
       "confidence": "certain",
       "spoiler": false
     },
@@ -28,6 +588,86 @@
       "placement": "inline",
       "type": "allusion",
       "note": "In Joshua 2 she protects Israelite spies at Jericho. Her place here recalls an act of courage and loyalty.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a9",
+      "quote": "Joshua",
+      "anchor": "l125",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "The successor of Moses who led Israel into the promised land.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a61",
+      "quote": "accursed",
+      "anchor": "l130",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Under a curse or condemned.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a62",
+      "quote": "hath",
+      "anchor": "l131",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Has.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a63",
+      "quote": "astray",
+      "anchor": "l131",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Off the right path.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a64",
+      "quote": "Evangel",
+      "anchor": "l133",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "The Gospel or relating to it.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a65",
+      "quote": "derelict",
+      "anchor": "l134",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Abandoned or forsaken.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a66",
+      "quote": "Decretals",
+      "anchor": "l134",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A pope’s ruling on church law.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a67",
+      "quote": "soldiery",
+      "anchor": "l141",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Soldiers collectively.",
       "confidence": "certain",
       "spoiler": false
     }

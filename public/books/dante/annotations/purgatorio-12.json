@@ -2,12 +2,332 @@
   "chapter": "purgatorio-12.json",
   "annotations": [
     {
+      "id": "a19",
+      "quote": "Abreast",
+      "anchor": "l1",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Side by side.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a20",
+      "quote": "oxen",
+      "anchor": "l1",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Plural of ox, cattle used for pulling loads.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a21",
+      "quote": "yoke",
+      "anchor": "l1",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A wooden bar joining working animals, figuratively a burden or rule.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a22",
+      "quote": "pedagogue",
+      "anchor": "l3",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A teacher.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a23",
+      "quote": "barque",
+      "anchor": "l6",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A boat or sailing vessel. Bark can also mean the covering of a tree or a dog’s cry.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a24",
+      "quote": "abashed",
+      "anchor": "l9",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Embarrassed or ashamed.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a25",
+      "quote": "unto",
+      "anchor": "l13",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "To or towards.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a26",
+      "quote": "thine",
+      "anchor": "l13",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Your or yours, addressing one person.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a27",
+      "quote": "’Twere",
+      "anchor": "l14",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "It were or it would be.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a28",
+      "quote": "thee",
+      "anchor": "l14",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "You, as the object of an action or preposition.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a29",
+      "quote": "thy",
+      "anchor": "l15",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Your or yours, addressing one person.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a30",
+      "quote": "Whence",
+      "anchor": "l19",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "From where or from what source.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a31",
+      "quote": "doth",
+      "anchor": "l21",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Does.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a32",
+      "quote": "spur",
+      "anchor": "l21",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A pointed device on a rider’s heel or a stimulus.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a33",
+      "quote": "semblance",
+      "anchor": "l22",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "An outward appearance or likeness.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a34",
+      "quote": "artifice",
+      "anchor": "l23",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A skilful device or a trick.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a35",
+      "quote": "Whate’er",
+      "anchor": "l24",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Whatever.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a10",
+      "quote": "Briareus",
+      "anchor": "l28",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "The hundred-handed giant shown among the defeated rebels against the gods.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a36",
+      "quote": "smitten",
+      "anchor": "l28",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Struck or afflicted.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a5",
+      "quote": "Thymbraeus",
+      "anchor": "l31",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Apollo, named for his sanctuary at Thymbra near Troy.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a13",
+      "quote": "Pallas",
+      "anchor": "l31",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Athena, shown with Apollo and Mars among the gods victorious over the giants.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a37",
+      "quote": "clad",
+      "anchor": "l32",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Dressed or covered.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a14",
+      "quote": "Nimrod",
+      "anchor": "l34",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "The biblical hunter associated in medieval tradition with the Tower of Babel.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a11",
+      "quote": "Sennaar",
+      "anchor": "l36",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Shinar, the plain where Genesis places the building of the Tower of Babel.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
       "id": "a0",
       "quote": "Niobe",
       "anchor": "l37",
       "placement": "inline",
       "type": "allusion",
       "note": "She boasted of her many children to Latona, whose two children Apollo and Diana killed them.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a38",
+      "quote": "afflicted",
+      "anchor": "l37",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Causes suffering or distress.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a39",
+      "quote": "beheld",
+      "anchor": "l38",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Saw, see or look at.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a40",
+      "quote": "slain",
+      "anchor": "l39",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Killed or kill.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a18",
+      "quote": "Saul",
+      "anchor": "l40",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Israel’s first king died on Mount Gilboa after defeat by the Philistines.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a15",
+      "quote": "Gilboa",
+      "anchor": "l41",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "The mountain where Saul died. David curses it in 2 Samuel 1.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a41",
+      "quote": "Didst",
+      "anchor": "l41",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Did, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a42",
+      "quote": "thou",
+      "anchor": "l41",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "You, when addressing one person.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a43",
+      "quote": "thereafter",
+      "anchor": "l42",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "After that.",
       "confidence": "certain",
       "spoiler": false
     },
@@ -22,12 +342,462 @@
       "spoiler": false
     },
     {
+      "id": "a45",
+      "quote": "E’en",
+      "anchor": "l44",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Even.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a46",
+      "quote": "wrought",
+      "anchor": "l45",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Made, worked or brought about.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a8",
+      "quote": "Rehoboam",
+      "anchor": "l46",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Solomon’s son refused to ease his subjects’ burdens and lost most of his kingdom.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a47",
+      "quote": "consternation",
+      "anchor": "l47",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Sudden alarm or dismay.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a48",
+      "quote": "moreo’er",
+      "anchor": "l49",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Moreover.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a49",
+      "quote": "adamantine",
+      "anchor": "l49",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A legendary stone of extreme hardness. As an adjective, unbreakable.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a9",
+      "quote": "Alcmaeon",
+      "anchor": "l50",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "He killed his mother Eriphyle after she accepted a necklace to send his father to war.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a4",
+      "quote": "Sennacherib",
+      "anchor": "l53",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "The Assyrian king killed by his sons in the temple of his god in 2 Kings 19.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a50",
+      "quote": "carnage",
+      "anchor": "l55",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Large-scale killing.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a12",
+      "quote": "Tomyris",
+      "anchor": "l56",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "The queen who, in Herodotus, plunges the dead Cyrus’s head into blood to satisfy his thirst for it.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a17",
+      "quote": "Cyrus",
+      "anchor": "l56",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Cyrus the Great of Persia, defeated by Queen Tomyris in Herodotus’s account.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a52",
+      "quote": "didst",
+      "anchor": "l57",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Did, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a53",
+      "quote": "glut",
+      "anchor": "l57",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Fill to excess.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a6",
+      "quote": "Holofernes",
+      "anchor": "l59",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "An Assyrian commander beheaded by Judith to save her city.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a54",
+      "quote": "slain",
+      "anchor": "l59",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Killed or kill.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a16",
+      "quote": "Ilion",
+      "anchor": "l62",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Another name for Troy, the city destroyed by the Greeks.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a55",
+      "quote": "abject",
+      "anchor": "l62",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Reduced to a miserable or humiliating state.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a56",
+      "quote": "debased",
+      "anchor": "l62",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Reduce the quality or value of something, such as a coin.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a57",
+      "quote": "Whoe’er",
+      "anchor": "l64",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Whoever.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a58",
+      "quote": "stile",
+      "anchor": "l64",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Steps or a passage over a fence.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a59",
+      "quote": "shades",
+      "anchor": "l65",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A spirit of the dead, or a shadow.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a60",
+      "quote": "subtile",
+      "anchor": "l66",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Fine, delicate or penetrating. Subtilty is an older spelling of subtlety.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a61",
+      "quote": "trod",
+      "anchor": "l69",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Stepped or walked on.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a62",
+      "quote": "ye",
+      "anchor": "l70",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "You, originally plural.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a63",
+      "quote": "behold",
+      "anchor": "l72",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Saw, see or look at.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a64",
+      "quote": "circuit",
+      "anchor": "l74",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A journey around something or a complete turn.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a65",
+      "quote": "handmaiden",
+      "anchor": "l81",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A female servant or attendant.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a66",
+      "quote": "reverence",
+      "anchor": "l82",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Deep respect or honour.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a67",
+      "quote": "admonition",
+      "anchor": "l85",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Warn or advise someone earnestly.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a68",
+      "quote": "countenance",
+      "anchor": "l89",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Face or expression. As a verb, allow.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a69",
+      "quote": "tremulous",
+      "anchor": "l90",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Trembling or unsteady.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a70",
+      "quote": "henceforth",
+      "anchor": "l93",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "From this time on.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a71",
+      "quote": "aloft",
+      "anchor": "l95",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Up in the air or high above.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a72",
+      "quote": "cleft",
+      "anchor": "l97",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A split or opening.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a73",
+      "quote": "smote",
+      "anchor": "l98",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Struck or afflicted.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a74",
+      "quote": "lordeth",
+      "anchor": "l101",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Rules.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a7",
+      "quote": "Rubaconte",
+      "anchor": "l102",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "A Florentine bridge, now called Ponte alle Grazie. The steep road leads up towards San Miniato.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a75",
+      "quote": "O’er",
+      "anchor": "l102",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Over.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a76",
+      "quote": "stave",
+      "anchor": "l105",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A wooden strip or staff.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a77",
+      "quote": "attempered",
+      "anchor": "l106",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Adjusted or moderated to suit a purpose.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a78",
+      "quote": "thitherward",
+      "anchor": "l109",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "To or towards that place.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a3",
+      "quote": "Beati pauperes",
+      "anchor": "l110",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "“Blessed are the poor in spirit.” The first Beatitude in Matthew 5 answers pride.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a79",
+      "quote": "Aught",
+      "anchor": "l120",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Anything.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
       "id": "a2",
       "quote": "P’s",
       "anchor": "l121",
       "placement": "inline",
       "type": "idea",
       "note": "One mark has disappeared. Dante first feels the change as a physical lightness on the stairs.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a80",
+      "quote": "Wherefore",
+      "anchor": "l130",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Why or for what reason.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a81",
+      "quote": "beholding",
+      "anchor": "l136",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Saw, see or look at.",
       "confidence": "certain",
       "spoiler": false
     }

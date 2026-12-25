@@ -2,12 +2,132 @@
   "chapter": "paradiso-01.json",
   "annotations": [
     {
+      "id": "a7",
+      "quote": "moveth",
+      "anchor": "l1",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Moves.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a8",
+      "quote": "Doth",
+      "anchor": "l2",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Does.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a9",
+      "quote": "beheld",
+      "anchor": "l5",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Saw, see or look at.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a10",
+      "quote": "intellect",
+      "anchor": "l8",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "The faculty of understanding or reasoning.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a11",
+      "quote": "ingulphs",
+      "anchor": "l8",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Engulf or swallow up.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
       "id": "a0",
       "quote": "Apollo",
       "anchor": "l13",
       "placement": "inline",
       "type": "allusion",
       "note": "God of poetry. For the last canticle Dante asks for the god himself as well as the Muses.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a12",
+      "quote": "emprise",
+      "anchor": "l13",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A bold undertaking.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a13",
+      "quote": "thy",
+      "anchor": "l14",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Your or yours, addressing one person.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a14",
+      "quote": "laurel",
+      "anchor": "l15",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "An evergreen whose leaves were woven into a poet’s crown.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a3",
+      "quote": "Parnassus",
+      "anchor": "l16",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "A Greek mountain sacred to Apollo and the Muses. Dante asks for both sources of poetic inspiration.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a15",
+      "quote": "hitherto",
+      "anchor": "l16",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Up to this point.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a16",
+      "quote": "bosom",
+      "anchor": "l19",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Chest or heart.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a17",
+      "quote": "thou",
+      "anchor": "l19",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "You, when addressing one person.",
       "confidence": "certain",
       "spoiler": false
     },
@@ -22,12 +142,522 @@
       "spoiler": false
     },
     {
+      "id": "a18",
+      "quote": "didst",
+      "anchor": "l20",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Did, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a19",
+      "quote": "scabbard",
+      "anchor": "l21",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A sheath for a sword.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a20",
+      "quote": "lend’st",
+      "anchor": "l22",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Lend.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a21",
+      "quote": "unto",
+      "anchor": "l25",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "To or towards.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a22",
+      "quote": "thereafter",
+      "anchor": "l26",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "After that.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a6",
+      "quote": "Caesar",
+      "anchor": "l29",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "An emperor wearing a laurel crown for a military triumph. The same leaves crown poets.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a4",
+      "quote": "Peneian",
+      "anchor": "l31",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Of the river Peneus. His daughter Daphne became the laurel tree while fleeing Apollo.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a23",
+      "quote": "Perchance",
+      "anchor": "l35",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Perhaps.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a5",
+      "quote": "Cyrrha",
+      "anchor": "l36",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "A place near Delphi. The name invokes Apollo through the region of his oracle.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a24",
+      "quote": "uniteth",
+      "anchor": "l39",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Unites.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a25",
+      "quote": "mundane",
+      "anchor": "l41",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Belonging to the earthly world.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a26",
+      "quote": "wont",
+      "anchor": "l49",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Accustomed or customary.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a27",
+      "quote": "fain",
+      "anchor": "l51",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Gladly or willingly.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
       "id": "a2",
       "quote": "Glaucus",
       "anchor": "l68",
       "placement": "inline",
       "type": "allusion",
       "note": "A fisherman in Ovid who becomes a sea god after tasting a herb. His change supplies an image for passing beyond ordinary human capacities.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a30",
+      "quote": "transhumanise",
+      "anchor": "l70",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Pass beyond ordinary human nature.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a31",
+      "quote": "governest",
+      "anchor": "l74",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Govern, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a32",
+      "quote": "knowest",
+      "anchor": "l75",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Know.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a33",
+      "quote": "didst",
+      "anchor": "l75",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Did, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a34",
+      "quote": "dost",
+      "anchor": "l76",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Do, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a35",
+      "quote": "thee",
+      "anchor": "l77",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "You, as the object of an action or preposition.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a36",
+      "quote": "enkindled",
+      "anchor": "l79",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Set alight or arouse.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a37",
+      "quote": "E’er",
+      "anchor": "l81",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Ever.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a38",
+      "quote": "acuteness",
+      "anchor": "l84",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Sharpness of mind or perception.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a39",
+      "quote": "Whence",
+      "anchor": "l85",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "From where or from what source.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a40",
+      "quote": "ere",
+      "anchor": "l87",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Before.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a41",
+      "quote": "makest",
+      "anchor": "l88",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Make, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a42",
+      "quote": "seest",
+      "anchor": "l89",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "See.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a43",
+      "quote": "wouldst",
+      "anchor": "l90",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Would, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a44",
+      "quote": "hadst",
+      "anchor": "l90",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Had, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a45",
+      "quote": "art",
+      "anchor": "l91",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Are, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a46",
+      "quote": "believest",
+      "anchor": "l91",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Believe, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a47",
+      "quote": "Ne’er",
+      "anchor": "l93",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Never.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a48",
+      "quote": "thitherward",
+      "anchor": "l93",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "To or towards that place.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a49",
+      "quote": "returnest",
+      "anchor": "l93",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Return, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a50",
+      "quote": "Whereupon",
+      "anchor": "l100",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "After which or in consequence.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a51",
+      "quote": "tow’rds",
+      "anchor": "l101",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Towards.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a52",
+      "quote": "whate’er",
+      "anchor": "l103",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Whatever.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a53",
+      "quote": "Whereto",
+      "anchor": "l108",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "To which or towards what.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a54",
+      "quote": "O’er",
+      "anchor": "l113",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Over.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a55",
+      "quote": "intelligence",
+      "anchor": "l119",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "In the celestial spheres, an immaterial being that moves a heaven.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a56",
+      "quote": "intellect",
+      "anchor": "l120",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "The faculty of understanding or reasoning.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a57",
+      "quote": "Wherein",
+      "anchor": "l123",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "In which or in what respect.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a58",
+      "quote": "thither",
+      "anchor": "l124",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "To or towards that place.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a59",
+      "quote": "oftentimes",
+      "anchor": "l127",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Often.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a60",
+      "quote": "impelled",
+      "anchor": "l132",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Drive or urge forward.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a61",
+      "quote": "swerve",
+      "anchor": "l132",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Turn aside suddenly.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a62",
+      "quote": "impetus",
+      "anchor": "l134",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A force that sets something in motion.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a63",
+      "quote": "shouldst",
+      "anchor": "l136",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Should, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a64",
+      "quote": "thine",
+      "anchor": "l137",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Your or yours, addressing one person.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a65",
+      "quote": "rivulet",
+      "anchor": "l137",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A small stream.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a66",
+      "quote": "wert",
+      "anchor": "l140",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Were, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a67",
+      "quote": "Thereat",
+      "anchor": "l142",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "At that or in response to it.",
       "confidence": "certain",
       "spoiler": false
     }

@@ -2,12 +2,262 @@
   "chapter": "purgatorio-22.json",
   "annotations": [
     {
+      "id": "a14",
+      "quote": "Beati",
+      "anchor": "l5",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "The angel begins “Blessed are those who thirst for righteousness,” adapting Matthew 5 to the terrace of avarice.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a16",
+      "quote": "sitio",
+      "anchor": "l6",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Latin for “I thirst,” Christ’s words on the cross.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
       "id": "a0",
       "quote": "Juvenal",
       "anchor": "l13",
       "placement": "inline",
       "type": "allusion",
       "note": "A Roman satirist who praised Statius. Virgil imagines hearing news of the later poet in Limbo.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a17",
+      "quote": "thy",
+      "anchor": "l15",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Your or yours, addressing one person.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a18",
+      "quote": "thee",
+      "anchor": "l16",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "You, as the object of an action or preposition.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a19",
+      "quote": "avarice",
+      "anchor": "l23",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Excessive desire to acquire or keep wealth.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a20",
+      "quote": "’mid",
+      "anchor": "l23",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Amid, in the middle of.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a21",
+      "quote": "thou",
+      "anchor": "l24",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "You, when addressing one person.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a22",
+      "quote": "wast",
+      "anchor": "l24",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Was, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a9",
+      "quote": "Statius",
+      "anchor": "l25",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Publius Papinius Statius, the Roman author of the Thebaid. Dante imagines him as a secret Christian.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a23",
+      "quote": "thine",
+      "anchor": "l27",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Your or yours, addressing one person.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a24",
+      "quote": "oftentimes",
+      "anchor": "l28",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Often.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a25",
+      "quote": "niggard",
+      "anchor": "l32",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A miser, someone reluctant to give.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a26",
+      "quote": "avarice",
+      "anchor": "l34",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Excessive desire to acquire or keep wealth.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a27",
+      "quote": "exclaimest",
+      "anchor": "l38",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Exclaim, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a28",
+      "quote": "unto",
+      "anchor": "l39",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "To or towards.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a29",
+      "quote": "impellest",
+      "anchor": "l40",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Drive forward.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a30",
+      "quote": "appetite",
+      "anchor": "l41",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A desire or natural inclination towards something.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a31",
+      "quote": "shorn",
+      "anchor": "l46",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Cut or clipped off.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a32",
+      "quote": "transgression",
+      "anchor": "l49",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A violation of a law or a person who violates it.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a33",
+      "quote": "verdure",
+      "anchor": "l51",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Green with vegetation or green foliage.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a34",
+      "quote": "avarice",
+      "anchor": "l53",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Excessive desire to acquire or keep wealth.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a35",
+      "quote": "befallen",
+      "anchor": "l54",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Happened to someone.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a36",
+      "quote": "sangest",
+      "anchor": "l55",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Sang.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a8",
+      "quote": "Jocasta",
+      "anchor": "l56",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Mother of Eteocles and Polynices, whose war is the subject of Statius’s Thebaid.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a37",
+      "quote": "affliction",
+      "anchor": "l56",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Causes suffering or distress.",
       "confidence": "certain",
       "spoiler": false
     },
@@ -22,12 +272,402 @@
       "spoiler": false
     },
     {
+      "id": "a15",
+      "quote": "Clio",
+      "anchor": "l58",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "The Muse of history, invoked by Statius in the Thebaid.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a38",
+      "quote": "didst",
+      "anchor": "l62",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Did, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a3",
+      "quote": "Fisherman",
+      "anchor": "l63",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Peter, a fisherman before becoming an apostle. Sailing after him means joining the Christian faith.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a39",
+      "quote": "thereafter",
+      "anchor": "l63",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "After that.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a5",
+      "quote": "Parnassus",
+      "anchor": "l65",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "A Greek mountain sacred to Apollo and the Muses. Dante asks for both sources of poetic inspiration.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a40",
+      "quote": "didst",
+      "anchor": "l66",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Did, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a41",
+      "quote": "didst",
+      "anchor": "l67",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Did, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a42",
+      "quote": "walketh",
+      "anchor": "l67",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Walks.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a43",
+      "quote": "didst",
+      "anchor": "l70",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Did, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a44",
+      "quote": "primeval",
+      "anchor": "l71",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "From the earliest times.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a45",
+      "quote": "progeny",
+      "anchor": "l72",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Offspring or descendants.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a46",
+      "quote": "Whence",
+      "anchor": "l81",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "From where or from what source.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
       "id": "a2",
       "quote": "Domitian",
       "anchor": "l83",
       "placement": "inline",
       "type": "allusion",
       "note": "Roman emperor under whom Dante imagines Statius concealing his Christianity. His conversion belongs to the poem’s account.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a47",
+      "quote": "ere",
+      "anchor": "l88",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Before.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a48",
+      "quote": "circuit",
+      "anchor": "l93",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A journey around something or a complete turn.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a49",
+      "quote": "hast",
+      "anchor": "l94",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Have, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a4",
+      "quote": "Terentius",
+      "anchor": "l97",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Terence and Plautus wrote Roman comedies. Varro was a scholar and Persius a satirist.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a10",
+      "quote": "Plautus",
+      "anchor": "l98",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "A Roman comic playwright named alongside Terence. Varro was a scholar and Persius a satirist.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a50",
+      "quote": "knowest",
+      "anchor": "l98",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Know.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a51",
+      "quote": "laurel",
+      "anchor": "l108",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "An evergreen whose leaves were woven into a poet’s crown.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a6",
+      "quote": "Deiphile",
+      "anchor": "l110",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "The wife of Tydeus. Her sister Argia married Polynices, linking the two families in the Thebaid.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a11",
+      "quote": "Ismene",
+      "anchor": "l111",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "A daughter of Oedipus, sister of Antigone, Eteocles and Polynices in the Theban cycle.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a12",
+      "quote": "Langia",
+      "anchor": "l112",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "The spring of Langia, where Hypsipyle guided the army of the Seven against Thebes.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a7",
+      "quote": "Deidamia",
+      "anchor": "l114",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "The princess of Scyros who loved Achilles and bore his son.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a52",
+      "quote": "tow’rds",
+      "anchor": "l121",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Towards.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a53",
+      "quote": "dexter",
+      "anchor": "l122",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "The right-hand side.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a54",
+      "quote": "behoves",
+      "anchor": "l122",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Was or is necessary, proper or fitting.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a55",
+      "quote": "wont",
+      "anchor": "l123",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Accustomed or customary.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a56",
+      "quote": "ensign",
+      "anchor": "l124",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A flag or identifying emblem.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a57",
+      "quote": "assenting",
+      "anchor": "l126",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Agreement or consent.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a58",
+      "quote": "art",
+      "anchor": "l129",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A skill, craft or technique.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a59",
+      "quote": "bough",
+      "anchor": "l134",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A large tree branch.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a60",
+      "quote": "limpid",
+      "anchor": "l137",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Clear and transparent.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a61",
+      "quote": "twain",
+      "anchor": "l139",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Two.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a62",
+      "quote": "ye",
+      "anchor": "l141",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "You, originally plural.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a13",
+      "quote": "Daniel",
+      "anchor": "l146",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "The biblical captive who refused the king’s rich food in Daniel 1.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a63",
+      "quote": "nectar",
+      "anchor": "l150",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "The drink of the gods in Greek myth.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a64",
+      "quote": "rivulet",
+      "anchor": "l150",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A small stream.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a65",
+      "quote": "aliments",
+      "anchor": "l151",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Food or nourishment.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a66",
+      "quote": "Evangel",
+      "anchor": "l154",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "The Gospel or relating to it.",
       "confidence": "certain",
       "spoiler": false
     }

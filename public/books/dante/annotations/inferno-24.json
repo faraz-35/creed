@@ -2,12 +2,432 @@
   "chapter": "inferno-24.json",
   "annotations": [
     {
+      "id": "a14",
+      "quote": "wherein",
+      "anchor": "l1",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "In which or in what respect.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
       "id": "a0",
       "quote": "Aquarius",
       "anchor": "l2",
       "placement": "inline",
       "type": "allusion",
       "note": "The sun enters the Water Bearer in winter. A longer day and deceptive morning frost set the season of the opening comparison.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a15",
+      "quote": "hoar-frost",
+      "anchor": "l4",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "White crystals of ice deposited on a cold surface.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a16",
+      "quote": "semblance",
+      "anchor": "l5",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "An outward appearance or likeness.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a17",
+      "quote": "husbandman",
+      "anchor": "l7",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A farmer or cultivator of soil.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a18",
+      "quote": "faileth",
+      "anchor": "l7",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Fails.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a19",
+      "quote": "Rises",
+      "anchor": "l8",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Rises.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a20",
+      "quote": "seeth",
+      "anchor": "l8",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Sees.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a21",
+      "quote": "champaign",
+      "anchor": "l8",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Open level country.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a22",
+      "quote": "whereat",
+      "anchor": "l9",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "At which or in response to which.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a23",
+      "quote": "wretch",
+      "anchor": "l11",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A miserable or contemptible person.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a24",
+      "quote": "countenance",
+      "anchor": "l13",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Face or expression. As a verb, allow.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a25",
+      "quote": "beheld",
+      "anchor": "l17",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Saw, see or look at.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a26",
+      "quote": "unto",
+      "anchor": "l19",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "To or towards.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a28",
+      "quote": "advisement",
+      "anchor": "l22",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Deliberate consideration or advice.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a29",
+      "quote": "crag",
+      "anchor": "l28",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A steep, rugged rock.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a30",
+      "quote": "thee",
+      "anchor": "l30",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "You, as the object of an action or preposition.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a31",
+      "quote": "jag",
+      "anchor": "l33",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A sharp projection or notch.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a32",
+      "quote": "precinct",
+      "anchor": "l34",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "An enclosed area.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a33",
+      "quote": "tow’rds",
+      "anchor": "l37",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Towards.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a34",
+      "quote": "doth",
+      "anchor": "l39",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Does.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a35",
+      "quote": "rises",
+      "anchor": "l40",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Rises.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a36",
+      "quote": "Wherefrom",
+      "anchor": "l42",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "From which place or source.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a37",
+      "quote": "asunder",
+      "anchor": "l42",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Apart, into separate pieces.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a38",
+      "quote": "Nay",
+      "anchor": "l45",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "No, or a correction of what was just said.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a39",
+      "quote": "behoves",
+      "anchor": "l46",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Was or is necessary, proper or fitting.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a40",
+      "quote": "cometh",
+      "anchor": "l48",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Comes.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a41",
+      "quote": "Withouten",
+      "anchor": "l49",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Without.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a42",
+      "quote": "whoso",
+      "anchor": "l49",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Whoever.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a43",
+      "quote": "vestige",
+      "anchor": "l50",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A surviving trace.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a44",
+      "quote": "leaveth",
+      "anchor": "l50",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Leaves.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a45",
+      "quote": "o’ercome",
+      "anchor": "l52",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Overcame or overcome.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a46",
+      "quote": "o’ercometh",
+      "anchor": "l53",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Overcomes or overcome.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a47",
+      "quote": "behoves",
+      "anchor": "l55",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Was or is necessary, proper or fitting.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a48",
+      "quote": "avail",
+      "anchor": "l57",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Be of use or help.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a49",
+      "quote": "thou",
+      "anchor": "l57",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "You, when addressing one person.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a50",
+      "quote": "uprose",
+      "anchor": "l58",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Risen or rose up.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a51",
+      "quote": "crag",
+      "anchor": "l61",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A steep, rugged rock.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a53",
+      "quote": "o’er",
+      "anchor": "l67",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Over.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a54",
+      "quote": "Wherefore",
+      "anchor": "l72",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Why or for what reason.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a10",
+      "quote": "Bolgia",
+      "anchor": "l81",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "One ditch or pouch of Malebolge. The plural is bolge.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a56",
+      "quote": "therein",
+      "anchor": "l82",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "In that place or thing.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a57",
+      "quote": "throng",
+      "anchor": "l82",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A crowd or to crowd around.",
       "confidence": "certain",
       "spoiler": false
     },
@@ -22,6 +442,106 @@
       "spoiler": false
     },
     {
+      "id": "a6",
+      "quote": "Chelydri",
+      "anchor": "l86",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "One of the Libyan snakes listed in Lucan’s Civil War. The catalogue prepares for Dante’s own display of serpents.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a8",
+      "quote": "Phareae",
+      "anchor": "l86",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "A snake in Lucan’s catalogue of deadly Libyan serpents, said to leave a trail with its tail.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a12",
+      "quote": "Jaculi",
+      "anchor": "l86",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "One of Lucan’s Libyan snakes, named for its habit of launching itself like a spear.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a4",
+      "quote": "Amphisbaena",
+      "anchor": "l87",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "A mythical serpent with a head at each end.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a9",
+      "quote": "Cenchri",
+      "anchor": "l87",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "One of Lucan’s venomous snakes, named for its millet-like markings.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a58",
+      "quote": "E’er",
+      "anchor": "l89",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Ever.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a59",
+      "quote": "throng",
+      "anchor": "l91",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A crowd or to crowd around.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a60",
+      "quote": "affrighted",
+      "anchor": "l92",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Fright or terror. As a verb, to frighten.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a61",
+      "quote": "heliotrope",
+      "anchor": "l93",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A stone traditionally believed to make its bearer invisible.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a62",
+      "quote": "Behoved",
+      "anchor": "l102",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Was or is necessary, proper or fitting.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
       "id": "a2",
       "quote": "phoenix",
       "anchor": "l107",
@@ -32,12 +552,312 @@
       "spoiler": false
     },
     {
+      "id": "a63",
+      "quote": "incense",
+      "anchor": "l110",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Fragrant material burned in worship, or to anger.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a64",
+      "quote": "amomum",
+      "anchor": "l110",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "An aromatic spice, often identified with cardamom.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a65",
+      "quote": "nard",
+      "anchor": "l111",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A fragrant oil from spikenard.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a66",
+      "quote": "myrrh",
+      "anchor": "l111",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A fragrant resin used in perfumes and burial rites.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a67",
+      "quote": "winding-sheet",
+      "anchor": "l111",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A burial shroud.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a68",
+      "quote": "oppilation",
+      "anchor": "l114",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A blockage or obstruction.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a69",
+      "quote": "poureth",
+      "anchor": "l120",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Pours.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a70",
+      "quote": "thereafter",
+      "anchor": "l121",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "After that.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a71",
+      "quote": "Whence",
+      "anchor": "l122",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "From where or from what source.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a72",
+      "quote": "bestial",
+      "anchor": "l124",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Animal-like conduct, especially brutal or uncontrolled behaviour.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
       "id": "a3",
       "quote": "Vanni Fucci",
       "anchor": "l125",
       "placement": "inline",
       "type": "allusion",
       "note": "A Black Guelf from Pistoia convicted in Dante’s account of stealing church treasure. He turns a prediction of political defeat into a weapon against his listener.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a7",
+      "quote": "Pistoia",
+      "anchor": "l126",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "A Tuscan city where conflict between the White and Black factions preceded the similar struggle in Florence.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a73",
+      "quote": "wrath",
+      "anchor": "l129",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Intense anger.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a74",
+      "quote": "hast",
+      "anchor": "l133",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Have, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a75",
+      "quote": "seest",
+      "anchor": "l134",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "See.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a76",
+      "quote": "demandest",
+      "anchor": "l136",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Demand, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a77",
+      "quote": "sacristy",
+      "anchor": "l138",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A room for storing sacred vessels and vestments.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a78",
+      "quote": "’twas",
+      "anchor": "l139",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "It was.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a79",
+      "quote": "mayst",
+      "anchor": "l140",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "May, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a80",
+      "quote": "shalt",
+      "anchor": "l141",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Shall, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a81",
+      "quote": "Thine",
+      "anchor": "l142",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Your or yours, addressing one person.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a82",
+      "quote": "ope",
+      "anchor": "l142",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Open.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a13",
+      "quote": "Neri",
+      "anchor": "l143",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "The Black Guelfs, the faction that gained power in Florence in 1301.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a83",
+      "quote": "groweth",
+      "anchor": "l143",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Grows.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a84",
+      "quote": "meagre",
+      "anchor": "l143",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Scanty or thin.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a85",
+      "quote": "turbid",
+      "anchor": "l146",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Cloudy with suspended matter or confused.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a5",
+      "quote": "Campo Picen",
+      "anchor": "l148",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "The plain near Pistoia. The storm foretells military attacks by the Black faction against the Whites.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a86",
+      "quote": "rend",
+      "anchor": "l149",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Tear or torn apart. Rent can also mean payment for use of property.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a87",
+      "quote": "asunder",
+      "anchor": "l149",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Apart, into separate pieces.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a11",
+      "quote": "Bianco",
+      "anchor": "l150",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "A White Guelf. Dante belonged to this faction, which lost power and went into exile.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a88",
+      "quote": "smitten",
+      "anchor": "l150",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Struck or afflicted.",
       "confidence": "certain",
       "spoiler": false
     }

@@ -2,12 +2,142 @@
   "chapter": "purgatorio-23.json",
   "annotations": [
     {
+      "id": "a9",
+      "quote": "verdant",
+      "anchor": "l1",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Green with vegetation or green foliage.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a10",
+      "quote": "wont",
+      "anchor": "l2",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Accustomed or customary.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a11",
+      "quote": "unto",
+      "anchor": "l4",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "To or towards.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a12",
+      "quote": "ordained",
+      "anchor": "l5",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Decree, arrange or confer holy orders.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a13",
+      "quote": "lament",
+      "anchor": "l10",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "To mourn or an expression of grief.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a3",
+      "quote": "Labia mea",
+      "anchor": "l11",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "“My lips, O Lord.” Psalm 51 asks God to open the speaker’s lips to praise him.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a14",
+      "quote": "dolence",
+      "anchor": "l12",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Grief, sorrow or mournfulness.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a15",
+      "quote": "Shades",
+      "anchor": "l14",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A spirit of the dead, or a shadow.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a16",
+      "quote": "devout",
+      "anchor": "l21",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Deeply religious.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a17",
+      "quote": "Pallid",
+      "anchor": "l23",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Pale or paleness.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a18",
+      "quote": "emaciate",
+      "anchor": "l23",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Become extremely thin or the state of being wasted away.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
       "id": "a0",
       "quote": "Erisichthon",
       "anchor": "l26",
       "placement": "inline",
       "type": "allusion",
       "note": "In Ovid an insatiable hunger drives this violator of a sacred grove to consume his own flesh.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a19",
+      "quote": "Behold",
+      "anchor": "l28",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Saw, see or look at.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a4",
+      "quote": "Jerusalem",
+      "anchor": "l29",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "The siege of Jerusalem in 70 CE. Josephus reports that a starving woman named Mary ate her child.",
       "confidence": "certain",
       "spoiler": false
     },
@@ -22,12 +152,372 @@
       "spoiler": false
     },
     {
+      "id": "a7",
+      "quote": "apple",
+      "anchor": "l34",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "The tree’s scent awakens hunger and thirst. Forese explains that the souls welcome the pain as a way of drawing closer to God.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a20",
+      "quote": "Begetting",
+      "anchor": "l35",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Bring into existence or father a child.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a21",
+      "quote": "emaciation",
+      "anchor": "l39",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Become extremely thin or the state of being wasted away.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a22",
+      "quote": "squalor",
+      "anchor": "l39",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Filthy and miserable or the condition of extreme dirt and poverty.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a23",
+      "quote": "shade",
+      "anchor": "l41",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A spirit of the dead, or a shadow.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a24",
+      "quote": "enkindled",
+      "anchor": "l46",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Set alight or arouse.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
       "id": "a2",
       "quote": "Forese",
       "anchor": "l48",
       "placement": "inline",
       "type": "allusion",
       "note": "Forese Donati once exchanged comic insults in verse with Dante. He credits his wife Nella’s prayers for his rapid ascent.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a25",
+      "quote": "doth",
+      "anchor": "l50",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Does.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a26",
+      "quote": "thee",
+      "anchor": "l52",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "You, as the object of an action or preposition.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a27",
+      "quote": "yonder",
+      "anchor": "l53",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Over there, at some distance.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a28",
+      "quote": "escort",
+      "anchor": "l53",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A guide or companion who goes with someone.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a29",
+      "quote": "thine",
+      "anchor": "l55",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Your or yours, addressing one person.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a30",
+      "quote": "bewept",
+      "anchor": "l55",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Mourned with tears.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a31",
+      "quote": "beholding",
+      "anchor": "l57",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Saw, see or look at.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a32",
+      "quote": "whereby",
+      "anchor": "l63",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "By which means.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a33",
+      "quote": "appetite",
+      "anchor": "l65",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A desire or natural inclination towards something.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a34",
+      "quote": "o’er",
+      "anchor": "l69",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Over.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a35",
+      "quote": "verdure",
+      "anchor": "l69",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Green with vegetation or green foliage.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a36",
+      "quote": "solace",
+      "anchor": "l72",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Comfort in grief.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a8",
+      "quote": "Eli",
+      "anchor": "l74",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "“My God.” The opening of Christ’s cry from the cross in Matthew 27, echoing Psalm 22.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a37",
+      "quote": "thou",
+      "anchor": "l77",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "You, when addressing one person.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a38",
+      "quote": "hast",
+      "anchor": "l82",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Have, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a39",
+      "quote": "hitherward",
+      "anchor": "l82",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "To or towards this place.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a40",
+      "quote": "restitution",
+      "anchor": "l84",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Restoration or repayment.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a41",
+      "quote": "wormwood",
+      "anchor": "l86",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A bitter herb, an image of bitterness.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a6",
+      "quote": "Nella",
+      "anchor": "l87",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Forese’s widow. He credits her devotion and prayers with the speed of his purification.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a42",
+      "quote": "devout",
+      "anchor": "l88",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Deeply religious.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a5",
+      "quote": "Barbagia",
+      "anchor": "l94",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "A mountainous district of Sardinia. Forese uses a medieval stereotype of its customs to attack Florence.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a43",
+      "quote": "wilt",
+      "anchor": "l97",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Will, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a44",
+      "quote": "pulpit",
+      "anchor": "l100",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A raised stand for a preacher.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a45",
+      "quote": "e’er",
+      "anchor": "l103",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Ever.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a46",
+      "quote": "ere",
+      "anchor": "l110",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Before.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a47",
+      "quote": "dost",
+      "anchor": "l114",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Do, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a48",
+      "quote": "Whence",
+      "anchor": "l115",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "From where or from what source.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a49",
+      "quote": "agone",
+      "anchor": "l119",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Ago, in the past.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a50",
+      "quote": "Thence",
+      "anchor": "l124",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "From that place or time.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a51",
+      "quote": "behoves",
+      "anchor": "l129",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Was or is necessary, proper or fitting.",
       "confidence": "certain",
       "spoiler": false
     }

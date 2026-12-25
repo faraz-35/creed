@@ -2,12 +2,182 @@
   "chapter": "inferno-09.json",
   "annotations": [
     {
+      "id": "a13",
+      "quote": "hue",
+      "anchor": "l1",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Colour or shade.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a14",
+      "quote": "Beholding",
+      "anchor": "l2",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Saw, see or look at.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a15",
+      "quote": "Conductor",
+      "anchor": "l2",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A guide or leader.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a16",
+      "quote": "behoveth",
+      "anchor": "l7",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Was or is necessary, proper or fitting.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a17",
+      "quote": "doleful",
+      "anchor": "l16",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Grief, sorrow or mournfulness.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a18",
+      "quote": "conch",
+      "anchor": "l16",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A large spiral shell.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a19",
+      "quote": "Doth",
+      "anchor": "l17",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Does.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a20",
+      "quote": "e’er",
+      "anchor": "l17",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Ever.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a21",
+      "quote": "Maketh",
+      "anchor": "l21",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Makes.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
       "id": "a0",
       "quote": "Erictho",
       "anchor": "l23",
       "placement": "inline",
       "type": "allusion",
       "note": "A witch in Lucan’s Civil War who summons a dead soldier. Virgil’s story of being sent down by her is Dante’s invention.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a22",
+      "quote": "pitiless",
+      "anchor": "l23",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Without mercy.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a23",
+      "quote": "shades",
+      "anchor": "l24",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A spirit of the dead, or a shadow.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a24",
+      "quote": "unto",
+      "anchor": "l24",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "To or towards.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a11",
+      "quote": "Judas",
+      "anchor": "l27",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "The name indicates the lowest zone of Hell, where the betrayer of Christ is held.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a25",
+      "quote": "fen",
+      "anchor": "l31",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A marsh or wetland.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a26",
+      "quote": "dolent",
+      "anchor": "l32",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Sorrowful or full of suffering. The city dolent is the city of grief.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a27",
+      "quote": "Tow’rds",
+      "anchor": "l36",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Towards.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a28",
+      "quote": "uprisen",
+      "anchor": "l37",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Risen or rose up.",
       "confidence": "certain",
       "spoiler": false
     },
@@ -22,12 +192,92 @@
       "spoiler": false
     },
     {
-      "id": "a2",
-      "quote": "Gorgon",
-      "anchor": "l56",
+      "id": "a29",
+      "quote": "mien",
+      "anchor": "l39",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A person’s appearance or manner.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a30",
+      "quote": "begirt",
+      "anchor": "l40",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Encircles or surrounds.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a31",
+      "quote": "Wherewith",
+      "anchor": "l42",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "With which or by what means.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a32",
+      "quote": "lamentation",
+      "anchor": "l44",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "To mourn or an expression of grief.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a6",
+      "quote": "Erinnys",
+      "anchor": "l45",
       "placement": "inline",
       "type": "allusion",
-      "note": "Medusa. Looking at her turns a person to stone. Virgil covers Dante’s eyes with his own hands as an extra precaution.",
+      "note": "An ancient name for a Fury, one of the avenging spirits.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a33",
+      "quote": "Behold",
+      "anchor": "l45",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Saw, see or look at.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a7",
+      "quote": "Megaera",
+      "anchor": "l46",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "One of the three Furies, alongside Alecto and Tisiphone.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a8",
+      "quote": "Alecto",
+      "anchor": "l47",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "A Fury who incites war in Virgil’s Aeneid.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a9",
+      "quote": "Medusa",
+      "anchor": "l52",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "The Gorgon whose gaze turns the beholder to stone.",
       "confidence": "certain",
       "spoiler": false
     },
@@ -38,6 +288,316 @@
       "placement": "inline",
       "type": "allusion",
       "note": "The hero once descended alive to the underworld with Pirithous. The Furies regret letting such a precedent stand.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a34",
+      "quote": "thine",
+      "anchor": "l55",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Your or yours, addressing one person.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a2",
+      "quote": "Gorgon",
+      "anchor": "l56",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Medusa. Looking at her turns a person to stone. Virgil covers Dante’s eyes with his own hands as an extra precaution.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a35",
+      "quote": "thou",
+      "anchor": "l56",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "You, when addressing one person.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a36",
+      "quote": "shouldst",
+      "anchor": "l56",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Should, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a37",
+      "quote": "ye",
+      "anchor": "l61",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "You, originally plural.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a38",
+      "quote": "turbid",
+      "anchor": "l64",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Cloudy with suspended matter or confused.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a39",
+      "quote": "clangour",
+      "anchor": "l65",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A loud outcry or ringing noise.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a40",
+      "quote": "fraught",
+      "anchor": "l65",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Filled or laden with something.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a41",
+      "quote": "yonder",
+      "anchor": "l75",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Over there, at some distance.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a42",
+      "quote": "o’er",
+      "anchor": "l81",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Over.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a43",
+      "quote": "oft",
+      "anchor": "l83",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Often.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a44",
+      "quote": "disdainful",
+      "anchor": "l88",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Showing contempt.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a45",
+      "quote": "Whence",
+      "anchor": "l93",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "From where or from what source.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a46",
+      "quote": "Wherefore",
+      "anchor": "l94",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Why or for what reason.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a47",
+      "quote": "recalcitrate",
+      "anchor": "l94",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Resisting authority or kicking back.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a48",
+      "quote": "helpeth",
+      "anchor": "l97",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Helps.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a4",
+      "quote": "Cerberus",
+      "anchor": "l98",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "The three-headed watchdog guarding the underworld.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a49",
+      "quote": "gullet",
+      "anchor": "l99",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "The throat or passage to the stomach.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a50",
+      "quote": "miry",
+      "anchor": "l100",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Deep mud or muddy.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a51",
+      "quote": "spake",
+      "anchor": "l101",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Spoke.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a52",
+      "quote": "goads",
+      "anchor": "l102",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A pointed stick for driving animals or a stimulus.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a53",
+      "quote": "tow’rds",
+      "anchor": "l104",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Towards.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a10",
+      "quote": "Arles",
+      "anchor": "l112",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "A city on the Rhône with an extensive ancient cemetery, the Alyscamps.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a5",
+      "quote": "Quarnaro",
+      "anchor": "l113",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "The Gulf of Kvarner on the eastern Adriatic, a boundary of Italy in Dante’s geography.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a12",
+      "quote": "Pola",
+      "anchor": "l113",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Modern Pula on the Istrian coast. Its burial grounds supply a second comparison for the tombs.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a54",
+      "quote": "art",
+      "anchor": "l120",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A skill, craft or technique.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a55",
+      "quote": "dire",
+      "anchor": "l122",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Terrible or fearful.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a56",
+      "quote": "Sooth",
+      "anchor": "l123",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Truth. “In sooth” means “in truth.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a57",
+      "quote": "sepulture",
+      "anchor": "l125",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Relating to a tomb, a tomb or burial.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a59",
+      "quote": "Heresiarchs",
+      "anchor": "l127",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Founders or leaders of heresies.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a60",
+      "quote": "thinkest",
+      "anchor": "l129",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Think, with “thou.”",
       "confidence": "certain",
       "spoiler": false
     }

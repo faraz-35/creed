@@ -2,12 +2,422 @@
   "chapter": "purgatorio-05.json",
   "annotations": [
     {
+      "id": "a11",
+      "quote": "shades",
+      "anchor": "l1",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A spirit of the dead, or a shadow.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a12",
+      "quote": "doth",
+      "anchor": "l10",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Does.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a13",
+      "quote": "thy",
+      "anchor": "l10",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Your or yours, addressing one person.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a14",
+      "quote": "thou",
+      "anchor": "l11",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "You, when addressing one person.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a15",
+      "quote": "dost",
+      "anchor": "l11",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Do, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a16",
+      "quote": "slacken",
+      "anchor": "l11",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Become less tight or slow down.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a17",
+      "quote": "thee",
+      "anchor": "l12",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "You, as the object of an action or preposition.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a18",
+      "quote": "steadfast",
+      "anchor": "l14",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Firm and unwavering.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
       "id": "a0",
       "quote": "Miserere",
       "anchor": "l24",
       "placement": "inline",
       "type": "vocab",
       "note": "Latin for “Have mercy.” Psalm 51 gives the procession a shared prayer of repentance.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a19",
+      "quote": "cognisant",
+      "anchor": "l30",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Aware or knowledge of something.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a20",
+      "quote": "Ye",
+      "anchor": "l31",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "You, originally plural.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a21",
+      "quote": "enkindled",
+      "anchor": "l37",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Set alight or arouse.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a22",
+      "quote": "ne’er",
+      "anchor": "l37",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Never.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a23",
+      "quote": "cleave",
+      "anchor": "l38",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Split apart or cling closely, depending on the construction.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a24",
+      "quote": "Tow’rds",
+      "anchor": "l42",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Towards.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a25",
+      "quote": "unto",
+      "anchor": "l43",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "To or towards.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a26",
+      "quote": "cometh",
+      "anchor": "l44",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Comes.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a27",
+      "quote": "implore",
+      "anchor": "l44",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Beg earnestly.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a28",
+      "quote": "goest",
+      "anchor": "l46",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Go.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a29",
+      "quote": "beatitude",
+      "anchor": "l46",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Blessedness. The Beatitudes are blessings pronounced by Jesus in Matthew 5.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a30",
+      "quote": "wherewith",
+      "anchor": "l47",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "With which or by what means.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a31",
+      "quote": "wast",
+      "anchor": "l47",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Was, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a32",
+      "quote": "e’er",
+      "anchor": "l49",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Ever.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a33",
+      "quote": "hast",
+      "anchor": "l49",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Have, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a34",
+      "quote": "o’er",
+      "anchor": "l50",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Over.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a35",
+      "quote": "yonder",
+      "anchor": "l50",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Over there, at some distance.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a36",
+      "quote": "slain",
+      "anchor": "l52",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Killed or kill.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a37",
+      "quote": "admonish",
+      "anchor": "l54",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Warn or advise someone earnestly.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a38",
+      "quote": "penitent",
+      "anchor": "l55",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A person who regrets wrongdoing and seeks forgiveness.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a39",
+      "quote": "Aught",
+      "anchor": "l60",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Anything.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a40",
+      "quote": "Whence",
+      "anchor": "l67",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "From where or from what source.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a7",
+      "quote": "Charles",
+      "anchor": "l69",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Charles of Anjou, ruler of southern Italy. The region between his lands and Romagna is the March of Ancona.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a41",
+      "quote": "’twixt",
+      "anchor": "l69",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Between.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a10",
+      "quote": "Fano",
+      "anchor": "l71",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "The Adriatic town of Jacopo del Cassero, the first speaker among the violently dead.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a42",
+      "quote": "thence",
+      "anchor": "l73",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "From that place or time.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a43",
+      "quote": "wherein",
+      "anchor": "l74",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "In which or in what respect.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a5",
+      "quote": "Antenori",
+      "anchor": "l75",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "The killers are associated with Padua, whose legendary founder was Antenor of Troy.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a44",
+      "quote": "bosom",
+      "anchor": "l75",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Chest or heart.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a45",
+      "quote": "’Twas",
+      "anchor": "l77",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "It was.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a9",
+      "quote": "Mira",
+      "anchor": "l79",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "A town between Padua and Venice. Jacopo believes a different route might have saved him from the assassins of Azzo VIII of Este.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a46",
+      "quote": "mire",
+      "anchor": "l82",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Deep mud or muddy.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a47",
+      "quote": "aidest",
+      "anchor": "l87",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Aid, with “thou.”",
       "confidence": "certain",
       "spoiler": false
     },
@@ -22,12 +432,222 @@
       "spoiler": false
     },
     {
+      "id": "a6",
+      "quote": "Giovanna",
+      "anchor": "l89",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "The wife of Buonconte da Montefeltro. He laments that neither she nor anyone else remembers him in prayer.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a3",
+      "quote": "Campaldino",
+      "anchor": "l92",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "The 1289 battle in which Florentine Guelfs defeated the Ghibellines of Arezzo. Dante fought there.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a48",
+      "quote": "astray",
+      "anchor": "l92",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Off the right path.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a49",
+      "quote": "sepulture",
+      "anchor": "l93",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Relating to a tomb, a tomb or burial.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a4",
+      "quote": "Archiano",
+      "anchor": "l95",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "A stream running from the Apennines to the Arno. Its flood carries away Buonconte’s body.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a50",
+      "quote": "thereof",
+      "anchor": "l97",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Of it or of them.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a51",
+      "quote": "becometh",
+      "anchor": "l97",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Becomes.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a52",
+      "quote": "thereat",
+      "anchor": "l101",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "At that or in response to it.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a53",
+      "quote": "bearest",
+      "anchor": "l106",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Bear, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a54",
+      "quote": "knowest",
+      "anchor": "l109",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Know.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a55",
+      "quote": "rises",
+      "anchor": "l111",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Rises.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a56",
+      "quote": "intellect",
+      "anchor": "l113",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "The faculty of understanding or reasoning.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a57",
+      "quote": "Thereafter",
+      "anchor": "l115",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "After that.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a58",
+      "quote": "yoke",
+      "anchor": "l116",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A wooden bar joining working animals, figuratively a burden or rule.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a59",
+      "quote": "Whate’er",
+      "anchor": "l120",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Whatever.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a60",
+      "quote": "headlong",
+      "anchor": "l123",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Head first or recklessly.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a61",
+      "quote": "o’ercame",
+      "anchor": "l127",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Overcame or overcome.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a62",
+      "quote": "booty",
+      "anchor": "l129",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Goods taken by force.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a63",
+      "quote": "begirt",
+      "anchor": "l129",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Encircles or surrounds.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
       "id": "a2",
       "quote": "Pia",
       "anchor": "l133",
       "placement": "inline",
       "type": "allusion",
       "note": "A woman from Siena whose few lines suggest a violent death in the Maremma. The details remain uncertain.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a8",
+      "quote": "Maremma",
+      "anchor": "l134",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "The coastal region of Tuscany where Pia says she died.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a64",
+      "quote": "knoweth",
+      "anchor": "l135",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Knows.",
       "confidence": "certain",
       "spoiler": false
     }

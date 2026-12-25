@@ -2,22 +2,252 @@
   "chapter": "inferno-27.json",
   "annotations": [
     {
-      "id": "a0",
-      "quote": "High Priest",
-      "anchor": "l70",
-      "placement": "inline",
-      "type": "allusion",
-      "note": "Pope Boniface VIII. The title sharpens the contrast between a spiritual office and the military advice Guido says the pope sought.",
-      "confidence": "certain",
-      "spoiler": false
-    },
-    {
       "id": "a1",
       "quote": "Sicilian bull",
       "anchor": "l7",
       "placement": "inline",
       "type": "allusion",
       "note": "A hollow bronze bull made for the tyrant Phalaris. Its maker was said to be its first victim. Speech inside the flame has a similarly distorted sound.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a17",
+      "quote": "lament",
+      "anchor": "l8",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "To mourn or an expression of grief.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a18",
+      "quote": "afflicted",
+      "anchor": "l10",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Causes suffering or distress.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a19",
+      "quote": "thou",
+      "anchor": "l19",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "You, when addressing one person.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a14",
+      "quote": "Lombard",
+      "anchor": "l20",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "The speaker recognizes Virgil’s northern Italian speech. Virgil was from the territory of Mantua.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a20",
+      "quote": "wast",
+      "anchor": "l20",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Was, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a21",
+      "quote": "thy",
+      "anchor": "l21",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Your or yours, addressing one person.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a22",
+      "quote": "thee",
+      "anchor": "l21",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "You, as the object of an action or preposition.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a23",
+      "quote": "perchance",
+      "anchor": "l22",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Perhaps.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a24",
+      "quote": "irk",
+      "anchor": "l23",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Annoy or be tiresome.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a25",
+      "quote": "seest",
+      "anchor": "l24",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "See.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a26",
+      "quote": "Hast",
+      "anchor": "l26",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Have, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a27",
+      "quote": "Latian",
+      "anchor": "l26",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Italian, from the Latin name for the region of Rome.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a28",
+      "quote": "Wherefrom",
+      "anchor": "l27",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "From which place or source.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a29",
+      "quote": "transgression",
+      "anchor": "l27",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A violation of a law or a person who violates it.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a30",
+      "quote": "yoke",
+      "anchor": "l30",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A wooden bar joining working animals, figuratively a burden or rule.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a31",
+      "quote": "whence",
+      "anchor": "l30",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "From where or from what source.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a32",
+      "quote": "Conductor",
+      "anchor": "l32",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A guide or leader.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a34",
+      "quote": "forthwith",
+      "anchor": "l35",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Immediately.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a35",
+      "quote": "art",
+      "anchor": "l36",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A skill, craft or technique.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a36",
+      "quote": "thine",
+      "anchor": "l37",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Your or yours, addressing one person.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a37",
+      "quote": "bosom",
+      "anchor": "l38",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Chest or heart.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a10",
+      "quote": "Polenta",
+      "anchor": "l41",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "The da Polenta family ruled Ravenna and Cervia. An eagle was their heraldic emblem.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a38",
+      "quote": "sanguinary",
+      "anchor": "l44",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Bloody or bloodthirsty.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a5",
+      "quote": "Green Paws",
+      "anchor": "l45",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "The green-clawed lion represents the Ordelaffi family ruling Forlì.",
       "confidence": "certain",
       "spoiler": false
     },
@@ -32,6 +262,106 @@
       "spoiler": false
     },
     {
+      "id": "a8",
+      "quote": "Montagna",
+      "anchor": "l47",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Montagna de’ Parcitati, a rival of the Malatesta rulers of Rimini, murdered after capture.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a39",
+      "quote": "wont",
+      "anchor": "l48",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Accustomed or customary.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a11",
+      "quote": "Lioncel",
+      "anchor": "l50",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "A small lion, the emblem of Maghinardo Pagani, ruler of Faenza and Imola.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a40",
+      "quote": "’twixt",
+      "anchor": "l51",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Between.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a15",
+      "quote": "Savio",
+      "anchor": "l52",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "The river at Cesena, a city whose political status lay between freedom and subjection.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a41",
+      "quote": "tyranny",
+      "anchor": "l54",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Oppressive rule or an oppressive ruler.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a42",
+      "quote": "entreat",
+      "anchor": "l55",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Ask earnestly or an urgent plea.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a43",
+      "quote": "e’er",
+      "anchor": "l62",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Ever.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a44",
+      "quote": "inasmuch",
+      "anchor": "l64",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "To the extent that or since.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a45",
+      "quote": "infamy",
+      "anchor": "l66",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Disgrace or a reputation for wrongdoing.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
       "id": "a3",
       "quote": "Cordelier",
       "anchor": "l67",
@@ -42,12 +372,332 @@
       "spoiler": false
     },
     {
+      "id": "a46",
+      "quote": "begirt",
+      "anchor": "l68",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Encircles or surrounds.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a0",
+      "quote": "High Priest",
+      "anchor": "l70",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Pope Boniface VIII. The title sharpens the contrast between a spiritual office and the military advice Guido says the pope sought.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a47",
+      "quote": "betide",
+      "anchor": "l70",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Happen to or befall.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a48",
+      "quote": "wherefore",
+      "anchor": "l72",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Why or for what reason.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a49",
+      "quote": "covert",
+      "anchor": "l76",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Hidden or a shelter.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a50",
+      "quote": "unto",
+      "anchor": "l79",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "To or towards.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a51",
+      "quote": "penitent",
+      "anchor": "l83",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A person who regrets wrongdoing and seeks forgiveness.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a52",
+      "quote": "woe",
+      "anchor": "l84",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Great sorrow or misery.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a53",
+      "quote": "bestead",
+      "anchor": "l84",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Placed in a particular situation, often a difficult one.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a12",
+      "quote": "Lateran",
+      "anchor": "l86",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "The papal palace in Rome. Boniface’s enemies were fellow Christians close to home.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a16",
+      "quote": "Acre",
+      "anchor": "l89",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "The last major Crusader stronghold on the mainland, lost in 1291.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a54",
+      "quote": "Sultan",
+      "anchor": "l90",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A Muslim sovereign. Dante also uses the title for an ancient eastern ruler.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a55",
+      "quote": "girt",
+      "anchor": "l93",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Encircle or fasten. A girdle is a belt.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a56",
+      "quote": "meagre",
+      "anchor": "l93",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Scanty or thin.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a7",
+      "quote": "Sylvester",
+      "anchor": "l94",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "The pope credited in legend with curing Constantine of leprosy.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a13",
+      "quote": "Soracte",
+      "anchor": "l95",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "The mountain where Pope Sylvester supposedly took refuge before curing Constantine of leprosy.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a57",
+      "quote": "inebriate",
+      "anchor": "l99",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Intoxicate or intoxication.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
       "id": "a4",
       "quote": "absolve",
       "anchor": "l101",
       "placement": "inline",
       "type": "idea",
       "note": "Boniface VIII offers forgiveness in advance for counsel on defeating his enemies at Palestrina. The logical difficulty is willing an act and repenting it at the same time.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a58",
+      "quote": "Henceforth",
+      "anchor": "l101",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "From this time on.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a6",
+      "quote": "Palestrina",
+      "anchor": "l102",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "The stronghold of the Colonna family, destroyed by Boniface VIII in 1298.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a59",
+      "quote": "raze",
+      "anchor": "l102",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Destroy completely.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a60",
+      "quote": "dost",
+      "anchor": "l104",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Do, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a61",
+      "quote": "washest",
+      "anchor": "l108",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Wash, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a9",
+      "quote": "Cherubim",
+      "anchor": "l113",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "An order of angels. The devil claims expertise in the logic of repentance.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a62",
+      "quote": "absolved",
+      "anchor": "l118",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Release from guilt or the penalty of sin.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a63",
+      "quote": "Peradventure",
+      "anchor": "l122",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Perhaps.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a64",
+      "quote": "didst",
+      "anchor": "l123",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Did, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a65",
+      "quote": "logician",
+      "anchor": "l123",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A student or practitioner of logic.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a68",
+      "quote": "bemoan",
+      "anchor": "l129",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Lament or complain of.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a69",
+      "quote": "o’er",
+      "anchor": "l134",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Over.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a70",
+      "quote": "crag",
+      "anchor": "l134",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A steep, rugged rock.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a71",
+      "quote": "discord",
+      "anchor": "l136",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Conflict or lack of harmony.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a72",
+      "quote": "burden",
+      "anchor": "l136",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A load to carry.",
       "confidence": "certain",
       "spoiler": false
     }

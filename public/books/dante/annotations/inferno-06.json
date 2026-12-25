@@ -2,12 +2,262 @@
   "chapter": "inferno-06.json",
   "annotations": [
     {
+      "id": "a9",
+      "quote": "behold",
+      "anchor": "l4",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Saw, see or look at.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a10",
+      "quote": "whichsoever",
+      "anchor": "l5",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Whichever.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a11",
+      "quote": "whichsoever",
+      "anchor": "l6",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Whichever.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a12",
+      "quote": "maledict",
+      "anchor": "l8",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Accursed or a curse.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a13",
+      "quote": "Athwart",
+      "anchor": "l11",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Across or crosswise.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a14",
+      "quote": "amain",
+      "anchor": "l11",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "With full force or at great speed.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a15",
+      "quote": "Noisome",
+      "anchor": "l12",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Foul-smelling or offensive.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a16",
+      "quote": "receiveth",
+      "anchor": "l12",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Receives.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
       "id": "a0",
       "quote": "Cerberus",
       "anchor": "l13",
       "placement": "inline",
       "type": "allusion",
       "note": "The three-headed dog of the classical underworld. Virgil’s Aeneas got past him with a drugged cake. Earth will serve here.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a17",
+      "quote": "uncouth",
+      "anchor": "l13",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Strange or unfamiliar, sometimes rude.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a18",
+      "quote": "maketh",
+      "anchor": "l19",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Makes.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a19",
+      "quote": "unto",
+      "anchor": "l19",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "To or towards.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a20",
+      "quote": "Oft",
+      "anchor": "l21",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Often.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a21",
+      "quote": "Conductor",
+      "anchor": "l25",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A guide or leader.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a22",
+      "quote": "rapacious",
+      "anchor": "l27",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Grasping or greedy.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a23",
+      "quote": "fain",
+      "anchor": "l33",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Gladly or willingly.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a24",
+      "quote": "beheld",
+      "anchor": "l39",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Saw, see or look at.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a25",
+      "quote": "thou",
+      "anchor": "l40",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "You, when addressing one person.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a26",
+      "quote": "art",
+      "anchor": "l40",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Are, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a27",
+      "quote": "canst",
+      "anchor": "l41",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Can, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a28",
+      "quote": "wast",
+      "anchor": "l42",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Was, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a29",
+      "quote": "hast",
+      "anchor": "l43",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Have, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a30",
+      "quote": "doth",
+      "anchor": "l44",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Does.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a31",
+      "quote": "thee",
+      "anchor": "l44",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "You, as the object of an action or preposition.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a32",
+      "quote": "doleful",
+      "anchor": "l46",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Grief, sorrow or mournfulness.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a33",
+      "quote": "Thy",
+      "anchor": "l49",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Your or yours, addressing one person.",
       "confidence": "certain",
       "spoiler": false
     },
@@ -22,6 +272,76 @@
       "spoiler": false
     },
     {
+      "id": "a34",
+      "quote": "wont",
+      "anchor": "l52",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Accustomed or customary.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a35",
+      "quote": "gluttony",
+      "anchor": "l53",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Excessive appetite for food or drink.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a36",
+      "quote": "seest",
+      "anchor": "l54",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "See.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a37",
+      "quote": "spake",
+      "anchor": "l57",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Spoke.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a38",
+      "quote": "knowest",
+      "anchor": "l60",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Know.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a39",
+      "quote": "discord",
+      "anchor": "l63",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Conflict or lack of harmony.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a40",
+      "quote": "assailed",
+      "anchor": "l63",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Attacked or pressed hard.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
       "id": "a2",
       "quote": "rustic party",
       "anchor": "l65",
@@ -32,12 +352,222 @@
       "spoiler": false
     },
     {
+      "id": "a41",
+      "quote": "behoves",
+      "anchor": "l67",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Was or is necessary, proper or fitting.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a42",
+      "quote": "Howe’er",
+      "anchor": "l72",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "However.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a43",
+      "quote": "thereat",
+      "anchor": "l72",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "At that or in response to it.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a44",
+      "quote": "Avarice",
+      "anchor": "l74",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Excessive desire to acquire or keep wealth.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a45",
+      "quote": "enkindled",
+      "anchor": "l75",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Set alight or arouse.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a5",
+      "quote": "Tegghiaio",
+      "anchor": "l79",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Tegghiaio Aldobrandi, a Florentine remembered for advising against the campaign that ended in defeat at Montaperti.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a4",
+      "quote": "Rusticucci",
+      "anchor": "l80",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Jacopo Rusticucci, a Florentine whom Dante asks about alongside other notable citizens.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a7",
+      "quote": "Arrigo",
+      "anchor": "l80",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "A Florentine remembered among citizens who did good. His precise identity is disputed.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a8",
+      "quote": "Mosca",
+      "anchor": "l80",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Mosca dei Lamberti urged the killing of Buondelmonte. Florentine tradition traced a long civic feud to that act.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a46",
+      "quote": "constraineth",
+      "anchor": "l83",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Constrains or compels.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a47",
+      "quote": "envenom",
+      "anchor": "l84",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Poison or make bitter.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a48",
+      "quote": "descendest",
+      "anchor": "l87",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Descend, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a49",
+      "quote": "askance",
+      "anchor": "l91",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Sideways, often with suspicion.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a50",
+      "quote": "therewith",
+      "anchor": "l93",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "With that or at the same time.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
       "id": "a3",
       "quote": "trumpet",
       "anchor": "l95",
       "placement": "inline",
       "type": "idea",
       "note": "At the Last Judgment the souls will recover their bodies. The following exchange asks what restored bodily sensation will mean for pain.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a51",
+      "quote": "Potentate",
+      "anchor": "l96",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A powerful ruler.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a52",
+      "quote": "o’er",
+      "anchor": "l100",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Over.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a53",
+      "quote": "Wherefore",
+      "anchor": "l103",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Why or for what reason.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a54",
+      "quote": "Albeit",
+      "anchor": "l109",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Although.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a55",
+      "quote": "maledict",
+      "anchor": "l109",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Accursed or a curse.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a56",
+      "quote": "Hereafter",
+      "anchor": "l111",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "After this, or the life after death.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a6",
+      "quote": "Plutus",
+      "anchor": "l115",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "A figure associated with wealth. His appearance anticipates the next circle.",
       "confidence": "certain",
       "spoiler": false
     }

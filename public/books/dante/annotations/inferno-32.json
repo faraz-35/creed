@@ -12,12 +12,502 @@
       "spoiler": false
     },
     {
+      "id": "a19",
+      "quote": "Mamma",
+      "anchor": "l9",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "A child’s word for mother, paired with Babbo, father. Dante worries about the adequacy of familiar language.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a15",
+      "quote": "Amphion",
+      "anchor": "l11",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "His music made stones move into place to build the walls of Thebes.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a20",
+      "quote": "rabble",
+      "anchor": "l13",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A disorderly crowd.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a21",
+      "quote": "begotten",
+      "anchor": "l13",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Bring into existence or father a child.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a22",
+      "quote": "’Twere",
+      "anchor": "l15",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "It were or it would be.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a23",
+      "quote": "ye",
+      "anchor": "l15",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "You, originally plural.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a24",
+      "quote": "darksome",
+      "anchor": "l16",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Dark or gloomy.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a25",
+      "quote": "thou",
+      "anchor": "l19",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "You, when addressing one person.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a26",
+      "quote": "steppest",
+      "anchor": "l19",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Step or walk, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a27",
+      "quote": "thy",
+      "anchor": "l20",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Your or yours, addressing one person.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a28",
+      "quote": "Whereat",
+      "anchor": "l22",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "At which or in response to which.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a29",
+      "quote": "semblance",
+      "anchor": "l24",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "An outward appearance or likeness.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a30",
+      "quote": "ne’er",
+      "anchor": "l25",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Never.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a31",
+      "quote": "frigid",
+      "anchor": "l27",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Extremely cold.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a4",
+      "quote": "Tambernich",
+      "anchor": "l28",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "A mountain whose precise identity is uncertain. Its weight would fail to crack this ice.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a5",
+      "quote": "Pietrapana",
+      "anchor": "l29",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "A peak in the Apuan Alps, now called Pania della Croce.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a32",
+      "quote": "E’en",
+      "anchor": "l30",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Even.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a33",
+      "quote": "’twould",
+      "anchor": "l30",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "It would.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a34",
+      "quote": "doth",
+      "anchor": "l31",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Does.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a35",
+      "quote": "oftentimes",
+      "anchor": "l33",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Often.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a36",
+      "quote": "Livid",
+      "anchor": "l34",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Bluish or bruised in colour, or furious.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a37",
+      "quote": "disconsolate",
+      "anchor": "l35",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Inconsolably sad.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a38",
+      "quote": "shades",
+      "anchor": "l35",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A spirit of the dead, or a shadow.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a39",
+      "quote": "unto",
+      "anchor": "l36",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "To or towards.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a40",
+      "quote": "countenance",
+      "anchor": "l37",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Face or expression. As a verb, allow.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a41",
+      "quote": "doleful",
+      "anchor": "l38",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Grief, sorrow or mournfulness.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a42",
+      "quote": "o’er",
+      "anchor": "l47",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Over.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a44",
+      "quote": "wrath",
+      "anchor": "l51",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Intense anger.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a45",
+      "quote": "o’ercame",
+      "anchor": "l51",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Overcame or overcome.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a46",
+      "quote": "visage",
+      "anchor": "l53",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A face or facial expression.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a47",
+      "quote": "dost",
+      "anchor": "l54",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Do, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a10",
+      "quote": "Bisenzio",
+      "anchor": "l56",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "The valley ruled by the brothers Alessandro and Napoleone degli Alberti, who killed one another.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a48",
+      "quote": "whence",
+      "anchor": "l56",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "From where or from what source.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
       "id": "a1",
       "quote": "Caina",
       "anchor": "l58",
       "placement": "inline",
       "type": "allusion",
       "note": "Named for Cain, the killer of his brother Abel. This outer zone of the frozen lake holds betrayers of their kin.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a49",
+      "quote": "shalt",
+      "anchor": "l59",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Shall, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a50",
+      "quote": "shade",
+      "anchor": "l59",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A spirit of the dead, or a shadow.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a11",
+      "quote": "Arthur’s",
+      "anchor": "l62",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Mordred betrayed King Arthur, who struck him through the body with a lance.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a16",
+      "quote": "Sassol",
+      "anchor": "l65",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Sassolo Mascheroni, a Florentine accused of murdering a relative for an inheritance.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a51",
+      "quote": "knowest",
+      "anchor": "l66",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Know.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a52",
+      "quote": "art",
+      "anchor": "l66",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Are, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a53",
+      "quote": "Tuscan",
+      "anchor": "l66",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "From Tuscany, the Italian region containing Florence.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a12",
+      "quote": "Camicion",
+      "anchor": "l68",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Camicione de’ Pazzi, who killed a kinsman. He expects a worse betrayal by Carlino to overshadow his crime.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a54",
+      "quote": "beheld",
+      "anchor": "l70",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Saw, see or look at.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a55",
+      "quote": "tow’rds",
+      "anchor": "l73",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Towards.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a56",
+      "quote": "’twere",
+      "anchor": "l76",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "It were or it would be.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a57",
+      "quote": "comest",
+      "anchor": "l80",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Come.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a6",
+      "quote": "Montaperti",
+      "anchor": "l81",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "The 1260 battle where the Ghibellines of Siena and their allies defeated the Florentine Guelfs.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a58",
+      "quote": "molest",
+      "anchor": "l81",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Trouble or disturb.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a59",
+      "quote": "mayst",
+      "anchor": "l84",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "May, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a60",
+      "quote": "reprehendest",
+      "anchor": "l87",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Rebuke or criticize.",
       "confidence": "certain",
       "spoiler": false
     },
@@ -32,12 +522,342 @@
       "spoiler": false
     },
     {
+      "id": "a61",
+      "quote": "goest",
+      "anchor": "l88",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Go.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a62",
+      "quote": "wert",
+      "anchor": "l90",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Were, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a63",
+      "quote": "’twere",
+      "anchor": "l90",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "It were or it would be.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a64",
+      "quote": "thee",
+      "anchor": "l91",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "You, as the object of an action or preposition.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a65",
+      "quote": "demandest",
+      "anchor": "l92",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Demand, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a66",
+      "quote": "’mid",
+      "anchor": "l93",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Amid, in the middle of.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a67",
+      "quote": "knowest",
+      "anchor": "l96",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Know.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
       "id": "a3",
       "quote": "Bocca",
       "anchor": "l106",
       "placement": "inline",
       "type": "allusion",
       "note": "Bocca degli Abati was accused of striking down the Florentine standard-bearer at Montaperti. A fellow prisoner supplies the name he refuses to give.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a68",
+      "quote": "ail",
+      "anchor": "l106",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Trouble or cause pain.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a69",
+      "quote": "bark",
+      "anchor": "l108",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "To cry out like a dog.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a70",
+      "quote": "Accursed",
+      "anchor": "l110",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Under a curse or condemned.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a71",
+      "quote": "wilt",
+      "anchor": "l112",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Will, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a72",
+      "quote": "weepeth",
+      "anchor": "l115",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Weeps.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a18",
+      "quote": "Duera",
+      "anchor": "l116",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Buoso da Duera allegedly took French money to let an invading army pass.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a73",
+      "quote": "canst",
+      "anchor": "l116",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Can, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a74",
+      "quote": "shouldst",
+      "anchor": "l118",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Should, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a13",
+      "quote": "Beccaria",
+      "anchor": "l119",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "A churchman executed in Florence on suspicion of plotting with the exiled Ghibellines.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a75",
+      "quote": "hast",
+      "anchor": "l119",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Have, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a76",
+      "quote": "gorget",
+      "anchor": "l120",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A piece of armour protecting the throat.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a77",
+      "quote": "asunder",
+      "anchor": "l120",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Apart, into separate pieces.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a9",
+      "quote": "Soldanier",
+      "anchor": "l121",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Gianni de’ Soldanieri changed political sides during a Florentine uprising.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a7",
+      "quote": "Tebaldello",
+      "anchor": "l122",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "A man of Faenza who opened the city gates to its enemies at night.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a14",
+      "quote": "Ganellon",
+      "anchor": "l122",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Ganelon, the traitor in the Song of Roland who arranged the ambush at Roncesvalles.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a78",
+      "quote": "Yonder",
+      "anchor": "l122",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Over there, at some distance.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a79",
+      "quote": "slep",
+      "anchor": "l123",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Slept.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a81",
+      "quote": "nape",
+      "anchor": "l129",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "The back of the neck.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a17",
+      "quote": "Tydeus",
+      "anchor": "l130",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "In Statius’s Thebaid the dying warrior gnaws the head of his enemy Melanippus.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a8",
+      "quote": "Menalippus",
+      "anchor": "l131",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Melanippus, the enemy whose head Tydeus gnawed in the Thebaid.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a82",
+      "quote": "disdain",
+      "anchor": "l131",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Contempt or to regard as beneath consideration.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a83",
+      "quote": "showest",
+      "anchor": "l133",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Show, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a84",
+      "quote": "bestial",
+      "anchor": "l133",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Animal-like conduct, especially brutal or uncontrolled behaviour.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a85",
+      "quote": "wherefore",
+      "anchor": "l135",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Why or for what reason.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a86",
+      "quote": "transgression",
+      "anchor": "l137",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A violation of a law or a person who violates it.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a87",
+      "quote": "wherewith",
+      "anchor": "l139",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "With which or by what means.",
       "confidence": "certain",
       "spoiler": false
     }

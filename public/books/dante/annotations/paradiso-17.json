@@ -12,6 +12,216 @@
       "spoiler": false
     },
     {
+      "id": "a7",
+      "quote": "chary",
+      "anchor": "l3",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Cautious or sparing.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a8",
+      "quote": "thy",
+      "anchor": "l8",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Your or yours, addressing one person.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a9",
+      "quote": "thine",
+      "anchor": "l11",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Your or yours, addressing one person.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a10",
+      "quote": "thee",
+      "anchor": "l11",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "You, as the object of an action or preposition.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a11",
+      "quote": "dost",
+      "anchor": "l13",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Do, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a12",
+      "quote": "terrestrial",
+      "anchor": "l14",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Earthly or belonging to the earth.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a13",
+      "quote": "containeth",
+      "anchor": "l15",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Contains.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a14",
+      "quote": "thou",
+      "anchor": "l16",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "You, when addressing one person.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a15",
+      "quote": "beholdest",
+      "anchor": "l16",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "See or look upon.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a16",
+      "quote": "contingent",
+      "anchor": "l16",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Dependent on circumstances, capable of happening otherwise.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a17",
+      "quote": "Ere",
+      "anchor": "l17",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Before.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a18",
+      "quote": "doth",
+      "anchor": "l20",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Does.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a19",
+      "quote": "sooth",
+      "anchor": "l24",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Truth. “In sooth” means “in truth.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a20",
+      "quote": "foursquare",
+      "anchor": "l24",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Square on all sides, hence firm and steady.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a21",
+      "quote": "unto",
+      "anchor": "l28",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "To or towards.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a22",
+      "quote": "selfsame",
+      "anchor": "l28",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Exactly the same.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a23",
+      "quote": "slain",
+      "anchor": "l32",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Killed or kill.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a24",
+      "quote": "taketh",
+      "anchor": "l33",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Takes.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a25",
+      "quote": "thence",
+      "anchor": "l40",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "From that place or time.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a27",
+      "quote": "e’en",
+      "anchor": "l43",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Even.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a28",
+      "quote": "cometh",
+      "anchor": "l43",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Comes.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
       "id": "a1",
       "quote": "Hippolytus",
       "anchor": "l46",
@@ -22,12 +232,342 @@
       "spoiler": false
     },
     {
+      "id": "a29",
+      "quote": "perforce",
+      "anchor": "l48",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Of necessity, by force of circumstances.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a30",
+      "quote": "shalt",
+      "anchor": "l55",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Shall, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
       "id": "a2",
       "quote": "salt",
       "anchor": "l58",
       "placement": "inline",
       "type": "idea",
       "note": "The bread of another household makes dependence tangible. Dante was banished from Florence in 1302, two years after the poem’s imagined present.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a31",
+      "quote": "savoureth",
+      "anchor": "l58",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Tastes.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a32",
+      "quote": "ingrate",
+      "anchor": "l64",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "An ungrateful person.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a33",
+      "quote": "bestiality",
+      "anchor": "l67",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Animal-like conduct, especially brutal or uncontrolled behaviour.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a34",
+      "quote": "furnish",
+      "anchor": "l68",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Supply or provide.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a35",
+      "quote": "’twill",
+      "anchor": "l68",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "It will.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a3",
+      "quote": "Lombard’s",
+      "anchor": "l71",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "The hospitality of the della Scala family of Verona. The ladder on their arms identifies them.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a4",
+      "quote": "Ladder",
+      "anchor": "l72",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "The ladder is the emblem of the della Scala family of Verona, whose hospitality Dante will receive.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a36",
+      "quote": "benign",
+      "anchor": "l73",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Kind, gracious or benevolent.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a37",
+      "quote": "’twixt",
+      "anchor": "l74",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Between.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a38",
+      "quote": "twain",
+      "anchor": "l74",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Two.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a5",
+      "quote": "Gascon",
+      "anchor": "l82",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Pope Clement V, born in Gascony. Dante accuses him of abandoning Emperor Henry VII.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a6",
+      "quote": "Henry",
+      "anchor": "l82",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Henry VII of Luxembourg, whose imperial expedition to Italy raised Dante’s hopes of a return from exile.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a39",
+      "quote": "toil",
+      "anchor": "l84",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Hard labour.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a40",
+      "quote": "hereafter",
+      "anchor": "l86",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "After this, or the life after death.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a41",
+      "quote": "mendicant",
+      "anchor": "l90",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A beggar or a friar who lives on alms.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a42",
+      "quote": "behold",
+      "anchor": "l95",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Saw, see or look at.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a43",
+      "quote": "shouldst",
+      "anchor": "l97",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Should, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a44",
+      "quote": "woof",
+      "anchor": "l101",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "The lengthwise threads of a loom and the threads woven across them.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a45",
+      "quote": "yearneth",
+      "anchor": "l103",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Yearns.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a46",
+      "quote": "seeth",
+      "anchor": "l105",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Sees.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a47",
+      "quote": "spurreth",
+      "anchor": "l106",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Urges on.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a48",
+      "quote": "o’er",
+      "anchor": "l113",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Over.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a49",
+      "quote": "beauteous",
+      "anchor": "l113",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Beautiful.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a50",
+      "quote": "savour",
+      "anchor": "l117",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Taste, smell or a trace of a quality.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a51",
+      "quote": "lest",
+      "anchor": "l119",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "For fear that or to prevent something.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a53",
+      "quote": "olden",
+      "anchor": "l120",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Former or long past.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a54",
+      "quote": "forsooth",
+      "anchor": "l126",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Indeed or in truth.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a55",
+      "quote": "nutriment",
+      "anchor": "l131",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Nourishment.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a56",
+      "quote": "’Twill",
+      "anchor": "l132",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "It will.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a57",
+      "quote": "thereafter",
+      "anchor": "l132",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "After that.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a58",
+      "quote": "smiteth",
+      "anchor": "l134",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Strikes.",
       "confidence": "certain",
       "spoiler": false
     }

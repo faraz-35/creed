@@ -2,12 +2,372 @@
   "chapter": "paradiso-19.json",
   "annotations": [
     {
+      "id": "a11",
+      "quote": "fruition",
+      "anchor": "l2",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Fulfilment or enjoyment of a desired end.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a12",
+      "quote": "wherein",
+      "anchor": "l4",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "In which or in what respect.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a13",
+      "quote": "enkindled",
+      "anchor": "l5",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Set alight or arouse.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a14",
+      "quote": "behoves",
+      "anchor": "l7",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Was or is necessary, proper or fitting.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a15",
+      "quote": "e’er",
+      "anchor": "l8",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Ever.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a16",
+      "quote": "unto",
+      "anchor": "l14",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "To or towards.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a17",
+      "quote": "doth",
+      "anchor": "l19",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Does.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a18",
+      "quote": "Whence",
+      "anchor": "l22",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "From where or from what source.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a19",
+      "quote": "thereafter",
+      "anchor": "l22",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "After that.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a20",
+      "quote": "manifold",
+      "anchor": "l24",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Many and varied.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a21",
+      "quote": "apprehends",
+      "anchor": "l30",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Grasp or understand. The noun can also mean anxious anticipation.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a22",
+      "quote": "verge",
+      "anchor": "l41",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "An edge or boundary.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a23",
+      "quote": "occult",
+      "anchor": "l42",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Hidden from view or understanding.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a24",
+      "quote": "paragon",
+      "anchor": "l47",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A model of excellence.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a25",
+      "quote": "scant",
+      "anchor": "l50",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Barely sufficient or limited.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a26",
+      "quote": "perforce",
+      "anchor": "l52",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Of necessity, by force of circumstances.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a27",
+      "quote": "intelligence",
+      "anchor": "l53",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "In the celestial spheres, an immaterial being that moves a heaven.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a28",
+      "quote": "replete",
+      "anchor": "l54",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Filled or fully supplied.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a29",
+      "quote": "discern",
+      "anchor": "l56",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Perceive clearly or distinguish one thing from another.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a30",
+      "quote": "sempiternal",
+      "anchor": "l58",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Lasting forever.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a31",
+      "quote": "o’ercast",
+      "anchor": "l65",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Overcast or covered.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a32",
+      "quote": "nay",
+      "anchor": "l65",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "No, or a correction of what was just said.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a33",
+      "quote": "thee",
+      "anchor": "l67",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "You, as the object of an action or preposition.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a34",
+      "quote": "thou",
+      "anchor": "l69",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "You, when addressing one person.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a35",
+      "quote": "mad’st",
+      "anchor": "l69",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Made.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a36",
+      "quote": "saidst",
+      "anchor": "l70",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Said, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
       "id": "a0",
       "quote": "Indus",
       "anchor": "l71",
       "placement": "inline",
       "type": "allusion",
       "note": "The eagle imagines someone born far from Christian teaching. His case tests what human beings can know of divine justice.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a37",
+      "quote": "dieth",
+      "anchor": "l76",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Dies.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a38",
+      "quote": "condemneth",
+      "anchor": "l77",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Condemns.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a39",
+      "quote": "art",
+      "anchor": "l79",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Are, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a40",
+      "quote": "wouldst",
+      "anchor": "l79",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Would, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a41",
+      "quote": "terrene",
+      "anchor": "l85",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Earthly or belonging to the earth.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a42",
+      "quote": "stolid",
+      "anchor": "l85",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Showing little emotion.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a43",
+      "quote": "Ne’er",
+      "anchor": "l87",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Never.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a44",
+      "quote": "accordant",
+      "anchor": "l88",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "In agreement or harmony.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a45",
+      "quote": "dost",
+      "anchor": "l98",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Do, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a46",
+      "quote": "lucent",
+      "anchor": "l100",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Bright, shining or clear.",
       "confidence": "certain",
       "spoiler": false
     },
@@ -28,6 +388,196 @@
       "placement": "inline",
       "type": "allusion",
       "note": "A distant audience before whom the conduct of European Christian rulers would be embarrassing.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a47",
+      "quote": "behold",
+      "anchor": "l113",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Saw, see or look at.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a9",
+      "quote": "Albert",
+      "anchor": "l115",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Albert of Habsburg, whose forces invaded Bohemia. The eagle lists his deeds among the failures of Christian kings.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a48",
+      "quote": "ere",
+      "anchor": "l116",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Before.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a49",
+      "quote": "woe",
+      "anchor": "l118",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Great sorrow or misery.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a10",
+      "quote": "Scot",
+      "anchor": "l122",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "The Scottish and English kings, whose wars the eagle condemns.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a6",
+      "quote": "Bohemian",
+      "anchor": "l125",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Wenceslas II, king of Bohemia, already criticized in Purgatory.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a50",
+      "quote": "valour",
+      "anchor": "l126",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Brave or courage.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a3",
+      "quote": "Cripple of Jerusalem",
+      "anchor": "l127",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Charles II of Anjou, who claimed the title of king of Jerusalem. The eagle contrasts his small virtues with his many faults.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a51",
+      "quote": "avarice",
+      "anchor": "l130",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Excessive desire to acquire or keep wealth.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a52",
+      "quote": "poltroonery",
+      "anchor": "l130",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Cowardice.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a4",
+      "quote": "Island of the Fire",
+      "anchor": "l131",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Sicily, home of Mount Etna. Its ruler was Frederick of Aragon.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a5",
+      "quote": "Anchises",
+      "anchor": "l132",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Father of Aeneas. The Trojans who stayed in Sicily missed the journey to Italy.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a8",
+      "quote": "Rascia",
+      "anchor": "l140",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "A medieval Serbian kingdom. Its ruler was accused of imitating Venetian silver coinage.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a54",
+      "quote": "gird",
+      "anchor": "l144",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Encircle or fasten. A girdle is a belt.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a55",
+      "quote": "hansel",
+      "anchor": "l145",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A first gift or payment marking a beginning.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a7",
+      "quote": "Nicosia",
+      "anchor": "l146",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Nicosia and Famagusta stand for Cyprus under the rule of Henry II of Lusignan.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a56",
+      "quote": "Thereof",
+      "anchor": "l146",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Of it or of them.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a57",
+      "quote": "Lament",
+      "anchor": "l147",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "To mourn or an expression of grief.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a58",
+      "quote": "departeth",
+      "anchor": "l148",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Departs.",
       "confidence": "certain",
       "spoiler": false
     }

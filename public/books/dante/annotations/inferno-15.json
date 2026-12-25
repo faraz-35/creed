@@ -2,12 +2,282 @@
   "chapter": "inferno-15.json",
   "annotations": [
     {
+      "id": "a11",
+      "quote": "brooklet",
+      "anchor": "l2",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A little bird, branch or stream respectively.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a9",
+      "quote": "Cadsand",
+      "anchor": "l4",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "A coastal island near Bruges. Flemish sea defences give a scale for the embankments.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a12",
+      "quote": "’twixt",
+      "anchor": "l4",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Between.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a13",
+      "quote": "tow’rds",
+      "anchor": "l5",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Towards.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a10",
+      "quote": "Brenta",
+      "anchor": "l7",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "A river in northern Italy whose banks needed protection from floodwater.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a14",
+      "quote": "Paduans",
+      "anchor": "l7",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "People from Padua in northern Italy.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a7",
+      "quote": "Chiarentana",
+      "anchor": "l9",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "The Alpine region associated with the headwaters of the Brenta.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a15",
+      "quote": "similitude",
+      "anchor": "l10",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A likeness or comparison.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a16",
+      "quote": "Albeit",
+      "anchor": "l11",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Although.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a17",
+      "quote": "wont",
+      "anchor": "l18",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Accustomed or customary.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a18",
+      "quote": "hem",
+      "anchor": "l24",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "The edge of a garment.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a19",
+      "quote": "countenance",
+      "anchor": "l27",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Face or expression. As a verb, allow.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a20",
+      "quote": "intellect",
+      "anchor": "l28",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "The faculty of understanding or reasoning.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a21",
+      "quote": "unto",
+      "anchor": "l29",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "To or towards.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a2",
+      "quote": "Ser",
+      "anchor": "l30",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A title used for a notary. Brunetto worked in the legal and political life of Florence.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a22",
+      "quote": "thee",
+      "anchor": "l31",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "You, as the object of an action or preposition.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
       "id": "a0",
       "quote": "Brunetto Latini",
       "anchor": "l32",
       "placement": "inline",
       "type": "allusion",
       "note": "Florentine diplomat and author of an encyclopedia in French. Dante remembers him as a teacher of how writing can give a human life lasting reach.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a23",
+      "quote": "smiteth",
+      "anchor": "l39",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Strikes.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a24",
+      "quote": "thy",
+      "anchor": "l40",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Your or yours, addressing one person.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a25",
+      "quote": "goeth",
+      "anchor": "l45",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Goes.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a26",
+      "quote": "leadeth",
+      "anchor": "l47",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Leads.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a27",
+      "quote": "showeth",
+      "anchor": "l48",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Shows.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a28",
+      "quote": "yestermorn",
+      "anchor": "l52",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Yesterday morning or last night.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a29",
+      "quote": "thither",
+      "anchor": "l53",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "To or towards that place.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a30",
+      "quote": "leadeth",
+      "anchor": "l54",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Leads.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a31",
+      "quote": "thou",
+      "anchor": "l55",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "You, when addressing one person.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a32",
+      "quote": "canst",
+      "anchor": "l56",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Can, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a33",
+      "quote": "benignant",
+      "anchor": "l59",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Kind, gracious or benevolent.",
       "confidence": "certain",
       "spoiler": false
     },
@@ -22,12 +292,262 @@
       "spoiler": false
     },
     {
-      "id": "a2",
-      "quote": "Ser",
-      "anchor": "l30",
+      "id": "a34",
+      "quote": "foe",
+      "anchor": "l64",
       "placement": "inline",
       "type": "vocab",
-      "note": "A title used for a notary. Brunetto worked in the legal and political life of the commune.",
+      "note": "An enemy.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a35",
+      "quote": "befits",
+      "anchor": "l66",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Is proper or suitable for.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a36",
+      "quote": "avaricious",
+      "anchor": "l68",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Excessive desire to acquire or keep wealth.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a37",
+      "quote": "doth",
+      "anchor": "l70",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Does.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a38",
+      "quote": "dunghill",
+      "anchor": "l75",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A pile of manure.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a39",
+      "quote": "consecrated",
+      "anchor": "l76",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Set apart as sacred.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a40",
+      "quote": "malice",
+      "anchor": "l78",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Intention to cause harm.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a41",
+      "quote": "entreaty",
+      "anchor": "l79",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Ask earnestly or an urgent plea.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a42",
+      "quote": "Behoves",
+      "anchor": "l87",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Was or is necessary, proper or fitting.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a43",
+      "quote": "chide",
+      "anchor": "l92",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Rebuked or scold.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a44",
+      "quote": "handsel",
+      "anchor": "l94",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A first gift or payment marking a beginning.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a45",
+      "quote": "churl",
+      "anchor": "l96",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A rude or mean person.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a46",
+      "quote": "mattock",
+      "anchor": "l96",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A digging tool with a blade across the handle.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a47",
+      "quote": "thereupon",
+      "anchor": "l97",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Immediately after that or as a result.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a48",
+      "quote": "listeneth",
+      "anchor": "l99",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Listens.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a49",
+      "quote": "noteth",
+      "anchor": "l99",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Notes.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a50",
+      "quote": "laudable",
+      "anchor": "l104",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Praise or worthy of praise.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a51",
+      "quote": "selfsame",
+      "anchor": "l108",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Exactly the same.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a52",
+      "quote": "yonder",
+      "anchor": "l109",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Over there, at some distance.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a8",
+      "quote": "Accorso",
+      "anchor": "l110",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Francesco d’Accorso, a Bolognese law professor who also taught in England.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a53",
+      "quote": "hadst",
+      "anchor": "l110",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Had, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a54",
+      "quote": "hadst",
+      "anchor": "l111",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Had, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a55",
+      "quote": "scurf",
+      "anchor": "l111",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Flakes of dry skin.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a4",
+      "quote": "Servant of the Servants",
+      "anchor": "l112",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "A papal title. Boniface VIII transferred Andrea de’ Mozzi from Florence to Vicenza on the Bacchiglione.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a6",
+      "quote": "Bacchiglione",
+      "anchor": "l113",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "A river through Vicenza, the destination of the transferred bishop.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a56",
+      "quote": "behold",
+      "anchor": "l116",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Saw, see or look at.",
       "confidence": "certain",
       "spoiler": false
     },
@@ -38,6 +558,16 @@
       "placement": "inline",
       "type": "allusion",
       "note": "Brunetto’s Treasury, his encyclopedia. He entrusts the book to Dante as the part of himself that can still live among readers.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a5",
+      "quote": "Green Mantle",
+      "anchor": "l122",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "The prize in a footrace at Verona. Dante pictures Brunetto as the winner.",
       "confidence": "certain",
       "spoiler": false
     }

@@ -2,12 +2,82 @@
   "chapter": "paradiso-26.json",
   "annotations": [
     {
-      "id": "a0",
-      "quote": "Eagle of Christ",
-      "anchor": "l52",
+      "id": "a8",
+      "quote": "refulgent",
+      "anchor": "l2",
       "placement": "inline",
-      "type": "allusion",
-      "note": "John the Evangelist, whose traditional symbol is an eagle. His examination concerns charity, the third theological virtue.",
+      "type": "vocab",
+      "note": "Shining brilliantly.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a9",
+      "quote": "thou",
+      "anchor": "l4",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "You, when addressing one person.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a10",
+      "quote": "recoverest",
+      "anchor": "l4",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Recover, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a11",
+      "quote": "hast",
+      "anchor": "l5",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Have, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a12",
+      "quote": "shouldst",
+      "anchor": "l6",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Should, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a13",
+      "quote": "thy",
+      "anchor": "l7",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Your or yours, addressing one person.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a14",
+      "quote": "thee",
+      "anchor": "l9",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "You, as the object of an action or preposition.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a15",
+      "quote": "conducteth",
+      "anchor": "l11",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Conducts.",
       "confidence": "certain",
       "spoiler": false
     },
@@ -22,6 +92,16 @@
       "spoiler": false
     },
     {
+      "id": "a16",
+      "quote": "pleaseth",
+      "anchor": "l13",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Pleases.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
       "id": "a2",
       "quote": "Alpha",
       "anchor": "l17",
@@ -32,12 +112,562 @@
       "spoiler": false
     },
     {
+      "id": "a6",
+      "quote": "Omega",
+      "anchor": "l17",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "The last letter of the Greek alphabet. With Alpha, the first, it represents the beginning and end of all things.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a17",
+      "quote": "selfsame",
+      "anchor": "l19",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Exactly the same.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a18",
+      "quote": "verity",
+      "anchor": "l22",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Genuine or truth.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a19",
+      "quote": "sieve",
+      "anchor": "l22",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A mesh used to separate finer from coarser material.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a20",
+      "quote": "Behoveth",
+      "anchor": "l23",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Was or is necessary, proper or fitting.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a21",
+      "quote": "behoveth",
+      "anchor": "l23",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Was or is necessary, proper or fitting.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a22",
+      "quote": "Doth",
+      "anchor": "l29",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Does.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a23",
+      "quote": "enkindle",
+      "anchor": "l29",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Set alight or arouse.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a24",
+      "quote": "Essence",
+      "anchor": "l31",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "The defining nature of a thing.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a25",
+      "quote": "elsewhither",
+      "anchor": "l34",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "To some other place.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a26",
+      "quote": "intellect",
+      "anchor": "l37",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "The faculty of understanding or reasoning.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a27",
+      "quote": "sempiternal",
+      "anchor": "l39",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Lasting forever.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a5",
+      "quote": "Moses",
+      "anchor": "l41",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "The leader who brought the Israelites out of Egypt and received the Law at Sinai.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a28",
+      "quote": "revealest",
+      "anchor": "l43",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Reveal.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a29",
+      "quote": "Evangel",
+      "anchor": "l44",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "The Gospel or relating to it.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a30",
+      "quote": "edict",
+      "anchor": "l45",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "An official decree.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a31",
+      "quote": "intellect",
+      "anchor": "l46",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "The faculty of understanding or reasoning.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a32",
+      "quote": "concordant",
+      "anchor": "l47",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Harmony or agreement.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a33",
+      "quote": "feelest",
+      "anchor": "l49",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Feel, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a34",
+      "quote": "mayst",
+      "anchor": "l50",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "May, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a0",
+      "quote": "Eagle of Christ",
+      "anchor": "l52",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "John the Evangelist, whose traditional symbol is an eagle. His examination concerns charity, the third theological virtue.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a35",
+      "quote": "latent",
+      "anchor": "l53",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Present but hidden or inactive.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a36",
+      "quote": "nay",
+      "anchor": "l53",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "No, or a correction of what was just said.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a37",
+      "quote": "Whither",
+      "anchor": "l54",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "To what place or destination.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a38",
+      "quote": "fain",
+      "anchor": "l54",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Gladly or willingly.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a39",
+      "quote": "Unto",
+      "anchor": "l57",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "To or towards.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a40",
+      "quote": "wherewith",
+      "anchor": "l64",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "With which or by what means.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a41",
+      "quote": "abhorreth",
+      "anchor": "l73",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Detests.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a42",
+      "quote": "cometh",
+      "anchor": "l75",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Comes.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a43",
+      "quote": "mote",
+      "anchor": "l77",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A tiny speck.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a44",
+      "quote": "Whence",
+      "anchor": "l79",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "From where or from what source.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
       "id": "a3",
       "quote": "first soul",
       "anchor": "l83",
       "placement": "inline",
       "type": "allusion",
       "note": "The first human distinguishes the natural capacity for speech from particular languages that change through human use.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a45",
+      "quote": "bough",
+      "anchor": "l85",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A large tree branch.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a47",
+      "quote": "supplicate",
+      "anchor": "l94",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Beg humbly.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a48",
+      "quote": "wouldst",
+      "anchor": "l95",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Would, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a49",
+      "quote": "seest",
+      "anchor": "l95",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "See.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a50",
+      "quote": "wrappage",
+      "anchor": "l99",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A covering or wrapping.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a51",
+      "quote": "primeval",
+      "anchor": "l100",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "From the earliest times.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a52",
+      "quote": "athwart",
+      "anchor": "l101",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Across or crosswise.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a53",
+      "quote": "Thine",
+      "anchor": "l104",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Your or yours, addressing one person.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a54",
+      "quote": "discern",
+      "anchor": "l104",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Perceive clearly or distinguish one thing from another.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a55",
+      "quote": "behold",
+      "anchor": "l106",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Saw, see or look at.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a56",
+      "quote": "parhelion",
+      "anchor": "l107",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A bright patch beside the sun, called a sun dog.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a57",
+      "quote": "parhelion",
+      "anchor": "l108",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A bright patch beside the sun, called a sun dog.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a59",
+      "quote": "disdain",
+      "anchor": "l113",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Contempt or to regard as beneath consideration.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a60",
+      "quote": "spake",
+      "anchor": "l124",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Spoke.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a61",
+      "quote": "interminable",
+      "anchor": "l125",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Seemingly endless.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a4",
+      "quote": "Nimrod",
+      "anchor": "l126",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "The biblical hunter associated with Babel. Adam says his own language had already disappeared by the time of the tower.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a62",
+      "quote": "art",
+      "anchor": "l132",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A skill, craft or technique.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a63",
+      "quote": "seemeth",
+      "anchor": "l132",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Seems.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a64",
+      "quote": "Ere",
+      "anchor": "l133",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Before.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a7",
+      "quote": "Eli",
+      "anchor": "l136",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Here a name for God in Adam’s account of changing language. It replaces an earlier name, El.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a65",
+      "quote": "bough",
+      "anchor": "l138",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A large tree branch.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a66",
+      "quote": "goeth",
+      "anchor": "l138",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Goes.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a68",
+      "quote": "o’er",
+      "anchor": "l139",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Over.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a69",
+      "quote": "Rises",
+      "anchor": "l140",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Rises.",
       "confidence": "certain",
       "spoiler": false
     }

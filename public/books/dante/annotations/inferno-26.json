@@ -2,12 +2,352 @@
   "chapter": "inferno-26.json",
   "annotations": [
     {
+      "id": "a14",
+      "quote": "thou",
+      "anchor": "l1",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "You, when addressing one person.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a15",
+      "quote": "art",
+      "anchor": "l1",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Are, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a16",
+      "quote": "beatest",
+      "anchor": "l2",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Beat, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a17",
+      "quote": "thy",
+      "anchor": "l2",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Your or yours, addressing one person.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a18",
+      "quote": "thine",
+      "anchor": "l4",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Your or yours, addressing one person.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a19",
+      "quote": "whence",
+      "anchor": "l5",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "From where or from what source.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a20",
+      "quote": "unto",
+      "anchor": "l5",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "To or towards.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a21",
+      "quote": "risest",
+      "anchor": "l6",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Rise.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a22",
+      "quote": "morn",
+      "anchor": "l7",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Morning or the following day.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a23",
+      "quote": "shalt",
+      "anchor": "l8",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Shall, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a12",
+      "quote": "Prato",
+      "anchor": "l9",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "A neighbouring Tuscan city. Dante imagines even nearby towns wishing disaster on Florence.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a24",
+      "quote": "thee",
+      "anchor": "l9",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "You, as the object of an action or preposition.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a25",
+      "quote": "’twill",
+      "anchor": "l12",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "It will.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a26",
+      "quote": "aggrieve",
+      "anchor": "l12",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Cause distress or injury.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a27",
+      "quote": "Conductor",
+      "anchor": "l15",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A guide or leader.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a28",
+      "quote": "crag",
+      "anchor": "l17",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A steep, rugged rock.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a29",
+      "quote": "wont",
+      "anchor": "l21",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Accustomed or customary.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a30",
+      "quote": "hind",
+      "anchor": "l25",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A female deer, a farm worker or the rear part.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a31",
+      "quote": "countenance",
+      "anchor": "l27",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Face or expression. As a verb, allow.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a32",
+      "quote": "Seeth",
+      "anchor": "l29",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Sees.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a33",
+      "quote": "Perchance",
+      "anchor": "l30",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Perhaps.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a34",
+      "quote": "manifold",
+      "anchor": "l31",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Many and varied.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a35",
+      "quote": "resplendent",
+      "anchor": "l31",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Brilliance or shining splendidly.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a8",
+      "quote": "Bolgia",
+      "anchor": "l32",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "One ditch or pouch of Malebolge. The plural is bolge.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
       "id": "a0",
       "quote": "Elijah",
       "anchor": "l35",
       "placement": "inline",
       "type": "allusion",
-      "note": "In 2 Kings 2 Elisha watches his master Elijah vanish in a fiery ascent. The watcher can see the flame long after he loses sight of the person.",
+      "note": "In 2 Kings 2, Elisha watches his teacher Elijah ascend in a fiery chariot. The watcher can see the flame long after he loses sight of the person.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a36",
+      "quote": "Beheld",
+      "anchor": "l35",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Saw, see or look at.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a37",
+      "quote": "steeds",
+      "anchor": "l36",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A horse for riding.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a38",
+      "quote": "uprose",
+      "anchor": "l36",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Risen or rose up.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a39",
+      "quote": "aught",
+      "anchor": "l38",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Anything.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a40",
+      "quote": "intrenchment",
+      "anchor": "l40",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A defensive ditch or earthwork.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a41",
+      "quote": "uprisen",
+      "anchor": "l43",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Risen or rose up.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a43",
+      "quote": "wherewith",
+      "anchor": "l48",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "With which or by what means.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a44",
+      "quote": "cleft",
+      "anchor": "l52",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A split or opening.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a45",
+      "quote": "pyre",
+      "anchor": "l53",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A pile of wood for burning a body.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a6",
+      "quote": "Eteocles",
+      "anchor": "l54",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "He and his brother Polynices killed each other fighting for Thebes. Their funeral flame reportedly split in two.",
       "confidence": "certain",
       "spoiler": false
     },
@@ -22,12 +362,222 @@
       "spoiler": false
     },
     {
+      "id": "a9",
+      "quote": "Diomed",
+      "anchor": "l56",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Diomedes, the Greek warrior who joined Ulysses in several deceptions at Troy.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a46",
+      "quote": "wrath",
+      "anchor": "l57",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Intense anger.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a47",
+      "quote": "lament",
+      "anchor": "l58",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "To mourn or an expression of grief.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a48",
+      "quote": "Therein",
+      "anchor": "l61",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "In that place or thing.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a5",
+      "quote": "Achilles",
+      "anchor": "l62",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "The Greek warrior of the Iliad. Medieval accounts describe his death through a plot involving love for the Trojan princess Polyxena.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
       "id": "a2",
       "quote": "Palladium",
       "anchor": "l63",
       "placement": "inline",
       "type": "allusion",
       "note": "The sacred image of Athena on which Troy’s safety depended. Its theft was one of the exploits attributed to these two Greeks.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a49",
+      "quote": "borne",
+      "anchor": "l63",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Carried or endured.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a50",
+      "quote": "hither",
+      "anchor": "l68",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "To or towards this place.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a51",
+      "quote": "seest",
+      "anchor": "l69",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "See.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a52",
+      "quote": "entreaty",
+      "anchor": "l70",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Ask earnestly or an urgent plea.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a53",
+      "quote": "wishest",
+      "anchor": "l74",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Wish, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a54",
+      "quote": "disdain",
+      "anchor": "l74",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Contempt or to regard as beneath consideration.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a56",
+      "quote": "ye",
+      "anchor": "l79",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "You, originally plural.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a57",
+      "quote": "Whither",
+      "anchor": "l84",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "To what place or destination.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a58",
+      "quote": "doth",
+      "anchor": "l87",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Does.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a59",
+      "quote": "Thereafterward",
+      "anchor": "l88",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Afterwards.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a60",
+      "quote": "spake",
+      "anchor": "l89",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Spoke.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a11",
+      "quote": "Circe",
+      "anchor": "l91",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "The enchantress who detained Ulysses on her island. Dante places it near Gaeta.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a13",
+      "quote": "Gaeta",
+      "anchor": "l92",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "A coastal town in Italy named in the Aeneid after Caieta, Aeneas’s nurse.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a10",
+      "quote": "Aeneas",
+      "anchor": "l93",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "The Trojan hero of Virgil’s Aeneid. His journey to Italy prepares the way for Rome.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a61",
+      "quote": "reverence",
+      "anchor": "l94",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Deep respect or honour.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a7",
+      "quote": "Penelope",
+      "anchor": "l96",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "The wife who waited for Ulysses through his long absence in Homer’s Odyssey.",
       "confidence": "certain",
       "spoiler": false
     },
@@ -42,12 +592,82 @@
       "spoiler": false
     },
     {
+      "id": "a62",
+      "quote": "inconsiderable",
+      "anchor": "l114",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Small or insignificant.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a63",
+      "quote": "vigil",
+      "anchor": "l114",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A period of wakefulness, often spent in prayer.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
       "id": "a4",
       "quote": "pursuit of virtue",
       "anchor": "l120",
       "placement": "inline",
       "type": "idea",
       "note": "Ulysses compresses a high ideal of human life into a few words of persuasion. His listeners are exhausted sailors whom he needs to keep rowing.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a64",
+      "quote": "exhortation",
+      "anchor": "l122",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "An earnest appeal to act.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a65",
+      "quote": "larboard",
+      "anchor": "l126",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "The left side of a ship facing forward, now called port.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a68",
+      "quote": "smote",
+      "anchor": "l138",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Struck or afflicted.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a69",
+      "quote": "fore",
+      "anchor": "l138",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Before or at the front.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a70",
+      "quote": "prow",
+      "anchor": "l141",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "The front of a ship.",
       "confidence": "certain",
       "spoiler": false
     }

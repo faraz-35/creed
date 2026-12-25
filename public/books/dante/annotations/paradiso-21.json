@@ -2,12 +2,402 @@
   "chapter": "paradiso-21.json",
   "annotations": [
     {
+      "id": "a5",
+      "quote": "unto",
+      "anchor": "l5",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "To or towards.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a6",
+      "quote": "thou",
+      "anchor": "l5",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "You, when addressing one person.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a7",
+      "quote": "wouldst",
+      "anchor": "l5",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Would, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
       "id": "a0",
       "quote": "Semele",
       "anchor": "l6",
       "placement": "inline",
       "type": "allusion",
       "note": "She asked to see Jupiter in his full splendour and was consumed. Beatrice moderates her radiance for the traveller’s sake.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a8",
+      "quote": "hast",
+      "anchor": "l9",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Have, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a9",
+      "quote": "resplendent",
+      "anchor": "l10",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Brilliance or shining splendidly.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a10",
+      "quote": "thy",
+      "anchor": "l11",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Your or yours, addressing one person.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a11",
+      "quote": "effulgence",
+      "anchor": "l11",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Brilliant radiance or shining brightly.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a12",
+      "quote": "thine",
+      "anchor": "l16",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Your or yours, addressing one person.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a13",
+      "quote": "thee",
+      "anchor": "l18",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "You, as the object of an action or preposition.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a14",
+      "quote": "countenance",
+      "anchor": "l20",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Face or expression. As a verb, allow.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a15",
+      "quote": "escort",
+      "anchor": "l23",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A guide or companion who goes with someone.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a16",
+      "quote": "beheld",
+      "anchor": "l29",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Saw, see or look at.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a18",
+      "quote": "accordant",
+      "anchor": "l34",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "In agreement or harmony.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a19",
+      "quote": "Bestir",
+      "anchor": "l36",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Rouse oneself to action.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a20",
+      "quote": "showest",
+      "anchor": "l45",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Show, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a21",
+      "quote": "standeth",
+      "anchor": "l47",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Stands.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a22",
+      "quote": "whence",
+      "anchor": "l47",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "From where or from what source.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a23",
+      "quote": "thereupon",
+      "anchor": "l49",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Immediately after that or as a result.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a24",
+      "quote": "seeth",
+      "anchor": "l50",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Sees.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a25",
+      "quote": "granteth",
+      "anchor": "l54",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Grants.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a26",
+      "quote": "dost",
+      "anchor": "l55",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Do, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a27",
+      "quote": "beatitude",
+      "anchor": "l56",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Blessedness. The Beatitudes are blessings pronounced by Jesus in Matthew 5.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a28",
+      "quote": "draweth",
+      "anchor": "l57",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Draws.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a29",
+      "quote": "dulcet",
+      "anchor": "l59",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Sweet and soothing to the ear.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a30",
+      "quote": "adown",
+      "anchor": "l64",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Down or downwards.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a31",
+      "quote": "doth",
+      "anchor": "l69",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Does.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a32",
+      "quote": "Allotteth",
+      "anchor": "l72",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Assigns a share.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a33",
+      "quote": "sufficeth",
+      "anchor": "l74",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Is sufficient.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a34",
+      "quote": "Wherefore",
+      "anchor": "l77",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Why or for what reason.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a35",
+      "quote": "predestinate",
+      "anchor": "l77",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Divine determination of a person’s destiny in advance.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a36",
+      "quote": "wast",
+      "anchor": "l77",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Was, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a37",
+      "quote": "therein",
+      "anchor": "l82",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "In that place or thing.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a38",
+      "quote": "essence",
+      "anchor": "l87",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "The defining nature of a thing.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a39",
+      "quote": "seraph",
+      "anchor": "l92",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "An angel of the highest order or relating to one.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a40",
+      "quote": "abyss",
+      "anchor": "l94",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A chasm of seemingly bottomless depth.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a41",
+      "quote": "askest",
+      "anchor": "l95",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Ask, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a42",
+      "quote": "returnest",
+      "anchor": "l97",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Return, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a43",
+      "quote": "tow’rd",
+      "anchor": "l99",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Towards.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a44",
+      "quote": "shineth",
+      "anchor": "l100",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Shines.",
       "confidence": "certain",
       "spoiler": false
     },
@@ -22,12 +412,142 @@
       "spoiler": false
     },
     {
+      "id": "a45",
+      "quote": "’Neath",
+      "anchor": "l110",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Beneath.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a46",
+      "quote": "consecrate",
+      "anchor": "l110",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Set apart as sacred.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a47",
+      "quote": "Wont",
+      "anchor": "l111",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Accustomed or customary.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a49",
+      "quote": "steadfast",
+      "anchor": "l114",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Firm and unwavering.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a50",
+      "quote": "contemplative",
+      "anchor": "l117",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Devoted to sustained reflection or prayer.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a51",
+      "quote": "cloister",
+      "anchor": "l118",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A monastery or its covered courtyard walk.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a52",
+      "quote": "perforce",
+      "anchor": "l120",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Of necessity, by force of circumstances.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
       "id": "a2",
       "quote": "Damiano",
       "anchor": "l121",
       "placement": "inline",
       "type": "allusion",
       "note": "Peter Damian, hermit and church reformer. His recollection of simple food contrasts with the luxury of wealthy prelates.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a53",
+      "quote": "shifteth",
+      "anchor": "l126",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Shifts.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a3",
+      "quote": "Cephas",
+      "anchor": "l127",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Peter. The chosen vessel beside him is Paul. Their poverty contrasts with the wealth of later churchmen.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a4",
+      "quote": "Vessel",
+      "anchor": "l127",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Paul, called a chosen vessel in Acts 9. Peter and Paul are remembered for their simple lives.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a54",
+      "quote": "meagre",
+      "anchor": "l128",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Scanty or thin.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a55",
+      "quote": "hostelry",
+      "anchor": "l129",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "An inn or lodging house.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a56",
+      "quote": "o’ercame",
+      "anchor": "l142",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Overcame or overcome.",
       "confidence": "certain",
       "spoiler": false
     }

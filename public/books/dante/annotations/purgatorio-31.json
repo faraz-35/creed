@@ -2,12 +2,342 @@
   "chapter": "purgatorio-31.json",
   "annotations": [
     {
+      "id": "a6",
+      "quote": "thou",
+      "anchor": "l1",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "You, when addressing one person.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a7",
+      "quote": "art",
+      "anchor": "l1",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Are, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a8",
+      "quote": "Thy",
+      "anchor": "l6",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Your or yours, addressing one person.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a9",
+      "quote": "thinkest",
+      "anchor": "l10",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Think, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a10",
+      "quote": "thee",
+      "anchor": "l12",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "You, as the object of an action or preposition.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a11",
+      "quote": "needful",
+      "anchor": "l15",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Necessary.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a12",
+      "quote": "burden",
+      "anchor": "l19",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A load to carry.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a13",
+      "quote": "Whence",
+      "anchor": "l22",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "From where or from what source.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a14",
+      "quote": "Didst",
+      "anchor": "l26",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Did, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a15",
+      "quote": "shouldst",
+      "anchor": "l27",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Should, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a16",
+      "quote": "allurements",
+      "anchor": "l28",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Temptations or attractions.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a17",
+      "quote": "unto",
+      "anchor": "l30",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "To or towards.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a18",
+      "quote": "countenance",
+      "anchor": "l36",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Face or expression. As a verb, allow.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a19",
+      "quote": "confessest",
+      "anchor": "l38",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Confess, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a20",
+      "quote": "doth",
+      "anchor": "l42",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Does.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a21",
+      "quote": "mayst",
+      "anchor": "l43",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "May, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a22",
+      "quote": "transgression",
+      "anchor": "l44",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A violation of a law or a person who violates it.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
       "id": "a0",
       "quote": "Sirens",
       "anchor": "l45",
       "placement": "inline",
       "type": "allusion",
       "note": "The mythical singers stand for attractions capable of drawing a traveller away from his course.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a23",
+      "quote": "shalt",
+      "anchor": "l47",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Shall, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a24",
+      "quote": "wherein",
+      "anchor": "l50",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "In which or in what respect.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a25",
+      "quote": "oughtest",
+      "anchor": "l55",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Ought.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a26",
+      "quote": "oughtest",
+      "anchor": "l58",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Ought.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a27",
+      "quote": "callow",
+      "anchor": "l61",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Young and inexperienced, originally without feathers.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a28",
+      "quote": "birdlet",
+      "anchor": "l61",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A little bird, branch or stream respectively.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a29",
+      "quote": "penitent",
+      "anchor": "l66",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A person who regrets wrongdoing and seeks forgiveness.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a30",
+      "quote": "sufferest",
+      "anchor": "l68",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Allow or suffer.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a31",
+      "quote": "holm",
+      "anchor": "l70",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "An island or low ground beside water.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a5",
+      "quote": "Iarbas",
+      "anchor": "l72",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "A North African king who sought Dido’s hand. Dante measures the worth of earthly attractions against her grief.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a32",
+      "quote": "countenance",
+      "anchor": "l76",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Face or expression. As a verb, allow.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a33",
+      "quote": "margent",
+      "anchor": "l82",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "An edge or margin.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a34",
+      "quote": "penitence",
+      "anchor": "l85",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Remorse for wrongdoing or a person who repents.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a35",
+      "quote": "foe",
+      "anchor": "l87",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "An enemy.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a36",
+      "quote": "knoweth",
+      "anchor": "l90",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Knows.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a3",
+      "quote": "Asperges me",
+      "anchor": "l98",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "“You shall sprinkle me.” Psalm 51 asks for cleansing with hyssop.",
       "confidence": "certain",
       "spoiler": false
     },
@@ -22,12 +352,152 @@
       "spoiler": false
     },
     {
+      "id": "a37",
+      "quote": "Ere",
+      "anchor": "l107",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Before.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a38",
+      "quote": "thine",
+      "anchor": "l110",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Your or yours, addressing one person.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
       "id": "a2",
       "quote": "Griffin",
       "anchor": "l113",
       "placement": "inline",
       "type": "allusion",
       "note": "The animal stays still while its reflection changes in Beatrice’s eyes. The two appearances belong to one being.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a39",
+      "quote": "dost",
+      "anchor": "l115",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Do, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a40",
+      "quote": "aforetime",
+      "anchor": "l117",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Formerly, in earlier times.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a41",
+      "quote": "relucent",
+      "anchor": "l119",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Shining brilliantly.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a42",
+      "quote": "steadfast",
+      "anchor": "l120",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Firm and unwavering.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a43",
+      "quote": "beheld",
+      "anchor": "l125",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Saw, see or look at.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a44",
+      "quote": "saraband",
+      "anchor": "l132",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A dance, often in triple time.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a45",
+      "quote": "ta’en",
+      "anchor": "l135",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Taken.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a46",
+      "quote": "discern",
+      "anchor": "l137",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Perceive clearly or distinguish one thing from another.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a4",
+      "quote": "Parnassus",
+      "anchor": "l140",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "A Greek mountain sacred to Apollo and the Muses. Dante asks for both sources of poetic inspiration.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a47",
+      "quote": "cistern",
+      "anchor": "l141",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A tank for storing water.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a48",
+      "quote": "didst",
+      "anchor": "l143",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Did, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a49",
+      "quote": "didst",
+      "anchor": "l145",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Did, with “thou.”",
       "confidence": "certain",
       "spoiler": false
     }

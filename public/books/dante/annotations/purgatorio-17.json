@@ -2,12 +2,192 @@
   "chapter": "purgatorio-17.json",
   "annotations": [
     {
+      "id": "a5",
+      "quote": "e’er",
+      "anchor": "l1",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Ever.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a6",
+      "quote": "o’ertook",
+      "anchor": "l2",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Overtaken or overtook.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a7",
+      "quote": "thee",
+      "anchor": "l2",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "You, as the object of an action or preposition.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a8",
+      "quote": "thou",
+      "anchor": "l2",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "You, when addressing one person.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a9",
+      "quote": "couldst",
+      "anchor": "l2",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Could, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a10",
+      "quote": "mole",
+      "anchor": "l3",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A burrowing animal with tiny eyes.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a11",
+      "quote": "thy",
+      "anchor": "l7",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Your or yours, addressing one person.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a12",
+      "quote": "dost",
+      "anchor": "l13",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Do, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a13",
+      "quote": "moveth",
+      "anchor": "l16",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Moves.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a14",
+      "quote": "impel",
+      "anchor": "l16",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Drive or urge forward.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a15",
+      "quote": "impiety",
+      "anchor": "l19",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Disrespect for sacred things.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a16",
+      "quote": "hereupon",
+      "anchor": "l22",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "At this point or with this.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a17",
+      "quote": "disdainful",
+      "anchor": "l26",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Showing contempt.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a18",
+      "quote": "countenance",
+      "anchor": "l27",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Face or expression. As a verb, allow.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a3",
+      "quote": "Ahasuerus",
+      "anchor": "l28",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "The Persian king in Esther who ordered the execution of Haman.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
       "id": "a0",
       "quote": "Mordecai",
       "anchor": "l29",
       "placement": "inline",
       "type": "allusion",
       "note": "In Esther the gallows Haman prepared for his enemy become the instrument of his own death.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a19",
+      "quote": "asunder",
+      "anchor": "l31",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Apart, into separate pieces.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a20",
+      "quote": "hast",
+      "anchor": "l36",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Have, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a21",
+      "quote": "naught",
+      "anchor": "l36",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Nothing.",
       "confidence": "certain",
       "spoiler": false
     },
@@ -22,12 +202,352 @@
       "spoiler": false
     },
     {
+      "id": "a22",
+      "quote": "Thou’st",
+      "anchor": "l37",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "You have.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a23",
+      "quote": "slain",
+      "anchor": "l37",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Killed or kill.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a24",
+      "quote": "thine",
+      "anchor": "l39",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Your or yours, addressing one person.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a25",
+      "quote": "ere",
+      "anchor": "l39",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Before.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a26",
+      "quote": "dieth",
+      "anchor": "l42",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Dies.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a27",
+      "quote": "effulgence",
+      "anchor": "l44",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Brilliant radiance or shining brightly.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a28",
+      "quote": "smote",
+      "anchor": "l44",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Struck or afflicted.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a29",
+      "quote": "wont",
+      "anchor": "l45",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Accustomed or customary.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a30",
+      "quote": "doth",
+      "anchor": "l58",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Does.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a31",
+      "quote": "tow’rds",
+      "anchor": "l60",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Towards.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a32",
+      "quote": "Conductor",
+      "anchor": "l64",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A guide or leader.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a4",
+      "quote": "Pacifici",
+      "anchor": "l69",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "“Blessed are the peacemakers.” The angel completes the Beatitude begun on the previous line.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a33",
+      "quote": "Aught",
+      "anchor": "l80",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Anything.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
       "id": "a2",
       "quote": "love of good",
       "anchor": "l85",
       "placement": "inline",
       "type": "idea",
       "note": "Virgil maps the terraces through love directed at another’s harm, too little love of good, and excessive attachment to lesser goods.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a34",
+      "quote": "unto",
+      "anchor": "l89",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "To or towards.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a35",
+      "quote": "shalt",
+      "anchor": "l89",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Shall, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a36",
+      "quote": "destitute",
+      "anchor": "l92",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Lacking or deprived of something.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a37",
+      "quote": "knowest",
+      "anchor": "l93",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Know.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a38",
+      "quote": "’Gainst",
+      "anchor": "l102",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Against.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a39",
+      "quote": "mayst",
+      "anchor": "l103",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "May, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a40",
+      "quote": "inasmuch",
+      "anchor": "l106",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "To the extent that or since.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a41",
+      "quote": "abasement",
+      "anchor": "l115",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Humiliation or a lowering of status.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a42",
+      "quote": "renown",
+      "anchor": "l118",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Fame or distinction.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a43",
+      "quote": "rises",
+      "anchor": "l119",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Rises.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a44",
+      "quote": "Thence",
+      "anchor": "l120",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "From that place or time.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a45",
+      "quote": "chafe",
+      "anchor": "l121",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Rub painfully or grow impatient.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a46",
+      "quote": "runneth",
+      "anchor": "l126",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Runs.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a47",
+      "quote": "Wherein",
+      "anchor": "l128",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "In which or in what respect.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a48",
+      "quote": "longeth",
+      "anchor": "l128",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Longs.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a49",
+      "quote": "languid",
+      "anchor": "l130",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Weak or lacking energy.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a50",
+      "quote": "cornice",
+      "anchor": "l131",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A projecting ledge.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a51",
+      "quote": "penitence",
+      "anchor": "l132",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Remorse for wrongdoing or a person who repents.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a52",
+      "quote": "felicity",
+      "anchor": "l134",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Happiness or blessedness.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a53",
+      "quote": "Essence",
+      "anchor": "l135",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "The defining nature of a thing.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a54",
+      "quote": "tripartite",
+      "anchor": "l138",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Having three forms or divided into three parts.",
       "confidence": "certain",
       "spoiler": false
     }

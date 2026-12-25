@@ -2,12 +2,262 @@
   "chapter": "purgatorio-09.json",
   "annotations": [
     {
+      "id": "a6",
+      "quote": "Tithonus",
+      "anchor": "l1",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "The mortal lover of Dawn, granted immortality without eternal youth.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a10",
+      "quote": "concubine",
+      "anchor": "l1",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A woman living with a man as a partner outside marriage.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a11",
+      "quote": "paramour",
+      "anchor": "l3",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A lover, especially outside marriage.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a12",
+      "quote": "relucent",
+      "anchor": "l4",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Shining brilliantly.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a13",
+      "quote": "doth",
+      "anchor": "l6",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Does.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a14",
+      "quote": "smite",
+      "anchor": "l6",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Strike hard.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a15",
+      "quote": "amain",
+      "anchor": "l6",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "With full force or at great speed.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a9",
+      "quote": "Adam",
+      "anchor": "l10",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "The first human being in Genesis. Dante often uses his name for humanity as a whole.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a16",
+      "quote": "unto",
+      "anchor": "l14",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "To or towards.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a17",
+      "quote": "Perchance",
+      "anchor": "l15",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Perhaps.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
       "id": "a0",
       "quote": "Ganymede",
       "anchor": "l23",
       "placement": "inline",
       "type": "allusion",
       "note": "A Trojan youth carried to heaven by an eagle. The dream incorporates the movement of Dante’s sleeping body.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a18",
+      "quote": "kith",
+      "anchor": "l23",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Acquaintances and relatives respectively.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a19",
+      "quote": "kin",
+      "anchor": "l23",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Acquaintances and relatives respectively.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a20",
+      "quote": "consistory",
+      "anchor": "l24",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A formal council, especially of church officials.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a21",
+      "quote": "rapt",
+      "anchor": "l24",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Carried away in intense delight or contemplation.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a23",
+      "quote": "Therein",
+      "anchor": "l31",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "In that place or thing.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a5",
+      "quote": "Achilles",
+      "anchor": "l34",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "The Greek warrior of the Iliad. Medieval accounts describe his death through a plot involving love for the Trojan princess Polyxena.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a8",
+      "quote": "Chiron",
+      "anchor": "l37",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "The centaur who raised Achilles before Thetis took him to Scyros.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a7",
+      "quote": "Scyros",
+      "anchor": "l38",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Achilles awoke on this island after his mother Thetis carried him away to keep him from the Trojan War.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a24",
+      "quote": "Wherefrom",
+      "anchor": "l39",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "From which place or source.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a25",
+      "quote": "pallid",
+      "anchor": "l41",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Pale or paleness.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a26",
+      "quote": "affright",
+      "anchor": "l42",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Fright or terror. As a verb, to frighten.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a27",
+      "quote": "thy",
+      "anchor": "l48",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Your or yours, addressing one person.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a28",
+      "quote": "Thou",
+      "anchor": "l49",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "You, when addressing one person.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a29",
+      "quote": "hast",
+      "anchor": "l49",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Have, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a30",
+      "quote": "Whilom",
+      "anchor": "l52",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Formerly, once upon a time.",
       "confidence": "certain",
       "spoiler": false
     },
@@ -22,6 +272,256 @@
       "spoiler": false
     },
     {
+      "id": "a31",
+      "quote": "thee",
+      "anchor": "l59",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "You, as the object of an action or preposition.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a32",
+      "quote": "beauteous",
+      "anchor": "l61",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Beautiful.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a33",
+      "quote": "guise",
+      "anchor": "l64",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Appearance or manner.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a34",
+      "quote": "disquiet",
+      "anchor": "l67",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Unease or anxiety.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a35",
+      "quote": "tow’rd",
+      "anchor": "l69",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Towards.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a36",
+      "quote": "seest",
+      "anchor": "l70",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "See.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a37",
+      "quote": "art",
+      "anchor": "l71",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A skill, craft or technique.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a38",
+      "quote": "thereat",
+      "anchor": "l72",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "At that or in response to it.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a39",
+      "quote": "crevice",
+      "anchor": "l75",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A narrow crack.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a40",
+      "quote": "spake",
+      "anchor": "l78",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Spoke.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a41",
+      "quote": "tow’rds",
+      "anchor": "l83",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Towards.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a42",
+      "quote": "oft",
+      "anchor": "l84",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Often.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a43",
+      "quote": "escort",
+      "anchor": "l86",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A guide or companion who goes with someone.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a44",
+      "quote": "hither",
+      "anchor": "l87",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "To or towards this place.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a45",
+      "quote": "conversant",
+      "anchor": "l88",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Familiar or acquainted with.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a46",
+      "quote": "Thither",
+      "anchor": "l90",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "To or towards that place.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a47",
+      "quote": "janitor",
+      "anchor": "l92",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A doorkeeper.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a49",
+      "quote": "tinct",
+      "anchor": "l97",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Coloured or tinged.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a50",
+      "quote": "hue",
+      "anchor": "l97",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Colour or shade.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a51",
+      "quote": "perse",
+      "anchor": "l97",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A dark purplish blue.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a52",
+      "quote": "asunder",
+      "anchor": "l99",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Apart, into separate pieces.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a53",
+      "quote": "Porphyry",
+      "anchor": "l101",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A hard, often purple stone associated with imperial power.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a54",
+      "quote": "Conductor",
+      "anchor": "l107",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A guide or leader.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a55",
+      "quote": "besought",
+      "anchor": "l110",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Beg or plead earnestly. Besought is the past tense.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a56",
+      "quote": "smote",
+      "anchor": "l111",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Struck or afflicted.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
       "id": "a2",
       "quote": "Seven P’s",
       "anchor": "l112",
@@ -32,12 +532,142 @@
       "spoiler": false
     },
     {
+      "id": "a57",
+      "quote": "shalt",
+      "anchor": "l114",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Shall, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
       "id": "a3",
       "quote": "keys",
       "anchor": "l117",
       "placement": "inline",
       "type": "idea",
       "note": "The silver key signifies discernment and the gold one the authority to absolve.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a58",
+      "quote": "faileth",
+      "anchor": "l121",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Fails.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a59",
+      "quote": "intellect",
+      "anchor": "l125",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "The faculty of understanding or reasoning.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a60",
+      "quote": "ere",
+      "anchor": "l125",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Before.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a61",
+      "quote": "unloose",
+      "anchor": "l126",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Release or untie.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a62",
+      "quote": "bade",
+      "anchor": "l127",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Tell, command or invite. Bade is the past tense.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a63",
+      "quote": "consecrated",
+      "anchor": "l134",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Set apart as sacred.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a64",
+      "quote": "discordant",
+      "anchor": "l136",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Conflict or lack of harmony.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a65",
+      "quote": "ta’en",
+      "anchor": "l137",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Taken.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a66",
+      "quote": "wherefore",
+      "anchor": "l138",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Why or for what reason.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a67",
+      "quote": "meagre",
+      "anchor": "l138",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Scanty or thin.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a4",
+      "quote": "Te Deum laudamus",
+      "anchor": "l140",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "“We praise you, God.” A hymn of thanksgiving heard through the opening gate.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a68",
+      "quote": "wont",
+      "anchor": "l143",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Accustomed or customary.",
       "confidence": "certain",
       "spoiler": false
     }

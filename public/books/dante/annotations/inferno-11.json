@@ -2,6 +2,36 @@
   "chapter": "inferno-11.json",
   "annotations": [
     {
+      "id": "a10",
+      "quote": "throng",
+      "anchor": "l3",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A crowd or to crowd around.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a11",
+      "quote": "abyss",
+      "anchor": "l5",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A chasm of seemingly bottomless depth.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a12",
+      "quote": "whereon",
+      "anchor": "l7",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "On which.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
       "id": "a0",
       "quote": "Anastasius",
       "anchor": "l8",
@@ -12,12 +42,382 @@
       "spoiler": false
     },
     {
-      "id": "a1",
-      "quote": "Incontinence",
-      "anchor": "l82",
+      "id": "a4",
+      "quote": "Photinus",
+      "anchor": "l9",
       "placement": "inline",
-      "type": "idea",
-      "note": "Failure to govern an appetite. Virgil uses the term to distinguish the upper circles from injuries deliberately inflicted below.",
+      "type": "allusion",
+      "note": "A deacon associated in medieval accounts with the schism between Rome and Constantinople.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a13",
+      "quote": "behoveth",
+      "anchor": "l10",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Was or is necessary, proper or fitting.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a14",
+      "quote": "unto",
+      "anchor": "l13",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "To or towards.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a15",
+      "quote": "Thou",
+      "anchor": "l15",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "You, when addressing one person.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a16",
+      "quote": "seest",
+      "anchor": "l15",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "See.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a17",
+      "quote": "art",
+      "anchor": "l18",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Are, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a18",
+      "quote": "maledict",
+      "anchor": "l19",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Accursed or a curse.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a19",
+      "quote": "hereafter",
+      "anchor": "l20",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "After this, or the life after death.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a20",
+      "quote": "thee",
+      "anchor": "l20",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "You, as the object of an action or preposition.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a21",
+      "quote": "wherefore",
+      "anchor": "l21",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Why or for what reason.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a22",
+      "quote": "malice",
+      "anchor": "l22",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Intention to cause harm.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a23",
+      "quote": "afflicteth",
+      "anchor": "l24",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Causes suffering or distress.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a24",
+      "quote": "dole",
+      "anchor": "l27",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Grief, sorrow or mournfulness.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a25",
+      "quote": "assails",
+      "anchor": "l27",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Attacked or pressed hard.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a26",
+      "quote": "shalt",
+      "anchor": "l33",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Shall, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a27",
+      "quote": "substance",
+      "anchor": "l35",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "In medieval philosophy, a thing that exists in its own right, underlying its properties.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a28",
+      "quote": "Whence",
+      "anchor": "l37",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "From where or from what source.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a29",
+      "quote": "Tormenteth",
+      "anchor": "l39",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Torments.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a30",
+      "quote": "perforce",
+      "anchor": "l42",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Of necessity, by force of circumstances.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a31",
+      "quote": "avail",
+      "anchor": "l42",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Be of use or help.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a32",
+      "quote": "weepeth",
+      "anchor": "l45",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Weeps.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a33",
+      "quote": "jocund",
+      "anchor": "l45",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Cheerful and merry.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a34",
+      "quote": "doth",
+      "anchor": "l49",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Does.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a3",
+      "quote": "Cahors",
+      "anchor": "l50",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "A French town whose name became shorthand for moneylending at interest. Virgil explains the medieval objection through the relation between nature and human work.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a8",
+      "quote": "Sodom",
+      "anchor": "l50",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "The city destroyed in Genesis 19. Dante uses a medieval interpretation associating it with forbidden sexual acts.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a35",
+      "quote": "signet",
+      "anchor": "l50",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A small seal, often in a ring.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a36",
+      "quote": "wherewithal",
+      "anchor": "l52",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "The means to do something.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a37",
+      "quote": "imburse",
+      "anchor": "l54",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Put into a purse or receive as payment.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a39",
+      "quote": "simony",
+      "anchor": "l59",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Buying or selling sacred offices or privileges.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a40",
+      "quote": "barrators",
+      "anchor": "l60",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "An official who sells public favours. Barratry is corruption in office.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a41",
+      "quote": "Whoe’er",
+      "anchor": "l66",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Whoever.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a42",
+      "quote": "Thy",
+      "anchor": "l68",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Your or yours, addressing one person.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a44",
+      "quote": "wrath",
+      "anchor": "l74",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Intense anger.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a46",
+      "quote": "Thine",
+      "anchor": "l77",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Your or yours, addressing one person.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a47",
+      "quote": "intellect",
+      "anchor": "l77",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "The faculty of understanding or reasoning.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a48",
+      "quote": "wont",
+      "anchor": "l77",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Accustomed or customary.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a49",
+      "quote": "sooth",
+      "anchor": "l78",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Truth. “In sooth” means “in truth.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a50",
+      "quote": "Hast",
+      "anchor": "l79",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Have, with “thou.”",
       "confidence": "certain",
       "spoiler": false
     },
@@ -32,12 +432,282 @@
       "spoiler": false
     },
     {
-      "id": "a3",
-      "quote": "Cahors",
-      "anchor": "l50",
+      "id": "a51",
+      "quote": "abides",
+      "anchor": "l81",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Remain, wait or endure.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a1",
+      "quote": "Incontinence",
+      "anchor": "l82",
+      "placement": "inline",
+      "type": "idea",
+      "note": "Failure to govern an appetite. Virgil uses the term to distinguish the upper circles from injuries deliberately inflicted below.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a52",
+      "quote": "Malice",
+      "anchor": "l82",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Intention to cause harm.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a53",
+      "quote": "Bestiality",
+      "anchor": "l83",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Animal-like conduct, especially brutal or uncontrolled behaviour.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a54",
+      "quote": "offendeth",
+      "anchor": "l84",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Offends.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a55",
+      "quote": "regardest",
+      "anchor": "l85",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Regard.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a56",
+      "quote": "recallest",
+      "anchor": "l86",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Recall, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a57",
+      "quote": "penance",
+      "anchor": "l87",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "An act of repentance or a discipline imposed for sin.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a58",
+      "quote": "wilt",
+      "anchor": "l88",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Will, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a59",
+      "quote": "wroth",
+      "anchor": "l89",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Angry.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a60",
+      "quote": "smite",
+      "anchor": "l90",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Strike hard.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a61",
+      "quote": "healest",
+      "anchor": "l91",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Heal, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a62",
+      "quote": "dost",
+      "anchor": "l92",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Do, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a63",
+      "quote": "resolvest",
+      "anchor": "l92",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Resolve, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a64",
+      "quote": "sayest",
+      "anchor": "l95",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Says or say.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a65",
+      "quote": "usury",
+      "anchor": "l95",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A lender at interest. In Dante’s moral vocabulary usury means taking interest on a loan.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a66",
+      "quote": "Noteth",
+      "anchor": "l98",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Notes.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a67",
+      "quote": "Intellect",
+      "anchor": "l100",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "The faculty of understanding or reasoning.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a5",
+      "quote": "Physics",
+      "anchor": "l101",
       "placement": "inline",
       "type": "allusion",
-      "note": "A French town whose name became shorthand for moneylending at interest. Virgil explains the medieval objection through the relation between nature and human work.",
+      "note": "Aristotle’s Physics explains how human craft imitates nature. Virgil uses that relationship to explain why he condemns usury.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a68",
+      "quote": "notest",
+      "anchor": "l101",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Note, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a69",
+      "quote": "bringest",
+      "anchor": "l106",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Bring, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a70",
+      "quote": "behoves",
+      "anchor": "l107",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Was or is necessary, proper or fitting.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a71",
+      "quote": "usurer",
+      "anchor": "l109",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A lender at interest. In Dante’s moral vocabulary usury means taking interest on a loan.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a72",
+      "quote": "fain",
+      "anchor": "l112",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Gladly or willingly.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a7",
+      "quote": "Fishes",
+      "anchor": "l113",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Pisces, the sign preceding Aries. Its position in the sky indicates that dawn is near.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a6",
+      "quote": "Caurus",
+      "anchor": "l114",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "The northwest wind. Its direction locates the stars in the sky.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a9",
+      "quote": "Wain",
+      "anchor": "l114",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "The wagon-shaped group of stars in the Great Bear, also called the Big Dipper.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a73",
+      "quote": "crag",
+      "anchor": "l115",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A steep, rugged rock.",
       "confidence": "certain",
       "spoiler": false
     }

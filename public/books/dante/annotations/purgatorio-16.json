@@ -2,12 +2,392 @@
   "chapter": "purgatorio-16.json",
   "annotations": [
     {
+      "id": "a11",
+      "quote": "Ne’er",
+      "anchor": "l4",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Never.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a12",
+      "quote": "unto",
+      "anchor": "l4",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "To or towards.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a13",
+      "quote": "Whereat",
+      "anchor": "l8",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "At which or in response to which.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a14",
+      "quote": "escort",
+      "anchor": "l8",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A guide or companion who goes with someone.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a15",
+      "quote": "sagacious",
+      "anchor": "l8",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Wise and discerning.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a16",
+      "quote": "E’en",
+      "anchor": "l10",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Even.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a17",
+      "quote": "Lest",
+      "anchor": "l11",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "For fear that or to prevent something.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a18",
+      "quote": "Aught",
+      "anchor": "l12",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Anything.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a19",
+      "quote": "peradventure",
+      "anchor": "l12",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Perhaps.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a20",
+      "quote": "thou",
+      "anchor": "l15",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "You, when addressing one person.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a21",
+      "quote": "supplicate",
+      "anchor": "l17",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Beg humbly.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a22",
+      "quote": "misericord",
+      "anchor": "l17",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Mercy or compassion.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a3",
+      "quote": "Agnus Dei",
+      "anchor": "l19",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "“Lamb of God.” The prayer of the Mass asks for mercy and peace. The singers keep perfect unison.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a23",
+      "quote": "exordium",
+      "anchor": "l19",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "The opening of a speech or poem.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a24",
+      "quote": "apprehendest",
+      "anchor": "l23",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Grasp or understand. The noun can also mean anxious anticipation.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a25",
+      "quote": "art",
+      "anchor": "l25",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Are, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a26",
+      "quote": "cleavest",
+      "anchor": "l25",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Cleave, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a27",
+      "quote": "didst",
+      "anchor": "l27",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Did, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a28",
+      "quote": "calends",
+      "anchor": "l27",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "The first day of a Roman month.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a29",
+      "quote": "Whereon",
+      "anchor": "l29",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "On which.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a30",
+      "quote": "dost",
+      "anchor": "l31",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Do, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a31",
+      "quote": "thee",
+      "anchor": "l32",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "You, as the object of an action or preposition.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a32",
+      "quote": "shalt",
+      "anchor": "l33",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Shall, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a33",
+      "quote": "thereof",
+      "anchor": "l36",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Of it or of them.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a34",
+      "quote": "Thereon",
+      "anchor": "l37",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "On that.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a35",
+      "quote": "unwindeth",
+      "anchor": "l38",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Unwinds.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a36",
+      "quote": "hither",
+      "anchor": "l39",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "To or towards this place.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a37",
+      "quote": "behold",
+      "anchor": "l41",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Saw, see or look at.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a38",
+      "quote": "ere",
+      "anchor": "l43",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Before.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a39",
+      "quote": "wast",
+      "anchor": "l43",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Was, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a40",
+      "quote": "thy",
+      "anchor": "l45",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Your or yours, addressing one person.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
       "id": "a0",
       "quote": "Marco",
       "anchor": "l46",
       "placement": "inline",
       "type": "allusion",
       "note": "Marco Lombardo, remembered for courtly wisdom. In the smoke the travellers must locate each other by voice.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a41",
+      "quote": "forsooth",
+      "anchor": "l58",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Indeed or in truth.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a42",
+      "quote": "tellest",
+      "anchor": "l59",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Tell, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a43",
+      "quote": "iniquity",
+      "anchor": "l60",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Wickedness or injustice.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a44",
+      "quote": "beseech",
+      "anchor": "l61",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Beg or plead earnestly. Besought is the past tense.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a45",
+      "quote": "sooth",
+      "anchor": "l66",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Truth. “In sooth” means “in truth.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a46",
+      "quote": "comest",
+      "anchor": "l66",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Come.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a47",
+      "quote": "Ye",
+      "anchor": "l67",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "You, originally plural.",
       "confidence": "certain",
       "spoiler": false
     },
@@ -22,12 +402,372 @@
       "spoiler": false
     },
     {
+      "id": "a48",
+      "quote": "volition",
+      "anchor": "l76",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "The act or power of choosing.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a49",
+      "quote": "doth",
+      "anchor": "l82",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Does.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a50",
+      "quote": "astray",
+      "anchor": "l82",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Off the right path.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a51",
+      "quote": "therein",
+      "anchor": "l84",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "In that place or thing.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a52",
+      "quote": "savour",
+      "anchor": "l91",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Taste, smell or a trace of a quality.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a53",
+      "quote": "behoved",
+      "anchor": "l94",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Was or is necessary, proper or fitting.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a54",
+      "quote": "Behoved",
+      "anchor": "l95",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Was or is necessary, proper or fitting.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a55",
+      "quote": "discern",
+      "anchor": "l96",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Perceive clearly or distinguish one thing from another.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a56",
+      "quote": "ruminate",
+      "anchor": "l99",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Think over repeatedly, like an animal chewing the cud.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a57",
+      "quote": "cleaveth",
+      "anchor": "l99",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Cleaves.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a58",
+      "quote": "Wherefore",
+      "anchor": "l100",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Why or for what reason.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a59",
+      "quote": "seeketh",
+      "anchor": "l102",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Seeks.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a60",
+      "quote": "canst",
+      "anchor": "l103",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Can, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
       "id": "a2",
       "quote": "Two suns",
       "anchor": "l107",
       "placement": "inline",
       "type": "idea",
       "note": "Imperial and spiritual authority once lit separate paths. Marco blames confusion of their duties for political corruption.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a61",
+      "quote": "crosier",
+      "anchor": "l109",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A bishop’s curved staff.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a62",
+      "quote": "beseemeth",
+      "anchor": "l110",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Was or is fitting or appropriate.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a63",
+      "quote": "feareth",
+      "anchor": "l112",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Fears.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a7",
+      "quote": "Adige",
+      "anchor": "l115",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "The river flowing through the Alps past Trent. A landslide above it supplies the image of the broken slope.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a64",
+      "quote": "Valour",
+      "anchor": "l116",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Brave or courage.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a4",
+      "quote": "Frederick",
+      "anchor": "l117",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Emperor Frederick II. Marco dates the decline of northern Italy to the struggle between the emperor and the Church.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a65",
+      "quote": "deem",
+      "anchor": "l122",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Think or judge.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a5",
+      "quote": "Gherardo",
+      "anchor": "l124",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Gherardo da Camino, lord of Treviso, one of three older men Marco praises.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a6",
+      "quote": "Castel",
+      "anchor": "l125",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Guido da Castello of Reggio, known to the French as the honest Lombard.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a8",
+      "quote": "Guido",
+      "anchor": "l125",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Guido da Castello of Reggio, praised as an honest Lombard.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a66",
+      "quote": "henceforward",
+      "anchor": "l127",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "From now on.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a67",
+      "quote": "mire",
+      "anchor": "l129",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Deep mud or muddy.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a68",
+      "quote": "burden",
+      "anchor": "l129",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A load to carry.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a69",
+      "quote": "reasonest",
+      "anchor": "l130",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Reason, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a9",
+      "quote": "Levi",
+      "anchor": "l131",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "The priestly tribe of Israel received no territorial inheritance like the other tribes.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a70",
+      "quote": "discern",
+      "anchor": "l131",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Perceive clearly or distinguish one thing from another.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a71",
+      "quote": "sayest",
+      "anchor": "l134",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Says or say.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a72",
+      "quote": "reprobation",
+      "anchor": "l135",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Condemned or the act of rejecting or condemning.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a73",
+      "quote": "Tuscan",
+      "anchor": "l137",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "From Tuscany, the Italian region containing Florence.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a74",
+      "quote": "naught",
+      "anchor": "l138",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Nothing.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a75",
+      "quote": "knowest",
+      "anchor": "l138",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Know.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a10",
+      "quote": "Gaia",
+      "anchor": "l140",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Gherardo da Camino’s daughter. Her fame is invoked to identify her father.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a77",
+      "quote": "Yonder",
+      "anchor": "l144",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Over there, at some distance.",
       "confidence": "certain",
       "spoiler": false
     }

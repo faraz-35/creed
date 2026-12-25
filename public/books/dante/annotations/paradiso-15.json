@@ -2,12 +2,132 @@
   "chapter": "paradiso-15.json",
   "annotations": [
     {
-      "id": "a0",
-      "quote": "Cacciaguida",
-      "anchor": "l135",
+      "id": "a12",
+      "quote": "benign",
+      "anchor": "l1",
       "placement": "inline",
-      "type": "allusion",
-      "note": "Dante’s great-great-grandfather. A baptismal name finally gives the welcoming voice on the cross a family identity.",
+      "type": "vocab",
+      "note": "Kind, gracious or benevolent.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a13",
+      "quote": "cupidity",
+      "anchor": "l3",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Greed for possessions or riches.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a14",
+      "quote": "dulcet",
+      "anchor": "l4",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Sweet and soothing to the ear.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a15",
+      "quote": "lyre",
+      "anchor": "l4",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "An ancient stringed instrument with a crossbar.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a16",
+      "quote": "consecrated",
+      "anchor": "l5",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Set apart as sacred.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a17",
+      "quote": "doth",
+      "anchor": "l6",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Does.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a18",
+      "quote": "unto",
+      "anchor": "l7",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "To or towards.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a19",
+      "quote": "lament",
+      "anchor": "l10",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "To mourn or an expression of grief.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a20",
+      "quote": "steadfast",
+      "anchor": "l15",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Firm and unwavering.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a21",
+      "quote": "changeth",
+      "anchor": "l16",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Changes.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a22",
+      "quote": "endureth",
+      "anchor": "l18",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Endures.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a23",
+      "quote": "fillet",
+      "anchor": "l23",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A narrow band worn around the head.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a24",
+      "quote": "alabaster",
+      "anchor": "l24",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A pale, often translucent stone used for carving.",
       "confidence": "certain",
       "spoiler": false
     },
@@ -22,6 +142,16 @@
       "spoiler": false
     },
     {
+      "id": "a25",
+      "quote": "shade",
+      "anchor": "l25",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A spirit of the dead, or a shadow.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
       "id": "a2",
       "quote": "Elysium",
       "anchor": "l27",
@@ -32,12 +162,592 @@
       "spoiler": false
     },
     {
+      "id": "a26",
+      "quote": "sicut",
+      "anchor": "l29",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Latin for “as” or “just as.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a11",
+      "quote": "Coeli",
+      "anchor": "l30",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Part of a Latin greeting. Cacciaguida asks when heaven’s gate has ever opened twice for someone like Dante.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a27",
+      "quote": "effulgence",
+      "anchor": "l31",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Brilliant radiance or shining brightly.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a28",
+      "quote": "whence",
+      "anchor": "l31",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "From where or from what source.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a29",
+      "quote": "methought",
+      "anchor": "l35",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "It seemed to me.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a30",
+      "quote": "spake",
+      "anchor": "l39",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Spoke.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a31",
+      "quote": "intelligence",
+      "anchor": "l45",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "In the celestial spheres, an immaterial being that moves a heaven.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a32",
+      "quote": "Benedight",
+      "anchor": "l47",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Blessed.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a33",
+      "quote": "Thou",
+      "anchor": "l47",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "You, when addressing one person.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a34",
+      "quote": "hast",
+      "anchor": "l48",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Have, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a35",
+      "quote": "Wherein",
+      "anchor": "l51",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "In which or in what respect.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a36",
+      "quote": "thee",
+      "anchor": "l53",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "You, as the object of an action or preposition.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a37",
+      "quote": "plumage",
+      "anchor": "l54",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A bird’s feathers.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a38",
+      "quote": "thinkest",
+      "anchor": "l55",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Think, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a39",
+      "quote": "thy",
+      "anchor": "l55",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Your or yours, addressing one person.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a40",
+      "quote": "askest",
+      "anchor": "l58",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Ask, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a41",
+      "quote": "gladsome",
+      "anchor": "l60",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Joyful.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a42",
+      "quote": "think’st",
+      "anchor": "l61",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Think.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a44",
+      "quote": "think’st",
+      "anchor": "l63",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Think.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a45",
+      "quote": "showest",
+      "anchor": "l63",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Show, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a46",
+      "quote": "spake",
+      "anchor": "l71",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Spoke.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a47",
+      "quote": "entreat",
+      "anchor": "l85",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Ask earnestly or an urgent plea.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a48",
+      "quote": "wilt",
+      "anchor": "l87",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Will, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a49",
+      "quote": "E’en",
+      "anchor": "l89",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Even.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a50",
+      "quote": "thine",
+      "anchor": "l89",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Your or yours, addressing one person.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a51",
+      "quote": "cornice",
+      "anchor": "l93",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A projecting ledge.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a52",
+      "quote": "behoves",
+      "anchor": "l95",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Was or is necessary, proper or fitting.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a53",
+      "quote": "shouldst",
+      "anchor": "l96",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Should, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
       "id": "a3",
       "quote": "Florence",
       "anchor": "l97",
       "placement": "inline",
       "type": "allusion",
       "note": "The ancestor remembers a smaller city through household customs, clothing and marriage expenses.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a54",
+      "quote": "taketh",
+      "anchor": "l98",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Takes.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a55",
+      "quote": "tierce",
+      "anchor": "l98",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "The third daylight hour, about nine in the morning.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a56",
+      "quote": "Abode",
+      "anchor": "l99",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A dwelling or place of residence.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a57",
+      "quote": "chaste",
+      "anchor": "l99",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Sexually pure or restrained.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a58",
+      "quote": "coronal",
+      "anchor": "l100",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A crown or wreath.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a59",
+      "quote": "shod",
+      "anchor": "l101",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Wearing shoes. Shoon is an old plural of shoe.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a60",
+      "quote": "shoon",
+      "anchor": "l101",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Wearing shoes. Shoon is an old plural of shoe.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a61",
+      "quote": "girdle",
+      "anchor": "l101",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Encircle or fasten. A girdle is a belt.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a62",
+      "quote": "dower",
+      "anchor": "l104",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Property or wealth connected with marriage.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a63",
+      "quote": "o’errun",
+      "anchor": "l105",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Overrun.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a4",
+      "quote": "Sardanapalus",
+      "anchor": "l107",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "A legendary Assyrian king remembered for luxury and indulgence.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a64",
+      "quote": "thither",
+      "anchor": "l107",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "To or towards that place.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a10",
+      "quote": "Berti",
+      "anchor": "l112",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Bellincione Berti, a Florentine noble whose simple dress exemplifies the city’s former restraint.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a65",
+      "quote": "begirt",
+      "anchor": "l112",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Encircles or surrounds.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a66",
+      "quote": "buff",
+      "anchor": "l116",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A pale yellowish brown or a blow.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a67",
+      "quote": "spindle",
+      "anchor": "l117",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A rod for spinning thread.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a68",
+      "quote": "flax",
+      "anchor": "l117",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A plant whose fibres are spun into linen.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a69",
+      "quote": "o’er",
+      "anchor": "l121",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Over.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a70",
+      "quote": "distaff",
+      "anchor": "l124",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A rod holding fibres for spinning thread.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a9",
+      "quote": "Fesole",
+      "anchor": "l126",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Fiesole, a hill town above Florence. A local legend made its people ancestors of the Florentines.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a6",
+      "quote": "Cianghella",
+      "anchor": "l128",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "A Florentine woman associated with luxury. She and the lawyer Lapo Salterello represent the decline of older manners.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a7",
+      "quote": "Salterello",
+      "anchor": "l128",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Lapo Salterello, a Florentine lawyer and politician presented as a contrast to the integrity of earlier citizens.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a5",
+      "quote": "Cincinnatus",
+      "anchor": "l129",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "The Roman farmer and temporary dictator stands for austere civic virtue.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a8",
+      "quote": "Cornelia",
+      "anchor": "l129",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Mother of the Gracchi, a Roman model of maternal devotion.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a0",
+      "quote": "Cacciaguida",
+      "anchor": "l135",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Dante’s great-great-grandfather. A baptismal name finally gives the welcoming voice on the cross a family identity.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a71",
+      "quote": "begirt",
+      "anchor": "l140",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Encircles or surrounds.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a72",
+      "quote": "Iniquity",
+      "anchor": "l143",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Wickedness or injustice.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a73",
+      "quote": "usurp",
+      "anchor": "l143",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Seize a position or power without right.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a74",
+      "quote": "execrable",
+      "anchor": "l145",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Deserving condemnation.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a75",
+      "quote": "defileth",
+      "anchor": "l147",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Defils.",
       "confidence": "certain",
       "spoiler": false
     }

@@ -2,6 +2,366 @@
   "chapter": "paradiso-10.json",
   "annotations": [
     {
+      "id": "a11",
+      "quote": "Whate’er",
+      "anchor": "l4",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Whatever.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a12",
+      "quote": "beholds",
+      "anchor": "l6",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Saw, see or look at.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a13",
+      "quote": "thy",
+      "anchor": "l8",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Your or yours, addressing one person.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a14",
+      "quote": "unto",
+      "anchor": "l8",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "To or towards.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a15",
+      "quote": "art",
+      "anchor": "l11",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A skill, craft or technique.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a16",
+      "quote": "doth",
+      "anchor": "l12",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Does.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a17",
+      "quote": "therefrom",
+      "anchor": "l12",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "From that.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a18",
+      "quote": "Behold",
+      "anchor": "l13",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Saw, see or look at.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a19",
+      "quote": "oblique",
+      "anchor": "l14",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Slanting or indirect.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a20",
+      "quote": "mundane",
+      "anchor": "l21",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Belonging to the earthly world.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a21",
+      "quote": "thou",
+      "anchor": "l24",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "You, when addressing one person.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a22",
+      "quote": "wouldst",
+      "anchor": "l24",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Would, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a23",
+      "quote": "jocund",
+      "anchor": "l24",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Cheerful and merry.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a24",
+      "quote": "thee",
+      "anchor": "l25",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "You, as the object of an action or preposition.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a25",
+      "quote": "henceforth",
+      "anchor": "l25",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "From this time on.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a26",
+      "quote": "diverteth",
+      "anchor": "l26",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Diverts.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a27",
+      "quote": "whereof",
+      "anchor": "l27",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Of which or about what.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a28",
+      "quote": "scribe",
+      "anchor": "l27",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Someone who writes or copies texts.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a29",
+      "quote": "ere",
+      "anchor": "l36",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Before.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a30",
+      "quote": "lucent",
+      "anchor": "l40",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Bright, shining or clear.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a31",
+      "quote": "wherein",
+      "anchor": "l41",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "In which or in what respect.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a32",
+      "quote": "o’er",
+      "anchor": "l48",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Over.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a33",
+      "quote": "begets",
+      "anchor": "l51",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Bring into existence or father a child.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a34",
+      "quote": "oblivion",
+      "anchor": "l60",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Forgetfulness.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a35",
+      "quote": "girt",
+      "anchor": "l67",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Encircle or fasten. A girdle is a belt.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a36",
+      "quote": "whence",
+      "anchor": "l70",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "From where or from what source.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a37",
+      "quote": "thither",
+      "anchor": "l74",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "To or towards that place.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a38",
+      "quote": "thence",
+      "anchor": "l75",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "From that place or time.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a39",
+      "quote": "steadfast",
+      "anchor": "l78",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Firm and unwavering.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a40",
+      "quote": "thereafter",
+      "anchor": "l84",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "After that.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a41",
+      "quote": "resplendent",
+      "anchor": "l85",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Brilliance or shining splendidly.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a42",
+      "quote": "vial",
+      "anchor": "l88",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A small bottle.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a43",
+      "quote": "Fain",
+      "anchor": "l91",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Gladly or willingly.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a44",
+      "quote": "garland",
+      "anchor": "l92",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A wreath of leaves or flowers.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a45",
+      "quote": "conducteth",
+      "anchor": "l95",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Conducts.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a46",
+      "quote": "strayeth",
+      "anchor": "l96",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Strays.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
       "id": "a0",
       "quote": "Albertus",
       "anchor": "l98",
@@ -22,12 +382,252 @@
       "spoiler": false
     },
     {
+      "id": "a9",
+      "quote": "Cologne",
+      "anchor": "l99",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "The city where Albert the Great taught and where Thomas Aquinas studied with him.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a47",
+      "quote": "garland",
+      "anchor": "l102",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A wreath of leaves or flowers.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a48",
+      "quote": "effulgence",
+      "anchor": "l103",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Brilliant radiance or shining brightly.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a6",
+      "quote": "Gratian",
+      "anchor": "l104",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "The compiler of the Decretum, a foundational collection of church law.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a49",
+      "quote": "e’en",
+      "anchor": "l107",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Even.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a50",
+      "quote": "seest",
+      "anchor": "l115",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "See.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a51",
+      "quote": "lustre",
+      "anchor": "l115",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Shine or brilliance.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a52",
+      "quote": "taper",
+      "anchor": "l115",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A slender candle.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a5",
+      "quote": "Augustine",
+      "anchor": "l120",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Augustine of Hippo, author of the Confessions and City of God.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a53",
+      "quote": "trainest",
+      "anchor": "l121",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Train, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a54",
+      "quote": "waitest",
+      "anchor": "l123",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Wait, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a55",
+      "quote": "therein",
+      "anchor": "l124",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "In that place or thing.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a56",
+      "quote": "listeneth",
+      "anchor": "l126",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Listens.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a57",
+      "quote": "’twas",
+      "anchor": "l127",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "It was.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a4",
+      "quote": "Cieldauro",
+      "anchor": "l128",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "San Pietro in Ciel d’Oro in Pavia, the burial place of Boethius, author of The Consolation of Philosophy.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
       "id": "a2",
       "quote": "Beda",
       "anchor": "l131",
       "placement": "inline",
       "type": "allusion",
       "note": "Bede, the English monk whose writings include a history of Christianity in England.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a7",
+      "quote": "Isidore",
+      "anchor": "l131",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Isidore of Seville, author of an encyclopedia of ancient and Christian learning.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a8",
+      "quote": "Richard",
+      "anchor": "l131",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Richard of Saint Victor, a twelfth-century theologian and writer on contemplation.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a58",
+      "quote": "returneth",
+      "anchor": "l133",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Returns.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a10",
+      "quote": "Sigier",
+      "anchor": "l136",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Siger of Brabant, a philosopher who taught in Paris on the Street of Straw. Thomas Aquinas opposed some of his views.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a3",
+      "quote": "Street of Straw",
+      "anchor": "l137",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "The Paris street where philosophy students attended lectures, named for the straw on which they sat.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a59",
+      "quote": "syllogize",
+      "anchor": "l138",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A deduction from two premises or to reason in this way.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a60",
+      "quote": "horologe",
+      "anchor": "l139",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A clock or timepiece.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a61",
+      "quote": "calleth",
+      "anchor": "l139",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Calls.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a63",
+      "quote": "beheld",
+      "anchor": "l145",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Saw, see or look at.",
       "confidence": "certain",
       "spoiler": false
     }

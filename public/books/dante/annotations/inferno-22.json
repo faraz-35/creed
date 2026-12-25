@@ -2,12 +2,232 @@
   "chapter": "inferno-22.json",
   "annotations": [
     {
+      "id": "a18",
+      "quote": "erewhile",
+      "anchor": "l1",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A little while ago.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a19",
+      "quote": "muster",
+      "anchor": "l2",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Gather or assemble.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a20",
+      "quote": "Vaunt",
+      "anchor": "l4",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Boast or praise loudly.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
       "id": "a0",
       "quote": "Aretines",
       "anchor": "l5",
       "placement": "inline",
       "type": "allusion",
       "note": "The citizens of Arezzo. Dante had military experience in the campaign against them in 1289.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a21",
+      "quote": "stricken",
+      "anchor": "l6",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Struck or afflicted.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a22",
+      "quote": "outlandish",
+      "anchor": "l9",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Foreign or strange.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a23",
+      "quote": "uncouth",
+      "anchor": "l10",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Strange or unfamiliar, sometimes rude.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a16",
+      "quote": "Bolgia",
+      "anchor": "l17",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "One ditch or pouch of Malebolge. The plural is bolge.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a24",
+      "quote": "therein",
+      "anchor": "l18",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "In that place or thing.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a25",
+      "quote": "mariners",
+      "anchor": "l20",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A sailor.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a26",
+      "quote": "brink",
+      "anchor": "l25",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "The very edge.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a5",
+      "quote": "Barbariccia",
+      "anchor": "l29",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Curly Beard, the captain of the ten devils guarding the pitch.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a27",
+      "quote": "doth",
+      "anchor": "l31",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Does.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a7",
+      "quote": "Graffiacan",
+      "anchor": "l34",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "A shortened form of Graffiacane, the clawing devil.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a10",
+      "quote": "Rubicante",
+      "anchor": "l40",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "The red-faced devil. His companions want him to skin the prisoner.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a28",
+      "quote": "thou",
+      "anchor": "l40",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "You, when addressing one person.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a29",
+      "quote": "Thy",
+      "anchor": "l41",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Your or yours, addressing one person.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a30",
+      "quote": "mayst",
+      "anchor": "l41",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "May, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a31",
+      "quote": "flay",
+      "anchor": "l41",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Strip the skin from.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a32",
+      "quote": "accursed",
+      "anchor": "l42",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Under a curse or condemned.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a33",
+      "quote": "canst",
+      "anchor": "l43",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Can, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a34",
+      "quote": "wight",
+      "anchor": "l44",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A person or living creature.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a35",
+      "quote": "whence",
+      "anchor": "l47",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "From where or from what source.",
       "confidence": "certain",
       "spoiler": false
     },
@@ -22,6 +242,186 @@
       "spoiler": false
     },
     {
+      "id": "a36",
+      "quote": "borne",
+      "anchor": "l50",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Carried or endured.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a37",
+      "quote": "ribald",
+      "anchor": "l50",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Coarse or indecent.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a38",
+      "quote": "knave",
+      "anchor": "l50",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A dishonest fellow or a servant.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a12",
+      "quote": "Thibault",
+      "anchor": "l52",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Theobald II of Navarre, who died returning from the crusade of 1270.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a39",
+      "quote": "barratry",
+      "anchor": "l53",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "An official who sells public favours. Barratry is corruption in office.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a13",
+      "quote": "Ciriatto",
+      "anchor": "l55",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "The devil with the boar’s tusks.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a40",
+      "quote": "ye",
+      "anchor": "l60",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "You, originally plural.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a41",
+      "quote": "enfork",
+      "anchor": "l60",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Catch between prongs.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a42",
+      "quote": "Knowest",
+      "anchor": "l65",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Know.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a43",
+      "quote": "Latian",
+      "anchor": "l65",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Italian, from the Latin name for the region of Rome.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a11",
+      "quote": "Libicocco",
+      "anchor": "l70",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "A member of the escort named in the preceding canto. His name suggests hot winds.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a44",
+      "quote": "borne",
+      "anchor": "l70",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Carried or endured.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a45",
+      "quote": "grapnel",
+      "anchor": "l71",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A small multi-hooked anchor.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a4",
+      "quote": "Draghignazzo",
+      "anchor": "l73",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "The dragon-like devil who wants to attack the prisoner’s legs.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a46",
+      "quote": "Eke",
+      "anchor": "l73",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Also, or to add to something.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a47",
+      "quote": "Conductor",
+      "anchor": "l78",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A guide or leader.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a48",
+      "quote": "sayest",
+      "anchor": "l80",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Says or say.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a49",
+      "quote": "hast",
+      "anchor": "l80",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Have, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
       "id": "a2",
       "quote": "Friar Gomita",
       "anchor": "l81",
@@ -32,12 +432,342 @@
       "spoiler": false
     },
     {
+      "id": "a15",
+      "quote": "Gallura",
+      "anchor": "l82",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "One of the four medieval districts of Sardinia. Its ruler Nino Visconti employed Friar Gomita.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a50",
+      "quote": "thereat",
+      "anchor": "l84",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "At that or in response to it.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a51",
+      "quote": "barrator",
+      "anchor": "l87",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "An official who sells public favours. Barratry is corruption in office.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a17",
+      "quote": "Zanche",
+      "anchor": "l88",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Michael Zanche, a Sardinian official associated with Logudoro. His son-in-law Branca d’Oria was accused of murdering him.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a14",
+      "quote": "Logodoro",
+      "anchor": "l89",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Logudoro, a district of northern Sardinia associated with Michael Zanche.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a52",
+      "quote": "Lest",
+      "anchor": "l93",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "For fear that or to prevent something.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a8",
+      "quote": "Farfarello",
+      "anchor": "l94",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "A devil with a traditional name for a mischievous spirit.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a53",
+      "quote": "stricken",
+      "anchor": "l98",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Struck or afflicted.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a54",
+      "quote": "thereon",
+      "anchor": "l98",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "On that.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a55",
+      "quote": "Tuscans",
+      "anchor": "l99",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "From Tuscany, the Italian region containing Florence.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a6",
+      "quote": "Malebranche",
+      "anchor": "l100",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "The Evil Claws, the devils guarding the corrupt officials in the pitch.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a56",
+      "quote": "cunning",
+      "anchor": "l110",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Skill or cleverness, sometimes deceit.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
       "id": "a3",
       "quote": "Alichin",
       "anchor": "l112",
       "placement": "inline",
       "type": "allusion",
       "note": "One of the winged guards. His confidence that he can outfly a man on foot is the basis of the prisoner’s trick.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a57",
+      "quote": "Unto",
+      "anchor": "l113",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "To or towards.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a58",
+      "quote": "thee",
+      "anchor": "l114",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "You, as the object of an action or preposition.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a59",
+      "quote": "dost",
+      "anchor": "l117",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Do, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a60",
+      "quote": "countervail",
+      "anchor": "l117",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Offset or counterbalance.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a61",
+      "quote": "readest",
+      "anchor": "l118",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Read, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a62",
+      "quote": "shalt",
+      "anchor": "l118",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Shall, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a63",
+      "quote": "Whereat",
+      "anchor": "l124",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "At which or in response to which.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a64",
+      "quote": "art",
+      "anchor": "l126",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Are, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a65",
+      "quote": "o’ertakern",
+      "anchor": "l126",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Overtaken or overtook.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a66",
+      "quote": "availed",
+      "anchor": "l127",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Be of use or help.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a67",
+      "quote": "Outstrip",
+      "anchor": "l128",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Overtake or surpass.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a68",
+      "quote": "returneth",
+      "anchor": "l132",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Returns.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a9",
+      "quote": "Calcabrina",
+      "anchor": "l133",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "The winged guard who takes advantage of the prisoner’s escape to attack a fellow devil.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a69",
+      "quote": "barrator",
+      "anchor": "l136",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "An official who sells public favours. Barratry is corruption in office.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a70",
+      "quote": "sooth",
+      "anchor": "l139",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Truth. “In sooth” means “in truth.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a71",
+      "quote": "doughty",
+      "anchor": "l139",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Brave and formidable.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a72",
+      "quote": "sparhawk",
+      "anchor": "l139",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A sparrowhawk, a small bird of prey.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a73",
+      "quote": "clapperclaw",
+      "anchor": "l140",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Scratch or claw at someone.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a74",
+      "quote": "intercessor",
+      "anchor": "l142",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Someone who pleads on another’s behalf.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a75",
+      "quote": "naught",
+      "anchor": "l143",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Nothing.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a76",
+      "quote": "belimed",
+      "anchor": "l144",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Stuck fast in a sticky substance.",
       "confidence": "certain",
       "spoiler": false
     }

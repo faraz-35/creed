@@ -2,12 +2,172 @@
   "chapter": "inferno-25.json",
   "annotations": [
     {
+      "id": "a13",
+      "quote": "aloft",
+      "anchor": "l2",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Up in the air or high above.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a14",
+      "quote": "thee",
+      "anchor": "l3",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "You, as the object of an action or preposition.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a15",
+      "quote": "thou",
+      "anchor": "l6",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "You, when addressing one person.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a16",
+      "quote": "thy",
+      "anchor": "l12",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Your or yours, addressing one person.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a17",
+      "quote": "excellest",
+      "anchor": "l12",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Excel or surpass.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a18",
+      "quote": "spake",
+      "anchor": "l16",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Spoke.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a19",
+      "quote": "beheld",
+      "anchor": "l17",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Saw, see or look at.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a20",
+      "quote": "scoffer",
+      "anchor": "l18",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Mock or someone who mocks.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a21",
+      "quote": "countenance",
+      "anchor": "l21",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Face or expression. As a verb, allow.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a22",
+      "quote": "nape",
+      "anchor": "l22",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "The back of the neck.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
       "id": "a0",
       "quote": "Cacus",
       "anchor": "l25",
       "placement": "inline",
       "type": "allusion",
       "note": "In the Aeneid a fire-breathing robber who dragged stolen cattle backwards to disguise their tracks. Dante gives him a centaur’s body.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a6",
+      "quote": "Aventine",
+      "anchor": "l26",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "One of Rome’s seven hills. Cacus hid the cattle he stole from Hercules in a cave beneath it.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a23",
+      "quote": "oftentimes",
+      "anchor": "l27",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Often.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a24",
+      "quote": "Whereat",
+      "anchor": "l31",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "At which or in response to which.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a25",
+      "quote": "mace",
+      "anchor": "l32",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A heavy club or a staff of authority.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a26",
+      "quote": "peradventure",
+      "anchor": "l32",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Perhaps.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a27",
+      "quote": "wont",
+      "anchor": "l41",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Accustomed or customary.",
       "confidence": "certain",
       "spoiler": false
     },
@@ -22,6 +182,206 @@
       "spoiler": false
     },
     {
+      "id": "a28",
+      "quote": "Whence",
+      "anchor": "l44",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "From where or from what source.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a29",
+      "quote": "art",
+      "anchor": "l46",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Are, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a30",
+      "quote": "Behold",
+      "anchor": "l50",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Saw, see or look at.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a31",
+      "quote": "paunch",
+      "anchor": "l52",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "The belly.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a32",
+      "quote": "hindermost",
+      "anchor": "l55",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Farthest behind.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a33",
+      "quote": "barbs",
+      "anchor": "l58",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A backward-facing point that catches when pulled out.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a34",
+      "quote": "Unto",
+      "anchor": "l59",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "To or towards.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a35",
+      "quote": "E’en",
+      "anchor": "l64",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Even.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a36",
+      "quote": "proceedeth",
+      "anchor": "l64",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Proceeds.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a9",
+      "quote": "Agnello",
+      "anchor": "l68",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Agnello Brunelleschi, one of the Florentine thieves undergoing a transformation.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a37",
+      "quote": "changest",
+      "anchor": "l68",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Change, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a39",
+      "quote": "wherein",
+      "anchor": "l72",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "In which or in what respect.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a40",
+      "quote": "scourge",
+      "anchor": "l79",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A whip, punishment or cause of suffering.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a41",
+      "quote": "canicular",
+      "anchor": "l80",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Relating to the Dog Star, Sirius, or the hottest days of summer.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a42",
+      "quote": "appeareth",
+      "anchor": "l81",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Appears.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a43",
+      "quote": "Livid",
+      "anchor": "l84",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Bluish or bruised in colour, or furious.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a45",
+      "quote": "aliment",
+      "anchor": "l86",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Food or nourishment.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a46",
+      "quote": "naught",
+      "anchor": "l88",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Nothing.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a47",
+      "quote": "Nay",
+      "anchor": "l89",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "No, or a correction of what was just said.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a48",
+      "quote": "assailed",
+      "anchor": "l90",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Attacked or pressed hard.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
       "id": "a2",
       "quote": "Lucan",
       "anchor": "l94",
@@ -32,12 +392,262 @@
       "spoiler": false
     },
     {
+      "id": "a49",
+      "quote": "Henceforth",
+      "anchor": "l94",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "From this time on.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a5",
+      "quote": "Nassidius",
+      "anchor": "l95",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Nasidius, the soldier whose body swells until his armour bursts in Lucan’s account.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a7",
+      "quote": "Sabellus",
+      "anchor": "l95",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "In Lucan’s Civil War a snakebite dissolves this soldier’s body while another victim swells up.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
       "id": "a3",
       "quote": "Ovid",
       "anchor": "l97",
       "placement": "inline",
       "type": "allusion",
       "note": "The Metamorphoses supplies the changes of Cadmus into a serpent and Arethusa into a spring. Here two creatures exchange forms simultaneously.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a8",
+      "quote": "Arethusa",
+      "anchor": "l97",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "A nymph transformed into a spring to escape the river god Alpheus.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a11",
+      "quote": "Cadmus",
+      "anchor": "l97",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "The founder of Thebes became a serpent in Ovid’s Metamorphoses.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a50",
+      "quote": "cleft",
+      "anchor": "l104",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A split or opening.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a51",
+      "quote": "eke",
+      "anchor": "l105",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Also, or to add to something.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a52",
+      "quote": "juncture",
+      "anchor": "l107",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A particular point in events.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a53",
+      "quote": "cloven",
+      "anchor": "l109",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Split in two.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a54",
+      "quote": "Thereafter",
+      "anchor": "l115",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "After that.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a55",
+      "quote": "hind",
+      "anchor": "l115",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A female deer, a farm worker or the rear part.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a56",
+      "quote": "wretch",
+      "anchor": "l117",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A miserable or contemptible person.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a57",
+      "quote": "uprose",
+      "anchor": "l121",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Risen or rose up.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a58",
+      "quote": "tow’rds",
+      "anchor": "l124",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Towards.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a59",
+      "quote": "thither",
+      "anchor": "l125",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "To or towards that place.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a60",
+      "quote": "befitting",
+      "anchor": "l129",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Is proper or suitable for.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a61",
+      "quote": "prostrate",
+      "anchor": "l130",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Lying face down, often in worship.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a62",
+      "quote": "cleft",
+      "anchor": "l134",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A split or opening.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a12",
+      "quote": "Buoso",
+      "anchor": "l140",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "A Florentine thief, usually identified with the Donati or Abati family.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a64",
+      "quote": "ballast",
+      "anchor": "l142",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Weight placed low in a ship to steady it.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a65",
+      "quote": "aught",
+      "anchor": "l144",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Anything.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a66",
+      "quote": "dismayed",
+      "anchor": "l146",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Alarmed or discouraged.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a4",
+      "quote": "Sciancato",
+      "anchor": "l148",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "A nickname meaning lame or crippled. Puccio is the one who keeps his original shape.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a10",
+      "quote": "Gaville",
+      "anchor": "l151",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "A village whose inhabitants killed Francesco Cavalcanti, the thief identified indirectly here.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a67",
+      "quote": "weepest",
+      "anchor": "l151",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Weep, with “thou.”",
       "confidence": "certain",
       "spoiler": false
     }

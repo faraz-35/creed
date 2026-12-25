@@ -2,12 +2,442 @@
   "chapter": "inferno-12.json",
   "annotations": [
     {
+      "id": "a17",
+      "quote": "shun",
+      "anchor": "l3",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Deliberately avoid.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a14",
+      "quote": "Adige",
+      "anchor": "l5",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "The river flowing through the Alps past Trent. A landslide above it supplies the image of the broken slope.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a18",
+      "quote": "Smote",
+      "anchor": "l5",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Struck or afflicted.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a19",
+      "quote": "Unto",
+      "anchor": "l8",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "To or towards.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a20",
+      "quote": "’twould",
+      "anchor": "l9",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "It would.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a21",
+      "quote": "ravine",
+      "anchor": "l10",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A deep, narrow valley.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a22",
+      "quote": "chasm",
+      "anchor": "l11",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A deep gap or cleft.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a23",
+      "quote": "infamy",
+      "anchor": "l12",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Disgrace or a reputation for wrongdoing.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a24",
+      "quote": "beheld",
+      "anchor": "l14",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Saw, see or look at.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a25",
+      "quote": "Sage",
+      "anchor": "l16",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A wise person, often Virgil in this poem.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a26",
+      "quote": "Peradventure",
+      "anchor": "l16",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Perhaps.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a16",
+      "quote": "Duke",
+      "anchor": "l17",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Theseus, the Athenian hero who killed the Minotaur with Ariadne’s help.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a27",
+      "quote": "Thou",
+      "anchor": "l17",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "You, when addressing one person.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a28",
+      "quote": "think’st",
+      "anchor": "l17",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Think.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a29",
+      "quote": "thee",
+      "anchor": "l18",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "You, as the object of an action or preposition.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a30",
+      "quote": "cometh",
+      "anchor": "l19",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Comes.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a31",
+      "quote": "thy",
+      "anchor": "l20",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Your or yours, addressing one person.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a32",
+      "quote": "behold",
+      "anchor": "l21",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Saw, see or look at.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
       "id": "a0",
       "quote": "Minotaur",
       "anchor": "l25",
       "placement": "inline",
       "type": "allusion",
       "note": "The bull-headed monster of the Cretan labyrinth. The Duke of Athens is Theseus, who killed him with help from Ariadne.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a34",
+      "quote": "wroth",
+      "anchor": "l27",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Angry.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a35",
+      "quote": "shouldst",
+      "anchor": "l27",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Should, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a36",
+      "quote": "o’er",
+      "anchor": "l28",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Over.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a37",
+      "quote": "oftentimes",
+      "anchor": "l29",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Often.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a38",
+      "quote": "unwonted",
+      "anchor": "l30",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Unusual or unfamiliar.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a39",
+      "quote": "burden",
+      "anchor": "l30",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A load to carry.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a40",
+      "quote": "art",
+      "anchor": "l31",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Are, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a41",
+      "quote": "nether",
+      "anchor": "l35",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Lower or farther down.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a42",
+      "quote": "precipice",
+      "anchor": "l36",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A steep cliff or sudden drop.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a43",
+      "quote": "discern",
+      "anchor": "l37",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Perceive clearly or distinguish one thing from another.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a44",
+      "quote": "supernal",
+      "anchor": "l39",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Heavenly or from above.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a45",
+      "quote": "loathsome",
+      "anchor": "l40",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Repulsive.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a46",
+      "quote": "primeval",
+      "anchor": "l44",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "From the earliest times.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a47",
+      "quote": "crag",
+      "anchor": "l44",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A steep, rugged rock.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a48",
+      "quote": "thine",
+      "anchor": "l46",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Your or yours, addressing one person.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a49",
+      "quote": "draweth",
+      "anchor": "l46",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Draws.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a3",
+      "quote": "blood",
+      "anchor": "l47",
+      "placement": "inline",
+      "type": "idea",
+      "note": "Those who shed the blood of others are immersed to different depths according to the extent of their violence.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a50",
+      "quote": "Whoe’er",
+      "anchor": "l48",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Whoever.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a51",
+      "quote": "doth",
+      "anchor": "l48",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Does.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a52",
+      "quote": "cupidity",
+      "anchor": "l49",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Greed for possessions or riches.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a53",
+      "quote": "wrath",
+      "anchor": "l49",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Intense anger.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a54",
+      "quote": "Conformable",
+      "anchor": "l54",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "In agreement or suited to something.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a55",
+      "quote": "Beholding",
+      "anchor": "l58",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Saw, see or look at.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a56",
+      "quote": "afar",
+      "anchor": "l61",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "At or from a distance.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a57",
+      "quote": "ye",
+      "anchor": "l62",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "You, originally plural.",
       "confidence": "certain",
       "spoiler": false
     },
@@ -32,12 +462,302 @@
       "spoiler": false
     },
     {
-      "id": "a3",
-      "quote": "blood",
-      "anchor": "l47",
+      "id": "a7",
+      "quote": "Dejanira",
+      "anchor": "l68",
       "placement": "inline",
-      "type": "idea",
-      "note": "Those who shed the blood of others are immersed to different depths according to the extent of their violence.",
+      "type": "allusion",
+      "note": "Deianira, wife of Hercules. Nessus gave her his poisoned blood, claiming it would preserve her husband’s love.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a6",
+      "quote": "Achilles",
+      "anchor": "l71",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "The Greek warrior of the Iliad. Medieval accounts describe his death through a plot involving love for the Trojan princess Polyxena.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a10",
+      "quote": "Pholus",
+      "anchor": "l72",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "A centaur remembered for the fight that erupted when he opened a jar of wine for Hercules.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a58",
+      "quote": "moveth",
+      "anchor": "l81",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Moves.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a59",
+      "quote": "whate’er",
+      "anchor": "l81",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Whatever.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a60",
+      "quote": "wont",
+      "anchor": "l82",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Accustomed or customary.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a61",
+      "quote": "behoves",
+      "anchor": "l86",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Was or is necessary, proper or fitting.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a62",
+      "quote": "escort",
+      "anchor": "l100",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A guide or companion who goes with someone.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a63",
+      "quote": "brink",
+      "anchor": "l101",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "The very edge.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a64",
+      "quote": "vermilion",
+      "anchor": "l101",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Bright red.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a65",
+      "quote": "Wherein",
+      "anchor": "l102",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "In which or in what respect.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a66",
+      "quote": "lament",
+      "anchor": "l106",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "To mourn or an expression of grief.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a67",
+      "quote": "pitiless",
+      "anchor": "l106",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Without mercy.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a4",
+      "quote": "Alexander",
+      "anchor": "l107",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Probably Alexander the Great, though some commentators identify a tyrant of Thessaly with the same name.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a5",
+      "quote": "Dionysius",
+      "anchor": "l107",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "The tyrant of Syracuse in Sicily, remembered for his cruelty.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a8",
+      "quote": "Azzolin",
+      "anchor": "l110",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Ezzelino III da Romano, a thirteenth-century lord notorious for violence in northern Italy.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a15",
+      "quote": "Esti",
+      "anchor": "l111",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Obizzo II of Este, lord of Ferrara. Dante repeats a report that his son killed him.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a68",
+      "quote": "slain",
+      "anchor": "l112",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Killed or kill.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a69",
+      "quote": "shade",
+      "anchor": "l118",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A spirit of the dead, or a shadow.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a70",
+      "quote": "cleft",
+      "anchor": "l119",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A split or opening.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a71",
+      "quote": "asunder",
+      "anchor": "l119",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Apart, into separate pieces.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a72",
+      "quote": "bosom",
+      "anchor": "l119",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Chest or heart.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a73",
+      "quote": "beholdest",
+      "anchor": "l127",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "See or look upon.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a74",
+      "quote": "behoveth",
+      "anchor": "l132",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Was or is necessary, proper or fitting.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a75",
+      "quote": "tyranny",
+      "anchor": "l132",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Oppressive rule or an oppressive ruler.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a13",
+      "quote": "Attila",
+      "anchor": "l134",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "The fifth-century ruler of the Huns, remembered in Italy as a devastating invader.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a76",
+      "quote": "scourge",
+      "anchor": "l134",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A whip, punishment or cause of suffering.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a9",
+      "quote": "Pyrrhus",
+      "anchor": "l135",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Probably Achilles’ son Neoptolemus, the killer of Priam. Some readers identify the later king of Epirus.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a11",
+      "quote": "Sextus",
+      "anchor": "l135",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Often identified as Sextus Pompey, whose naval warfare disrupted Roman shipping.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a12",
+      "quote": "Rinier",
+      "anchor": "l137",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Rinieri da Corneto and Rinieri Pazzo were notorious highway robbers.",
       "confidence": "certain",
       "spoiler": false
     }

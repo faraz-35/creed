@@ -2,12 +2,382 @@
   "chapter": "purgatorio-11.json",
   "annotations": [
     {
-      "id": "a0",
-      "quote": "Salvani",
-      "anchor": "l121",
+      "id": "a12",
+      "quote": "thou",
+      "anchor": "l1",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "You, when addressing one person.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a13",
+      "quote": "dwellest",
+      "anchor": "l1",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Dwell.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a14",
+      "quote": "bearest",
+      "anchor": "l3",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Bear, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a15",
+      "quote": "thy",
+      "anchor": "l4",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Your or yours, addressing one person.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a16",
+      "quote": "thine",
+      "anchor": "l4",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Your or yours, addressing one person.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a17",
+      "quote": "befitting",
+      "anchor": "l5",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Is proper or suitable for.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a18",
+      "quote": "effluence",
+      "anchor": "l6",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Something flowing out.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a19",
+      "quote": "unto",
+      "anchor": "l7",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "To or towards.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a20",
+      "quote": "dominion",
+      "anchor": "l7",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Rule or territory under a ruler.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a21",
+      "quote": "intellect",
+      "anchor": "l9",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "The faculty of understanding or reasoning.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a5",
+      "quote": "Hosanna",
+      "anchor": "l11",
       "placement": "inline",
       "type": "allusion",
-      "note": "A powerful Sienese leader who humbled himself by publicly begging for a friend’s ransom. That act explains his early admission to the terrace.",
+      "note": "A cry of praise originally meaning “save us,” heard at Christ’s entry into Jerusalem.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a22",
+      "quote": "thee",
+      "anchor": "l11",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "You, as the object of an action or preposition.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a23",
+      "quote": "manna",
+      "anchor": "l13",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Food miraculously provided to the Israelites in the wilderness.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a24",
+      "quote": "Withouten",
+      "anchor": "l14",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Without.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a25",
+      "quote": "Benignly",
+      "anchor": "l18",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Kind, gracious or benevolent.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a26",
+      "quote": "o’ercome",
+      "anchor": "l19",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Overcame or overcome.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a27",
+      "quote": "furtherance",
+      "anchor": "l25",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Help in advancing a purpose.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a28",
+      "quote": "shades",
+      "anchor": "l26",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A spirit of the dead, or a shadow.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a29",
+      "quote": "cornice",
+      "anchor": "l29",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A projecting ledge.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a30",
+      "quote": "disburden",
+      "anchor": "l37",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Relieve of a burden.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a31",
+      "quote": "ye",
+      "anchor": "l38",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "You, originally plural.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a32",
+      "quote": "tow’rd",
+      "anchor": "l40",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Towards.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a33",
+      "quote": "cometh",
+      "anchor": "l43",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Comes.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a34",
+      "quote": "burden",
+      "anchor": "l43",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A load to carry.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a11",
+      "quote": "Adam",
+      "anchor": "l44",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "The first human being in Genesis. Dante often uses his name for humanity as a whole.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a35",
+      "quote": "wherewith",
+      "anchor": "l44",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "With which or by what means.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a36",
+      "quote": "chary",
+      "anchor": "l45",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Cautious or sparing.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a37",
+      "quote": "doth",
+      "anchor": "l53",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Does.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a38",
+      "quote": "subjugate",
+      "anchor": "l53",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Bring under control by force.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a39",
+      "quote": "Whence",
+      "anchor": "l54",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "From where or from what source.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a40",
+      "quote": "visage",
+      "anchor": "l54",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A face or facial expression.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a41",
+      "quote": "burden",
+      "anchor": "l57",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A load to carry.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a42",
+      "quote": "Latian",
+      "anchor": "l58",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Italian, from the Latin name for the region of Rome.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a43",
+      "quote": "Tuscan",
+      "anchor": "l58",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "From Tuscany, the Italian region containing Florence.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a4",
+      "quote": "Aldobrandeschi",
+      "anchor": "l59",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "The noble family of Omberto, once powerful in the Tuscan Maremma.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a44",
+      "quote": "scorn",
+      "anchor": "l64",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Contempt or to treat with contempt.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a45",
+      "quote": "therefor",
+      "anchor": "l65",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "For that or in exchange for it.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a46",
+      "quote": "Sienese",
+      "anchor": "l65",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A person from Siena or belonging to Siena.",
       "confidence": "certain",
       "spoiler": false
     },
@@ -22,6 +392,56 @@
       "spoiler": false
     },
     {
+      "id": "a47",
+      "quote": "kith",
+      "anchor": "l68",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Acquaintances and relatives respectively.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a48",
+      "quote": "kin",
+      "anchor": "l68",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Acquaintances and relatives respectively.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a49",
+      "quote": "adversity",
+      "anchor": "l69",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Hardship or misfortune.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a50",
+      "quote": "burden",
+      "anchor": "l70",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A load to carry.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a51",
+      "quote": "countenance",
+      "anchor": "l73",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Face or expression. As a verb, allow.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
       "id": "a2",
       "quote": "Oderisi",
       "anchor": "l79",
@@ -32,12 +452,292 @@
       "spoiler": false
     },
     {
+      "id": "a52",
+      "quote": "art",
+      "anchor": "l79",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Are, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a10",
+      "quote": "Paris",
+      "anchor": "l81",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "The French centre of manuscript illumination. Oderisi describes his craft by its French name.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a8",
+      "quote": "Franco",
+      "anchor": "l83",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Franco Bolognese, the manuscript painter whose work Oderisi now praises above his own.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a53",
+      "quote": "Bolognese",
+      "anchor": "l83",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A person from Bologna or belonging to Bologna.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a54",
+      "quote": "sooth",
+      "anchor": "l85",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Truth. “In sooth” means “in truth.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a55",
+      "quote": "forfeiture",
+      "anchor": "l88",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Loss of something as a penalty.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a6",
+      "quote": "Cimabue",
+      "anchor": "l94",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "A Florentine painter whose prestige Oderisi says has been eclipsed by Giotto.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
       "id": "a3",
       "quote": "Giotto",
       "anchor": "l95",
       "placement": "inline",
       "type": "allusion",
       "note": "A painter whose fame displaced Cimabue’s. The two Guidos are usually read as the poets Guinicelli and Cavalcanti.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a56",
+      "quote": "perchance",
+      "anchor": "l98",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Perhaps.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a57",
+      "quote": "Naught",
+      "anchor": "l100",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Nothing.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a58",
+      "quote": "mundane",
+      "anchor": "l100",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Belonging to the earthly world.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a59",
+      "quote": "shalt",
+      "anchor": "l103",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Shall, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a60",
+      "quote": "hadst",
+      "anchor": "l104",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Had, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a61",
+      "quote": "pappo",
+      "anchor": "l105",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A child’s word for food, like “bread” or “pap.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a62",
+      "quote": "dindi",
+      "anchor": "l105",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A childish word for money.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a63",
+      "quote": "Ere",
+      "anchor": "l106",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Before.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a64",
+      "quote": "Florentine",
+      "anchor": "l113",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A person from Florence or belonging to Florence.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a65",
+      "quote": "assuagest",
+      "anchor": "l119",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Ease or relieve pain.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a66",
+      "quote": "spakest",
+      "anchor": "l120",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Spoke, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a0",
+      "quote": "Salvani",
+      "anchor": "l121",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "A powerful Sienese leader who humbled himself by publicly begging for a friend’s ransom. That act explains his early admission to the terrace.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a67",
+      "quote": "goeth",
+      "anchor": "l124",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Goes.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a68",
+      "quote": "E’er",
+      "anchor": "l125",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Ever.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a69",
+      "quote": "verge",
+      "anchor": "l128",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "An edge or boundary.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a70",
+      "quote": "hither",
+      "anchor": "l129",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "To or towards this place.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a71",
+      "quote": "orison",
+      "anchor": "l130",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A prayer.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a72",
+      "quote": "bestead",
+      "anchor": "l130",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Placed in a particular situation, often a difficult one.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a9",
+      "quote": "Campo",
+      "anchor": "l134",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "The square in Siena where Provenzan Salvani humbled himself to raise a ransom.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a7",
+      "quote": "Charles",
+      "anchor": "l137",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Charles of Anjou held Provenzano’s friend prisoner. The ransom brought the proud nobleman into Siena’s public square to beg.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a73",
+      "quote": "canst",
+      "anchor": "l141",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Can, with “thou.”",
       "confidence": "certain",
       "spoiler": false
     }

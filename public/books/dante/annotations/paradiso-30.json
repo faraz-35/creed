@@ -2,12 +2,212 @@
   "chapter": "paradiso-30.json",
   "annotations": [
     {
-      "id": "a0",
-      "quote": "Primal Motion",
-      "anchor": "l107",
+      "id": "a7",
+      "quote": "Perchance",
+      "anchor": "l1",
       "placement": "inline",
-      "type": "idea",
-      "note": "The outermost revolving heaven. Passing beyond it means leaving the region measured by movement and time.",
+      "type": "vocab",
+      "note": "Perhaps.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a8",
+      "quote": "handmaid",
+      "anchor": "l8",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A female servant or attendant.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a9",
+      "quote": "Whereat",
+      "anchor": "l14",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "At which or in response to which.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a10",
+      "quote": "hitherto",
+      "anchor": "l16",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Up to this point.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a11",
+      "quote": "Scant",
+      "anchor": "l18",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Barely sufficient or limited.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a12",
+      "quote": "beheld",
+      "anchor": "l19",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Saw, see or look at.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a13",
+      "quote": "O’ercome",
+      "anchor": "l24",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Overcame or overcome.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a14",
+      "quote": "depriveth",
+      "anchor": "l27",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Deprives.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a16",
+      "quote": "ne’er",
+      "anchor": "l30",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Never.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a17",
+      "quote": "perforce",
+      "anchor": "l31",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Of necessity, by force of circumstances.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a18",
+      "quote": "desist",
+      "anchor": "l31",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Stop doing something.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a19",
+      "quote": "uttermost",
+      "anchor": "l33",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Farthest or greatest.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a20",
+      "quote": "arduous",
+      "anchor": "l36",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Requiring great effort.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a21",
+      "quote": "replete",
+      "anchor": "l40",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Filled or fully supplied.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a22",
+      "quote": "replete",
+      "anchor": "l41",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Filled or fully supplied.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a23",
+      "quote": "transcendeth",
+      "anchor": "l42",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Transcends.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a24",
+      "quote": "shalt",
+      "anchor": "l43",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Shall, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a25",
+      "quote": "thou",
+      "anchor": "l43",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "You, when addressing one person.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a26",
+      "quote": "swathed",
+      "anchor": "l50",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Wrap tightly in cloth.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a27",
+      "quote": "effulgence",
+      "anchor": "l51",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Brilliant radiance or shining brightly.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a28",
+      "quote": "quieteth",
+      "anchor": "l52",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Quiets.",
       "confidence": "certain",
       "spoiler": false
     },
@@ -22,12 +222,432 @@
       "spoiler": false
     },
     {
+      "id": "a29",
+      "quote": "Fulvid",
+      "anchor": "l62",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Tawny or yellowish brown.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a30",
+      "quote": "effulgence",
+      "anchor": "l62",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Brilliant radiance or shining brightly.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a31",
+      "quote": "’twixt",
+      "anchor": "l62",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Between.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a32",
+      "quote": "unto",
+      "anchor": "l66",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "To or towards.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a33",
+      "quote": "inebriate",
+      "anchor": "l67",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Intoxicate or intoxication.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a34",
+      "quote": "thee",
+      "anchor": "l70",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "You, as the object of an action or preposition.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a35",
+      "quote": "intelligence",
+      "anchor": "l71",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "In the celestial spheres, an immaterial being that moves a heaven.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a36",
+      "quote": "seest",
+      "anchor": "l71",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "See.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a37",
+      "quote": "Pleaseth",
+      "anchor": "l72",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Pleases.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a38",
+      "quote": "behoves",
+      "anchor": "l73",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Was or is necessary, proper or fitting.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a39",
+      "quote": "herbage",
+      "anchor": "l77",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Grass and other green plants.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a40",
+      "quote": "thy",
+      "anchor": "l80",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Your or yours, addressing one person.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a41",
+      "quote": "hast",
+      "anchor": "l81",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Have, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a42",
+      "quote": "therein",
+      "anchor": "l87",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "In that place or thing.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a43",
+      "quote": "penthouse",
+      "anchor": "l88",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A projecting roof or shelter.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a44",
+      "quote": "forthwith",
+      "anchor": "l89",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Immediately.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a45",
+      "quote": "divest",
+      "anchor": "l92",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Strip away or remove.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a46",
+      "quote": "semblance",
+      "anchor": "l93",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "An outward appearance or likeness.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a47",
+      "quote": "beholding",
+      "anchor": "l102",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Saw, see or look at.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a48",
+      "quote": "girdle",
+      "anchor": "l105",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Encircle or fasten. A girdle is a belt.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a49",
+      "quote": "semblance",
+      "anchor": "l106",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "An outward appearance or likeness.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a0",
+      "quote": "Primal Motion",
+      "anchor": "l107",
+      "placement": "inline",
+      "type": "idea",
+      "note": "The outermost revolving heaven. Passing beyond it means leaving the region measured by movement and time.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a50",
+      "quote": "therefrom",
+      "anchor": "l108",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "From that.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a51",
+      "quote": "verdure",
+      "anchor": "l111",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Green with vegetation or green foliage.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a52",
+      "quote": "aloft",
+      "anchor": "l112",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Up in the air or high above.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a53",
+      "quote": "amplitude",
+      "anchor": "l116",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Breadth, size or extent.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
       "id": "a2",
       "quote": "Rose",
       "anchor": "l117",
       "placement": "inline",
       "type": "idea",
       "note": "The seats of the blessed rise in rows like petals around a luminous centre.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a54",
+      "quote": "doth",
+      "anchor": "l122",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Does.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a55",
+      "quote": "naught",
+      "anchor": "l123",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Nothing.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a56",
+      "quote": "ever-vernal",
+      "anchor": "l126",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Always in spring.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a57",
+      "quote": "fain",
+      "anchor": "l127",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Gladly or willingly.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a58",
+      "quote": "Behold",
+      "anchor": "l128",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Saw, see or look at.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a60",
+      "quote": "circuit",
+      "anchor": "l130",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A journey around something or a complete turn.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a62",
+      "quote": "henceforward",
+      "anchor": "l132",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "From now on.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a63",
+      "quote": "whereon",
+      "anchor": "l133",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "On which.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a64",
+      "quote": "thine",
+      "anchor": "l133",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Your or yours, addressing one person.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a65",
+      "quote": "suppest",
+      "anchor": "l135",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Eat supper.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a4",
+      "quote": "Augustus",
+      "anchor": "l136",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "An imperial title. The seat reserved for Henry VII anticipates his death and arrival in the rose.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a6",
+      "quote": "Henry",
+      "anchor": "l137",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Henry VII, the emperor Dante hoped would restore order in Italy. He died in 1313.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a66",
+      "quote": "ere",
+      "anchor": "l138",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Before.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a67",
+      "quote": "covert",
+      "anchor": "l143",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Hidden or a shelter.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a3",
+      "quote": "Simon Magus",
+      "anchor": "l147",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "In Acts 8 Simon offered money for spiritual power. His name gives the crime of simony its name.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a5",
+      "quote": "Alagna",
+      "anchor": "l148",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Anagni, birthplace of Boniface VIII. Dante predicts that Clement V will displace him among the simoniacs.",
       "confidence": "certain",
       "spoiler": false
     }

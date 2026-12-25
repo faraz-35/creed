@@ -2,22 +2,282 @@
   "chapter": "paradiso-33.json",
   "annotations": [
     {
-      "id": "a0",
-      "quote": "image to the circle",
-      "anchor": "l137",
-      "placement": "inline",
-      "type": "allusion",
-      "note": "A human likeness appears within the divine circle. The challenge of seeing how the two fit expresses the mystery of the Incarnation.",
-      "confidence": "certain",
-      "spoiler": false
-    },
-    {
       "id": "a1",
       "quote": "Mother",
       "anchor": "l1",
       "placement": "inline",
       "type": "idea",
       "note": "Bernard addresses Mary as both mother and daughter of her son. In Christian doctrine the child she bore is also her creator.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a10",
+      "quote": "Thou",
+      "anchor": "l1",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "You, when addressing one person.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a11",
+      "quote": "thy",
+      "anchor": "l1",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Your or yours, addressing one person.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a12",
+      "quote": "art",
+      "anchor": "l4",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Are, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a13",
+      "quote": "disdain",
+      "anchor": "l6",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Contempt or to regard as beneath consideration.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a14",
+      "quote": "unto",
+      "anchor": "l10",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "To or towards.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a15",
+      "quote": "thee",
+      "anchor": "l14",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "You, as the object of an action or preposition.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a16",
+      "quote": "benignity",
+      "anchor": "l16",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Kind, gracious or benevolent.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a17",
+      "quote": "succour",
+      "anchor": "l16",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Aid or relief in distress.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a18",
+      "quote": "asketh",
+      "anchor": "l17",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Asks.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a19",
+      "quote": "oftentimes",
+      "anchor": "l17",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Often.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a20",
+      "quote": "Forerunneth",
+      "anchor": "l18",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Comes before.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a21",
+      "quote": "Whate’er",
+      "anchor": "l21",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Whatever.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a22",
+      "quote": "doth",
+      "anchor": "l22",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Does.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a23",
+      "quote": "Supplicate",
+      "anchor": "l25",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Beg humbly.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a24",
+      "quote": "uttermost",
+      "anchor": "l27",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Farthest or greatest.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a25",
+      "quote": "salvation",
+      "anchor": "l27",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Deliverance from sin and its consequences.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a26",
+      "quote": "Proffer",
+      "anchor": "l30",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Offer or present.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a27",
+      "quote": "wouldst",
+      "anchor": "l31",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Would, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a28",
+      "quote": "canst",
+      "anchor": "l34",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Can, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a29",
+      "quote": "Whate’er",
+      "anchor": "l35",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Whatever.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a30",
+      "quote": "wilt",
+      "anchor": "l35",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Will, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a31",
+      "quote": "mayst",
+      "anchor": "l35",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "May, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a32",
+      "quote": "devout",
+      "anchor": "l42",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Deeply religious.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a33",
+      "quote": "ardour",
+      "anchor": "l48",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Intense eagerness or passion.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a34",
+      "quote": "beckoning",
+      "anchor": "l49",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Signalled by a gesture to come closer.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a35",
+      "quote": "seeth",
+      "anchor": "l58",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Sees.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a36",
+      "quote": "distilleth",
+      "anchor": "l62",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Distils or falls in drops.",
       "confidence": "certain",
       "spoiler": false
     },
@@ -32,6 +292,196 @@
       "spoiler": false
     },
     {
+      "id": "a37",
+      "quote": "dost",
+      "anchor": "l67",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Do, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a38",
+      "quote": "didst",
+      "anchor": "l69",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Did, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a39",
+      "quote": "puissance",
+      "anchor": "l70",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Power or might.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a40",
+      "quote": "bequeath",
+      "anchor": "l72",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Pass on by will or leave to a successor.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a41",
+      "quote": "therein",
+      "anchor": "l84",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "In that place or thing.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a42",
+      "quote": "Substance",
+      "anchor": "l88",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "In medieval philosophy, a thing that exists in its own right, underlying its properties.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a43",
+      "quote": "accident",
+      "anchor": "l88",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A property that can change while the thing itself remains the same. Also an unexpected event.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a44",
+      "quote": "lethargy",
+      "anchor": "l94",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Sluggishness or deep weariness.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a45",
+      "quote": "emprise",
+      "anchor": "l95",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A bold undertaking.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a6",
+      "quote": "Neptune",
+      "anchor": "l96",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "The Roman god of the sea, imagined watching the shadow of the first ship from below.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a8",
+      "quote": "Argo",
+      "anchor": "l96",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Jason’s ship, traditionally the first to sail the sea. Its novelty gives a scale for the wonder of the vision.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a46",
+      "quote": "shade",
+      "anchor": "l96",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A spirit of the dead, or a shadow.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a47",
+      "quote": "Steadfast",
+      "anchor": "l98",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Firm and unwavering.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a48",
+      "quote": "enkindled",
+      "anchor": "l99",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Set alight or arouse.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a49",
+      "quote": "therefrom",
+      "anchor": "l101",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "From that.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a50",
+      "quote": "e’er",
+      "anchor": "l102",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Ever.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a51",
+      "quote": "henceforward",
+      "anchor": "l106",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "From now on.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a52",
+      "quote": "semblance",
+      "anchor": "l109",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "An outward appearance or likeness.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a53",
+      "quote": "subsistence",
+      "anchor": "l115",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Continued existence or means of living.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
       "id": "a3",
       "quote": "three circles",
       "anchor": "l116",
@@ -42,12 +492,152 @@
       "spoiler": false
     },
     {
+      "id": "a9",
+      "quote": "Iris",
+      "anchor": "l119",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "The rainbow. One circle of light appears reflected from another like a second rainbow.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a54",
+      "quote": "conceit",
+      "anchor": "l122",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A thought, image or conception. It can also mean excessive self-regard.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a7",
+      "quote": "Eterne",
+      "anchor": "l124",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Eternal or everlasting.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a55",
+      "quote": "dwellest",
+      "anchor": "l124",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Dwell.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a56",
+      "quote": "knowest",
+      "anchor": "l125",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Know.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a57",
+      "quote": "lovest",
+      "anchor": "l126",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Love, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a58",
+      "quote": "smilest",
+      "anchor": "l126",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Smile.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a59",
+      "quote": "effigy",
+      "anchor": "l131",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A likeness or sculpted figure.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a60",
+      "quote": "Wherefore",
+      "anchor": "l132",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Why or for what reason.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a62",
+      "quote": "geometrician",
+      "anchor": "l133",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A person who studies geometry.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
       "id": "a4",
       "quote": "square the circle",
       "anchor": "l134",
       "placement": "inline",
       "type": "idea",
       "note": "The geometer trying to match a circle’s area with a square figures the mind trying to understand how humanity and divinity can coincide.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a63",
+      "quote": "apparition",
+      "anchor": "l136",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A figure that appears suddenly, often a spirit.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a0",
+      "quote": "image to the circle",
+      "anchor": "l137",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "A human likeness appears within the divine circle. The challenge of seeing how the two fit expresses the mystery of the Incarnation.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a64",
+      "quote": "smote",
+      "anchor": "l140",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Struck or afflicted.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a65",
+      "quote": "wherein",
+      "anchor": "l141",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "In which or in what respect.",
       "confidence": "certain",
       "spoiler": false
     },

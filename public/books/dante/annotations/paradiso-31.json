@@ -2,12 +2,122 @@
   "chapter": "paradiso-31.json",
   "annotations": [
     {
+      "id": "a6",
+      "quote": "doth",
+      "anchor": "l5",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Does.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a7",
+      "quote": "enamour",
+      "anchor": "l5",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Make someone fall in love or become captivated.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a8",
+      "quote": "thence",
+      "anchor": "l11",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "From that place or time.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a9",
+      "quote": "abideth",
+      "anchor": "l12",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Remain, wait or endure.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a10",
+      "quote": "unto",
+      "anchor": "l15",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "To or towards.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a11",
+      "quote": "ardour",
+      "anchor": "l17",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Intense eagerness or passion.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a12",
+      "quote": "’twixt",
+      "anchor": "l19",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Between.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a13",
+      "quote": "o’er",
+      "anchor": "l20",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Over.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a14",
+      "quote": "plenitude",
+      "anchor": "l20",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Fullness or abundance.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a15",
+      "quote": "naught",
+      "anchor": "l24",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Nothing.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
       "id": "a0",
       "quote": "Helice",
       "anchor": "l32",
       "placement": "inline",
       "type": "allusion",
       "note": "A name for the Great Bear. The northern constellation helps locate the distant observers in Dante’s comparison.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a16",
+      "quote": "Beholding",
+      "anchor": "l34",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Saw, see or look at.",
       "confidence": "certain",
       "spoiler": false
     },
@@ -22,12 +132,372 @@
       "spoiler": false
     },
     {
+      "id": "a17",
+      "quote": "delighteth",
+      "anchor": "l43",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Delights.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a18",
+      "quote": "hitherto",
+      "anchor": "l54",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Up to this point.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a19",
+      "quote": "benign",
+      "anchor": "l62",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Kind, gracious or benevolent.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a20",
+      "quote": "Whence",
+      "anchor": "l65",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "From where or from what source.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a21",
+      "quote": "thy",
+      "anchor": "l65",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Your or yours, addressing one person.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a22",
+      "quote": "hath",
+      "anchor": "l66",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Has.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a23",
+      "quote": "thou",
+      "anchor": "l67",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "You, when addressing one person.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a24",
+      "quote": "lookest",
+      "anchor": "l67",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Look, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a25",
+      "quote": "shalt",
+      "anchor": "l68",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Shall, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a26",
+      "quote": "behold",
+      "anchor": "l68",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Saw, see or look at.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a27",
+      "quote": "salvation",
+      "anchor": "l80",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Deliverance from sin and its consequences.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a28",
+      "quote": "didst",
+      "anchor": "l80",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Did, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a29",
+      "quote": "beheld",
+      "anchor": "l82",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Saw, see or look at.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a30",
+      "quote": "hast",
+      "anchor": "l85",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Have, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a31",
+      "quote": "Whereby",
+      "anchor": "l87",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "By which means.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a32",
+      "quote": "hadst",
+      "anchor": "l87",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Had, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a33",
+      "quote": "thee",
+      "anchor": "l90",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "You, as the object of an action or preposition.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a34",
+      "quote": "mayst",
+      "anchor": "l94",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "May, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a35",
+      "quote": "Whereunto",
+      "anchor": "l96",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "To which or to what.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a36",
+      "quote": "thine",
+      "anchor": "l97",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Your or yours, addressing one person.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
       "id": "a2",
       "quote": "Bernard",
       "anchor": "l102",
       "placement": "inline",
       "type": "allusion",
       "note": "Bernard of Clairvaux, a Cistercian writer on contemplation and devotion to Mary, guides the final act of looking.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a4",
+      "quote": "Croatia",
+      "anchor": "l103",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "A distant pilgrim from the Adriatic coast comes to Rome to see the image of Christ’s face.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a37",
+      "quote": "peradventure",
+      "anchor": "l103",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Perhaps.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a3",
+      "quote": "Veronica",
+      "anchor": "l104",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "A cloth venerated in Rome as bearing the image of Christ’s face.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a38",
+      "quote": "Cometh",
+      "anchor": "l104",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Comes.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a39",
+      "quote": "semblance",
+      "anchor": "l108",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "An outward appearance or likeness.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a40",
+      "quote": "jocund",
+      "anchor": "l112",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Cheerful and merry.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a42",
+      "quote": "morn",
+      "anchor": "l118",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Morning or the following day.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a43",
+      "quote": "wherein",
+      "anchor": "l120",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "In which or in what respect.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a44",
+      "quote": "vale",
+      "anchor": "l121",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A valley.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a5",
+      "quote": "Phaeton",
+      "anchor": "l125",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "The sun god’s son, whose disastrous flight left the sky scorched in classical accounts.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a45",
+      "quote": "oriflamme",
+      "anchor": "l127",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A golden or flame-coloured banner.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a46",
+      "quote": "abate",
+      "anchor": "l129",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Become less intense or make something less intense.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a47",
+      "quote": "effulgence",
+      "anchor": "l132",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Brilliant radiance or shining brightly.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a49",
+      "quote": "fervid",
+      "anchor": "l140",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Intensely passionate.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a50",
+      "quote": "fervour",
+      "anchor": "l140",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Intense passion or zeal.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a51",
+      "quote": "ardent",
+      "anchor": "l142",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Intense eagerness or passion.",
       "confidence": "certain",
       "spoiler": false
     }

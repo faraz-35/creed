@@ -2,12 +2,192 @@
   "chapter": "inferno-21.json",
   "annotations": [
     {
+      "id": "a19",
+      "quote": "behold",
+      "anchor": "l4",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Saw, see or look at.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a20",
+      "quote": "fissure",
+      "anchor": "l4",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A narrow split or crack.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a21",
+      "quote": "beheld",
+      "anchor": "l6",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Saw, see or look at.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
       "id": "a0",
       "quote": "Arsenal",
       "anchor": "l7",
       "placement": "inline",
       "type": "allusion",
       "note": "Venice’s vast shipyard. In winter the workers could repair hulls with boiling pitch while sailing was suspended.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a22",
+      "quote": "Venetians",
+      "anchor": "l7",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "People from Venice.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a23",
+      "quote": "o’er",
+      "anchor": "l9",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Over.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a24",
+      "quote": "thereof",
+      "anchor": "l10",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Of it or of them.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a25",
+      "quote": "prow",
+      "anchor": "l13",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "The front of a ship.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a26",
+      "quote": "cordage",
+      "anchor": "l14",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Ropes collectively.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a27",
+      "quote": "mizzen",
+      "anchor": "l15",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "The rear mast or its sail.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a28",
+      "quote": "art",
+      "anchor": "l16",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A skill, craft or technique.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a29",
+      "quote": "belimed",
+      "anchor": "l18",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Stuck fast in a sticky substance.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a30",
+      "quote": "Aught",
+      "anchor": "l20",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Anything.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a31",
+      "quote": "unto",
+      "anchor": "l24",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "To or towards.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a32",
+      "quote": "behoves",
+      "anchor": "l26",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Was or is necessary, proper or fitting.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a33",
+      "quote": "doth",
+      "anchor": "l27",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Does.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a34",
+      "quote": "unman",
+      "anchor": "l27",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Deprive of courage or self-control.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a36",
+      "quote": "crag",
+      "anchor": "l30",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A steep, rugged rock.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a37",
+      "quote": "encumber",
+      "anchor": "l35",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Burden or impede.",
       "confidence": "certain",
       "spoiler": false
     },
@@ -32,12 +212,562 @@
       "spoiler": false
     },
     {
+      "id": "a16",
+      "quote": "Bonturo",
+      "anchor": "l41",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Bonturo Dati, a powerful politician of Lucca. The exception is sarcastic.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a39",
+      "quote": "barrators",
+      "anchor": "l41",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "An official who sells public favours. Barratry is corruption in office.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a40",
+      "quote": "crag",
+      "anchor": "l43",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A steep, rugged rock.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a6",
+      "quote": "Santo Volto",
+      "anchor": "l48",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "The Holy Face, a revered wooden crucifix in Lucca. The devils mock a citizen of that town.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a17",
+      "quote": "Serchio",
+      "anchor": "l49",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "The river near Lucca. Bathing there would be far more pleasant than swimming in pitch.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a41",
+      "quote": "thou",
+      "anchor": "l50",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "You, when addressing one person.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a42",
+      "quote": "wishest",
+      "anchor": "l50",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Wish, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a43",
+      "quote": "behoves",
+      "anchor": "l53",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Was or is necessary, proper or fitting.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a44",
+      "quote": "thee",
+      "anchor": "l53",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "You, as the object of an action or preposition.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a45",
+      "quote": "canst",
+      "anchor": "l54",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Can, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a46",
+      "quote": "mayest",
+      "anchor": "l54",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "May, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a47",
+      "quote": "pilfer",
+      "anchor": "l54",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Steal small things.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a48",
+      "quote": "caldron",
+      "anchor": "l56",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A large boiling pot.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a49",
+      "quote": "jag",
+      "anchor": "l60",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A sharp projection or notch.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a50",
+      "quote": "mayest",
+      "anchor": "l60",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "May, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a51",
+      "quote": "steadfast",
+      "anchor": "l66",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Firm and unwavering.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a52",
+      "quote": "mendicant",
+      "anchor": "l68",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A beggar or a friar who lives on alms.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a53",
+      "quote": "where’er",
+      "anchor": "l69",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Wherever.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
       "id": "a3",
       "quote": "Malacoda",
       "anchor": "l76",
       "placement": "inline",
       "type": "allusion",
       "note": "Bad Tail, the captain. His precise account of the earthquake dates the broken bridges to the death of Christ.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a54",
+      "quote": "Whereat",
+      "anchor": "l77",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "At which or in response to which.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a55",
+      "quote": "avails",
+      "anchor": "l78",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Be of use or help.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a56",
+      "quote": "Thinkest",
+      "anchor": "l79",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Think, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a58",
+      "quote": "hitherto",
+      "anchor": "l81",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Up to this point.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a59",
+      "quote": "auspicious",
+      "anchor": "l82",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Promising a favourable outcome.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a60",
+      "quote": "grapnel",
+      "anchor": "l86",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A small multi-hooked anchor.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a61",
+      "quote": "sittest",
+      "anchor": "l88",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Sit, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a62",
+      "quote": "Wherefore",
+      "anchor": "l91",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Why or for what reason.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a18",
+      "quote": "Caprona",
+      "anchor": "l95",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "A Pisan fortress surrendered in 1289. Dante recalls seeing the garrison emerge under guard.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a64",
+      "quote": "foes",
+      "anchor": "l96",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "An enemy.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a65",
+      "quote": "countenance",
+      "anchor": "l99",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Face or expression. As a verb, allow.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a66",
+      "quote": "Wilt",
+      "anchor": "l100",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Will, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a67",
+      "quote": "parley",
+      "anchor": "l103",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Talk or negotiate.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a68",
+      "quote": "Conductor",
+      "anchor": "l104",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A guide or leader.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a4",
+      "quote": "Scarmiglione",
+      "anchor": "l105",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "One of the ten devils in the escort. His name suggests tangled hair.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a69",
+      "quote": "crag",
+      "anchor": "l107",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A steep, rugged rock.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a70",
+      "quote": "crag",
+      "anchor": "l111",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A steep, rugged rock.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a71",
+      "quote": "ye",
+      "anchor": "l117",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "You, originally plural.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a9",
+      "quote": "Calcabrina",
+      "anchor": "l118",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "A devil whose name suggests trampling frost.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a13",
+      "quote": "Alichino",
+      "anchor": "l118",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "A winged devil whose name is associated with the figure of Harlequin.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a14",
+      "quote": "Cagnazzo",
+      "anchor": "l119",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "A devil with a name suggesting a big, ugly dog.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a7",
+      "quote": "Barbariccia",
+      "anchor": "l120",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "The squad leader. His name means curly beard.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a5",
+      "quote": "Draghignazzo",
+      "anchor": "l121",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "The name suggests a snarling dragon.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a11",
+      "quote": "Libicocco",
+      "anchor": "l121",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "The name of this devil suggests hot winds from the south.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a8",
+      "quote": "Graffiacane",
+      "anchor": "l122",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "A devil whose name suggests scratching or clawing a dog.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a15",
+      "quote": "Ciriatto",
+      "anchor": "l122",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "A devil with tusks like a wild boar’s.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a10",
+      "quote": "Farfarello",
+      "anchor": "l123",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "A traditional name for a mischievous demon.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a12",
+      "quote": "Rubicante",
+      "anchor": "l123",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "The name suggests a red or fiery complexion.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a72",
+      "quote": "crag",
+      "anchor": "l125",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A steep, rugged rock.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a73",
+      "quote": "escort",
+      "anchor": "l128",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A guide or companion who goes with someone.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a74",
+      "quote": "knowest",
+      "anchor": "l129",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Know.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a75",
+      "quote": "thy",
+      "anchor": "l130",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Your or yours, addressing one person.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a76",
+      "quote": "wont",
+      "anchor": "l130",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Accustomed or customary.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a77",
+      "quote": "Dost",
+      "anchor": "l131",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Do, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a78",
+      "quote": "gnash",
+      "anchor": "l131",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Grind the teeth together.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a79",
+      "quote": "woe",
+      "anchor": "l132",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Great sorrow or misery.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a80",
+      "quote": "gnash",
+      "anchor": "l134",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Grind the teeth together.",
       "confidence": "certain",
       "spoiler": false
     }

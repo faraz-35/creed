@@ -2,12 +2,252 @@
   "chapter": "inferno-17.json",
   "annotations": [
     {
+      "id": "a7",
+      "quote": "Behold",
+      "anchor": "l1",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Saw, see or look at.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a8",
+      "quote": "breaketh",
+      "anchor": "l2",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Breaks.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a10",
+      "quote": "infecteth",
+      "anchor": "l3",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Infects.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a11",
+      "quote": "unto",
+      "anchor": "l4",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "To or towards.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a12",
+      "quote": "beckoned",
+      "anchor": "l5",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Signalled by a gesture to come closer.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a13",
+      "quote": "trodden",
+      "anchor": "l6",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Stepped or walked on.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a14",
+      "quote": "semblance",
+      "anchor": "l11",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "An outward appearance or likeness.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a15",
+      "quote": "benign",
+      "anchor": "l11",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Kind, gracious or benevolent.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a16",
+      "quote": "o’er",
+      "anchor": "l15",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Over.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a17",
+      "quote": "broidery",
+      "anchor": "l16",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Embroidery.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a5",
+      "quote": "Tartars",
+      "anchor": "l17",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "The elaborate designs of textiles from Central Asia and Turkey help Dante describe Geryon’s skin.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
       "id": "a0",
       "quote": "Arachne",
       "anchor": "l18",
       "placement": "inline",
       "type": "allusion",
       "note": "A weaver who challenged Minerva and became a spider. Even her skill could hardly produce the patterns on the monster’s skin.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a18",
+      "quote": "vile",
+      "anchor": "l23",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Base or morally contemptible.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a19",
+      "quote": "shutteth",
+      "anchor": "l24",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Shuts.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a20",
+      "quote": "guise",
+      "anchor": "l27",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Appearance or manner.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a21",
+      "quote": "perforce",
+      "anchor": "l28",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Of necessity, by force of circumstances.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a22",
+      "quote": "Malevolent",
+      "anchor": "l30",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Ill will or wishing harm.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a23",
+      "quote": "yonder",
+      "anchor": "l30",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Over there, at some distance.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a24",
+      "quote": "coucheth",
+      "anchor": "l30",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Lies down.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a25",
+      "quote": "verge",
+      "anchor": "l32",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "An edge or boundary.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a26",
+      "quote": "thou",
+      "anchor": "l38",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "You, when addressing one person.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a27",
+      "quote": "thy",
+      "anchor": "l40",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Your or yours, addressing one person.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a28",
+      "quote": "returnest",
+      "anchor": "l41",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Return, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a29",
+      "quote": "stalwart",
+      "anchor": "l42",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Strong, brave or dependable.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a30",
+      "quote": "woe",
+      "anchor": "l46",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Great sorrow or misery.",
       "confidence": "certain",
       "spoiler": false
     },
@@ -22,6 +262,206 @@
       "spoiler": false
     },
     {
+      "id": "a31",
+      "quote": "blazon",
+      "anchor": "l56",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Display or describe a coat of arms.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a32",
+      "quote": "thereupon",
+      "anchor": "l57",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Immediately after that or as a result.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a33",
+      "quote": "azure",
+      "anchor": "l59",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Bright sky blue.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a34",
+      "quote": "azure",
+      "anchor": "l64",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Bright sky blue.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a35",
+      "quote": "gravid",
+      "anchor": "l64",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Pregnant or heavy with something.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a36",
+      "quote": "Emblazoned",
+      "anchor": "l65",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Decorated with a coat of arms.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a37",
+      "quote": "dost",
+      "anchor": "l66",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Do, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a38",
+      "quote": "thee",
+      "anchor": "l67",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "You, as the object of an action or preposition.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a39",
+      "quote": "thou’rt",
+      "anchor": "l67",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "You are.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a4",
+      "quote": "Vitaliano",
+      "anchor": "l68",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "A Paduan moneylender whose arrival the speaker predicts.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a40",
+      "quote": "Paduan",
+      "anchor": "l70",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "People from Padua in northern Italy.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a41",
+      "quote": "cavalier",
+      "anchor": "l72",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A mounted knight or courtly gentleman.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a42",
+      "quote": "lest",
+      "anchor": "l76",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "For fear that or to prevent something.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a43",
+      "quote": "vex",
+      "anchor": "l76",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Trouble or distress.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a44",
+      "quote": "tarry",
+      "anchor": "l77",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Delay or remain.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a45",
+      "quote": "ague",
+      "anchor": "l85",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A fever with repeated chills.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a46",
+      "quote": "quartan",
+      "anchor": "l86",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A fever returning every fourth day by inclusive counting.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a47",
+      "quote": "shade",
+      "anchor": "l87",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A spirit of the dead, or a shadow.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a48",
+      "quote": "maketh",
+      "anchor": "l90",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Makes.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a49",
+      "quote": "peril",
+      "anchor": "l95",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Serious danger.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
       "id": "a2",
       "quote": "Geryon",
       "anchor": "l97",
@@ -32,12 +472,202 @@
       "spoiler": false
     },
     {
+      "id": "a50",
+      "quote": "bestir",
+      "anchor": "l97",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Rouse oneself to action.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a51",
+      "quote": "burden",
+      "anchor": "l99",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A load to carry.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a52",
+      "quote": "hast",
+      "anchor": "l99",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Have, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a53",
+      "quote": "thence",
+      "anchor": "l101",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "From that place or time.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a6",
+      "quote": "Phaeton",
+      "anchor": "l107",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "The sun god’s son lost control of his father’s chariot and nearly burned the world.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a54",
+      "quote": "Whereby",
+      "anchor": "l108",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "By which means.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
       "id": "a3",
       "quote": "Icarus",
       "anchor": "l109",
       "placement": "inline",
       "type": "allusion",
       "note": "The wings made by his father Daedalus came apart when he flew too near the sun. The memory measures a passenger’s terror at losing support.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a55",
+      "quote": "takest",
+      "anchor": "l111",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Take, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a56",
+      "quote": "goeth",
+      "anchor": "l115",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Goes.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a57",
+      "quote": "Whence",
+      "anchor": "l120",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "From where or from what source.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a58",
+      "quote": "abyss",
+      "anchor": "l121",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A chasm of seemingly bottomless depth.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a59",
+      "quote": "beheld",
+      "anchor": "l122",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Saw, see or look at.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a60",
+      "quote": "Whereat",
+      "anchor": "l123",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "At which or in response to which.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a61",
+      "quote": "Maketh",
+      "anchor": "l129",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Makes.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a62",
+      "quote": "falconer",
+      "anchor": "l129",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A person who trains and flies hunting birds.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a63",
+      "quote": "stoopest",
+      "anchor": "l129",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Stoop, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a64",
+      "quote": "Descendeth",
+      "anchor": "l130",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Descends.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a65",
+      "quote": "alights",
+      "anchor": "l131",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Landed, settled or got down.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a66",
+      "quote": "sullen",
+      "anchor": "l132",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Gloomy, resentful or withdrawn.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a67",
+      "quote": "disdainful",
+      "anchor": "l132",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Showing contempt.",
       "confidence": "certain",
       "spoiler": false
     }

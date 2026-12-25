@@ -2,12 +2,62 @@
   "chapter": "purgatorio-24.json",
   "annotations": [
     {
-      "id": "a0",
-      "quote": "Vernaccia",
-      "anchor": "l24",
+      "id": "a14",
+      "quote": "colloquy",
+      "anchor": "l7",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A conversation.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a15",
+      "quote": "Peradventure",
+      "anchor": "l8",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Perhaps.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a7",
+      "quote": "Piccarda",
+      "anchor": "l10",
       "placement": "inline",
       "type": "allusion",
-      "note": "A white wine. The pope from Tours is Martin IV, remembered in anecdotes for his fondness for eels cooked in wine.",
+      "note": "Forese’s sister, a nun of the Donati family. He describes her as already blessed.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a16",
+      "quote": "thou",
+      "anchor": "l10",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "You, when addressing one person.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a17",
+      "quote": "knowest",
+      "anchor": "l10",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Know.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a18",
+      "quote": "’twixt",
+      "anchor": "l13",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Between.",
       "confidence": "certain",
       "spoiler": false
     },
@@ -22,6 +72,216 @@
       "spoiler": false
     },
     {
+      "id": "a12",
+      "quote": "Tours",
+      "anchor": "l23",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "The French city associated with Pope Martin IV, a former canon there.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a0",
+      "quote": "Vernaccia",
+      "anchor": "l24",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "A white wine. The pope from Tours is Martin IV, remembered in anecdotes for his fondness for eels cooked in wine.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a13",
+      "quote": "Pila",
+      "anchor": "l29",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Ubaldino della Pila, a nobleman of the Ubaldini family.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a4",
+      "quote": "Marchese",
+      "anchor": "l31",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Marchese degli Argogliosi of Forlì, remembered for drinking heavily.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a19",
+      "quote": "ne’er",
+      "anchor": "l33",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Never.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a20",
+      "quote": "doth",
+      "anchor": "l34",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Does.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a21",
+      "quote": "cognizance",
+      "anchor": "l36",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Aware or knowledge of something.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a5",
+      "quote": "Gentucca",
+      "anchor": "l37",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "A woman of Lucca whose kindness will change Dante’s opinion of the city.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a22",
+      "quote": "macerate",
+      "anchor": "l39",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Waste away or soften by soaking.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a23",
+      "quote": "seemest",
+      "anchor": "l40",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Seem, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a24",
+      "quote": "thee",
+      "anchor": "l41",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "You, as the object of an action or preposition.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a25",
+      "quote": "thy",
+      "anchor": "l42",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Your or yours, addressing one person.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a26",
+      "quote": "howsoever",
+      "anchor": "l45",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "However.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a27",
+      "quote": "shalt",
+      "anchor": "l46",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Shall, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a28",
+      "quote": "prevision",
+      "anchor": "l46",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Foresight or knowledge of the future.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a29",
+      "quote": "hast",
+      "anchor": "l47",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Have, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a30",
+      "quote": "hereafter",
+      "anchor": "l48",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "After this, or the life after death.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a31",
+      "quote": "behold",
+      "anchor": "l49",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Saw, see or look at.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a32",
+      "quote": "intelligence",
+      "anchor": "l51",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "In the celestial spheres, an immaterial being that moves a heaven.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a6",
+      "quote": "Guittone",
+      "anchor": "l56",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Guittone d’Arezzo, an influential poet of an older school of Italian verse.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a9",
+      "quote": "Notary",
+      "anchor": "l56",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Giacomo da Lentini, a Sicilian poet and imperial notary associated with the invention of the sonnet.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
       "id": "a2",
       "quote": "sweet new style",
       "anchor": "l57",
@@ -32,12 +292,362 @@
       "spoiler": false
     },
     {
+      "id": "a33",
+      "quote": "forsooth",
+      "anchor": "l60",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Indeed or in truth.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a34",
+      "quote": "tow’rds",
+      "anchor": "l64",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Towards.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a35",
+      "quote": "phalanx",
+      "anchor": "l65",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A tightly ordered group of soldiers.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a11",
+      "quote": "Forese",
+      "anchor": "l73",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Forese Donati, the poet and friend of Dante whose sister Piccarda is already in heaven.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a36",
+      "quote": "unto",
+      "anchor": "l81",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "To or towards.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a37",
+      "quote": "ordained",
+      "anchor": "l81",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Decree, arrange or confer holy orders.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a39",
+      "quote": "vilely",
+      "anchor": "l87",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "In a contemptible manner.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a40",
+      "quote": "ere",
+      "anchor": "l89",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Before.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a41",
+      "quote": "abreast",
+      "anchor": "l93",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Side by side.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a42",
+      "quote": "cavalier",
+      "anchor": "l95",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A mounted knight or courtly gentleman.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a43",
+      "quote": "boughs",
+      "anchor": "l103",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A large tree branch.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a44",
+      "quote": "thitherward",
+      "anchor": "l105",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "To or towards that place.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a45",
+      "quote": "appetite",
+      "anchor": "l110",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A desire or natural inclination towards something.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a46",
+      "quote": "aloft",
+      "anchor": "l111",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Up in the air or high above.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a47",
+      "quote": "manifold",
+      "anchor": "l114",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Many and varied.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a48",
+      "quote": "Whereat",
+      "anchor": "l119",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "At which or in response to which.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a49",
+      "quote": "rises",
+      "anchor": "l120",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Rises.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a50",
+      "quote": "accursed",
+      "anchor": "l121",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Under a curse or condemned.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a51",
+      "quote": "inebriate",
+      "anchor": "l122",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Intoxicate or intoxication.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a8",
+      "quote": "Theseus",
+      "anchor": "l123",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "The hero fought the Centaurs when they became violent at a wedding feast.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
       "id": "a3",
       "quote": "Gideon",
       "anchor": "l125",
       "placement": "inline",
       "type": "allusion",
       "note": "In Judges 7 a way of drinking water separates a small force from the larger army.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a52",
+      "quote": "Whence",
+      "anchor": "l125",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "From where or from what source.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a10",
+      "quote": "Midian",
+      "anchor": "l126",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "The opposing army Gideon defeated with a small force in Judges 7.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a53",
+      "quote": "tow’rds",
+      "anchor": "l126",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Towards.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a54",
+      "quote": "gluttony",
+      "anchor": "l128",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Excessive appetite for food or drink.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a55",
+      "quote": "forsooth",
+      "anchor": "l129",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Indeed or in truth.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a56",
+      "quote": "ye",
+      "anchor": "l133",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "You, originally plural.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a58",
+      "quote": "wont",
+      "anchor": "l135",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Accustomed or customary.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a59",
+      "quote": "lucent",
+      "anchor": "l138",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Bright, shining or clear.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a60",
+      "quote": "aloft",
+      "anchor": "l140",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Up in the air or high above.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a61",
+      "quote": "behoves",
+      "anchor": "l140",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Was or is necessary, proper or fitting.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a62",
+      "quote": "goeth",
+      "anchor": "l141",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Goes.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a63",
+      "quote": "bereft",
+      "anchor": "l142",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Deprived of something or someone.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a65",
+      "quote": "harbinger",
+      "anchor": "l145",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A sign or messenger of what is coming.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a66",
+      "quote": "herbage",
+      "anchor": "l147",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Grass and other green plants.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a67",
+      "quote": "ambrosia",
+      "anchor": "l150",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "The food of the gods in Greek myth.",
       "confidence": "certain",
       "spoiler": false
     }

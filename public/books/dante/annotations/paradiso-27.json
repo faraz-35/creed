@@ -2,12 +2,122 @@
   "chapter": "paradiso-27.json",
   "annotations": [
     {
+      "id": "a11",
+      "quote": "inebriate",
+      "anchor": "l3",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Intoxicate or intoxication.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a12",
+      "quote": "beheld",
+      "anchor": "l4",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Saw, see or look at.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a13",
+      "quote": "unto",
+      "anchor": "l4",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "To or towards.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a14",
+      "quote": "inebriation",
+      "anchor": "l5",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Intoxicate or intoxication.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a15",
+      "quote": "Enkindled",
+      "anchor": "l11",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Set alight or arouse.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a16",
+      "quote": "semblance",
+      "anchor": "l13",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "An outward appearance or likeness.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
       "id": "a0",
       "quote": "Jupiter",
       "anchor": "l14",
       "placement": "inline",
       "type": "allusion",
       "note": "The pale planet and red Mars supply colours for the change in Peter’s appearance as anger rises.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a2",
+      "quote": "Providence",
+      "anchor": "l16",
+      "placement": "inline",
+      "type": "idea",
+      "note": "The speech looks beyond the present state of the papacy to a hoped-for intervention in history.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a17",
+      "quote": "distributeth",
+      "anchor": "l16",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Distributes.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a18",
+      "quote": "Thou",
+      "anchor": "l21",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "You, when addressing one person.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a19",
+      "quote": "shalt",
+      "anchor": "l21",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Shall, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a20",
+      "quote": "behold",
+      "anchor": "l21",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Saw, see or look at.",
       "confidence": "certain",
       "spoiler": false
     },
@@ -22,12 +132,582 @@
       "spoiler": false
     },
     {
-      "id": "a2",
-      "quote": "Providence",
-      "anchor": "l16",
+      "id": "a21",
+      "quote": "whereby",
+      "anchor": "l26",
       "placement": "inline",
-      "type": "idea",
-      "note": "The speech looks beyond the present state of the papacy to a hoped-for intervention in history.",
+      "type": "vocab",
+      "note": "By which means.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a22",
+      "quote": "Painteth",
+      "anchor": "l29",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Paints.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a23",
+      "quote": "morn",
+      "anchor": "l29",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Morning or the following day.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a25",
+      "quote": "abides",
+      "anchor": "l31",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Remain, wait or endure.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a26",
+      "quote": "countenance",
+      "anchor": "l34",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Face or expression. As a verb, allow.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a27",
+      "quote": "Thereafterward",
+      "anchor": "l37",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Afterwards.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a28",
+      "quote": "countenance",
+      "anchor": "l39",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Face or expression. As a verb, allow.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a7",
+      "quote": "Linus",
+      "anchor": "l41",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "An early bishop of Rome. Linus, Cletus and the other early popes are recalled for their sacrifices.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a29",
+      "quote": "acquest",
+      "anchor": "l42",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Something gained or acquired.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a30",
+      "quote": "acquest",
+      "anchor": "l43",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Something gained or acquired.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a31",
+      "quote": "lamentation",
+      "anchor": "l45",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "To mourn or an expression of grief.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a32",
+      "quote": "e’er",
+      "anchor": "l50",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Ever.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a33",
+      "quote": "escutcheon",
+      "anchor": "l50",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A shield displaying a coat of arms.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a34",
+      "quote": "venal",
+      "anchor": "l53",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Open to bribery.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a35",
+      "quote": "Whereat",
+      "anchor": "l54",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "At which or in response to which.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a36",
+      "quote": "garb",
+      "anchor": "l55",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Clothing or outward appearance.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a37",
+      "quote": "rapacious",
+      "anchor": "l55",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Grasping or greedy.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a38",
+      "quote": "o’er",
+      "anchor": "l56",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Over.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a39",
+      "quote": "wrath",
+      "anchor": "l57",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Intense anger.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a40",
+      "quote": "dost",
+      "anchor": "l57",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Do, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a41",
+      "quote": "slumber",
+      "anchor": "l57",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Sleep.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a3",
+      "quote": "Caorsines",
+      "anchor": "l58",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "People from Cahors. The targets are Pope John XXII of Cahors and Clement V of Gascony.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a42",
+      "quote": "vile",
+      "anchor": "l60",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Base or morally contemptible.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a5",
+      "quote": "Scipio",
+      "anchor": "l61",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "The Roman commander who defeated Hannibal at Zama in North Africa.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a43",
+      "quote": "thy",
+      "anchor": "l64",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Your or yours, addressing one person.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a10",
+      "quote": "Goat",
+      "anchor": "l69",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Capricorn, the zodiac sign in which the sun stands in winter. Dante compares the rising lights with falling snow.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a44",
+      "quote": "doth",
+      "anchor": "l69",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Does.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a45",
+      "quote": "ether",
+      "anchor": "l70",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "The celestial substance believed to fill the heavens.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a48",
+      "quote": "art",
+      "anchor": "l78",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Are, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a4",
+      "quote": "Ulysses",
+      "anchor": "l82",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "The voyage beyond Gibraltar described in Inferno XXVI. Dante can now see the route from above.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a8",
+      "quote": "Gades",
+      "anchor": "l83",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Cádiz, near the Strait of Gibraltar. The voyage beyond it is the last journey of Ulysses.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a49",
+      "quote": "nigh",
+      "anchor": "l83",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Near or almost.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a6",
+      "quote": "Europa",
+      "anchor": "l84",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Jupiter carried her away from Phoenicia in the form of a bull.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a50",
+      "quote": "Whereon",
+      "anchor": "l84",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "On which.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a51",
+      "quote": "burden",
+      "anchor": "l84",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A load to carry.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a52",
+      "quote": "threshing-floor",
+      "anchor": "l85",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Separate grain from stalks. The floor is where this is done.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a53",
+      "quote": "enamoured",
+      "anchor": "l88",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Make someone fall in love or become captivated.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a54",
+      "quote": "ardent",
+      "anchor": "l90",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Intense eagerness or passion.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a55",
+      "quote": "portraiture",
+      "anchor": "l93",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Representation or to depict.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a56",
+      "quote": "nought",
+      "anchor": "l94",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Nothing.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a9",
+      "quote": "Leda",
+      "anchor": "l98",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Mother of the twins Castor and Pollux, the stars of Gemini.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a57",
+      "quote": "impelled",
+      "anchor": "l99",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Drive or urge forward.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a58",
+      "quote": "countenance",
+      "anchor": "l105",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Face or expression. As a verb, allow.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a59",
+      "quote": "wherein",
+      "anchor": "l110",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "In which or in what respect.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a60",
+      "quote": "precinct",
+      "anchor": "l113",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "An enclosed area.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a61",
+      "quote": "thee",
+      "anchor": "l120",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "You, as the object of an action or preposition.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a62",
+      "quote": "ingulf",
+      "anchor": "l121",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Engulf or swallow up.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a63",
+      "quote": "hath",
+      "anchor": "l122",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Has.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a64",
+      "quote": "abortive",
+      "anchor": "l126",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Cut short before reaching its intended result.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a65",
+      "quote": "Fidelity",
+      "anchor": "l127",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Faithfulness or loyalty.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a66",
+      "quote": "forthwith",
+      "anchor": "l131",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Immediately.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a67",
+      "quote": "Forthwith",
+      "anchor": "l135",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Immediately.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a68",
+      "quote": "swarthy",
+      "anchor": "l136",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Dark in complexion.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a70",
+      "quote": "Whence",
+      "anchor": "l141",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "From where or from what source.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a71",
+      "quote": "astray",
+      "anchor": "l141",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Off the right path.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a72",
+      "quote": "Ere",
+      "anchor": "l142",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Before.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a73",
+      "quote": "centesimal",
+      "anchor": "l143",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Relating to a hundredth part.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a74",
+      "quote": "supernal",
+      "anchor": "l144",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Heavenly or from above.",
       "confidence": "certain",
       "spoiler": false
     }

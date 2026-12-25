@@ -12,12 +12,432 @@
       "spoiler": false
     },
     {
+      "id": "a9",
+      "quote": "Aesop",
+      "anchor": "l4",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "The fable of a frog and a mouse ends with both caught by a bird of prey.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a10",
+      "quote": "issa",
+      "anchor": "l7",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "“Now.” The Tuscan mo and the northern Italian issa are two ways to say the same thing.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a11",
+      "quote": "steadfast",
+      "anchor": "l9",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Firm and unwavering.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a12",
+      "quote": "scorn",
+      "anchor": "l14",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Contempt or to treat with contempt.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a13",
+      "quote": "scoff",
+      "anchor": "l14",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Mock or someone who mocks.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a14",
+      "quote": "leveret",
+      "anchor": "l18",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A young hare.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a15",
+      "quote": "thou",
+      "anchor": "l21",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "You, when addressing one person.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a16",
+      "quote": "hidest",
+      "anchor": "l21",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Hide, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a4",
+      "quote": "Malebranche",
+      "anchor": "l22",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "The devils assigned to the preceding trench. Their jurisdiction ends at its boundary.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a17",
+      "quote": "forthwith",
+      "anchor": "l22",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Immediately.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a18",
+      "quote": "Thine",
+      "anchor": "l26",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Your or yours, addressing one person.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a19",
+      "quote": "thy",
+      "anchor": "l28",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Your or yours, addressing one person.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a20",
+      "quote": "peradventure",
+      "anchor": "l31",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Perhaps.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a8",
+      "quote": "Bolgia",
+      "anchor": "l32",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "One ditch or pouch of Malebolge. The plural is bolge.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a21",
+      "quote": "beheld",
+      "anchor": "l35",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Saw, see or look at.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a22",
+      "quote": "enkindled",
+      "anchor": "l39",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Set alight or arouse.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a23",
+      "quote": "Supine",
+      "anchor": "l44",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Lying face upwards.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a24",
+      "quote": "pendent",
+      "anchor": "l44",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Hanging down.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a25",
+      "quote": "Ne’er",
+      "anchor": "l46",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Never.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a26",
+      "quote": "sluice",
+      "anchor": "l46",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A channel or gate controlling water.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a27",
+      "quote": "ravine",
+      "anchor": "l52",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A deep, narrow valley.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a28",
+      "quote": "ere",
+      "anchor": "l53",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Before.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a29",
+      "quote": "ordained",
+      "anchor": "l55",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Decree, arrange or confer holy orders.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a30",
+      "quote": "thence",
+      "anchor": "l57",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "From that place or time.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a31",
+      "quote": "semblance",
+      "anchor": "l60",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "An outward appearance or likeness.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a7",
+      "quote": "Cologne",
+      "anchor": "l63",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "The city was famed for the heavy cloaks worn by its monks.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
       "id": "a1",
-      "quote": "lead",
-      "anchor": "l101",
+      "quote": "leaden",
+      "anchor": "l65",
       "placement": "inline",
       "type": "idea",
-      "note": "The gleam of the robes conceals the crushing weight of their lining. The hypocrites carry the discrepancy between appearance and reality.",
+      "note": "Made of lead. The gleam of the robes conceals the crushing weight of their lining. The hypocrites carry the discrepancy between appearance and reality.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a5",
+      "quote": "Frederick",
+      "anchor": "l66",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Emperor Frederick II was reputed to have punished traitors by dressing them in lead and melting it over a fire.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a33",
+      "quote": "plaint",
+      "anchor": "l69",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A lament or complaint.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a34",
+      "quote": "haunch",
+      "anchor": "l72",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "The hip and upper thigh.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a35",
+      "quote": "Whence",
+      "anchor": "l73",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "From where or from what source.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a36",
+      "quote": "unto",
+      "anchor": "l73",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "To or towards.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a37",
+      "quote": "Tuscan",
+      "anchor": "l76",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "From Tuscany, the Italian region containing Florence.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a38",
+      "quote": "ye",
+      "anchor": "l77",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "You, originally plural.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a39",
+      "quote": "athwart",
+      "anchor": "l78",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Across or crosswise.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a40",
+      "quote": "dusky",
+      "anchor": "l78",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Dim or dark in colour.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a41",
+      "quote": "demandest",
+      "anchor": "l79",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Demand, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a42",
+      "quote": "Whereat",
+      "anchor": "l80",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "At which or in response to which.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a44",
+      "quote": "burden",
+      "anchor": "l84",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A load to carry.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a45",
+      "quote": "askance",
+      "anchor": "l85",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Sideways, often with suspicion.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a47",
+      "quote": "art",
+      "anchor": "l92",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A skill, craft or technique.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a48",
+      "quote": "disdain",
+      "anchor": "l93",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Contempt or to regard as beneath consideration.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a49",
+      "quote": "behold",
+      "anchor": "l98",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Saw, see or look at.",
       "confidence": "certain",
       "spoiler": false
     },
@@ -32,12 +452,172 @@
       "spoiler": false
     },
     {
+      "id": "a50",
+      "quote": "Frati",
+      "anchor": "l103",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Italian for friars or brothers.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a51",
+      "quote": "Bolognese",
+      "anchor": "l103",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A person from Bologna or belonging to Bologna.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a52",
+      "quote": "wont",
+      "anchor": "l106",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Accustomed or customary.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a6",
+      "quote": "Gardingo",
+      "anchor": "l108",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "The site in Florence of the destroyed houses of the Uberti, a Ghibelline family.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
       "id": "a3",
       "quote": "crucified",
       "anchor": "l111",
       "placement": "inline",
       "type": "idea",
       "note": "Caiaphas, the high priest who in John 11 argues that one man should die for the people. Here he bears the weight of everyone who passes.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a53",
+      "quote": "seest",
+      "anchor": "l115",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "See.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a54",
+      "quote": "perceivest",
+      "anchor": "l119",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Perceive, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a55",
+      "quote": "thereupon",
+      "anchor": "l124",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Immediately after that or as a result.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a56",
+      "quote": "O’er",
+      "anchor": "l125",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Over.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a57",
+      "quote": "vilely",
+      "anchor": "l126",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "In a contemptible manner.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a58",
+      "quote": "thee",
+      "anchor": "l128",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "You, as the object of an action or preposition.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a59",
+      "quote": "extricate",
+      "anchor": "l132",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Free from difficulty.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a60",
+      "quote": "hopest",
+      "anchor": "l133",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Hope, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a61",
+      "quote": "sidelong",
+      "anchor": "l138",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Sideways.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a62",
+      "quote": "rises",
+      "anchor": "l138",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Rises.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a63",
+      "quote": "yonder",
+      "anchor": "l141",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Over there, at some distance.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a64",
+      "quote": "Thereat",
+      "anchor": "l145",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "At that or in response to it.",
       "confidence": "certain",
       "spoiler": false
     }

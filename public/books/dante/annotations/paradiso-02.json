@@ -2,12 +2,82 @@
   "chapter": "paradiso-02.json",
   "annotations": [
     {
-      "id": "a0",
-      "quote": "experiment",
-      "anchor": "l94",
+      "id": "a6",
+      "quote": "Ye",
+      "anchor": "l1",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "You, originally plural.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a7",
+      "quote": "lest",
+      "anchor": "l5",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "For fear that or to prevent something.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a8",
+      "quote": "peradventure",
+      "anchor": "l5",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Perhaps.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a5",
+      "quote": "Apollo",
+      "anchor": "l8",
       "placement": "inline",
       "type": "allusion",
-      "note": "Beatrice proposes three mirrors at unequal distances. A smaller reflection in the far mirror need not be dimmer, challenging the proposed explanation of lunar markings.",
+      "note": "The god of poetry. Dante invites readers prepared for the difficult voyage to follow his ship.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a9",
+      "quote": "Betimes",
+      "anchor": "l11",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Early or in good time.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a10",
+      "quote": "liveth",
+      "anchor": "l12",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Lives.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a4",
+      "quote": "Colchos",
+      "anchor": "l16",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Colchis on the Black Sea, the destination of Jason and the Argonauts.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a11",
+      "quote": "unto",
+      "anchor": "l16",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "To or towards.",
       "confidence": "certain",
       "spoiler": false
     },
@@ -22,6 +92,136 @@
       "spoiler": false
     },
     {
+      "id": "a12",
+      "quote": "beheld",
+      "anchor": "l18",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Saw, see or look at.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a13",
+      "quote": "deiform",
+      "anchor": "l20",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Resembling God in form.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a14",
+      "quote": "behold",
+      "anchor": "l21",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Saw, see or look at.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a15",
+      "quote": "perchance",
+      "anchor": "l23",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Perhaps.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a16",
+      "quote": "blithe",
+      "anchor": "l28",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Cheerful and carefree.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a17",
+      "quote": "thy",
+      "anchor": "l29",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Your or yours, addressing one person.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a18",
+      "quote": "adamant",
+      "anchor": "l33",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A legendary stone of extreme hardness. As an adjective, unbreakable.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a19",
+      "quote": "doth",
+      "anchor": "l35",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Does.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a20",
+      "quote": "enkindled",
+      "anchor": "l40",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Set alight or arouse.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a21",
+      "quote": "essence",
+      "anchor": "l41",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "The defining nature of a thing.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a23",
+      "quote": "wherein",
+      "anchor": "l41",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "In which or in what respect.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a24",
+      "quote": "guise",
+      "anchor": "l45",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Appearance or manner.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a25",
+      "quote": "dusky",
+      "anchor": "l49",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Dim or dark in colour.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
       "id": "a2",
       "quote": "Cain",
       "anchor": "l51",
@@ -32,12 +232,362 @@
       "spoiler": false
     },
     {
+      "id": "a26",
+      "quote": "Where’er",
+      "anchor": "l54",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Wherever.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a27",
+      "quote": "thee",
+      "anchor": "l55",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "You, as the object of an action or preposition.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a28",
+      "quote": "forasmuch",
+      "anchor": "l56",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Since or because.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a29",
+      "quote": "Thou",
+      "anchor": "l57",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "You, when addressing one person.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a30",
+      "quote": "seest",
+      "anchor": "l57",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "See.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a31",
+      "quote": "think’st",
+      "anchor": "l58",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Think.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a32",
+      "quote": "shalt",
+      "anchor": "l61",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Shall, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a33",
+      "quote": "hearest",
+      "anchor": "l62",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Hear.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a34",
+      "quote": "perforce",
+      "anchor": "l70",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Of necessity, by force of circumstances.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a35",
+      "quote": "askest",
+      "anchor": "l74",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Ask, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a36",
+      "quote": "attenuate",
+      "anchor": "l75",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Make thinner, weaker or less intense.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a37",
+      "quote": "aught",
+      "anchor": "l81",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Anything.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a38",
+      "quote": "thence",
+      "anchor": "l88",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "From that place or time.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a39",
+      "quote": "cometh",
+      "anchor": "l89",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Comes.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a40",
+      "quote": "concealeth",
+      "anchor": "l90",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Conceals.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a41",
+      "quote": "wilt",
+      "anchor": "l91",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Will, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a0",
+      "quote": "experiment",
+      "anchor": "l94",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Beatrice proposes three mirrors at unequal distances. A smaller reflection in the far mirror need not be dimmer, challenging the proposed explanation of lunar markings.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a42",
+      "quote": "e’er",
+      "anchor": "l95",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Ever.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a43",
+      "quote": "wont",
+      "anchor": "l95",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Accustomed or customary.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a44",
+      "quote": "thine",
+      "anchor": "l99",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Your or yours, addressing one person.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a45",
+      "quote": "perforce",
+      "anchor": "l105",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Of necessity, by force of circumstances.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a46",
+      "quote": "resplendent",
+      "anchor": "l105",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Brilliance or shining splendidly.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a47",
+      "quote": "intellect",
+      "anchor": "l109",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "The faculty of understanding or reasoning.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a48",
+      "quote": "repose",
+      "anchor": "l112",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Rest or peace.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a49",
+      "quote": "perceivest",
+      "anchor": "l122",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Perceive, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a50",
+      "quote": "wishest",
+      "anchor": "l125",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Wish, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a51",
+      "quote": "hereafter",
+      "anchor": "l125",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "After this, or the life after death.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a52",
+      "quote": "mayst",
+      "anchor": "l126",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "May, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a53",
+      "quote": "artisan",
+      "anchor": "l128",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A skilled craft worker.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a54",
+      "quote": "manifold",
+      "anchor": "l130",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Many and varied.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
       "id": "a3",
       "quote": "Intelligence",
       "anchor": "l131",
       "placement": "inline",
       "type": "idea",
       "note": "An angelic mover communicating power to a celestial sphere. Beatrice offers a metaphysical explanation of differences in brightness.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a55",
+      "quote": "Intelligence",
+      "anchor": "l136",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "In the celestial spheres, an immaterial being that moves a heaven.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a56",
+      "quote": "alloyage",
+      "anchor": "l139",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Mixing metals, often to dilute the precious one.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a57",
+      "quote": "whence",
+      "anchor": "l142",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "From where or from what source.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a58",
+      "quote": "whate’er",
+      "anchor": "l145",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Whatever.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a59",
+      "quote": "Appeareth",
+      "anchor": "l146",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Appears.",
       "confidence": "certain",
       "spoiler": false
     }

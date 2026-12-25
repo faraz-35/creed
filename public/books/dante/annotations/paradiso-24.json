@@ -2,22 +2,222 @@
   "chapter": "paradiso-24.json",
   "annotations": [
     {
-      "id": "a0",
-      "quote": "keys",
-      "anchor": "l35",
-      "placement": "inline",
-      "type": "allusion",
-      "note": "Peter received the keys of the kingdom in Matthew 16. His authority here takes the form of an oral examination.",
-      "confidence": "certain",
-      "spoiler": false
-    },
-    {
       "id": "a1",
       "quote": "Lamb",
       "anchor": "l2",
       "placement": "inline",
       "type": "allusion",
       "note": "Christ. The feast of the Lamb in Revelation gives the examination the setting of a banquet.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a6",
+      "quote": "benedight",
+      "anchor": "l2",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Blessed.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a7",
+      "quote": "feedeth",
+      "anchor": "l2",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Feeds.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a8",
+      "quote": "falleth",
+      "anchor": "l5",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Falls.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a9",
+      "quote": "bedew",
+      "anchor": "l8",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Moisten with dew or drops of liquid.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a10",
+      "quote": "ye",
+      "anchor": "l8",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "You, originally plural.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a11",
+      "quote": "fount",
+      "anchor": "l9",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A spring or source.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a12",
+      "quote": "whence",
+      "anchor": "l9",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "From where or from what source.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a13",
+      "quote": "beatified",
+      "anchor": "l10",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Made blessed or admitted to heavenly happiness.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a14",
+      "quote": "steadfast",
+      "anchor": "l11",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Firm and unwavering.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a15",
+      "quote": "guise",
+      "anchor": "l12",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Appearance or manner.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a16",
+      "quote": "affluence",
+      "anchor": "l17",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "An abundance of wealth.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a17",
+      "quote": "Beheld",
+      "anchor": "l20",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Saw, see or look at.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a18",
+      "quote": "implorest",
+      "anchor": "l28",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Implore, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a19",
+      "quote": "thine",
+      "anchor": "l29",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Your or yours, addressing one person.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a20",
+      "quote": "ardent",
+      "anchor": "l29",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Intense eagerness or passion.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a21",
+      "quote": "Thou",
+      "anchor": "l30",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "You, when addressing one person.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a22",
+      "quote": "dost",
+      "anchor": "l30",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Do, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a23",
+      "quote": "Thereafter",
+      "anchor": "l31",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "After that.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a24",
+      "quote": "Unto",
+      "anchor": "l32",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "To or towards.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a25",
+      "quote": "spake",
+      "anchor": "l33",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Spoke.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a0",
+      "quote": "keys",
+      "anchor": "l35",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Peter received the keys of the kingdom in Matthew 16. His authority here takes the form of an oral examination.",
       "confidence": "certain",
       "spoiler": false
     },
@@ -32,12 +232,512 @@
       "spoiler": false
     },
     {
+      "id": "a26",
+      "quote": "beseemeth",
+      "anchor": "l38",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Was or is fitting or appropriate.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a27",
+      "quote": "thee",
+      "anchor": "l38",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "You, as the object of an action or preposition.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a28",
+      "quote": "didst",
+      "anchor": "l39",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Did, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a29",
+      "quote": "hast",
+      "anchor": "l41",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Have, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a30",
+      "quote": "thy",
+      "anchor": "l41",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Your or yours, addressing one person.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a31",
+      "quote": "thereof",
+      "anchor": "l45",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Of it or of them.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a32",
+      "quote": "baccalaureate",
+      "anchor": "l46",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A candidate for or holder of a bachelor’s degree.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a33",
+      "quote": "doth",
+      "anchor": "l47",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Does.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a34",
+      "quote": "Whereat",
+      "anchor": "l53",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "At which or in response to which.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a35",
+      "quote": "wherefrom",
+      "anchor": "l54",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "From which place or source.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a36",
+      "quote": "centurion",
+      "anchor": "l59",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A Roman army officer.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
       "id": "a3",
       "quote": "Rome",
       "anchor": "l63",
       "placement": "inline",
       "type": "allusion",
       "note": "Heaven imagined as the true city of which the apostle Peter is a citizen.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a37",
+      "quote": "substance",
+      "anchor": "l64",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "In medieval philosophy, a thing that exists in its own right, underlying its properties.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a38",
+      "quote": "quiddity",
+      "anchor": "l66",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "The essential nature of a thing, what makes it what it is.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a39",
+      "quote": "perceivest",
+      "anchor": "l67",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Perceive, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a40",
+      "quote": "understandest",
+      "anchor": "l68",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Understand, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a41",
+      "quote": "thereafterward",
+      "anchor": "l70",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Afterwards.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a42",
+      "quote": "vouchsafe",
+      "anchor": "l71",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Grant as a favour or condescend to give.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a43",
+      "quote": "apparition",
+      "anchor": "l71",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A figure that appears suddenly, often a spirit.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a44",
+      "quote": "substance",
+      "anchor": "l75",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "In medieval philosophy, a thing that exists in its own right, underlying its properties.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a45",
+      "quote": "behoveth",
+      "anchor": "l76",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Was or is necessary, proper or fitting.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a46",
+      "quote": "enkindled",
+      "anchor": "l82",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Set alight or arouse.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a47",
+      "quote": "peradventure",
+      "anchor": "l87",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Perhaps.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a49",
+      "quote": "resplendent",
+      "anchor": "l89",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Brilliance or shining splendidly.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a50",
+      "quote": "hadst",
+      "anchor": "l91",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Had, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a51",
+      "quote": "syllogism",
+      "anchor": "l94",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A deduction from two premises or to reason in this way.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a52",
+      "quote": "acuteness",
+      "anchor": "l95",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Sharpness of mind or perception.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a53",
+      "quote": "therewith",
+      "anchor": "l95",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "With that or at the same time.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a54",
+      "quote": "whereunto",
+      "anchor": "l101",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "To which or to what.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a55",
+      "quote": "Ne’er",
+      "anchor": "l102",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Never.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a56",
+      "quote": "anvil",
+      "anchor": "l102",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A heavy block on which a smith hammers metal.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a57",
+      "quote": "’Twas",
+      "anchor": "l103",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "It was.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a58",
+      "quote": "assureth",
+      "anchor": "l103",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Assures.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a59",
+      "quote": "nought",
+      "anchor": "l105",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Nothing.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a60",
+      "quote": "withouten",
+      "anchor": "l107",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Without.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a61",
+      "quote": "didst",
+      "anchor": "l109",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Did, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a5",
+      "quote": "Baron",
+      "anchor": "l115",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Peter, who tests Dante on faith. The title gives the heavenly assembly the character of a royal court.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a62",
+      "quote": "intellect",
+      "anchor": "l119",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "The faculty of understanding or reasoning.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a63",
+      "quote": "believest",
+      "anchor": "l122",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Believe, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a64",
+      "quote": "beholdest",
+      "anchor": "l124",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "See or look upon.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a65",
+      "quote": "o’ercamest",
+      "anchor": "l125",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Overcame.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a66",
+      "quote": "sepulchre",
+      "anchor": "l126",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Relating to a tomb, a tomb or burial.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a68",
+      "quote": "demandest",
+      "anchor": "l129",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Demand, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a69",
+      "quote": "moveth",
+      "anchor": "l131",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Moves.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a4",
+      "quote": "Moses",
+      "anchor": "l136",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "The leader who brought the Israelites out of Egypt and received the Law at Sinai.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a70",
+      "quote": "Evangel",
+      "anchor": "l137",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "The Gospel or relating to it.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a71",
+      "quote": "essence",
+      "anchor": "l140",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "The defining nature of a thing.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a72",
+      "quote": "est",
+      "anchor": "l141",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Latin for “is.” Sunt means “are.” Peter describes the divine persons as both three and one.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a73",
+      "quote": "pleaseth",
+      "anchor": "l148",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Pleases.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a74",
+      "quote": "benediction",
+      "anchor": "l151",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A blessing.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a75",
+      "quote": "apostolic",
+      "anchor": "l153",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Relating to the apostles or their authority.",
       "confidence": "certain",
       "spoiler": false
     }

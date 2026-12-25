@@ -2,32 +2,192 @@
   "chapter": "inferno-04.json",
   "annotations": [
     {
-      "id": "a0",
-      "quote": "Averroes",
-      "anchor": "l144",
+      "id": "a43",
+      "quote": "lethargy",
+      "anchor": "l1",
       "placement": "inline",
-      "type": "allusion",
-      "note": "Ibn Rushd of Córdoba. His detailed readings of Aristotle earned him the title of the Commentator among Latin scholars.",
+      "type": "vocab",
+      "note": "Sluggishness or deep weariness.",
       "confidence": "certain",
       "spoiler": false
     },
     {
-      "id": "a1",
-      "quote": "Avicenna",
-      "anchor": "l143",
+      "id": "a44",
+      "quote": "Uprisen",
+      "anchor": "l5",
       "placement": "inline",
-      "type": "allusion",
-      "note": "Ibn Sina, a philosopher and physician whose Canon of Medicine became a central text of European medical teaching.",
+      "type": "vocab",
+      "note": "Risen or rose up.",
       "confidence": "certain",
       "spoiler": false
     },
     {
-      "id": "a2",
-      "quote": "Saladin",
-      "anchor": "l129",
+      "id": "a45",
+      "quote": "wherein",
+      "anchor": "l6",
       "placement": "inline",
-      "type": "allusion",
-      "note": "The Muslim ruler who recaptured Jerusalem in 1187. Medieval European stories also remembered his generosity and chivalry.",
+      "type": "vocab",
+      "note": "In which or in what respect.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a46",
+      "quote": "verge",
+      "anchor": "l7",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "An edge or boundary.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a47",
+      "quote": "abysmal",
+      "anchor": "l8",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Of the abyss, unimaginably deep.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a48",
+      "quote": "therein",
+      "anchor": "l12",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "In that place or thing.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a49",
+      "quote": "pallid",
+      "anchor": "l14",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Pale or paleness.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a50",
+      "quote": "thou",
+      "anchor": "l15",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "You, when addressing one person.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a51",
+      "quote": "shalt",
+      "anchor": "l15",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Shall, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a52",
+      "quote": "art",
+      "anchor": "l17",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Are, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a53",
+      "quote": "Who’rt",
+      "anchor": "l18",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Who are.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a54",
+      "quote": "wont",
+      "anchor": "l18",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Accustomed or customary.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a55",
+      "quote": "hast",
+      "anchor": "l21",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Have, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a56",
+      "quote": "abyss",
+      "anchor": "l24",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A chasm of seemingly bottomless depth.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a57",
+      "quote": "dost",
+      "anchor": "l31",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Do, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a58",
+      "quote": "beholdest",
+      "anchor": "l32",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "See or look upon.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a59",
+      "quote": "thee",
+      "anchor": "l33",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "You, as the object of an action or preposition.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a60",
+      "quote": "ere",
+      "anchor": "l33",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Before.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a61",
+      "quote": "holdest",
+      "anchor": "l36",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Hold, with “thou.”",
       "confidence": "certain",
       "spoiler": false
     },
@@ -42,12 +202,62 @@
       "spoiler": false
     },
     {
+      "id": "a62",
+      "quote": "o’ercometh",
+      "anchor": "l48",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Overcomes or overcome.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a63",
+      "quote": "thereafter",
+      "anchor": "l50",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "After that.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a64",
+      "quote": "covert",
+      "anchor": "l51",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Hidden or a shelter.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
       "id": "a4",
       "quote": "Mighty One",
       "anchor": "l53",
       "placement": "inline",
       "type": "idea",
       "note": "Christ descending to the dead between Crucifixion and Resurrection, an event called the Harrowing of Hell.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a65",
+      "quote": "hither",
+      "anchor": "l53",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "To or towards this place.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a66",
+      "quote": "incoronate",
+      "anchor": "l54",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Crown.",
       "confidence": "certain",
       "spoiler": false
     },
@@ -62,12 +272,202 @@
       "spoiler": false
     },
     {
+      "id": "a67",
+      "quote": "shade",
+      "anchor": "l55",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A spirit of the dead, or a shadow.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a39",
+      "quote": "Abel",
+      "anchor": "l56",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "The son of Adam killed by his brother Cain in Genesis 4.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a40",
+      "quote": "Noah",
+      "anchor": "l56",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "The builder of the ark who survived the flood with his family in Genesis.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a33",
+      "quote": "Moses",
+      "anchor": "l57",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "The leader who brought the Israelites out of Egypt and received the Law at Sinai.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a35",
+      "quote": "David",
+      "anchor": "l58",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "King of Israel, traditionally credited with composing the Psalms.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a68",
+      "quote": "spake",
+      "anchor": "l64",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Spoke.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a69",
+      "quote": "honourest",
+      "anchor": "l73",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Honour, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a70",
+      "quote": "thy",
+      "anchor": "l77",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Your or yours, addressing one person.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a71",
+      "quote": "shades",
+      "anchor": "l83",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A spirit of the dead, or a shadow.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a72",
+      "quote": "Semblance",
+      "anchor": "l84",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "An outward appearance or likeness.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a73",
+      "quote": "falchion",
+      "anchor": "l86",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A broad, curved sword.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a74",
+      "quote": "behold",
+      "anchor": "l86",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Saw, see or look at.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
       "id": "a6",
       "quote": "Homer",
       "anchor": "l88",
       "placement": "inline",
       "type": "allusion",
       "note": "The sword suits the singer of the Trojan War. Horace brings satire, Ovid myth and transformation, Lucan Roman civil war.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a31",
+      "quote": "Horace",
+      "anchor": "l89",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "The Roman poet known here for his satires.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a37",
+      "quote": "Lucan",
+      "anchor": "l90",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "The poet of the Roman civil war between Caesar and Pompey.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a42",
+      "quote": "Ovid",
+      "anchor": "l90",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "The Roman poet whose Metamorphoses furnishes many of Dante’s stories of transformation.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a75",
+      "quote": "beheld",
+      "anchor": "l94",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Saw, see or look at.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a76",
+      "quote": "o’er",
+      "anchor": "l96",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Over.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a77",
+      "quote": "salutation",
+      "anchor": "l98",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A greeting.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a78",
+      "quote": "beholding",
+      "anchor": "l99",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Saw, see or look at.",
       "confidence": "certain",
       "spoiler": false
     },
@@ -82,12 +482,422 @@
       "spoiler": false
     },
     {
+      "id": "a79",
+      "quote": "’mid",
+      "anchor": "l102",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Amid, in the middle of.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a80",
+      "quote": "unto",
+      "anchor": "l106",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "To or towards.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a81",
+      "quote": "rivulet",
+      "anchor": "l108",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A small stream.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a82",
+      "quote": "verdure",
+      "anchor": "l111",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Green with vegetation or green foliage.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a83",
+      "quote": "countenance",
+      "anchor": "l113",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Face or expression. As a verb, allow.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a84",
+      "quote": "spake",
+      "anchor": "l114",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Spoke.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a19",
+      "quote": "Electra",
+      "anchor": "l121",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Here the mother of Dardanus, ancestor of the Trojans, a daughter of Atlas.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a25",
+      "quote": "Hector",
+      "anchor": "l122",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "The eldest son of Priam and defender of Troy, killed by Achilles in the Iliad.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a28",
+      "quote": "Aeneas",
+      "anchor": "l122",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "The Trojan hero of Virgil’s Aeneid. His journey to Italy prepares the way for Rome.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a32",
+      "quote": "Caesar",
+      "anchor": "l123",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Julius Caesar, recognizable as a military leader by his armour and piercing gaze.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a85",
+      "quote": "gerfalcon",
+      "anchor": "l123",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A large hunting falcon.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a9",
+      "quote": "Penthesilea",
+      "anchor": "l124",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Queen of the Amazons who fought on the Trojan side and was killed by Achilles.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a18",
+      "quote": "Camilla",
+      "anchor": "l124",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "A warrior maiden who fought the Trojans in Italy. Virgil tells her story in the Aeneid.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a20",
+      "quote": "Latinus",
+      "anchor": "l125",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "The king who welcomed Aeneas to Italy and offered him his daughter Lavinia in marriage.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a24",
+      "quote": "Lavinia",
+      "anchor": "l126",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "The daughter of Latinus, destined to marry Aeneas after a war over her hand.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a21",
+      "quote": "Tarquin",
+      "anchor": "l127",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "The last king of Rome. Lucius Junius Brutus drove him out after the assault on Lucretia.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a29",
+      "quote": "Brutus",
+      "anchor": "l127",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Lucius Junius Brutus, who expelled the last Roman king. The Brutus in the last circle is a different man.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a15",
+      "quote": "Lucretia",
+      "anchor": "l128",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "A Roman woman whose death after rape by the king’s son prompted the overthrow of the monarchy.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a16",
+      "quote": "Cornelia",
+      "anchor": "l128",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Mother of the Gracchi, a Roman model of maternal devotion.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a30",
+      "quote": "Marcia",
+      "anchor": "l128",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "The wife of Cato of Utica, admired for her fidelity.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a36",
+      "quote": "Julia",
+      "anchor": "l128",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Daughter of Julius Caesar and wife of Pompey, a marriage that helped hold together the two future enemies.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a2",
+      "quote": "Saladin",
+      "anchor": "l129",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "The Muslim ruler who recaptured Jerusalem in 1187. Medieval European stories also remembered his generosity and chivalry.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
       "id": "a8",
       "quote": "those who know",
       "anchor": "l131",
       "placement": "inline",
       "type": "idea",
       "note": "Aristotle. In the philosophical schools of Dante’s time he could be identified simply as “the Philosopher.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a17",
+      "quote": "Socrates",
+      "anchor": "l134",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "The Athenian philosopher whose questioning of his fellow citizens led to his trial and execution.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a34",
+      "quote": "Plato",
+      "anchor": "l134",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Student of Socrates and teacher of Aristotle. His dialogues explore knowledge, virtue and the soul.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a12",
+      "quote": "Anaxagoras",
+      "anchor": "l137",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "A Greek philosopher who made a cosmic intelligence responsible for ordering matter.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a26",
+      "quote": "Thales",
+      "anchor": "l137",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "A Greek thinker from Miletus who proposed water as the origin of all things.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a13",
+      "quote": "Empedocles",
+      "anchor": "l138",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "The philosopher who explained change through four elements combined and separated by Love and Strife.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a14",
+      "quote": "Heraclitus",
+      "anchor": "l138",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "A Greek philosopher associated with change, fire and the unity of opposites.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a10",
+      "quote": "Dioscorides",
+      "anchor": "l140",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "A Greek physician whose handbook of medicinal substances remained influential for centuries.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a22",
+      "quote": "Orpheus",
+      "anchor": "l140",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "A legendary musician who went into the underworld to bring back his wife Eurydice.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a88",
+      "quote": "Hight",
+      "anchor": "l140",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Was called or named.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a27",
+      "quote": "Seneca",
+      "anchor": "l141",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "A Roman Stoic philosopher and adviser to Nero, known for moral essays and letters.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a41",
+      "quote": "Livy",
+      "anchor": "l141",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Roman historian whose account of Rome begins with its legendary founding.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a23",
+      "quote": "Ptolemy",
+      "anchor": "l142",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "The Alexandrian astronomer whose earth-centred model helped shape medieval cosmology.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a89",
+      "quote": "geometrician",
+      "anchor": "l142",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A person who studies geometry.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a1",
+      "quote": "Avicenna",
+      "anchor": "l143",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Ibn Sina, a philosopher and physician whose Canon of Medicine became a central text of European medical teaching.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a11",
+      "quote": "Hippocrates",
+      "anchor": "l143",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "The Greek physician associated with the beginnings of systematic medicine.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a38",
+      "quote": "Galen",
+      "anchor": "l143",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "A physician whose writings on anatomy and bodily fluids shaped medieval medicine.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a0",
+      "quote": "Averroes",
+      "anchor": "l144",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Ibn Rushd of Córdoba. His detailed readings of Aristotle earned him the title of the Commentator among Latin scholars.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a90",
+      "quote": "pourtray",
+      "anchor": "l145",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Representation or to depict.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a91",
+      "quote": "sapient",
+      "anchor": "l149",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Wise.",
       "confidence": "certain",
       "spoiler": false
     }

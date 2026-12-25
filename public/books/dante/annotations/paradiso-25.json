@@ -12,6 +12,146 @@
       "spoiler": false
     },
     {
+      "id": "a8",
+      "quote": "e’er",
+      "anchor": "l1",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Ever.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a9",
+      "quote": "hath",
+      "anchor": "l3",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Has.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a10",
+      "quote": "O’ercome",
+      "anchor": "l4",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Overcame or overcome.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a11",
+      "quote": "sheepfold",
+      "anchor": "l5",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "An enclosure for sheep.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a12",
+      "quote": "forthwith",
+      "anchor": "l7",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Immediately.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a13",
+      "quote": "fleece",
+      "anchor": "l7",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A sheep’s wool or resembling it.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a14",
+      "quote": "laurel",
+      "anchor": "l9",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "An evergreen whose leaves were woven into a poet’s crown.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a15",
+      "quote": "maketh",
+      "anchor": "l10",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Makes.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a16",
+      "quote": "Thereafterward",
+      "anchor": "l13",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Afterwards.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a17",
+      "quote": "whence",
+      "anchor": "l14",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "From where or from what source.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a18",
+      "quote": "vicars",
+      "anchor": "l15",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A representative acting with another’s authority.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a7",
+      "quote": "Baron",
+      "anchor": "l17",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "James the apostle, whose shrine in Galicia drew pilgrims from across Europe.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a19",
+      "quote": "unto",
+      "anchor": "l17",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "To or towards.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a20",
+      "quote": "behold",
+      "anchor": "l17",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Saw, see or look at.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
       "id": "a1",
       "quote": "Galicia",
       "anchor": "l18",
@@ -22,12 +162,412 @@
       "spoiler": false
     },
     {
+      "id": "a21",
+      "quote": "alights",
+      "anchor": "l19",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Landed, settled or got down.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a22",
+      "quote": "beheld",
+      "anchor": "l22",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Saw, see or look at.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a23",
+      "quote": "incandescent",
+      "anchor": "l27",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Glowing with heat or brilliance.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a24",
+      "quote": "o’ercame",
+      "anchor": "l27",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Overcame or overcome.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a25",
+      "quote": "thereafterwards",
+      "anchor": "l28",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Afterwards.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a26",
+      "quote": "benefactions",
+      "anchor": "l29",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Gifts or acts of generosity.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
       "id": "a2",
       "quote": "Hope",
       "anchor": "l31",
       "placement": "inline",
       "type": "idea",
       "note": "The discussion separates what hope is, how fully Dante possesses it and where he acquired it.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a27",
+      "quote": "Thou",
+      "anchor": "l32",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "You, when addressing one person.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a28",
+      "quote": "knowest",
+      "anchor": "l32",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Know.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a29",
+      "quote": "oft",
+      "anchor": "l32",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Often.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a30",
+      "quote": "dost",
+      "anchor": "l32",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Do, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a31",
+      "quote": "thy",
+      "anchor": "l34",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Your or yours, addressing one person.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a32",
+      "quote": "hither",
+      "anchor": "l35",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "To or towards this place.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a33",
+      "quote": "Wherefore",
+      "anchor": "l38",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Why or for what reason.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a34",
+      "quote": "Shouldst",
+      "anchor": "l41",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Should, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a35",
+      "quote": "thee",
+      "anchor": "l41",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "You, as the object of an action or preposition.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a36",
+      "quote": "beholden",
+      "anchor": "l43",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Indebted or obliged.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a37",
+      "quote": "plumage",
+      "anchor": "l50",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A bird’s feathers.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a3",
+      "quote": "Sperent in te",
+      "anchor": "l73",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "“Let them trust in you.” The opening of a line from Psalm 9 about those who know God’s name.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a5",
+      "quote": "Theody",
+      "anchor": "l73",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "A hymn of praise to God.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a38",
+      "quote": "sayeth",
+      "anchor": "l74",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Says.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a39",
+      "quote": "Knoweth",
+      "anchor": "l75",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Knows.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a40",
+      "quote": "didst",
+      "anchor": "l76",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Did, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a41",
+      "quote": "bosom",
+      "anchor": "l79",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Chest or heart.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a42",
+      "quote": "combustion",
+      "anchor": "l80",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Burning.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a43",
+      "quote": "effulgence",
+      "anchor": "l80",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Brilliant radiance or shining brightly.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a44",
+      "quote": "guise",
+      "anchor": "l81",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Appearance or manner.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a45",
+      "quote": "wherewith",
+      "anchor": "l82",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "With which or by what means.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a46",
+      "quote": "saith",
+      "anchor": "l91",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Says or say.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a47",
+      "quote": "treateth",
+      "anchor": "l95",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Treats.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a48",
+      "quote": "Thereafterward",
+      "anchor": "l100",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Afterwards.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a6",
+      "quote": "Cancer",
+      "anchor": "l101",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "The zodiac sign opposite Capricorn. The comparison imagines how bright a winter night would be if Cancer held such a light.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a49",
+      "quote": "winsome",
+      "anchor": "l104",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Charming or pleasing.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a51",
+      "quote": "beseeming",
+      "anchor": "l108",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Was or is fitting or appropriate.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a52",
+      "quote": "ardent",
+      "anchor": "l108",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Intense eagerness or passion.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a4",
+      "quote": "Pelican",
+      "anchor": "l113",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Christ. Medieval lore held that a pelican fed its young with blood from its breast.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a53",
+      "quote": "doth",
+      "anchor": "l120",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Does.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a54",
+      "quote": "cloister",
+      "anchor": "l127",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A monastery or its covered courtyard walk.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a55",
+      "quote": "shalt",
+      "anchor": "l129",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Shall, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a56",
+      "quote": "dulcet",
+      "anchor": "l131",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Sweet and soothing to the ear.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a57",
+      "quote": "erst",
+      "anchor": "l134",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Formerly or before now.",
       "confidence": "certain",
       "spoiler": false
     }

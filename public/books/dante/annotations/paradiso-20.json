@@ -2,6 +2,236 @@
   "chapter": "paradiso-20.json",
   "annotations": [
     {
+      "id": "a7",
+      "quote": "erst",
+      "anchor": "l4",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Formerly or before now.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a8",
+      "quote": "Doth",
+      "anchor": "l5",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Does.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a9",
+      "quote": "wherein",
+      "anchor": "l6",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "In which or in what respect.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a10",
+      "quote": "resplendent",
+      "anchor": "l6",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Brilliance or shining splendidly.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a11",
+      "quote": "ensign",
+      "anchor": "l8",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A flag or identifying emblem.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a12",
+      "quote": "dost",
+      "anchor": "l13",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Do, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a13",
+      "quote": "thee",
+      "anchor": "l13",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "You, as the object of an action or preposition.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a14",
+      "quote": "ardent",
+      "anchor": "l14",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Intense eagerness or passion.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a15",
+      "quote": "didst",
+      "anchor": "l14",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Did, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a16",
+      "quote": "thou",
+      "anchor": "l14",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "You, when addressing one person.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a17",
+      "quote": "pellucid",
+      "anchor": "l16",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Clear enough to see through.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a18",
+      "quote": "begemmed",
+      "anchor": "l17",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Adorned with jewels.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a19",
+      "quote": "beheld",
+      "anchor": "l17",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Saw, see or look at.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a20",
+      "quote": "descendeth",
+      "anchor": "l20",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Descends.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a21",
+      "quote": "affluence",
+      "anchor": "l21",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "An abundance of wealth.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a22",
+      "quote": "Taketh",
+      "anchor": "l23",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Takes.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a23",
+      "quote": "rustic",
+      "anchor": "l24",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Rural or rough in manners.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a24",
+      "quote": "thence",
+      "anchor": "l28",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "From that place or time.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a26",
+      "quote": "whence",
+      "anchor": "l35",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "From where or from what source.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a27",
+      "quote": "unto",
+      "anchor": "l39",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "To or towards.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a28",
+      "quote": "knoweth",
+      "anchor": "l40",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Knows.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a29",
+      "quote": "commensurate",
+      "anchor": "l42",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Proportionate or the act of measuring in proportion.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a30",
+      "quote": "approacheth",
+      "anchor": "l44",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Approaches.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
       "id": "a0",
       "quote": "poor widow",
       "anchor": "l45",
@@ -12,12 +242,62 @@
       "spoiler": false
     },
     {
-      "id": "a1",
-      "quote": "Ripheus",
-      "anchor": "l68",
+      "id": "a31",
+      "quote": "knoweth",
+      "anchor": "l46",
       "placement": "inline",
-      "type": "allusion",
-      "note": "A Trojan whom Virgil called exceptionally just. His appearance among the saved goes beyond anything told in the Aeneid.",
+      "type": "vocab",
+      "note": "Knows.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a32",
+      "quote": "penitence",
+      "anchor": "l51",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Remorse for wrongdoing or a person who repents.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a33",
+      "quote": "knoweth",
+      "anchor": "l52",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Knows.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a34",
+      "quote": "albeit",
+      "anchor": "l53",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Although.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a35",
+      "quote": "Maketh",
+      "anchor": "l54",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Makes.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a36",
+      "quote": "to-morrow",
+      "anchor": "l54",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Tomorrow.",
       "confidence": "certain",
       "spoiler": false
     },
@@ -32,12 +312,492 @@
       "spoiler": false
     },
     {
+      "id": "a37",
+      "quote": "knoweth",
+      "anchor": "l58",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Knows.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a38",
+      "quote": "seest",
+      "anchor": "l61",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "See.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a5",
+      "quote": "Frederick",
+      "anchor": "l63",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Frederick of Aragon, king of Sicily. His rule in Sicily is contrasted with that of William II, the just king in the eagle’s brow.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a6",
+      "quote": "Charles",
+      "anchor": "l63",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Charles II of Anjou and Frederick of Sicily. The people of Sicily mourn their former king William II and suffer under the two rival rulers of his former kingdom.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a39",
+      "quote": "weepeth",
+      "anchor": "l63",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Weeps.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a40",
+      "quote": "knoweth",
+      "anchor": "l64",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Knows.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a41",
+      "quote": "enamoured",
+      "anchor": "l64",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Make someone fall in love or become captivated.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a42",
+      "quote": "effulgence",
+      "anchor": "l66",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Brilliant radiance or shining brightly.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a43",
+      "quote": "errant",
+      "anchor": "l67",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Wandering or straying.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a1",
+      "quote": "Ripheus",
+      "anchor": "l68",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "A Trojan whom Virgil called exceptionally just. His appearance among the saved goes beyond anything told in the Aeneid.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a44",
+      "quote": "e’er",
+      "anchor": "l68",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Ever.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a45",
+      "quote": "knoweth",
+      "anchor": "l70",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Knows.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a46",
+      "quote": "discern",
+      "anchor": "l72",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Perceive clearly or distinguish one thing from another.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a47",
+      "quote": "Whereat",
+      "anchor": "l84",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "At which or in response to which.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a48",
+      "quote": "coruscation",
+      "anchor": "l84",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Sparkling, to flash or a flash of light.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a49",
+      "quote": "Thereafterward",
+      "anchor": "l85",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Afterwards.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a50",
+      "quote": "enkindled",
+      "anchor": "l85",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Set alight or arouse.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a51",
+      "quote": "believest",
+      "anchor": "l88",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Believe, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a53",
+      "quote": "doest",
+      "anchor": "l91",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Do.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a54",
+      "quote": "apprehendeth",
+      "anchor": "l92",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Grasp or understand. The noun can also mean anxious anticipation.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a55",
+      "quote": "quiddity",
+      "anchor": "l92",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "The essential nature of a thing, what makes it what it is.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a4",
+      "quote": "Regnum coelorum",
+      "anchor": "l94",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "“The kingdom of heaven.” Matthew 11:12 supplies the paradox of heaven yielding to force.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a56",
+      "quote": "suffereth",
+      "anchor": "l94",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Allows or suffers.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
       "id": "a3",
       "quote": "hope",
       "anchor": "l95",
       "placement": "inline",
       "type": "idea",
       "note": "The eagle’s examples caution against inferring the limits of grace from the limits of human knowledge.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a57",
+      "quote": "fervent",
+      "anchor": "l95",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Intense passion or zeal.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a58",
+      "quote": "overcometh",
+      "anchor": "l96",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Overcomes.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a59",
+      "quote": "volition",
+      "anchor": "l96",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "The act or power of choosing.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a60",
+      "quote": "guise",
+      "anchor": "l97",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Appearance or manner.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a61",
+      "quote": "o’ercometh",
+      "anchor": "l97",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Overcomes or overcome.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a62",
+      "quote": "benignity",
+      "anchor": "l99",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Kind, gracious or benevolent.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a64",
+      "quote": "thinkest",
+      "anchor": "l103",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Think, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a65",
+      "quote": "steadfast",
+      "anchor": "l104",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Firm and unwavering.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a66",
+      "quote": "efficacy",
+      "anchor": "l109",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Power to produce a result.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a67",
+      "quote": "’twere",
+      "anchor": "l111",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "It were or it would be.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a68",
+      "quote": "hath",
+      "anchor": "l119",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Has.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a69",
+      "quote": "righteousness",
+      "anchor": "l121",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Moral rightness or justice.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a70",
+      "quote": "Wherefore",
+      "anchor": "l122",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Why or for what reason.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a71",
+      "quote": "unclose",
+      "anchor": "l122",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Open.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a72",
+      "quote": "redemption",
+      "anchor": "l123",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Deliverance from sin or an obligation.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a73",
+      "quote": "therein",
+      "anchor": "l124",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "In that place or thing.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a74",
+      "quote": "therefor",
+      "anchor": "l126",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "For that or in exchange for it.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a75",
+      "quote": "didst",
+      "anchor": "l128",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Did, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a76",
+      "quote": "behold",
+      "anchor": "l128",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Saw, see or look at.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a77",
+      "quote": "predestination",
+      "anchor": "l130",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Divine determination of a person’s destiny in advance.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a78",
+      "quote": "Thy",
+      "anchor": "l131",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Your or yours, addressing one person.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a80",
+      "quote": "whatsoe’er",
+      "anchor": "l138",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Whatever.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a81",
+      "quote": "lutanist",
+      "anchor": "l142",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A player of the lute.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a82",
+      "quote": "Whereby",
+      "anchor": "l144",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "By which means.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a83",
+      "quote": "spake",
+      "anchor": "l145",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Spoke.",
       "confidence": "certain",
       "spoiler": false
     }

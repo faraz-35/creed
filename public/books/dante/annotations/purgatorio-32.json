@@ -2,12 +2,502 @@
   "chapter": "purgatorio-32.json",
   "annotations": [
     {
+      "id": "a9",
+      "quote": "steadfast",
+      "anchor": "l1",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Firm and unwavering.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a10",
+      "quote": "decennial",
+      "anchor": "l2",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Lasting ten years or occurring every ten years.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a11",
+      "quote": "unto",
+      "anchor": "l6",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "To or towards.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a12",
+      "quote": "smitten",
+      "anchor": "l11",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Struck or afflicted.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a13",
+      "quote": "Bereft",
+      "anchor": "l12",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Deprived of something or someone.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a14",
+      "quote": "perforce",
+      "anchor": "l15",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Of necessity, by force of circumstances.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a15",
+      "quote": "thereof",
+      "anchor": "l21",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Of it or of them.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a16",
+      "quote": "soldiery",
+      "anchor": "l22",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Soldiers collectively.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a17",
+      "quote": "burden",
+      "anchor": "l26",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A load to carry.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a18",
+      "quote": "benedight",
+      "anchor": "l26",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Blessed.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a19",
+      "quote": "Perchance",
+      "anchor": "l34",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Perhaps.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a6",
+      "quote": "Adam",
+      "anchor": "l37",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "The first human being in Genesis. Dante often uses his name for humanity as a whole.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a20",
+      "quote": "bough",
+      "anchor": "l39",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A large tree branch.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a21",
+      "quote": "dilate",
+      "anchor": "l40",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Enlarge or expand.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a22",
+      "quote": "art",
+      "anchor": "l43",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Are, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a23",
+      "quote": "thou",
+      "anchor": "l43",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "You, when addressing one person.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a24",
+      "quote": "dost",
+      "anchor": "l43",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Do, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a25",
+      "quote": "thy",
+      "anchor": "l44",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Your or yours, addressing one person.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a26",
+      "quote": "appetite",
+      "anchor": "l45",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A desire or natural inclination towards something.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a27",
+      "quote": "bough",
+      "anchor": "l50",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A large tree branch.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a5",
+      "quote": "Lasca",
+      "anchor": "l54",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Pisces, the fish-shaped constellation preceding Aries.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a28",
+      "quote": "ere",
+      "anchor": "l56",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Before.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a29",
+      "quote": "steeds",
+      "anchor": "l57",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A horse for riding.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a30",
+      "quote": "hue",
+      "anchor": "l59",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Colour or shade.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a31",
+      "quote": "erewhile",
+      "anchor": "l60",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A little while ago.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a32",
+      "quote": "boughs",
+      "anchor": "l60",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A large tree branch.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
       "id": "a0",
       "quote": "Syrinx",
       "anchor": "l65",
       "placement": "inline",
       "type": "allusion",
       "note": "Pan’s pursuit of a nymph was the story Mercury told to put the watchful Argus to sleep.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a33",
+      "quote": "drowsihood",
+      "anchor": "l69",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Drowsiness.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a34",
+      "quote": "rent",
+      "anchor": "l71",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Tear or torn apart. Rent can also mean payment for use of property.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a35",
+      "quote": "slumber",
+      "anchor": "l72",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Sleep.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a36",
+      "quote": "behold",
+      "anchor": "l73",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Saw, see or look at.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a7",
+      "quote": "John",
+      "anchor": "l76",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "John, James and Peter witnessed the Transfiguration of Christ in the presence of Moses and Elijah.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a4",
+      "quote": "Moses",
+      "anchor": "l80",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "The leader who brought the Israelites out of Egypt and received the Law at Sinai.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a37",
+      "quote": "Aforetime",
+      "anchor": "l84",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Formerly, in earlier times.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a40",
+      "quote": "aught",
+      "anchor": "l93",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Anything.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a41",
+      "quote": "biform",
+      "anchor": "l96",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Having two forms.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a42",
+      "quote": "cloister",
+      "anchor": "l97",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A monastery or its covered courtyard walk.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a3",
+      "quote": "Aquilon",
+      "anchor": "l99",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "The north wind. Its opposite, Auster, blows from the south.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a43",
+      "quote": "shalt",
+      "anchor": "l100",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Shall, with “thou.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a44",
+      "quote": "liveth",
+      "anchor": "l103",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Lives.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a45",
+      "quote": "thine",
+      "anchor": "l104",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Your or yours, addressing one person.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a46",
+      "quote": "seest",
+      "anchor": "l104",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "See.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a47",
+      "quote": "beheld",
+      "anchor": "l112",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Saw, see or look at.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a48",
+      "quote": "bark",
+      "anchor": "l113",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "The outer covering of a tree.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a49",
+      "quote": "smote",
+      "anchor": "l115",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Struck or afflicted.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a50",
+      "quote": "Whereat",
+      "anchor": "l116",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "At which or in response to which.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a51",
+      "quote": "starboard",
+      "anchor": "l117",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "The right side of a ship when facing forward.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a52",
+      "quote": "larboard",
+      "anchor": "l117",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "The left side of a ship facing forward, now called port.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a53",
+      "quote": "Thereafter",
+      "anchor": "l118",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "After that.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a8",
+      "quote": "Fox",
+      "anchor": "l119",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "A traditional emblem of deceit. The fox is usually read as heresy attacking the Church.",
       "confidence": "certain",
       "spoiler": false
     },
@@ -22,12 +512,132 @@
       "spoiler": false
     },
     {
+      "id": "a54",
+      "quote": "bark",
+      "anchor": "l129",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A small ship or sailing vessel.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a55",
+      "quote": "Methought",
+      "anchor": "l130",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "It seemed to me.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
       "id": "a2",
       "quote": "Dragon",
       "anchor": "l131",
       "placement": "inline",
       "type": "allusion",
       "note": "The creature tearing away part of the chariot recalls Revelation. The precise historical correspondences of this vision are disputed.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a56",
+      "quote": "draweth",
+      "anchor": "l133",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Draws.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a57",
+      "quote": "benign",
+      "anchor": "l138",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Kind, gracious or benevolent.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a58",
+      "quote": "doth",
+      "anchor": "l141",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Does.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a59",
+      "quote": "edifice",
+      "anchor": "l142",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A large building.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a60",
+      "quote": "oxen",
+      "anchor": "l145",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Plural of ox, cattle used for pulling loads.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a62",
+      "quote": "anon",
+      "anchor": "l153",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Soon, presently or straight away.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a63",
+      "quote": "wanton",
+      "anchor": "l154",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Unrestrained, especially in sexual conduct.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a64",
+      "quote": "paramour",
+      "anchor": "l155",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A lover, especially outside marriage.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a65",
+      "quote": "scourge",
+      "anchor": "l156",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A whip, punishment or cause of suffering.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a66",
+      "quote": "wrath",
+      "anchor": "l157",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Intense anger.",
       "confidence": "certain",
       "spoiler": false
     }
