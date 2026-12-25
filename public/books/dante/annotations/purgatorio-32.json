@@ -1,0 +1,46 @@
+{
+  "chapter": "purgatorio-32.json",
+  "annotations": [
+    {
+      "id": "a0",
+      "quote": "Syrinx",
+      "anchor": "l65",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Pan’s pursuit of a nymph was the story Mercury told to put the watchful Argus to sleep.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a1",
+      "quote": "Eagle",
+      "anchor": "l125",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "The Roman imperial emblem. Its successive assaults and gifts trace different relations between empire and Church.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a2",
+      "quote": "Dragon",
+      "anchor": "l131",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "The creature tearing away part of the chariot recalls Revelation. The precise historical correspondences of this vision are disputed.",
+      "confidence": "certain",
+      "spoiler": false
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Longfellow · Full text",
+      "url": "https://www.gutenberg.org/ebooks/1004"
+    },
+    {
+      "label": "Digital Dante · Italian and English",
+      "url": "https://digitaldante.columbia.edu/dante/divine-comedy/purgatorio/purgatorio-32/"
+    }
+  ]
+}

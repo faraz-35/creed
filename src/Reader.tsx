@@ -8,6 +8,7 @@ import type {
 import { typeLabel, VOICE_LABEL } from "./types";
 import { loadProgress, saveProgress } from "./App";
 import Narration from "./Narration";
+import { DanteMap, DanteVerse } from "./Dante";
 import { FaustText } from "./Faust";
 
 const CONFIDENCE_GLYPH: Record<string, string> = {
@@ -314,15 +315,16 @@ export default function Reader({
                   ? `Part ${doc.part === 1 ? "I" : "II"} · `
                   : `Part ${doc.part} · `)}
                 {doc.book_roman && doc.book_roman + ". "}
-                {doc.book_title}
+                {doc.book_title}{book === "dante" && " · Canto " + doc.roman}
               </div>
             )}
             <h1 className="chapter-title">
-              {doc.roman && <span className="chapter-roman">{doc.roman}. </span>}
+              {book !== "dante" && doc.roman && <span className="chapter-roman">{doc.roman}. </span>}
               {hasHeading ? (
                 <span data-pid="heading" dangerouslySetInnerHTML={{ __html: doc.paragraphs[0].html }} />
               ) : doc.title}
             </h1>
+            {book === "dante" && <DanteMap flat={flat} order={doc.order} />}
             {ann && (
               <button className="pill reading-mode" onClick={() => setClean((v) => !v)}>
                 {clean ? "Show notes" : "Clean reading"}
@@ -350,7 +352,7 @@ export default function Reader({
             <Narration file={file} paragraphs={doc.paragraphs} reader={bodyRef} clean={clean} />
           )}
           <div className={"chapter-body" + (clean ? " clean" : "") + (verse ? " verse" : "")}>
-            {book === "faust" ? <FaustText paragraphs={body} /> : body.map((p, i) => {
+            {book === "dante" ? <DanteVerse lines={body} /> : book === "faust" ? <FaustText paragraphs={body} /> : body.map((p, i) => {
               const notes = byAnchor.get(p.id) ?? [];
               const before = notes.filter((a) => a.placement === "before");
               const after = notes.filter((a) => a.placement === "after");

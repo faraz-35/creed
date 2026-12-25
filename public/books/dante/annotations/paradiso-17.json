@@ -1,0 +1,46 @@
+{
+  "chapter": "paradiso-17.json",
+  "annotations": [
+    {
+      "id": "a0",
+      "quote": "Clymene",
+      "anchor": "l1",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Phaethon asked his mother to confirm his parentage. Dante too seeks certainty about troubling things he has heard.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a1",
+      "quote": "Hippolytus",
+      "anchor": "l46",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Falsely accused by his stepmother and driven from Athens. The comparison presents exile from the exile’s perspective.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a2",
+      "quote": "salt",
+      "anchor": "l58",
+      "placement": "inline",
+      "type": "idea",
+      "note": "The bread of another household makes dependence tangible. Dante was banished from Florence in 1302, two years after the poem’s imagined present.",
+      "confidence": "certain",
+      "spoiler": false
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Longfellow · Full text",
+      "url": "https://www.gutenberg.org/ebooks/1004"
+    },
+    {
+      "label": "Digital Dante · Italian and English",
+      "url": "https://digitaldante.columbia.edu/dante/divine-comedy/paradiso/paradiso-17/"
+    }
+  ]
+}

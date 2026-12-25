@@ -1,0 +1,56 @@
+{
+  "chapter": "inferno-06.json",
+  "annotations": [
+    {
+      "id": "a0",
+      "quote": "Cerberus",
+      "anchor": "l13",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "The three-headed dog of the classical underworld. Virgil’s Aeneas got past him with a drugged cake. Earth will serve here.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a1",
+      "quote": "Ciacco",
+      "anchor": "l52",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "A Florentine whose nickname can suggest a pig. Little is securely known about the historical man.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a2",
+      "quote": "rustic party",
+      "anchor": "l65",
+      "placement": "inline",
+      "type": "idea",
+      "note": "The prediction concerns the White and Black factions of Florence’s Guelf party. Dante belonged to the Whites, who were driven from power.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a3",
+      "quote": "trumpet",
+      "anchor": "l95",
+      "placement": "inline",
+      "type": "idea",
+      "note": "At the Last Judgment the souls will recover their bodies. The following exchange asks what restored bodily sensation will mean for pain.",
+      "confidence": "certain",
+      "spoiler": false
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Longfellow · Full text",
+      "url": "https://www.gutenberg.org/ebooks/1004"
+    },
+    {
+      "label": "Digital Dante · Italian and English",
+      "url": "https://digitaldante.columbia.edu/dante/divine-comedy/inferno/inferno-6/"
+    }
+  ]
+}

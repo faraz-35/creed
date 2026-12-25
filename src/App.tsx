@@ -46,7 +46,7 @@ function useRoute(): string {
 export default function App() {
   const [catalog, setCatalog] = useState<Catalog | null>(null);
   const [err, setErr] = useState<string | null>(null);
-  const [manifest, setManifest] = useState<Manifest | null>(null);
+  const [loaded, setLoaded] = useState<{ id: string; manifest: Manifest } | null>(null);
   const [annIndex, setAnnIndex] = useState<Set<string>>(new Set());
   const [theme, setTheme] = useState<Theme>(
     () => (localStorage.getItem("creed.theme") as Theme) || "dark"
@@ -65,13 +65,15 @@ export default function App() {
   // route: #/  #/b/<id>  #/b/<id>/guide  #/b/<id>/c/<file>
   const bookMatch = route.match(/^#\/b\/([\w-]+)(?:\/guide|\/c\/(.+))?$/);
   const bookId = bookMatch ? bookMatch[1] : null;
+  const manifest = loaded && loaded.id === bookId ? loaded.manifest : null;
   const guideOpen = route === `#/b/${bookId}/guide`;
   const currentFile = bookMatch?.[2]
     ? `${bookMatch[2].replace(/\.json$/, "")}.json`
     : null;
 
   useEffect(() => {
-    setManifest(null);
+    setLoaded(null);
+    let active = true;
     setAnnIndex(new Set());
     if (!bookId) {
       document.title = APP_TITLE;
@@ -83,14 +85,16 @@ export default function App() {
         return r.json();
       })
       .then((m: Manifest) => {
-        setManifest(m);
+        if (!active) return;
+        setLoaded({ id: bookId, manifest: m });
         document.title = `${m.book.title} — creed`;
       })
-      .catch((e) => setErr(String(e)));
+      .catch((e) => { if (active) setErr(String(e)); });
     fetch(`books/${bookId}/annotations/index.json`)
       .then((r) => (r.ok ? r.json() : { files: [] }))
-      .then((d: { files: string[] }) => setAnnIndex(new Set(d.files)))
+      .then((d: { files: string[] }) => { if (active) setAnnIndex(new Set(d.files)); })
       .catch(() => {});
+    return () => { active = false; };
   }, [bookId]);
 
   useEffect(() => {

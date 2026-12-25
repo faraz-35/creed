@@ -1,0 +1,56 @@
+{
+  "chapter": "paradiso-26.json",
+  "annotations": [
+    {
+      "id": "a0",
+      "quote": "Eagle of Christ",
+      "anchor": "l52",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "John the Evangelist, whose traditional symbol is an eagle. His examination concerns charity, the third theological virtue.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a1",
+      "quote": "Ananias",
+      "anchor": "l12",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "In Acts 9 Ananias restores Saul’s sight. The blinded pilgrim receives reassurance through this precedent.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a2",
+      "quote": "Alpha",
+      "anchor": "l17",
+      "placement": "inline",
+      "type": "idea",
+      "note": "The first letter of the Greek alphabet. Paired with Omega, the last, it names God as beginning and end.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a3",
+      "quote": "first soul",
+      "anchor": "l83",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "The first human distinguishes the natural capacity for speech from particular languages that change through human use.",
+      "confidence": "certain",
+      "spoiler": false
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Longfellow · Full text",
+      "url": "https://www.gutenberg.org/ebooks/1004"
+    },
+    {
+      "label": "Digital Dante · Italian and English",
+      "url": "https://digitaldante.columbia.edu/dante/divine-comedy/paradiso/paradiso-26/"
+    }
+  ]
+}

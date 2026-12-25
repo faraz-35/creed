@@ -1,0 +1,56 @@
+{
+  "chapter": "inferno-12.json",
+  "annotations": [
+    {
+      "id": "a0",
+      "quote": "Minotaur",
+      "anchor": "l25",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "The bull-headed monster of the Cretan labyrinth. The Duke of Athens is Theseus, who killed him with help from Ariadne.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a1",
+      "quote": "Chiron",
+      "anchor": "l65",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "The centaur who educated Achilles. He notices that the living traveller moves loose stones underfoot.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a2",
+      "quote": "Nessus",
+      "anchor": "l67",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "The centaur killed by Hercules after attacking Deianira. His poisoned blood eventually brought about Hercules’ death.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a3",
+      "quote": "blood",
+      "anchor": "l47",
+      "placement": "inline",
+      "type": "idea",
+      "note": "Those who shed the blood of others are immersed to different depths according to the extent of their violence.",
+      "confidence": "certain",
+      "spoiler": false
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Longfellow · Full text",
+      "url": "https://www.gutenberg.org/ebooks/1004"
+    },
+    {
+      "label": "Digital Dante · Italian and English",
+      "url": "https://digitaldante.columbia.edu/dante/divine-comedy/inferno/inferno-12/"
+    }
+  ]
+}

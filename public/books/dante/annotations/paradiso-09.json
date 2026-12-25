@@ -1,0 +1,46 @@
+{
+  "chapter": "paradiso-09.json",
+  "annotations": [
+    {
+      "id": "a0",
+      "quote": "Rialto",
+      "anchor": "l26",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "The central district of Venice stands here for the city itself. The speaker Cunizza maps her native region by its rivers.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a1",
+      "quote": "Sichaeus",
+      "anchor": "l98",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "The murdered husband of Dido, queen of Carthage. The troubadour Folco measures the intensity of his former passions against famous lovers.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a2",
+      "quote": "Rahab",
+      "anchor": "l116",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "In Joshua 2 she protects Israelite spies at Jericho. Her place here recalls an act of courage and loyalty.",
+      "confidence": "certain",
+      "spoiler": false
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Longfellow · Full text",
+      "url": "https://www.gutenberg.org/ebooks/1004"
+    },
+    {
+      "label": "Digital Dante · Italian and English",
+      "url": "https://digitaldante.columbia.edu/dante/divine-comedy/paradiso/paradiso-9/"
+    }
+  ]
+}

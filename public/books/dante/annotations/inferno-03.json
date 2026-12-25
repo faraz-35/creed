@@ -1,0 +1,56 @@
+{
+  "chapter": "inferno-03.json",
+  "annotations": [
+    {
+      "id": "a0",
+      "quote": "Justice",
+      "anchor": "l4",
+      "placement": "inline",
+      "type": "idea",
+      "note": "The gate itself speaks. Power, wisdom and love evoke the Father, Son and Holy Spirit as authors of the place.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a1",
+      "quote": "great refusal",
+      "anchor": "l60",
+      "placement": "inline",
+      "type": "idea",
+      "note": "Often identified with Celestine V, who resigned the papacy in 1294. Dante leaves the person unnamed among people denied lasting fame.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a2",
+      "quote": "Acheron",
+      "anchor": "l78",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "The river forming the first great boundary of the classical underworld. Here its far bank separates the vestibule from Hell’s numbered circles.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a3",
+      "quote": "Charon",
+      "anchor": "l94",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "The ferryman of the dead in Virgil’s Aeneid. A living passenger presents him with a problem he has met before.",
+      "confidence": "certain",
+      "spoiler": false
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Longfellow · Full text",
+      "url": "https://www.gutenberg.org/ebooks/1004"
+    },
+    {
+      "label": "Digital Dante · Italian and English",
+      "url": "https://digitaldante.columbia.edu/dante/divine-comedy/inferno/inferno-3/"
+    }
+  ]
+}

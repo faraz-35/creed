@@ -1,0 +1,46 @@
+{
+  "chapter": "paradiso-32.json",
+  "annotations": [
+    {
+      "id": "a0",
+      "quote": "Rachel",
+      "anchor": "l8",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "The contemplative figure from the mountain dream sits beside Beatrice in the rose.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a1",
+      "quote": "Judith",
+      "anchor": "l10",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "The biblical heroine who saved her people by killing Holofernes. He appeared among the examples of pride on the mountain.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a2",
+      "quote": "John",
+      "anchor": "l31",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "John the Baptist faces Mary across the rose. Their positions help the eye follow the divisions of the assembly.",
+      "confidence": "certain",
+      "spoiler": false
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Longfellow · Full text",
+      "url": "https://www.gutenberg.org/ebooks/1004"
+    },
+    {
+      "label": "Digital Dante · Italian and English",
+      "url": "https://digitaldante.columbia.edu/dante/divine-comedy/paradiso/paradiso-32/"
+    }
+  ]
+}

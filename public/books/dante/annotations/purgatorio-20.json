@@ -1,0 +1,56 @@
+{
+  "chapter": "purgatorio-20.json",
+  "annotations": [
+    {
+      "id": "a0",
+      "quote": "Thomas",
+      "anchor": "l69",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Thomas Aquinas. The allegation that Charles of Anjou caused his death reflects a rumour, not an established account.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a1",
+      "quote": "Fabricius",
+      "anchor": "l25",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Roman statesman celebrated for refusing gifts and choosing poverty over dishonour.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a2",
+      "quote": "Capet",
+      "anchor": "l49",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Hugh Capet speaks for the French royal line. His account of his descendants turns family history into a catalogue of greed.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a3",
+      "quote": "Alagna",
+      "anchor": "l86",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Anagni, where agents of Philip IV seized Boniface VIII in 1303. Dante condemns the assault even on a pope he opposed.",
+      "confidence": "certain",
+      "spoiler": false
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Longfellow · Full text",
+      "url": "https://www.gutenberg.org/ebooks/1004"
+    },
+    {
+      "label": "Digital Dante · Italian and English",
+      "url": "https://digitaldante.columbia.edu/dante/divine-comedy/purgatorio/purgatorio-20/"
+    }
+  ]
+}

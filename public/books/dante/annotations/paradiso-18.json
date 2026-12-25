@@ -1,0 +1,56 @@
+{
+  "chapter": "paradiso-18.json",
+  "annotations": [
+    {
+      "id": "a0",
+      "quote": "Maccabee",
+      "anchor": "l40",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Judas Maccabeus led a Jewish revolt against Seleucid rule in the second century BCE.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a1",
+      "quote": "Joshua",
+      "anchor": "l38",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "The biblical commander begins a roll of warriors whose names call individual lights into motion.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a2",
+      "quote": "Orlando",
+      "anchor": "l43",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Roland, whose horn was remembered near the giants in Inferno. Here he appears beside Charlemagne.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a3",
+      "quote": "Jovial torch",
+      "anchor": "l70",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Jupiter, traditionally associated with justice. The souls make writing visible by arranging themselves into script.",
+      "confidence": "certain",
+      "spoiler": false
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Longfellow · Full text",
+      "url": "https://www.gutenberg.org/ebooks/1004"
+    },
+    {
+      "label": "Digital Dante · Italian and English",
+      "url": "https://digitaldante.columbia.edu/dante/divine-comedy/paradiso/paradiso-18/"
+    }
+  ]
+}

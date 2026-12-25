@@ -1,0 +1,56 @@
+{
+  "chapter": "inferno-21.json",
+  "annotations": [
+    {
+      "id": "a0",
+      "quote": "Arsenal",
+      "anchor": "l7",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Venice’s vast shipyard. In winter the workers could repair hulls with boiling pitch while sailing was suspended.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a1",
+      "quote": "Malebranche",
+      "anchor": "l37",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Evil Claws, the troop of devils charged with keeping corrupt public officials under the sticky surface.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a2",
+      "quote": "Saint Zita",
+      "anchor": "l38",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Patron saint of Lucca. An elder of her city is a municipal official. The devils speak as if almost the whole council belonged here.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a3",
+      "quote": "Malacoda",
+      "anchor": "l76",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Bad Tail, the captain. His precise account of the earthquake dates the broken bridges to the death of Christ.",
+      "confidence": "certain",
+      "spoiler": false
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Longfellow · Full text",
+      "url": "https://www.gutenberg.org/ebooks/1004"
+    },
+    {
+      "label": "Digital Dante · Italian and English",
+      "url": "https://digitaldante.columbia.edu/dante/divine-comedy/inferno/inferno-21/"
+    }
+  ]
+}

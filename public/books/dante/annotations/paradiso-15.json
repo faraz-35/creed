@@ -1,0 +1,56 @@
+{
+  "chapter": "paradiso-15.json",
+  "annotations": [
+    {
+      "id": "a0",
+      "quote": "Cacciaguida",
+      "anchor": "l135",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Dante’s great-great-grandfather. A baptismal name finally gives the welcoming voice on the cross a family identity.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a1",
+      "quote": "Anchises",
+      "anchor": "l25",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Aeneas meets his father in Elysium in Book VI of the Aeneid. Dante’s ancestor Cacciaguida greets him with similar joy.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a2",
+      "quote": "Elysium",
+      "anchor": "l27",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "The region of the blessed in classical accounts of the dead.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a3",
+      "quote": "Florence",
+      "anchor": "l97",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "The ancestor remembers a smaller city through household customs, clothing and marriage expenses.",
+      "confidence": "certain",
+      "spoiler": false
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Longfellow · Full text",
+      "url": "https://www.gutenberg.org/ebooks/1004"
+    },
+    {
+      "label": "Digital Dante · Italian and English",
+      "url": "https://digitaldante.columbia.edu/dante/divine-comedy/paradiso/paradiso-15/"
+    }
+  ]
+}

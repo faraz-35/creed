@@ -1,0 +1,46 @@
+{
+  "chapter": "purgatorio-03.json",
+  "annotations": [
+    {
+      "id": "a0",
+      "quote": "Naples",
+      "anchor": "l27",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Virgil’s body was buried near Naples. Only Dante casts a shadow on this path.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a1",
+      "quote": "Manfredi",
+      "anchor": "l112",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Manfred, son of Frederick II, died fighting papal forces at Benevento in 1266. Excommunication did not prevent his final repentance.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a2",
+      "quote": "good Costanza",
+      "anchor": "l143",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "His daughter Constance can help shorten the waiting time through prayer.",
+      "confidence": "certain",
+      "spoiler": false
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Longfellow · Full text",
+      "url": "https://www.gutenberg.org/ebooks/1004"
+    },
+    {
+      "label": "Digital Dante · Italian and English",
+      "url": "https://digitaldante.columbia.edu/dante/divine-comedy/purgatorio/purgatorio-3/"
+    }
+  ]
+}

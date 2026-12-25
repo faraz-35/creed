@@ -1,0 +1,46 @@
+{
+  "chapter": "paradiso-07.json",
+  "annotations": [
+    {
+      "id": "a0",
+      "quote": "Sabaoth",
+      "anchor": "l1",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Hebrew for hosts or armies. Justinian’s song combines Hebrew with Latin.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a1",
+      "quote": "Word",
+      "anchor": "l30",
+      "placement": "inline",
+      "type": "idea",
+      "note": "The divine Logos of John’s Gospel, understood as the Son who assumed human nature.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a2",
+      "quote": "first parents",
+      "anchor": "l148",
+      "placement": "inline",
+      "type": "idea",
+      "note": "The account distinguishes humanity’s shared condition after the Fall from the innocence of Christ as a person.",
+      "confidence": "certain",
+      "spoiler": false
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Longfellow · Full text",
+      "url": "https://www.gutenberg.org/ebooks/1004"
+    },
+    {
+      "label": "Digital Dante · Italian and English",
+      "url": "https://digitaldante.columbia.edu/dante/divine-comedy/paradiso/paradiso-7/"
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "chapter": "purgatorio-29.json",
+  "annotations": [
+    {
+      "id": "a0",
+      "quote": "Urania",
+      "anchor": "l41",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Muse of astronomy. Dante asks for help describing a spectacle whose figures come from several biblical visions.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a1",
+      "quote": "Elders",
+      "anchor": "l83",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "The twenty-four elders recall Revelation 4 and traditionally represent the books of the Hebrew Scriptures in a medieval reckoning.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a2",
+      "quote": "Griffin",
+      "anchor": "l108",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Part eagle and part lion, the creature drawing the chariot figures the divine and human natures of Christ.",
+      "confidence": "certain",
+      "spoiler": false
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Longfellow · Full text",
+      "url": "https://www.gutenberg.org/ebooks/1004"
+    },
+    {
+      "label": "Digital Dante · Italian and English",
+      "url": "https://digitaldante.columbia.edu/dante/divine-comedy/purgatorio/purgatorio-29/"
+    }
+  ]
+}

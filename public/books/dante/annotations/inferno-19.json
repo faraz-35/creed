@@ -1,0 +1,56 @@
+{
+  "chapter": "inferno-19.json",
+  "annotations": [
+    {
+      "id": "a0",
+      "quote": "Simon Magus",
+      "anchor": "l1",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "In Acts 8 Simon offers the apostles money for spiritual power. Simony is the sale of sacred offices or privileges.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a1",
+      "quote": "Saint John",
+      "anchor": "l17",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Florence’s Baptistery. Holes for baptism give Dante a familiar measure for the pits occupied headfirst by churchmen.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a2",
+      "quote": "Boniface",
+      "anchor": "l53",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Nicholas III mistakes his visitor for Pope Boniface VIII. Boniface was alive in 1300. The mistake lets Dante assign him a place in advance.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a3",
+      "quote": "Constantine",
+      "anchor": "l115",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "A document known as the Donation of Constantine purported to give the western empire to the papacy. Dante accepted its authenticity. It was later exposed as a forgery.",
+      "confidence": "certain",
+      "spoiler": false
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Longfellow · Full text",
+      "url": "https://www.gutenberg.org/ebooks/1004"
+    },
+    {
+      "label": "Digital Dante · Italian and English",
+      "url": "https://digitaldante.columbia.edu/dante/divine-comedy/inferno/inferno-19/"
+    }
+  ]
+}

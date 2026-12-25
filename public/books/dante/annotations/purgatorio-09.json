@@ -1,0 +1,56 @@
+{
+  "chapter": "purgatorio-09.json",
+  "annotations": [
+    {
+      "id": "a0",
+      "quote": "Ganymede",
+      "anchor": "l23",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "A Trojan youth carried to heaven by an eagle. The dream incorporates the movement of Dante’s sleeping body.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a1",
+      "quote": "Lucia",
+      "anchor": "l55",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Saint Lucy, who helped set the journey in motion, has carried the sleeper uphill.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a2",
+      "quote": "Seven P’s",
+      "anchor": "l112",
+      "placement": "inline",
+      "type": "idea",
+      "note": "The initial of peccatum, Latin for sin. Each terrace offers a chance to have one wound removed.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a3",
+      "quote": "keys",
+      "anchor": "l117",
+      "placement": "inline",
+      "type": "idea",
+      "note": "The silver key signifies discernment and the gold one the authority to absolve.",
+      "confidence": "certain",
+      "spoiler": false
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Longfellow · Full text",
+      "url": "https://www.gutenberg.org/ebooks/1004"
+    },
+    {
+      "label": "Digital Dante · Italian and English",
+      "url": "https://digitaldante.columbia.edu/dante/divine-comedy/purgatorio/purgatorio-9/"
+    }
+  ]
+}

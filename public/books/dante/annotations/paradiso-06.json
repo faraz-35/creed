@@ -1,0 +1,56 @@
+{
+  "chapter": "paradiso-06.json",
+  "annotations": [
+    {
+      "id": "a0",
+      "quote": "Romeo",
+      "anchor": "l128",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Romeo of Villeneuve served the count of Provence. The story of a loyal administrator driven out by suspicion echoes the poet’s own exile.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a1",
+      "quote": "Justinian",
+      "anchor": "l10",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "The sixth-century emperor who ordered the compilation of Roman law. His speech occupies the entire canto.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a2",
+      "quote": "Agapetus",
+      "anchor": "l16",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Pope Agapetus I. Dante credits him with correcting the emperor’s belief about Christ’s natures.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a3",
+      "quote": "Pallas",
+      "anchor": "l36",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "An ally of Aeneas killed in Italy. The eagle’s history reaches back before Rome itself existed.",
+      "confidence": "certain",
+      "spoiler": false
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Longfellow · Full text",
+      "url": "https://www.gutenberg.org/ebooks/1004"
+    },
+    {
+      "label": "Digital Dante · Italian and English",
+      "url": "https://digitaldante.columbia.edu/dante/divine-comedy/paradiso/paradiso-6/"
+    }
+  ]
+}

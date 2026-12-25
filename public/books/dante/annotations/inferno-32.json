@@ -1,0 +1,56 @@
+{
+  "chapter": "inferno-32.json",
+  "annotations": [
+    {
+      "id": "a0",
+      "quote": "Babbo",
+      "anchor": "l9",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Italian for daddy. The poet worries that the language a child learns at home may be inadequate to describe the bottom of the universe.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a1",
+      "quote": "Caina",
+      "anchor": "l58",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Named for Cain, the killer of his brother Abel. This outer zone of the frozen lake holds betrayers of their kin.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a2",
+      "quote": "Antenora",
+      "anchor": "l88",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Named for Antenor, accused in medieval accounts of betraying Troy. The offence here is betrayal of country or party.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a3",
+      "quote": "Bocca",
+      "anchor": "l106",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Bocca degli Abati was accused of striking down the Florentine standard-bearer at Montaperti. A fellow prisoner supplies the name he refuses to give.",
+      "confidence": "certain",
+      "spoiler": false
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Longfellow · Full text",
+      "url": "https://www.gutenberg.org/ebooks/1004"
+    },
+    {
+      "label": "Digital Dante · Italian and English",
+      "url": "https://digitaldante.columbia.edu/dante/divine-comedy/inferno/inferno-32/"
+    }
+  ]
+}

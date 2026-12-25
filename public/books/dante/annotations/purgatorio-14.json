@@ -1,0 +1,46 @@
+{
+  "chapter": "purgatorio-14.json",
+  "annotations": [
+    {
+      "id": "a0",
+      "quote": "Falterona",
+      "anchor": "l17",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "The mountain where the Arno rises. Its course lets the speakers describe Tuscany without naming each town.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a1",
+      "quote": "Circe",
+      "anchor": "l42",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "The enchantress who changed men into animals. The people along the river seem to have undergone her treatment.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a2",
+      "quote": "Guido",
+      "anchor": "l81",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Guido del Duca confesses that another person’s happiness once made him suffer.",
+      "confidence": "certain",
+      "spoiler": false
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Longfellow · Full text",
+      "url": "https://www.gutenberg.org/ebooks/1004"
+    },
+    {
+      "label": "Digital Dante · Italian and English",
+      "url": "https://digitaldante.columbia.edu/dante/divine-comedy/purgatorio/purgatorio-14/"
+    }
+  ]
+}

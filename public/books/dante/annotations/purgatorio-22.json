@@ -1,0 +1,46 @@
+{
+  "chapter": "purgatorio-22.json",
+  "annotations": [
+    {
+      "id": "a0",
+      "quote": "Juvenal",
+      "anchor": "l13",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "A Roman satirist who praised Statius. Virgil imagines hearing news of the later poet in Limbo.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a1",
+      "quote": "Bucolic",
+      "anchor": "l57",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Virgil’s fourth Eclogue foretells a child and a new age. Medieval Christian readers heard a prophecy of Christ.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a2",
+      "quote": "Domitian",
+      "anchor": "l83",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Roman emperor under whom Dante imagines Statius concealing his Christianity. His conversion belongs to the poem’s account.",
+      "confidence": "certain",
+      "spoiler": false
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Longfellow · Full text",
+      "url": "https://www.gutenberg.org/ebooks/1004"
+    },
+    {
+      "label": "Digital Dante · Italian and English",
+      "url": "https://digitaldante.columbia.edu/dante/divine-comedy/purgatorio/purgatorio-22/"
+    }
+  ]
+}

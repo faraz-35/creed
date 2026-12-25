@@ -1,0 +1,46 @@
+{
+  "chapter": "paradiso-31.json",
+  "annotations": [
+    {
+      "id": "a0",
+      "quote": "Helice",
+      "anchor": "l32",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "A name for the Great Bear. The northern constellation helps locate the distant observers in Dante’s comparison.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a1",
+      "quote": "Lateran",
+      "anchor": "l35",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "The papal complex in Rome. The amazement of visitors to imperial Rome gives a scale for the pilgrim’s wonder.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a2",
+      "quote": "Bernard",
+      "anchor": "l102",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Bernard of Clairvaux, a Cistercian writer on contemplation and devotion to Mary, guides the final act of looking.",
+      "confidence": "certain",
+      "spoiler": false
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Longfellow · Full text",
+      "url": "https://www.gutenberg.org/ebooks/1004"
+    },
+    {
+      "label": "Digital Dante · Italian and English",
+      "url": "https://digitaldante.columbia.edu/dante/divine-comedy/paradiso/paradiso-31/"
+    }
+  ]
+}

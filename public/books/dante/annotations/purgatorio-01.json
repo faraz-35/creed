@@ -1,0 +1,56 @@
+{
+  "chapter": "purgatorio-01.json",
+  "annotations": [
+    {
+      "id": "a0",
+      "quote": "Calliope",
+      "anchor": "l9",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Muse of epic song. Dante calls for a new poetic voice as the air clears.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a1",
+      "quote": "four stars",
+      "anchor": "l23",
+      "placement": "inline",
+      "type": "idea",
+      "note": "Traditionally associated with prudence, justice, courage and temperance, the four cardinal virtues.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a2",
+      "quote": "Utica",
+      "anchor": "l74",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Cato took his life here rather than submit to Caesar. Virgil appeals to his love of liberty to explain Dante’s climb.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a3",
+      "quote": "rush",
+      "anchor": "l95",
+      "placement": "inline",
+      "type": "idea",
+      "note": "A reed bends without breaking. It replaces the cord Dante surrendered in Hell.",
+      "confidence": "certain",
+      "spoiler": false
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Longfellow · Full text",
+      "url": "https://www.gutenberg.org/ebooks/1004"
+    },
+    {
+      "label": "Digital Dante · Italian and English",
+      "url": "https://digitaldante.columbia.edu/dante/divine-comedy/purgatorio/purgatorio-1/"
+    }
+  ]
+}

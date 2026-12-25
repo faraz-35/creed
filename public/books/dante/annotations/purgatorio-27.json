@@ -1,0 +1,46 @@
+{
+  "chapter": "purgatorio-27.json",
+  "annotations": [
+    {
+      "id": "a0",
+      "quote": "Pyramus",
+      "anchor": "l38",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "In Ovid the dying lover opens his eyes at Thisbe’s name. A beloved name can still move someone paralysed by fear.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a1",
+      "quote": "Leah",
+      "anchor": "l101",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Jacob’s wife gathers flowers in a dream. Her active hands contrast with Rachel’s contemplation of her reflection.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a2",
+      "quote": "Rachel",
+      "anchor": "l104",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "The sister traditionally associated with contemplation appeared beside Beatrice in the story of Dante’s rescue.",
+      "confidence": "certain",
+      "spoiler": false
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Longfellow · Full text",
+      "url": "https://www.gutenberg.org/ebooks/1004"
+    },
+    {
+      "label": "Digital Dante · Italian and English",
+      "url": "https://digitaldante.columbia.edu/dante/divine-comedy/purgatorio/purgatorio-27/"
+    }
+  ]
+}

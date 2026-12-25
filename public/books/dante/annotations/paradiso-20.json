@@ -1,0 +1,56 @@
+{
+  "chapter": "paradiso-20.json",
+  "annotations": [
+    {
+      "id": "a0",
+      "quote": "poor widow",
+      "anchor": "l45",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "The emperor Trajan, already carved on the terrace of pride. The widow’s demand for justice identifies the ruler without naming him.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a1",
+      "quote": "Ripheus",
+      "anchor": "l68",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "A Trojan whom Virgil called exceptionally just. His appearance among the saved goes beyond anything told in the Aeneid.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a2",
+      "quote": "Greek",
+      "anchor": "l57",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "The reference to Greek territory evokes the transfer of imperial power eastward under Constantine.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a3",
+      "quote": "hope",
+      "anchor": "l95",
+      "placement": "inline",
+      "type": "idea",
+      "note": "The eagle’s examples caution against inferring the limits of grace from the limits of human knowledge.",
+      "confidence": "certain",
+      "spoiler": false
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Longfellow · Full text",
+      "url": "https://www.gutenberg.org/ebooks/1004"
+    },
+    {
+      "label": "Digital Dante · Italian and English",
+      "url": "https://digitaldante.columbia.edu/dante/divine-comedy/paradiso/paradiso-20/"
+    }
+  ]
+}

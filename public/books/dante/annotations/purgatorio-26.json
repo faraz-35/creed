@@ -1,0 +1,47 @@
+{
+  "chapter": "purgatorio-26.json",
+  "annotations": [
+    {
+      "id": "a0",
+      "quote": "Pasiphae",
+      "anchor": "l41",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "The Cretan queen concealed herself inside an artificial cow. The penitents cry out examples of desire losing human measure.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a1",
+      "quote": "Guinicelli",
+      "anchor": "l92",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Guido Guinicelli of Bologna, a poetic predecessor whom Dante calls father for his influence on writers of love poetry.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a2",
+      "quote": "Arnaut",
+      "anchor": "l142",
+      "placement": "page",
+      "type": "allusion",
+      "note": "Arnaut Daniel, a troubadour celebrated for intricate verse. Dante lets him speak in his own Occitan.\n\nLongfellow’s translation\n\nSo pleases me your courteous demand, I cannot and I will not hide me from you. I am Arnaut, who weep and singing go; Contrite I see the folly of the past, And joyous see the hoped-for day before me. Therefore do I implore you, by that power Which guides you to the summit of the stairs, Be mindful to assuage my suffering!",
+      "confidence": "certain",
+      "spoiler": false,
+      "title": "Arnaut’s song in Occitan"
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Longfellow · Full text",
+      "url": "https://www.gutenberg.org/ebooks/1004"
+    },
+    {
+      "label": "Digital Dante · Italian and English",
+      "url": "https://digitaldante.columbia.edu/dante/divine-comedy/purgatorio/purgatorio-26/"
+    }
+  ]
+}

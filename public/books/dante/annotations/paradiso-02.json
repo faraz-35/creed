@@ -1,0 +1,56 @@
+{
+  "chapter": "paradiso-02.json",
+  "annotations": [
+    {
+      "id": "a0",
+      "quote": "experiment",
+      "anchor": "l94",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Beatrice proposes three mirrors at unequal distances. A smaller reflection in the far mirror need not be dimmer, challenging the proposed explanation of lunar markings.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a1",
+      "quote": "Jason",
+      "anchor": "l18",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "The Argonauts saw their captain plough with fire-breathing bulls. Dante promises equally strange sights to those following his ship.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a2",
+      "quote": "Cain",
+      "anchor": "l51",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Popular legend made the dark patches on the moon into Cain carrying thorns.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a3",
+      "quote": "Intelligence",
+      "anchor": "l131",
+      "placement": "inline",
+      "type": "idea",
+      "note": "An angelic mover communicating power to a celestial sphere. Beatrice offers a metaphysical explanation of differences in brightness.",
+      "confidence": "certain",
+      "spoiler": false
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Longfellow · Full text",
+      "url": "https://www.gutenberg.org/ebooks/1004"
+    },
+    {
+      "label": "Digital Dante · Italian and English",
+      "url": "https://digitaldante.columbia.edu/dante/divine-comedy/paradiso/paradiso-2/"
+    }
+  ]
+}

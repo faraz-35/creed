@@ -1,0 +1,13 @@
+{
+  "title": "The Divine Comedy",
+  "author": "Dante Alighieri",
+  "translator": "Henry Wadsworth Longfellow",
+  "source": "Longfellow · 1867 · Project Gutenberg 1004",
+  "edition_label": "Inferno · Purgatorio · Paradiso",
+  "id": "dante",
+  "rights": "Public domain English translation in the US. Transcription by Dennis McCarthy. Original notes CC BY 4.0.",
+  "pipeline": {
+    "strict_anchors": true,
+    "commentary_optional": true
+  }
+}

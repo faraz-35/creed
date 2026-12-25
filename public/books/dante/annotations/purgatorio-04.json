@@ -1,0 +1,46 @@
+{
+  "chapter": "purgatorio-04.json",
+  "annotations": [
+    {
+      "id": "a0",
+      "quote": "Zion",
+      "anchor": "l68",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Jerusalem lies directly opposite the mountain on Dante’s globe. The travellers see the sun to their north.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a1",
+      "quote": "Belacqua",
+      "anchor": "l123",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Traditionally identified as a Florentine instrument maker. He waits as long as he delayed repentance in life.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a2",
+      "quote": "Sloth",
+      "anchor": "l111",
+      "placement": "inline",
+      "type": "idea",
+      "note": "The joke concerns the seated man’s posture. The actual terrace of sloth lies higher up.",
+      "confidence": "certain",
+      "spoiler": false
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Longfellow · Full text",
+      "url": "https://www.gutenberg.org/ebooks/1004"
+    },
+    {
+      "label": "Digital Dante · Italian and English",
+      "url": "https://digitaldante.columbia.edu/dante/divine-comedy/purgatorio/purgatorio-4/"
+    }
+  ]
+}

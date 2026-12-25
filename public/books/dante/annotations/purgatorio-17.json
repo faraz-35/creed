@@ -1,0 +1,46 @@
+{
+  "chapter": "purgatorio-17.json",
+  "annotations": [
+    {
+      "id": "a0",
+      "quote": "Mordecai",
+      "anchor": "l29",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "In Esther the gallows Haman prepared for his enemy become the instrument of his own death.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a1",
+      "quote": "Lavinia",
+      "anchor": "l37",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "In the Aeneid her mother takes her own life in anger and despair over the war for Lavinia’s marriage.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a2",
+      "quote": "love of good",
+      "anchor": "l85",
+      "placement": "inline",
+      "type": "idea",
+      "note": "Virgil maps the terraces through love directed at another’s harm, too little love of good, and excessive attachment to lesser goods.",
+      "confidence": "certain",
+      "spoiler": false
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Longfellow · Full text",
+      "url": "https://www.gutenberg.org/ebooks/1004"
+    },
+    {
+      "label": "Digital Dante · Italian and English",
+      "url": "https://digitaldante.columbia.edu/dante/divine-comedy/purgatorio/purgatorio-17/"
+    }
+  ]
+}

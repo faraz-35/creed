@@ -1,0 +1,76 @@
+{
+  "chapter": "inferno-02.json",
+  "annotations": [
+    {
+      "id": "a0",
+      "quote": "Beatrice",
+      "anchor": "l70",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "The woman celebrated in Dante’s Vita nuova, who died in 1290. The voice now speaking is Virgil’s recollection of her words to him.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a1",
+      "quote": "Muses",
+      "anchor": "l7",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "The ancient patrons of poetry. Dante calls on memory too, since he presents the journey as something he has lived through.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a2",
+      "quote": "Silvius",
+      "anchor": "l13",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Aeneas was the father of Silvius. In the underworld Aeneas saw the future of his descendants in Rome.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a3",
+      "quote": "Chosen Vessel",
+      "anchor": "l28",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Paul, called a chosen vessel in Acts 9. In 2 Corinthians 12 he describes being caught up into paradise.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a4",
+      "quote": "Lucia",
+      "anchor": "l97",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Saint Lucy, traditionally invoked for eyesight. Her name suggests light, an apt gift to a man lost in darkness.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a5",
+      "quote": "Rachel",
+      "anchor": "l102",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Jacob’s wife in Genesis. Medieval readers associated her with contemplation and her sister Leah with active work.",
+      "confidence": "certain",
+      "spoiler": false
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Longfellow · Full text",
+      "url": "https://www.gutenberg.org/ebooks/1004"
+    },
+    {
+      "label": "Digital Dante · Italian and English",
+      "url": "https://digitaldante.columbia.edu/dante/divine-comedy/inferno/inferno-2/"
+    }
+  ]
+}

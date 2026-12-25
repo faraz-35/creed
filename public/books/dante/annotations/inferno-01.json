@@ -1,0 +1,76 @@
+{
+  "chapter": "inferno-01.json",
+  "annotations": [
+    {
+      "id": "a0",
+      "quote": "Midway",
+      "anchor": "l1",
+      "placement": "inline",
+      "type": "idea",
+      "note": "Dante is about thirty-five in the imagined year 1300, halfway through the seventy years of Psalm 90. He calls the life “our” life before he says “I.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a1",
+      "quote": "forest dark",
+      "anchor": "l2",
+      "placement": "inline",
+      "type": "idea",
+      "note": "A real obstacle in the landscape and a picture of moral bewilderment. Even the path by which he got here escapes him.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a2",
+      "quote": "she-wolf",
+      "anchor": "l49",
+      "placement": "inline",
+      "type": "idea",
+      "note": "Her hunger grows as she eats. One traditional reading associates her with greed. The precise identities of all three beasts remain disputed.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a3",
+      "quote": "Son of Anchises",
+      "anchor": "l74",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Aeneas, the Trojan refugee whose journey towards Italy Virgil tells in the Aeneid. His descent to the dead in Book VI supplies a precedent for this journey.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a4",
+      "quote": "Virgilius",
+      "anchor": "l79",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Virgil, the Roman poet from near Mantua, lived from 70 to 19 BCE. Dante recognizes his literary teacher by the story he tells.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a5",
+      "quote": "Greyhound",
+      "anchor": "l101",
+      "placement": "inline",
+      "type": "idea",
+      "note": "A promised adversary to the wolf. Attempts to identify a particular ruler behind the prophecy have yielded no consensus.",
+      "confidence": "certain",
+      "spoiler": false
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Longfellow · Full text",
+      "url": "https://www.gutenberg.org/ebooks/1004"
+    },
+    {
+      "label": "Digital Dante · Italian and English",
+      "url": "https://digitaldante.columbia.edu/dante/divine-comedy/inferno/inferno-1/"
+    }
+  ]
+}

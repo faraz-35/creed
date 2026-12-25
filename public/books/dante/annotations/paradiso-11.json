@@ -1,0 +1,46 @@
+{
+  "chapter": "paradiso-11.json",
+  "annotations": [
+    {
+      "id": "a0",
+      "quote": "Ascesi",
+      "anchor": "l53",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Assisi, birthplace of Francis. Thomas turns the town into an eastern horizon from which a new sun rises.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a1",
+      "quote": "Poverty",
+      "anchor": "l74",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Personified as a widow neglected since Christ’s death. Francis’s renunciation becomes a public wedding.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a2",
+      "quote": "Innocent",
+      "anchor": "l92",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Pope Innocent III gave early approval to the Franciscan way of life.",
+      "confidence": "certain",
+      "spoiler": false
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Longfellow · Full text",
+      "url": "https://www.gutenberg.org/ebooks/1004"
+    },
+    {
+      "label": "Digital Dante · Italian and English",
+      "url": "https://digitaldante.columbia.edu/dante/divine-comedy/paradiso/paradiso-11/"
+    }
+  ]
+}

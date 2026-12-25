@@ -1,0 +1,46 @@
+{
+  "chapter": "paradiso-21.json",
+  "annotations": [
+    {
+      "id": "a0",
+      "quote": "Semele",
+      "anchor": "l6",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "She asked to see Jupiter in his full splendour and was consumed. Beatrice moderates her radiance for the traveller’s sake.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a1",
+      "quote": "Catria",
+      "anchor": "l109",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Mount Catria rises above the hermitage of Fonte Avellana in the Apennines.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a2",
+      "quote": "Damiano",
+      "anchor": "l121",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Peter Damian, hermit and church reformer. His recollection of simple food contrasts with the luxury of wealthy prelates.",
+      "confidence": "certain",
+      "spoiler": false
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Longfellow · Full text",
+      "url": "https://www.gutenberg.org/ebooks/1004"
+    },
+    {
+      "label": "Digital Dante · Italian and English",
+      "url": "https://digitaldante.columbia.edu/dante/divine-comedy/paradiso/paradiso-21/"
+    }
+  ]
+}

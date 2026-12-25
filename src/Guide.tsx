@@ -5,6 +5,22 @@ import "./guide.css";
 
 type Link = (file: string, label: string) => ReactNode;
 const guides: Record<string, (link: Link) => ReactNode> = {
+  dante: (link) => <>
+    <p>Halfway through life, a man wakes to the discovery that he has lost the road. A sunlit hill looks like the obvious way out. Before you look up what the animals mean, watch what happens each time he tries to climb.</p>
+    <h2>Two Dantes</h2>
+    <p>The traveller is walking through the afterlife in the imagined spring of 1300. The poet telling the story knows what happened after that year. Florence exiled him in 1302 when the Black Guelfs gained power over his White faction. A prophecy to the traveller can be a painful memory for the writer.</p>
+    <p>Florence’s older quarrel set Guelf supporters of the papacy against Ghibellines aligned with the emperor. Even after the Guelf victory, families split over papal influence. When a stranger asks Dante about his ancestors, he may be trying to find out which side Dante is on.</p>
+    <h2>Follow the voices</h2>
+    <p>Virgil wrote the Aeneid, in which a living man visits the dead. He gives Dante the help of a poet who has imagined this journey before. Beatrice, the woman Dante celebrated in his earlier Vita nuova, brings a knowledge of divine things beyond Virgil’s reach. The travellers draw on reason, affection and revelation in different measures.</p>
+    <h2>Three shapes to remember</h2>
+    <p>Open the journey map on any canto. Select a band or its label to see its cantos. The diamond marks your place. The diagrams show the order of the journey, with distances simplified.</p>
+    <p>In {link("inferno-01","Inferno")} the circles narrow towards earth’s centre. A punishment often makes a habit visible. In {link("inferno-05","the hurricane")}, hear how Francesca describes what moved her, then look at what moves her now. The Italian name for this correspondence is <em>contrapasso</em>.</p>
+    <p>On the opposite side of the globe rises {link("purgatorio-01","Purgatory")}. Here souls can change. Look for ways the same appetite can lead to a different future. The mountain’s seven terraces begin above a shore and a long approach.</p>
+    <p>In {link("paradiso-01","Paradiso")} imagine a stationary earth surrounded by turning heavens. Read the rings from the inside out. Dante meets souls in different spheres so that he can grasp their differences. All belong to the Empyrean, beyond physical motion.</p>
+    <h2>One canto at a time</h2>
+    <p>In Italian the middle rhyme of each three-line stanza becomes the outer rhyme of the next, ABA BCB CDC. Longfellow uses unrhymed English verse. Let the punctuation carry your voice over the gaps. Each canto closes with one line on its own.</p>
+    <p>Start with the first two cantos. Keep track of who asked whom for help. When a name gets in your way, tap the marked words. Save the rest for a second pass. The small numbers mark the first line of each stanza.</p>
+  </>,
   faust: (link) => <>
     <p>Faust has spent years studying everything a university can teach him. Now he sits alone in his study, convinced that he has missed out on life. What would it take for this man to feel, even for a moment, that he has enough?</p>
     <h2>Give it a voice</h2>

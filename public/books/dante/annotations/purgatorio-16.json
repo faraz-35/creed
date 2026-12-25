@@ -1,0 +1,46 @@
+{
+  "chapter": "purgatorio-16.json",
+  "annotations": [
+    {
+      "id": "a0",
+      "quote": "Marco",
+      "anchor": "l46",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Marco Lombardo, remembered for courtly wisdom. In the smoke the travellers must locate each other by voice.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a1",
+      "quote": "Free will",
+      "anchor": "l71",
+      "placement": "inline",
+      "type": "idea",
+      "note": "The heavens may incline people towards particular actions. Marco argues that irresistible influence would make judgment unjust.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a2",
+      "quote": "Two suns",
+      "anchor": "l107",
+      "placement": "inline",
+      "type": "idea",
+      "note": "Imperial and spiritual authority once lit separate paths. Marco blames confusion of their duties for political corruption.",
+      "confidence": "certain",
+      "spoiler": false
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Longfellow · Full text",
+      "url": "https://www.gutenberg.org/ebooks/1004"
+    },
+    {
+      "label": "Digital Dante · Italian and English",
+      "url": "https://digitaldante.columbia.edu/dante/divine-comedy/purgatorio/purgatorio-16/"
+    }
+  ]
+}

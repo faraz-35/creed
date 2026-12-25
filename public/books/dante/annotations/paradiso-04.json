@@ -1,0 +1,46 @@
+{
+  "chapter": "paradiso-04.json",
+  "annotations": [
+    {
+      "id": "a0",
+      "quote": "Daniel",
+      "anchor": "l13",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "In Daniel 2 the prophet tells the king both his dream and its meaning. Beatrice similarly reads unspoken questions.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a1",
+      "quote": "Timaeus",
+      "anchor": "l49",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Plato’s dialogue describes souls assigned to stars. Beatrice explains that the appearances in separate spheres accommodate human understanding.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a2",
+      "quote": "Lawrence",
+      "anchor": "l83",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "A martyr traditionally said to have endured roasting on a gridiron. He illustrates a will that never yields under pressure.",
+      "confidence": "certain",
+      "spoiler": false
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Longfellow · Full text",
+      "url": "https://www.gutenberg.org/ebooks/1004"
+    },
+    {
+      "label": "Digital Dante · Italian and English",
+      "url": "https://digitaldante.columbia.edu/dante/divine-comedy/paradiso/paradiso-4/"
+    }
+  ]
+}

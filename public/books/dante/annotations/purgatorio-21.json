@@ -1,0 +1,56 @@
+{
+  "chapter": "purgatorio-21.json",
+  "annotations": [
+    {
+      "id": "a0",
+      "quote": "Titus",
+      "anchor": "l82",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "The Roman commander whose army destroyed Jerusalem’s Temple in 70 CE. His name dates the speaker’s earthly life.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a1",
+      "quote": "Samaria",
+      "anchor": "l3",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "In John 4 Christ offers living water to a Samaritan woman. The thirsty traveller here wants an explanation.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a2",
+      "quote": "Clotho",
+      "anchor": "l27",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "The Fate who spins life’s thread. Dante’s thread is still being spun.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a3",
+      "quote": "Aeneid",
+      "anchor": "l97",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "The speaker is Statius, author of the Thebaid. He calls Virgil’s epic the source of his own poetic life without recognizing its author.",
+      "confidence": "certain",
+      "spoiler": false
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Longfellow · Full text",
+      "url": "https://www.gutenberg.org/ebooks/1004"
+    },
+    {
+      "label": "Digital Dante · Italian and English",
+      "url": "https://digitaldante.columbia.edu/dante/divine-comedy/purgatorio/purgatorio-21/"
+    }
+  ]
+}

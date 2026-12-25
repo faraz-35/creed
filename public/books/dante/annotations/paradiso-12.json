@@ -1,0 +1,46 @@
+{
+  "chapter": "paradiso-12.json",
+  "annotations": [
+    {
+      "id": "a0",
+      "quote": "Calahorra",
+      "anchor": "l52",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "The Spanish diocese containing Caleruega, birthplace of Dominic, founder of the Order of Preachers.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a1",
+      "quote": "Felix",
+      "anchor": "l79",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "The name of Dominic’s father means fortunate in Latin. The speaker reads family names as signs of vocation.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a2",
+      "quote": "Bagnoregio",
+      "anchor": "l127",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Home of Bonaventure. A Franciscan praises Dominic in answer to the Dominican Thomas’s praise of Francis.",
+      "confidence": "certain",
+      "spoiler": false
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Longfellow · Full text",
+      "url": "https://www.gutenberg.org/ebooks/1004"
+    },
+    {
+      "label": "Digital Dante · Italian and English",
+      "url": "https://digitaldante.columbia.edu/dante/divine-comedy/paradiso/paradiso-12/"
+    }
+  ]
+}

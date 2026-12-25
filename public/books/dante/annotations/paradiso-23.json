@@ -1,0 +1,46 @@
+{
+  "chapter": "paradiso-23.json",
+  "annotations": [
+    {
+      "id": "a0",
+      "quote": "Trivia",
+      "anchor": "l26",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "A name for the moon goddess. The moon among stars supplies an image for a single light outshining many.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a1",
+      "quote": "Polyhymnia",
+      "anchor": "l56",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "One of the nine Muses. Even their combined help would fall short of the song Dante wants.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a2",
+      "quote": "Rose",
+      "anchor": "l73",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Mary, invoked through a flower that opens to receive light. Gabriel’s circling movement recalls the Annunciation.",
+      "confidence": "certain",
+      "spoiler": false
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Longfellow · Full text",
+      "url": "https://www.gutenberg.org/ebooks/1004"
+    },
+    {
+      "label": "Digital Dante · Italian and English",
+      "url": "https://digitaldante.columbia.edu/dante/divine-comedy/paradiso/paradiso-23/"
+    }
+  ]
+}

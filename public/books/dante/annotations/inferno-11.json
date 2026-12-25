@@ -1,0 +1,56 @@
+{
+  "chapter": "inferno-11.json",
+  "annotations": [
+    {
+      "id": "a0",
+      "quote": "Anastasius",
+      "anchor": "l8",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Pope Anastasius II. A medieval tradition accused him of doctrinal compromise in dealings with Photinus. Its historical basis is doubtful.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a1",
+      "quote": "Incontinence",
+      "anchor": "l82",
+      "placement": "inline",
+      "type": "idea",
+      "note": "Failure to govern an appetite. Virgil uses the term to distinguish the upper circles from injuries deliberately inflicted below.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a2",
+      "quote": "Ethics",
+      "anchor": "l80",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Aristotle’s Nicomachean Ethics, especially Book VII on failures of self-control. Virgil reminds the pupil of a book he already knows.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a3",
+      "quote": "Cahors",
+      "anchor": "l50",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "A French town whose name became shorthand for moneylending at interest. Virgil explains the medieval objection through the relation between nature and human work.",
+      "confidence": "certain",
+      "spoiler": false
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Longfellow · Full text",
+      "url": "https://www.gutenberg.org/ebooks/1004"
+    },
+    {
+      "label": "Digital Dante · Italian and English",
+      "url": "https://digitaldante.columbia.edu/dante/divine-comedy/inferno/inferno-11/"
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "chapter": "purgatorio-30.json",
+  "annotations": [
+    {
+      "id": "a0",
+      "quote": "Dante",
+      "anchor": "l55",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "The only place in the poem where the pilgrim’s own given name appears. The narrator interrupts the scene to explain why he must record it.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a1",
+      "quote": "Libano",
+      "anchor": "l11",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Lebanon. The invitation to the bride comes from the Song of Songs.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a2",
+      "quote": "Virgilius",
+      "anchor": "l46",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "The repeated name echoes the repeated cry for Eurydice in Virgil’s own account of Orpheus in the Georgics.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a3",
+      "quote": "Beatrice",
+      "anchor": "l73",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "The woman celebrated in Dante’s Vita nuova now addresses him directly. Her first concern is what he did after her death.",
+      "confidence": "certain",
+      "spoiler": false
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Longfellow · Full text",
+      "url": "https://www.gutenberg.org/ebooks/1004"
+    },
+    {
+      "label": "Digital Dante · Italian and English",
+      "url": "https://digitaldante.columbia.edu/dante/divine-comedy/purgatorio/purgatorio-30/"
+    }
+  ]
+}

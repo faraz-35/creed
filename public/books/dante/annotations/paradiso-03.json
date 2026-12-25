@@ -1,0 +1,46 @@
+{
+  "chapter": "paradiso-03.json",
+  "annotations": [
+    {
+      "id": "a0",
+      "quote": "Piccarda",
+      "anchor": "l49",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Sister of Forese Donati. Removed by force from a convent, she appears among those whose vows were interrupted.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a1",
+      "quote": "Costanza",
+      "anchor": "l118",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Constance, mother of Frederick II. Dante follows a legend that she was taken from religious life to marry.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a2",
+      "quote": "Spouse",
+      "anchor": "l101",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Christ, to whom a nun understood herself to be joined by her vows.",
+      "confidence": "certain",
+      "spoiler": false
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Longfellow · Full text",
+      "url": "https://www.gutenberg.org/ebooks/1004"
+    },
+    {
+      "label": "Digital Dante · Italian and English",
+      "url": "https://digitaldante.columbia.edu/dante/divine-comedy/paradiso/paradiso-3/"
+    }
+  ]
+}

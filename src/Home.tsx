@@ -1,3 +1,4 @@
+import { DanteMap } from "./Dante";
 import { hasGuide } from "./Guide";
 import { FaustActs } from "./Faust";
 import type { ChapterMeta, Manifest } from "./types";
@@ -20,7 +21,7 @@ export default function Home({
   const b = manifest.book;
   const groups = manifest.parts.flatMap((part) => part.books);
   const hasSections = groups.some((group) => group.roman === "Preface" || !group.roman);
-  const unit = hasSections ? "section" : "chapter";
+  const unit = book === "dante" ? "canto" : hasSections ? "section" : "chapter";
 
   return (
     <div className="home" data-book={book}>
@@ -42,7 +43,7 @@ export default function Home({
               className="btn primary"
               href={`#/b/${book}/c/${resume.file}`}
             >
-              Continue — {resume.roman && (hasSections ? "§" : "ch. ") + resume.roman + ". "}{resume.title}
+              Continue — {book === "dante" ? resume.roman + ". " : resume.roman && (hasSections ? "§" : "ch. ") + resume.roman + ". "}{resume.title}
             </a>
           )}
           {begin && (
@@ -56,13 +57,14 @@ export default function Home({
           {hasGuide(book) && (
             <a className="btn" href={`#/b/${book}/guide`}>How to read</a>
           )}
-          {book !== "faust" && hasSections && groups.slice(1).map((group) => (
+          {book !== "faust" && book !== "dante" && hasSections && groups.slice(1).map((group) => (
             <a key={group.title} className="btn" href={`#/b/${book}/c/${group.chapters[0].file}`}>
               {group.roman || group.title}
             </a>
           ))}
         </div>
 
+        {book === "dante" && <DanteMap flat={flat} order={resume?.order} cover />}
         {book === "faust" && <FaustActs parts={manifest.parts} />}
         <div className="home-meta">
           {flat.length} {unit}s · {b.translator} · {b.source}

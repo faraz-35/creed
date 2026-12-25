@@ -1,0 +1,46 @@
+{
+  "chapter": "purgatorio-10.json",
+  "annotations": [
+    {
+      "id": "a0",
+      "quote": "Polycletus",
+      "anchor": "l32",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "A Greek sculptor renowned for ideal proportions. The carvings exceed even the art of antiquity.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a1",
+      "quote": "Michal",
+      "anchor": "l68",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "In 2 Samuel 6 she despises King David for dancing before the Ark. His willingness to look foolish exemplifies humility.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a2",
+      "quote": "Trajan",
+      "anchor": "l76",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "A legend tells how the Roman emperor stopped his army to hear a widow’s plea for justice.",
+      "confidence": "certain",
+      "spoiler": false
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Longfellow · Full text",
+      "url": "https://www.gutenberg.org/ebooks/1004"
+    },
+    {
+      "label": "Digital Dante · Italian and English",
+      "url": "https://digitaldante.columbia.edu/dante/divine-comedy/purgatorio/purgatorio-10/"
+    }
+  ]
+}

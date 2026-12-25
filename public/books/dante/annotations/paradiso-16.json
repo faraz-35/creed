@@ -1,0 +1,46 @@
+{
+  "chapter": "paradiso-16.json",
+  "annotations": [
+    {
+      "id": "a0",
+      "quote": "Guenever",
+      "anchor": "l15",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Guinevere. A lady coughs at a revealing moment in a Lancelot romance. Beatrice’s smile similarly registers a social slip.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a1",
+      "quote": "Baptist",
+      "anchor": "l47",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "John the Baptist, patron of Florence. His baptistery marks the centre of the old civic community.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a2",
+      "quote": "Certaldo",
+      "anchor": "l50",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "One of several surrounding towns invoked in a partisan lament over migration into Florence.",
+      "confidence": "certain",
+      "spoiler": false
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Longfellow · Full text",
+      "url": "https://www.gutenberg.org/ebooks/1004"
+    },
+    {
+      "label": "Digital Dante · Italian and English",
+      "url": "https://digitaldante.columbia.edu/dante/divine-comedy/paradiso/paradiso-16/"
+    }
+  ]
+}

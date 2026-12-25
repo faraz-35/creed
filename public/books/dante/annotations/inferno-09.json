@@ -1,0 +1,56 @@
+{
+  "chapter": "inferno-09.json",
+  "annotations": [
+    {
+      "id": "a0",
+      "quote": "Erictho",
+      "anchor": "l23",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "A witch in Lucan’s Civil War who summons a dead soldier. Virgil’s story of being sent down by her is Dante’s invention.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a1",
+      "quote": "Furies",
+      "anchor": "l38",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "The ancient avengers of crimes within families, especially bloodshed. Their snakes and claws give vengeance a body.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a2",
+      "quote": "Gorgon",
+      "anchor": "l56",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Medusa. Looking at her turns a person to stone. Virgil covers Dante’s eyes with his own hands as an extra precaution.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a3",
+      "quote": "Theseus",
+      "anchor": "l54",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "The hero once descended alive to the underworld with Pirithous. The Furies regret letting such a precedent stand.",
+      "confidence": "certain",
+      "spoiler": false
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Longfellow · Full text",
+      "url": "https://www.gutenberg.org/ebooks/1004"
+    },
+    {
+      "label": "Digital Dante · Italian and English",
+      "url": "https://digitaldante.columbia.edu/dante/divine-comedy/inferno/inferno-9/"
+    }
+  ]
+}

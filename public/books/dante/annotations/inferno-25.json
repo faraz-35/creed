@@ -1,0 +1,56 @@
+{
+  "chapter": "inferno-25.json",
+  "annotations": [
+    {
+      "id": "a0",
+      "quote": "Cacus",
+      "anchor": "l25",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "In the Aeneid a fire-breathing robber who dragged stolen cattle backwards to disguise their tracks. Dante gives him a centaur’s body.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a1",
+      "quote": "Cianfa",
+      "anchor": "l43",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "A Florentine thief. The question about his whereabouts matters when it becomes hard to decide how many bodies are present.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a2",
+      "quote": "Lucan",
+      "anchor": "l94",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "His soldiers Sabellus and Nasidius die from snakebites in spectacularly different ways. Dante openly challenges his Latin model.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a3",
+      "quote": "Ovid",
+      "anchor": "l97",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "The Metamorphoses supplies the changes of Cadmus into a serpent and Arethusa into a spring. Here two creatures exchange forms simultaneously.",
+      "confidence": "certain",
+      "spoiler": false
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Longfellow · Full text",
+      "url": "https://www.gutenberg.org/ebooks/1004"
+    },
+    {
+      "label": "Digital Dante · Italian and English",
+      "url": "https://digitaldante.columbia.edu/dante/divine-comedy/inferno/inferno-25/"
+    }
+  ]
+}

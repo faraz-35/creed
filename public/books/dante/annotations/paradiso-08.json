@@ -1,0 +1,46 @@
+{
+  "chapter": "paradiso-08.json",
+  "annotations": [
+    {
+      "id": "a0",
+      "quote": "Cypria",
+      "anchor": "l2",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Venus, named for Cyprus, a centre of her worship. The planet gives this sphere its association with love.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a1",
+      "quote": "Trinacria",
+      "anchor": "l67",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Sicily, named for its three capes. The speaker Charles Martel recalls the revolt against Angevin rule.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a2",
+      "quote": "Charles",
+      "anchor": "l72",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Charles here is Charles II of Anjou. His son Charles Martel of Anjou knew Dante in Florence. A prince whose future was cut short asks why children differ from their parents.",
+      "confidence": "certain",
+      "spoiler": false
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Longfellow · Full text",
+      "url": "https://www.gutenberg.org/ebooks/1004"
+    },
+    {
+      "label": "Digital Dante · Italian and English",
+      "url": "https://digitaldante.columbia.edu/dante/divine-comedy/paradiso/paradiso-8/"
+    }
+  ]
+}

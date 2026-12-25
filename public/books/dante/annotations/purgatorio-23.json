@@ -1,0 +1,46 @@
+{
+  "chapter": "purgatorio-23.json",
+  "annotations": [
+    {
+      "id": "a0",
+      "quote": "Erisichthon",
+      "anchor": "l26",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "In Ovid an insatiable hunger drives this violator of a sacred grove to consume his own flesh.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a1",
+      "quote": "omo",
+      "anchor": "l32",
+      "placement": "inline",
+      "type": "idea",
+      "note": "An older Italian form of “man.” The eyes make two O’s and the bones around the nose trace an M.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a2",
+      "quote": "Forese",
+      "anchor": "l48",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Forese Donati once exchanged comic insults in verse with Dante. He credits his wife Nella’s prayers for his rapid ascent.",
+      "confidence": "certain",
+      "spoiler": false
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Longfellow · Full text",
+      "url": "https://www.gutenberg.org/ebooks/1004"
+    },
+    {
+      "label": "Digital Dante · Italian and English",
+      "url": "https://digitaldante.columbia.edu/dante/divine-comedy/purgatorio/purgatorio-23/"
+    }
+  ]
+}

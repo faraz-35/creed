@@ -1,0 +1,46 @@
+{
+  "chapter": "purgatorio-05.json",
+  "annotations": [
+    {
+      "id": "a0",
+      "quote": "Miserere",
+      "anchor": "l24",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Latin for “Have mercy.” Psalm 51 gives the procession a shared prayer of repentance.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a1",
+      "quote": "Buonconte",
+      "anchor": "l88",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "A commander on the opposing side at Campaldino, where Dante fought in 1289. His body was never recovered.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a2",
+      "quote": "Pia",
+      "anchor": "l133",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "A woman from Siena whose few lines suggest a violent death in the Maremma. The details remain uncertain.",
+      "confidence": "certain",
+      "spoiler": false
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Longfellow · Full text",
+      "url": "https://www.gutenberg.org/ebooks/1004"
+    },
+    {
+      "label": "Digital Dante · Italian and English",
+      "url": "https://digitaldante.columbia.edu/dante/divine-comedy/purgatorio/purgatorio-5/"
+    }
+  ]
+}

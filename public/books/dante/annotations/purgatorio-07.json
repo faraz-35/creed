@@ -1,0 +1,46 @@
+{
+  "chapter": "purgatorio-07.json",
+  "annotations": [
+    {
+      "id": "a0",
+      "quote": "Sordello",
+      "anchor": "l3",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "The local poet can explain a rule Virgil has yet to learn. No one climbs after sunset.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a1",
+      "quote": "Regina",
+      "anchor": "l82",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "The Salve Regina addresses Mary as queen and asks her to look kindly on exiles.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a2",
+      "quote": "Ottocar",
+      "anchor": "l100",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "King of Bohemia who fought Rudolf of Habsburg. Former enemies sit together among rulers who neglected their spiritual lives.",
+      "confidence": "certain",
+      "spoiler": false
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Longfellow · Full text",
+      "url": "https://www.gutenberg.org/ebooks/1004"
+    },
+    {
+      "label": "Digital Dante · Italian and English",
+      "url": "https://digitaldante.columbia.edu/dante/divine-comedy/purgatorio/purgatorio-7/"
+    }
+  ]
+}

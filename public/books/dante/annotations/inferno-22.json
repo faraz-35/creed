@@ -1,0 +1,56 @@
+{
+  "chapter": "inferno-22.json",
+  "annotations": [
+    {
+      "id": "a0",
+      "quote": "Aretines",
+      "anchor": "l5",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "The citizens of Arezzo. Dante had military experience in the campaign against them in 1289.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a1",
+      "quote": "Navarre",
+      "anchor": "l48",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "A kingdom straddling the Pyrenees. Commentators traditionally call this prisoner Ciampolo, though he gives his employer’s name rather than his own.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a2",
+      "quote": "Friar Gomita",
+      "anchor": "l81",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "A Sardinian official said to have taken money to release prisoners entrusted to him.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a3",
+      "quote": "Alichin",
+      "anchor": "l112",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "One of the winged guards. His confidence that he can outfly a man on foot is the basis of the prisoner’s trick.",
+      "confidence": "certain",
+      "spoiler": false
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Longfellow · Full text",
+      "url": "https://www.gutenberg.org/ebooks/1004"
+    },
+    {
+      "label": "Digital Dante · Italian and English",
+      "url": "https://digitaldante.columbia.edu/dante/divine-comedy/inferno/inferno-22/"
+    }
+  ]
+}

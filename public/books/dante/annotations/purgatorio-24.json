@@ -1,0 +1,56 @@
+{
+  "chapter": "purgatorio-24.json",
+  "annotations": [
+    {
+      "id": "a0",
+      "quote": "Vernaccia",
+      "anchor": "l24",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "A white wine. The pope from Tours is Martin IV, remembered in anecdotes for his fondness for eels cooked in wine.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a1",
+      "quote": "Buonagiunta",
+      "anchor": "l19",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "A poet from Lucca of an earlier generation. He recognizes Dante through the opening of a love poem.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a2",
+      "quote": "sweet new style",
+      "anchor": "l57",
+      "placement": "inline",
+      "type": "idea",
+      "note": "Dolce stil novo. Dante describes writing as taking dictation from Love. The phrase became a name for a group of Italian lyric poets.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a3",
+      "quote": "Gideon",
+      "anchor": "l125",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "In Judges 7 a way of drinking water separates a small force from the larger army.",
+      "confidence": "certain",
+      "spoiler": false
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Longfellow · Full text",
+      "url": "https://www.gutenberg.org/ebooks/1004"
+    },
+    {
+      "label": "Digital Dante · Italian and English",
+      "url": "https://digitaldante.columbia.edu/dante/divine-comedy/purgatorio/purgatorio-24/"
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "chapter": "paradiso-22.json",
+  "annotations": [
+    {
+      "id": "a0",
+      "quote": "Cassino",
+      "anchor": "l37",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Monte Cassino, where Benedict established a monastery on a former site of pagan worship.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a1",
+      "quote": "Jacob",
+      "anchor": "l70",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "In Genesis 28 Jacob dreams of angels going up and down a ladder between earth and heaven.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a2",
+      "quote": "Rule",
+      "anchor": "l74",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Benedict’s instructions for communal monastic life. He laments the distance between copying them and observing them.",
+      "confidence": "certain",
+      "spoiler": false
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Longfellow · Full text",
+      "url": "https://www.gutenberg.org/ebooks/1004"
+    },
+    {
+      "label": "Digital Dante · Italian and English",
+      "url": "https://digitaldante.columbia.edu/dante/divine-comedy/paradiso/paradiso-22/"
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "chapter": "paradiso-27.json",
+  "annotations": [
+    {
+      "id": "a0",
+      "quote": "Jupiter",
+      "anchor": "l14",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "The pale planet and red Mars supply colours for the change in Peter’s appearance as anger rises.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a1",
+      "quote": "Perverse One",
+      "anchor": "l26",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Lucifer. Peter describes corruption at the seat of the Church as a triumph for its enemy.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a2",
+      "quote": "Providence",
+      "anchor": "l16",
+      "placement": "inline",
+      "type": "idea",
+      "note": "The speech looks beyond the present state of the papacy to a hoped-for intervention in history.",
+      "confidence": "certain",
+      "spoiler": false
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Longfellow · Full text",
+      "url": "https://www.gutenberg.org/ebooks/1004"
+    },
+    {
+      "label": "Digital Dante · Italian and English",
+      "url": "https://digitaldante.columbia.edu/dante/divine-comedy/paradiso/paradiso-27/"
+    }
+  ]
+}

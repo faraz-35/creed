@@ -1,0 +1,735 @@
+{
+  "book": {
+    "title": "The Divine Comedy",
+    "author": "Dante Alighieri",
+    "translator": "Henry Wadsworth Longfellow",
+    "source": "Longfellow · 1867 · Project Gutenberg 1004",
+    "edition_label": "Inferno · Purgatorio · Paradiso"
+  },
+  "parts": [
+    {
+      "n": 1,
+      "roman": "I",
+      "books": [
+        {
+          "title": "Inferno",
+          "roman": "",
+          "chapters": [
+            {
+              "file": "inferno-01.json",
+              "n": 1,
+              "order": 1,
+              "roman": "I",
+              "title": "The dark wood"
+            },
+            {
+              "file": "inferno-02.json",
+              "n": 2,
+              "order": 2,
+              "roman": "II",
+              "title": "A journey refused"
+            },
+            {
+              "file": "inferno-03.json",
+              "n": 3,
+              "order": 3,
+              "roman": "III",
+              "title": "The gate and the river"
+            },
+            {
+              "file": "inferno-04.json",
+              "n": 4,
+              "order": 4,
+              "roman": "IV",
+              "title": "The noble castle"
+            },
+            {
+              "file": "inferno-05.json",
+              "n": 5,
+              "order": 5,
+              "roman": "V",
+              "title": "The hurricane"
+            },
+            {
+              "file": "inferno-06.json",
+              "n": 6,
+              "order": 6,
+              "roman": "VI",
+              "title": "A city under rain"
+            },
+            {
+              "file": "inferno-07.json",
+              "n": 7,
+              "order": 7,
+              "roman": "VII",
+              "title": "The wheel and the marsh"
+            },
+            {
+              "file": "inferno-08.json",
+              "n": 8,
+              "order": 8,
+              "roman": "VIII",
+              "title": "Signals across the water"
+            },
+            {
+              "file": "inferno-09.json",
+              "n": 9,
+              "order": 9,
+              "roman": "IX",
+              "title": "The closed gates"
+            },
+            {
+              "file": "inferno-10.json",
+              "n": 10,
+              "order": 10,
+              "roman": "X",
+              "title": "Two voices from a tomb"
+            },
+            {
+              "file": "inferno-11.json",
+              "n": 11,
+              "order": 11,
+              "roman": "XI",
+              "title": "A pause above the abyss"
+            },
+            {
+              "file": "inferno-12.json",
+              "n": 12,
+              "order": 12,
+              "roman": "XII",
+              "title": "The river of blood"
+            },
+            {
+              "file": "inferno-13.json",
+              "n": 13,
+              "order": 13,
+              "roman": "XIII",
+              "title": "The wood of thorns"
+            },
+            {
+              "file": "inferno-14.json",
+              "n": 14,
+              "order": 14,
+              "roman": "XIV",
+              "title": "Fire on the sand"
+            },
+            {
+              "file": "inferno-15.json",
+              "n": 15,
+              "order": 15,
+              "roman": "XV",
+              "title": "A teacher on the road"
+            },
+            {
+              "file": "inferno-16.json",
+              "n": 16,
+              "order": 16,
+              "roman": "XVI",
+              "title": "Three Florentines"
+            },
+            {
+              "file": "inferno-17.json",
+              "n": 17,
+              "order": 17,
+              "roman": "XVII",
+              "title": "A flight into the depths"
+            },
+            {
+              "file": "inferno-18.json",
+              "n": 18,
+              "order": 18,
+              "roman": "XVIII",
+              "title": "Two streams of traffic"
+            },
+            {
+              "file": "inferno-19.json",
+              "n": 19,
+              "order": 19,
+              "roman": "XIX",
+              "title": "An inverted baptism"
+            },
+            {
+              "file": "inferno-20.json",
+              "n": 20,
+              "order": 20,
+              "roman": "XX",
+              "title": "Faces turned backwards"
+            },
+            {
+              "file": "inferno-21.json",
+              "n": 21,
+              "order": 21,
+              "roman": "XXI",
+              "title": "The boiling pitch"
+            },
+            {
+              "file": "inferno-22.json",
+              "n": 22,
+              "order": 22,
+              "roman": "XXII",
+              "title": "The devils’ patrol"
+            },
+            {
+              "file": "inferno-23.json",
+              "n": 23,
+              "order": 23,
+              "roman": "XXIII",
+              "title": "The weight of a cloak"
+            },
+            {
+              "file": "inferno-24.json",
+              "n": 24,
+              "order": 24,
+              "roman": "XXIV",
+              "title": "The serpents"
+            },
+            {
+              "file": "inferno-25.json",
+              "n": 25,
+              "order": 25,
+              "roman": "XXV",
+              "title": "Stolen bodies"
+            },
+            {
+              "file": "inferno-26.json",
+              "n": 26,
+              "order": 26,
+              "roman": "XXVI",
+              "title": "The last voyage"
+            },
+            {
+              "file": "inferno-27.json",
+              "n": 27,
+              "order": 27,
+              "roman": "XXVII",
+              "title": "A counsellor’s bargain"
+            },
+            {
+              "file": "inferno-28.json",
+              "n": 28,
+              "order": 28,
+              "roman": "XXVIII",
+              "title": "Makers of division"
+            },
+            {
+              "file": "inferno-29.json",
+              "n": 29,
+              "order": 29,
+              "roman": "XXIX",
+              "title": "The sick ward"
+            },
+            {
+              "file": "inferno-30.json",
+              "n": 30,
+              "order": 30,
+              "roman": "XXX",
+              "title": "Counterfeit voices"
+            },
+            {
+              "file": "inferno-31.json",
+              "n": 31,
+              "order": 31,
+              "roman": "XXXI",
+              "title": "The well of giants"
+            },
+            {
+              "file": "inferno-32.json",
+              "n": 32,
+              "order": 32,
+              "roman": "XXXII",
+              "title": "A lake of glass"
+            },
+            {
+              "file": "inferno-33.json",
+              "n": 33,
+              "order": 33,
+              "roman": "XXXIII",
+              "title": "The tower and the table"
+            },
+            {
+              "file": "inferno-34.json",
+              "n": 34,
+              "order": 34,
+              "roman": "XXXIV",
+              "title": "The centre of the earth"
+            }
+          ]
+        },
+        {
+          "title": "Purgatorio",
+          "roman": "",
+          "chapters": [
+            {
+              "file": "purgatorio-01.json",
+              "n": 1,
+              "order": 35,
+              "roman": "I",
+              "title": "The southern shore"
+            },
+            {
+              "file": "purgatorio-02.json",
+              "n": 2,
+              "order": 36,
+              "roman": "II",
+              "title": "A boat at dawn"
+            },
+            {
+              "file": "purgatorio-03.json",
+              "n": 3,
+              "order": 37,
+              "roman": "III",
+              "title": "A broken line of light"
+            },
+            {
+              "file": "purgatorio-04.json",
+              "n": 4,
+              "order": 38,
+              "roman": "IV",
+              "title": "A resting place"
+            },
+            {
+              "file": "purgatorio-05.json",
+              "n": 5,
+              "order": 39,
+              "roman": "V",
+              "title": "Voices of the violently dead"
+            },
+            {
+              "file": "purgatorio-06.json",
+              "n": 6,
+              "order": 40,
+              "roman": "VI",
+              "title": "A country divided"
+            },
+            {
+              "file": "purgatorio-07.json",
+              "n": 7,
+              "order": 41,
+              "roman": "VII",
+              "title": "A valley of rulers"
+            },
+            {
+              "file": "purgatorio-08.json",
+              "n": 8,
+              "order": 42,
+              "roman": "VIII",
+              "title": "Evening watch"
+            },
+            {
+              "file": "purgatorio-09.json",
+              "n": 9,
+              "order": 43,
+              "roman": "IX",
+              "title": "The gate and the keys"
+            },
+            {
+              "file": "purgatorio-10.json",
+              "n": 10,
+              "order": 44,
+              "roman": "X",
+              "title": "Marble that speaks"
+            },
+            {
+              "file": "purgatorio-11.json",
+              "n": 11,
+              "order": 45,
+              "roman": "XI",
+              "title": "The weight of fame"
+            },
+            {
+              "file": "purgatorio-12.json",
+              "n": 12,
+              "order": 46,
+              "roman": "XII",
+              "title": "The pavement"
+            },
+            {
+              "file": "purgatorio-13.json",
+              "n": 13,
+              "order": 47,
+              "roman": "XIII",
+              "title": "Eyes sewn shut"
+            },
+            {
+              "file": "purgatorio-14.json",
+              "n": 14,
+              "order": 48,
+              "roman": "XIV",
+              "title": "A river of beasts"
+            },
+            {
+              "file": "purgatorio-15.json",
+              "n": 15,
+              "order": 49,
+              "roman": "XV",
+              "title": "A shared good"
+            },
+            {
+              "file": "purgatorio-16.json",
+              "n": 16,
+              "order": 50,
+              "roman": "XVI",
+              "title": "Smoke and freedom"
+            },
+            {
+              "file": "purgatorio-17.json",
+              "n": 17,
+              "order": 51,
+              "roman": "XVII",
+              "title": "The order of love"
+            },
+            {
+              "file": "purgatorio-18.json",
+              "n": 18,
+              "order": 52,
+              "roman": "XVIII",
+              "title": "The runners"
+            },
+            {
+              "file": "purgatorio-19.json",
+              "n": 19,
+              "order": 53,
+              "roman": "XIX",
+              "title": "The dream of the siren"
+            },
+            {
+              "file": "purgatorio-20.json",
+              "n": 20,
+              "order": 54,
+              "roman": "XX",
+              "title": "The mountain trembles"
+            },
+            {
+              "file": "purgatorio-21.json",
+              "n": 21,
+              "order": 55,
+              "roman": "XXI",
+              "title": "A stranger on the road"
+            },
+            {
+              "file": "purgatorio-22.json",
+              "n": 22,
+              "order": 56,
+              "roman": "XXII",
+              "title": "A poet’s debt"
+            },
+            {
+              "file": "purgatorio-23.json",
+              "n": 23,
+              "order": 57,
+              "roman": "XXIII",
+              "title": "The hollow faces"
+            },
+            {
+              "file": "purgatorio-24.json",
+              "n": 24,
+              "order": 58,
+              "roman": "XXIV",
+              "title": "A new style"
+            },
+            {
+              "file": "purgatorio-25.json",
+              "n": 25,
+              "order": 59,
+              "roman": "XXV",
+              "title": "How shadows hunger"
+            },
+            {
+              "file": "purgatorio-26.json",
+              "n": 26,
+              "order": 60,
+              "roman": "XXVI",
+              "title": "Two processions of fire"
+            },
+            {
+              "file": "purgatorio-27.json",
+              "n": 27,
+              "order": 61,
+              "roman": "XXVII",
+              "title": "The last stair"
+            },
+            {
+              "file": "purgatorio-28.json",
+              "n": 28,
+              "order": 62,
+              "roman": "XXVIII",
+              "title": "A garden and two rivers"
+            },
+            {
+              "file": "purgatorio-29.json",
+              "n": 29,
+              "order": 63,
+              "roman": "XXIX",
+              "title": "The procession"
+            },
+            {
+              "file": "purgatorio-30.json",
+              "n": 30,
+              "order": 64,
+              "roman": "XXX",
+              "title": "A voice across the river"
+            },
+            {
+              "file": "purgatorio-31.json",
+              "n": 31,
+              "order": 65,
+              "roman": "XXXI",
+              "title": "The crossing"
+            },
+            {
+              "file": "purgatorio-32.json",
+              "n": 32,
+              "order": 66,
+              "roman": "XXXII",
+              "title": "The tree and the chariot"
+            },
+            {
+              "file": "purgatorio-33.json",
+              "n": 33,
+              "order": 67,
+              "roman": "XXXIII",
+              "title": "Water of memory"
+            }
+          ]
+        },
+        {
+          "title": "Paradiso",
+          "roman": "",
+          "chapters": [
+            {
+              "file": "paradiso-01.json",
+              "n": 1,
+              "order": 68,
+              "roman": "I",
+              "title": "Beyond human speech"
+            },
+            {
+              "file": "paradiso-02.json",
+              "n": 2,
+              "order": 69,
+              "roman": "II",
+              "title": "The markings of the moon"
+            },
+            {
+              "file": "paradiso-03.json",
+              "n": 3,
+              "order": 70,
+              "roman": "III",
+              "title": "Faces like reflections"
+            },
+            {
+              "file": "paradiso-04.json",
+              "n": 4,
+              "order": 71,
+              "roman": "IV",
+              "title": "Two doubts"
+            },
+            {
+              "file": "paradiso-05.json",
+              "n": 5,
+              "order": 72,
+              "roman": "V",
+              "title": "The value of a vow"
+            },
+            {
+              "file": "paradiso-06.json",
+              "n": 6,
+              "order": 73,
+              "roman": "VI",
+              "title": "The flight of the eagle"
+            },
+            {
+              "file": "paradiso-07.json",
+              "n": 7,
+              "order": 74,
+              "roman": "VII",
+              "title": "A question of justice"
+            },
+            {
+              "file": "paradiso-08.json",
+              "n": 8,
+              "order": 75,
+              "roman": "VIII",
+              "title": "Different gifts"
+            },
+            {
+              "file": "paradiso-09.json",
+              "n": 9,
+              "order": 76,
+              "roman": "IX",
+              "title": "A changed allegiance"
+            },
+            {
+              "file": "paradiso-10.json",
+              "n": 10,
+              "order": 77,
+              "roman": "X",
+              "title": "A crown of teachers"
+            },
+            {
+              "file": "paradiso-11.json",
+              "n": 11,
+              "order": 78,
+              "roman": "XI",
+              "title": "A marriage to poverty"
+            },
+            {
+              "file": "paradiso-12.json",
+              "n": 12,
+              "order": 79,
+              "roman": "XII",
+              "title": "A second crown"
+            },
+            {
+              "file": "paradiso-13.json",
+              "n": 13,
+              "order": 80,
+              "roman": "XIII",
+              "title": "The limits of judgment"
+            },
+            {
+              "file": "paradiso-14.json",
+              "n": 14,
+              "order": 81,
+              "roman": "XIV",
+              "title": "Music in the cross"
+            },
+            {
+              "file": "paradiso-15.json",
+              "n": 15,
+              "order": 82,
+              "roman": "XV",
+              "title": "A family greeting"
+            },
+            {
+              "file": "paradiso-16.json",
+              "n": 16,
+              "order": 83,
+              "roman": "XVI",
+              "title": "The old city"
+            },
+            {
+              "file": "paradiso-17.json",
+              "n": 17,
+              "order": 84,
+              "roman": "XVII",
+              "title": "The taste of exile"
+            },
+            {
+              "file": "paradiso-18.json",
+              "n": 18,
+              "order": 85,
+              "roman": "XVIII",
+              "title": "Writing made of light"
+            },
+            {
+              "file": "paradiso-19.json",
+              "n": 19,
+              "order": 86,
+              "roman": "XIX",
+              "title": "One voice from many"
+            },
+            {
+              "file": "paradiso-20.json",
+              "n": 20,
+              "order": 87,
+              "roman": "XX",
+              "title": "The eagle’s eye"
+            },
+            {
+              "file": "paradiso-21.json",
+              "n": 21,
+              "order": 88,
+              "roman": "XXI",
+              "title": "The golden ladder"
+            },
+            {
+              "file": "paradiso-22.json",
+              "n": 22,
+              "order": 89,
+              "roman": "XXII",
+              "title": "Looking back at earth"
+            },
+            {
+              "file": "paradiso-23.json",
+              "n": 23,
+              "order": 90,
+              "roman": "XXIII",
+              "title": "The triumph"
+            },
+            {
+              "file": "paradiso-24.json",
+              "n": 24,
+              "order": 91,
+              "roman": "XXIV",
+              "title": "The examination on faith"
+            },
+            {
+              "file": "paradiso-25.json",
+              "n": 25,
+              "order": 92,
+              "roman": "XXV",
+              "title": "The examination on hope"
+            },
+            {
+              "file": "paradiso-26.json",
+              "n": 26,
+              "order": 93,
+              "roman": "XXVI",
+              "title": "The examination on love"
+            },
+            {
+              "file": "paradiso-27.json",
+              "n": 27,
+              "order": 94,
+              "roman": "XXVII",
+              "title": "The empty seat"
+            },
+            {
+              "file": "paradiso-28.json",
+              "n": 28,
+              "order": 95,
+              "roman": "XXVIII",
+              "title": "Circles about a point"
+            },
+            {
+              "file": "paradiso-29.json",
+              "n": 29,
+              "order": 96,
+              "roman": "XXIX",
+              "title": "Creation and time"
+            },
+            {
+              "file": "paradiso-30.json",
+              "n": 30,
+              "order": 97,
+              "roman": "XXX",
+              "title": "The river of light"
+            },
+            {
+              "file": "paradiso-31.json",
+              "n": 31,
+              "order": 98,
+              "roman": "XXXI",
+              "title": "The white rose"
+            },
+            {
+              "file": "paradiso-32.json",
+              "n": 32,
+              "order": 99,
+              "roman": "XXXII",
+              "title": "The order of the rose"
+            },
+            {
+              "file": "paradiso-33.json",
+              "n": 33,
+              "order": 100,
+              "roman": "XXXIII",
+              "title": "The final vision"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

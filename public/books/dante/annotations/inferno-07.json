@@ -1,0 +1,56 @@
+{
+  "chapter": "inferno-07.json",
+  "annotations": [
+    {
+      "id": "a0",
+      "quote": "Plutus",
+      "anchor": "l2",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "A figure associated with wealth. His alarming opening words have resisted a generally accepted translation.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a1",
+      "quote": "Charybdis",
+      "anchor": "l22",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "The whirlpool of the Strait of Messina. Its collision of waters supplies the movement of two crowds rolling weights in opposite directions.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a2",
+      "quote": "Fortune",
+      "anchor": "l62",
+      "placement": "inline",
+      "type": "idea",
+      "note": "Virgil gives the distribution of worldly goods a minister of its own. What looks like arbitrary luck from below has a function in divine government.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a3",
+      "quote": "Styx",
+      "anchor": "l106",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "The second infernal river spreads into a marsh. Rage breaks the surface while the sullen can barely make themselves heard beneath it.",
+      "confidence": "certain",
+      "spoiler": false
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Longfellow · Full text",
+      "url": "https://www.gutenberg.org/ebooks/1004"
+    },
+    {
+      "label": "Digital Dante · Italian and English",
+      "url": "https://digitaldante.columbia.edu/dante/divine-comedy/inferno/inferno-7/"
+    }
+  ]
+}

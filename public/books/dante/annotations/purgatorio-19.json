@@ -1,0 +1,46 @@
+{
+  "chapter": "purgatorio-19.json",
+  "annotations": [
+    {
+      "id": "a0",
+      "quote": "Siren",
+      "anchor": "l19",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "The dreamer’s gaze makes a distorted figure attractive. The song promises a satisfaction that would end the journey.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a1",
+      "quote": "Ulysses",
+      "anchor": "l22",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "The singer boasts of diverting the traveller. In Homer he listened while tied to the mast and sailed on.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a2",
+      "quote": "Petri",
+      "anchor": "l99",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Latin for “of Peter.” The former pope Adrian V identifies himself through the office of Peter’s successor.",
+      "confidence": "certain",
+      "spoiler": false
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Longfellow · Full text",
+      "url": "https://www.gutenberg.org/ebooks/1004"
+    },
+    {
+      "label": "Digital Dante · Italian and English",
+      "url": "https://digitaldante.columbia.edu/dante/divine-comedy/purgatorio/purgatorio-19/"
+    }
+  ]
+}

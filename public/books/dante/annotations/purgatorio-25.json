@@ -1,0 +1,46 @@
+{
+  "chapter": "purgatorio-25.json",
+  "annotations": [
+    {
+      "id": "a0",
+      "quote": "Meleager",
+      "anchor": "l22",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "His life lasted as long as a particular log. Its burning offers an analogy for a body affected by something elsewhere.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a1",
+      "quote": "perfect blood",
+      "anchor": "l37",
+      "placement": "inline",
+      "type": "idea",
+      "note": "Statius explains conception using medieval physiology. The account prepares for the question of how a soul acquires a visible shape after death.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a2",
+      "quote": "neighbouring air",
+      "anchor": "l94",
+      "placement": "inline",
+      "type": "idea",
+      "note": "The separated soul impresses its form on surrounding air. This temporary body can show hunger, speak and weep.",
+      "confidence": "certain",
+      "spoiler": false
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Longfellow · Full text",
+      "url": "https://www.gutenberg.org/ebooks/1004"
+    },
+    {
+      "label": "Digital Dante · Italian and English",
+      "url": "https://digitaldante.columbia.edu/dante/divine-comedy/purgatorio/purgatorio-25/"
+    }
+  ]
+}

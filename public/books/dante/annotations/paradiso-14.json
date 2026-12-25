@@ -1,0 +1,46 @@
+{
+  "chapter": "paradiso-14.json",
+  "annotations": [
+    {
+      "id": "a0",
+      "quote": "Amen",
+      "anchor": "l62",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A word of assent. The souls welcome the prospect of bodily resurrection and reunion with those they loved.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a1",
+      "quote": "cross",
+      "anchor": "l104",
+      "placement": "inline",
+      "type": "idea",
+      "note": "In Mars the lights of those who fought for their faith move along two intersecting beams.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a2",
+      "quote": "levin",
+      "anchor": "l104",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Lightning. The flash is so sudden that memory can retain little of what appeared.",
+      "confidence": "certain",
+      "spoiler": false
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Longfellow · Full text",
+      "url": "https://www.gutenberg.org/ebooks/1004"
+    },
+    {
+      "label": "Digital Dante · Italian and English",
+      "url": "https://digitaldante.columbia.edu/dante/divine-comedy/paradiso/paradiso-14/"
+    }
+  ]
+}

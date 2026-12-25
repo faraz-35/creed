@@ -1,0 +1,56 @@
+{
+  "chapter": "inferno-24.json",
+  "annotations": [
+    {
+      "id": "a0",
+      "quote": "Aquarius",
+      "anchor": "l2",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "The sun enters the Water Bearer in winter. A longer day and deceptive morning frost set the season of the opening comparison.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a1",
+      "quote": "Libya",
+      "anchor": "l85",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "The desert march in Book IX of Lucan’s Civil War supplied a catalogue of deadly snakes for Latin readers.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a2",
+      "quote": "phoenix",
+      "anchor": "l107",
+      "placement": "inline",
+      "type": "idea",
+      "note": "The legendary bird consumed by fire and reborn from its ashes. Renewal here means undergoing the same torment again.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a3",
+      "quote": "Vanni Fucci",
+      "anchor": "l125",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "A Black Guelf from Pistoia convicted in Dante’s account of stealing church treasure. He turns a prediction of political defeat into a weapon against his listener.",
+      "confidence": "certain",
+      "spoiler": false
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Longfellow · Full text",
+      "url": "https://www.gutenberg.org/ebooks/1004"
+    },
+    {
+      "label": "Digital Dante · Italian and English",
+      "url": "https://digitaldante.columbia.edu/dante/divine-comedy/inferno/inferno-24/"
+    }
+  ]
+}

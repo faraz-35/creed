@@ -1,0 +1,56 @@
+{
+  "chapter": "purgatorio-11.json",
+  "annotations": [
+    {
+      "id": "a0",
+      "quote": "Salvani",
+      "anchor": "l121",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "A powerful Sienese leader who humbled himself by publicly begging for a friend’s ransom. That act explains his early admission to the terrace.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a1",
+      "quote": "Omberto",
+      "anchor": "l67",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "A Tuscan noble who treated inherited rank as personal merit. The stone makes him bow to others.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a2",
+      "quote": "Oderisi",
+      "anchor": "l79",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "An illuminator of manuscripts from Gubbio. He now acknowledges a younger rival’s superiority.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "a3",
+      "quote": "Giotto",
+      "anchor": "l95",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "A painter whose fame displaced Cimabue’s. The two Guidos are usually read as the poets Guinicelli and Cavalcanti.",
+      "confidence": "certain",
+      "spoiler": false
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Longfellow · Full text",
+      "url": "https://www.gutenberg.org/ebooks/1004"
+    },
+    {
+      "label": "Digital Dante · Italian and English",
+      "url": "https://digitaldante.columbia.edu/dante/divine-comedy/purgatorio/purgatorio-11/"
+    }
+  ]
+}

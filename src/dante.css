@@ -1,0 +1,33 @@
+.home[data-book=dante] .home-inner { width:100%; min-width:0 }
+.dm-cover {margin:32px auto}
+.dm-location,.reader[data-book=dante] .chapter-head {text-align:center}
+.dm-location {margin:18px auto 0;font-size:18px}
+.dm-location small {display:block;color:var(--text-dim);margin:6px auto;font-size:15px}
+.dm-location summary {color:var(--accent);cursor:pointer;padding:9px}
+.dm {margin:16px auto;max-width:465px;border-block:1px solid var(--hairline);padding:14px 0;text-align:center}
+.dm-tabs {display:flex;justify-content:space-around}
+.dm button {padding:0 4px;color:var(--text-dim);font-size:16px;min-height:30px}
+.dm button[aria-pressed=true],.dm button:hover,.dm-list a:hover,.dm-list a[aria-current] {color:var(--accent)}
+.dm-tabs button[aria-pressed=true] {border-bottom:1px solid}
+.dm-chart {display:grid;grid-template-columns:46% 54%;align-items:center;margin:16px auto}
+.dm-chart svg {width:100%;max-height:355px}
+.dm-chart g {cursor:pointer;color:var(--text-dim);opacity:.48;fill:currentColor;stroke:var(--bg)}
+.dm-chart g g {opacity:1;color:inherit}
+.dm-chart circle {stroke:currentColor}
+.dm-chart g.chosen,.dm-chart g:hover {color:var(--accent);opacity:1}
+.dm-chart text {fill:var(--accent);font-size:32px}
+.dm-key {display:flex;padding-left:6%}
+.dm-key button {text-align:left}
+.dm-list {border-top:1px solid var(--hairline);padding-top:14px;font-size:17px}
+.dm-list strong {font-weight:550}
+.dm-list a {display:block;padding:7px 0;color:var(--text-dim)}
+.reader[data-book=dante] .chapter-col {max-width:635px}
+.d-verse {padding-left:28px}
+.d-verse p[data-pid] {position:relative;text-align:left;text-indent:-1.2em;padding-left:1.2em;margin:0;hyphens:none;line-height:1.55}
+.d-verse p:nth-child(3n+1) {margin-top:1.1em}
+.d-verse p:not(:nth-child(3n+1)) {margin-left:.8em}
+.d-verse p:nth-child(3n+1)::before {content:attr(data-line);position:absolute;right:calc(100% + 9px);top:.7em;font:11px system-ui;color:var(--text-dim);text-indent:0}
+.d-verse :is(.ann-pop,.vw-pop) {text-indent:0}
+@media(max-width:1040px){
+ .d-verse :is(.ann-pop,.vw-pop){position:fixed;inset:auto 0 18px;margin:auto;transform:none;width:min(90vw,400px);max-width:none;max-height:45vh;overflow:auto}
+}
