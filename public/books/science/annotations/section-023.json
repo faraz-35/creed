@@ -1,0 +1,56 @@
+{
+  "chapter": "section-023.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "quote": "harvest time",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A society’s institutions may be coming apart just when unusually independent individuals are ripening. The two developments can describe the same period."
+    },
+    {
+      "id": "n02",
+      "quote": "Cæsar",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The name of Julius Caesar becomes a type of ruler who concentrates power after a period of competition between ambitious individuals."
+    },
+    {
+      "id": "n03",
+      "quote": "Napoleon",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Napoleon Bonaparte rose from revolutionary France to become emperor. He supplies a modern example of the figure Nietzsche calls a Caesar."
+    },
+    {
+      "id": "n04",
+      "quote": "reproach",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "An expression of blame or disappointment."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Nietzsche · German text",
+      "url": "https://www.nietzschesource.org/eKGWB/FW-23"
+    },
+    {
+      "label": "The Joyful Wisdom · 1910 edition",
+      "url": "https://www.gutenberg.org/files/52124/52124-h/52124-h.htm"
+    }
+  ]
+}

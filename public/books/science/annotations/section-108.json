@@ -1,0 +1,36 @@
+{
+  "chapter": "section-108.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "quote": "shadow",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A belief can disappear while the habits of thought it supported survive for centuries. Even a world without God might still be imagined as an ordered creation."
+    },
+    {
+      "id": "n02",
+      "quote": "Buddha",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Traditions of pilgrimage tell of a cave where the Buddha left a miraculous shadow. The image supplies an analogy for the survival of religious habits."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Nietzsche · German text",
+      "url": "https://www.nietzschesource.org/eKGWB/FW-108"
+    },
+    {
+      "label": "The Joyful Wisdom · 1910 edition",
+      "url": "https://www.gutenberg.org/files/52124/52124-h/52124-h.htm"
+    }
+  ]
+}

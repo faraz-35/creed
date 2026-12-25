@@ -1,0 +1,36 @@
+{
+  "chapter": "section-373.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "quote": "Spencer",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Herbert Spencer was an English philosopher who used evolution as a unifying principle across the sciences and society."
+    },
+    {
+      "id": "n02",
+      "quote": "music",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A calculation of a piece’s measurable features could be impeccable while missing what a listener recognizes as the music. Precision alone cannot decide which question matters."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Nietzsche · German text",
+      "url": "https://www.nietzschesource.org/eKGWB/FW-373"
+    },
+    {
+      "label": "The Joyful Wisdom · 1910 edition",
+      "url": "https://www.gutenberg.org/files/52124/52124-h/52124-h.htm"
+    }
+  ]
+}

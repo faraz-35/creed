@@ -1,0 +1,46 @@
+{
+  "chapter": "section-080.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "quote": "good talking",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Athenian tragedy allows someone in extreme distress to make a beautifully organized speech. The pleasure of listening takes precedence over literal plausibility."
+    },
+    {
+      "id": "n02",
+      "quote": "Sophocles",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The author of Antigone and Oedipus the King. The speeches in Athenian tragedy offered spectators a chance to hear opposed positions argued at length."
+    },
+    {
+      "id": "n03",
+      "quote": "Richard Wagner",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The German composer wrote the texts of his music dramas as well as the scores. His ambition to unite poetry and music makes the question of hearing words especially pointed."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Nietzsche · German text",
+      "url": "https://www.nietzschesource.org/eKGWB/FW-80"
+    },
+    {
+      "label": "The Joyful Wisdom · 1910 edition",
+      "url": "https://www.gutenberg.org/files/52124/52124-h/52124-h.htm"
+    }
+  ]
+}

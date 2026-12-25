@@ -1,0 +1,36 @@
+{
+  "chapter": "prelude-01.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "quote": "fare",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The poems are dishes offered to guests. A taste for them may develop over several days."
+    },
+    {
+      "id": "n02",
+      "quote": "comrades",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The collection’s title borrows Goethe’s Jest, Ruse and Revenge, a comic work written to be set to music."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Nietzsche · German text",
+      "url": "https://www.nietzschesource.org/eKGWB/FW"
+    },
+    {
+      "label": "The Joyful Wisdom · 1910 edition",
+      "url": "https://www.gutenberg.org/files/52124/52124-h/52124-h.htm"
+    }
+  ]
+}

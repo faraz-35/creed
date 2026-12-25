@@ -1,0 +1,36 @@
+{
+  "chapter": "section-003.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "quote": "magnanimous",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Literally great-souled. To an observer who calculates every advantage, freely risking a real loss looks like a failure to do the arithmetic."
+    },
+    {
+      "id": "n02",
+      "quote": "Fontenelle",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A French author celebrated for his cool wit and longevity. The anecdote about his heart treats emotional detachment as if it could be tested by touch."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Nietzsche · German text",
+      "url": "https://www.nietzschesource.org/eKGWB/FW-3"
+    },
+    {
+      "label": "The Joyful Wisdom · 1910 edition",
+      "url": "https://www.gutenberg.org/files/52124/52124-h/52124-h.htm"
+    }
+  ]
+}

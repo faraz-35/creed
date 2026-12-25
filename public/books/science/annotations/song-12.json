@@ -1,0 +1,26 @@
+{
+  "chapter": "song-12.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "quote": "twain",
+      "anchor": "p3",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Two. In the Swiss village of Sils-Maria the solitary speaker acquires a second voice, Zarathustra."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Nietzsche · German text",
+      "url": "https://www.nietzschesource.org/eKGWB/FW"
+    },
+    {
+      "label": "The Joyful Wisdom · 1910 edition",
+      "url": "https://www.gutenberg.org/files/52124/52124-h/52124-h.htm"
+    }
+  ]
+}

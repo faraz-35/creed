@@ -1,0 +1,36 @@
+{
+  "chapter": "section-103.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "quote": "European music",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Music can move across national boundaries while carrying listeners back to the feelings of an earlier historical period."
+    },
+    {
+      "id": "n02",
+      "quote": "Teplitz",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The spa town now called Teplice in Czechia. Goethe and Beethoven met there in 1812. Nietzsche makes the encounter stand for two different styles of culture."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Nietzsche · German text",
+      "url": "https://www.nietzschesource.org/eKGWB/FW-103"
+    },
+    {
+      "label": "The Joyful Wisdom · 1910 edition",
+      "url": "https://www.gutenberg.org/files/52124/52124-h/52124-h.htm"
+    }
+  ]
+}

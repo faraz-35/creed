@@ -1,0 +1,46 @@
+{
+  "chapter": "section-362.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "quote": "Napoleon",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The military campaigns of Napoleon Bonaparte mobilized much of Europe across national borders. Nietzsche sees a preparation for continental power even in the wars fought against him."
+    },
+    {
+      "id": "n02",
+      "quote": "Virilising",
+      "anchor": "heading",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Making more manly. The period’s gendered vocabulary associates masculinity with readiness for conflict and long-range ambition."
+    },
+    {
+      "id": "n03",
+      "quote": "Philistine",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A conventional insult for a person whose comfortable practical interests leave little room for art or intellectual risk."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Nietzsche · German text",
+      "url": "https://www.nietzschesource.org/eKGWB/FW-362"
+    },
+    {
+      "label": "The Joyful Wisdom · 1910 edition",
+      "url": "https://www.gutenberg.org/files/52124/52124-h/52124-h.htm"
+    }
+  ]
+}

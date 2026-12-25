@@ -288,6 +288,9 @@ export default function Reader({
         .filter((x) => x.n > 0)
     : [];
 
+  const hasHeading = doc.paragraphs[0]?.id === "heading";
+  const body = hasHeading ? doc.paragraphs.slice(1) : doc.paragraphs;
+  const verse = book === "science" && /^(prelude-|song-|opening-4)/.test(file);
   const vocabN = ann
     ? ann.annotations.filter((a) => a.type === "vocab").length
     : 0;
@@ -301,7 +304,7 @@ export default function Reader({
   return (
     <>
       <div className="progress-hairline" style={{ width: `${pct * 100}%` }} />
-      <div className="reader" ref={bodyRef}>
+      <div className="reader" data-book={book} ref={bodyRef}>
         <div className="chapter-col">
           <header className="chapter-head">
             {doc.book_title !== doc.title && (
@@ -312,7 +315,10 @@ export default function Reader({
               </div>
             )}
             <h1 className="chapter-title">
-              {doc.roman && <span className="chapter-roman">{doc.roman}. </span>}{doc.title}
+              {doc.roman && <span className="chapter-roman">{doc.roman}. </span>}
+              {hasHeading ? (
+                <span data-pid="heading" dangerouslySetInnerHTML={{ __html: doc.paragraphs[0].html }} />
+              ) : doc.title}
             </h1>
             {ann && (
               <button className="pill reading-mode" onClick={() => setClean((v) => !v)}>
@@ -321,9 +327,9 @@ export default function Reader({
             )}
             {ann && !clean && placementCounts.length > 0 && (
               <div className="notes-count">
-                {ann.annotations.length} notes —{" "}
+                {ann.annotations.length} {ann.annotations.length === 1 ? "note" : "notes"} —{" "}
                 {[
-                  ...placementCounts.map((x) =>
+                  ...placementCounts.filter(x => x.pl !== "inline" || x.n > vocabN).map((x) =>
                     x.pl === "inline"
                       ? `${x.n - vocabN} inline`
                       : `${x.n} ${x.pl === "page" && x.n === 1 ? "reference page" : PLACEMENT_LABEL[x.pl]}`
@@ -340,8 +346,8 @@ export default function Reader({
           {book === "zarathustra" && (
             <Narration file={file} paragraphs={doc.paragraphs} reader={bodyRef} clean={clean} />
           )}
-          <div className={"chapter-body" + (clean ? " clean" : "")}>
-            {doc.paragraphs.map((p, i) => {
+          <div className={"chapter-body" + (clean ? " clean" : "") + (verse ? " verse" : "")}>
+            {body.map((p, i) => {
               const notes = byAnchor.get(p.id) ?? [];
               const before = notes.filter((a) => a.placement === "before");
               const after = notes.filter((a) => a.placement === "after");
@@ -357,7 +363,7 @@ export default function Reader({
                       />
                     ))}
                   <p
-                    className={p.epigraph ? "opening-quote" : i === 0 || doc.paragraphs[i - 1]?.epigraph ? "first" : undefined}
+                    className={p.epigraph ? "opening-quote" : i === 0 || body[i - 1]?.epigraph ? "first" : undefined}
                     data-pid={p.id}
                     dangerouslySetInnerHTML={{ __html: p.html }}
                   />

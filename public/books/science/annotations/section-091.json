@@ -1,0 +1,46 @@
+{
+  "chapter": "section-091.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "quote": "Alfieri",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Vittorio Alfieri was an Italian tragic dramatist who wrote an autobiography. The question is what a confession can disguise even while appearing candid."
+    },
+    {
+      "id": "n02",
+      "quote": "Vita nuova",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Dante’s New Life combines poems and prose about his love for Beatrice. An account of oneself can also be a carefully shaped literary work."
+    },
+    {
+      "id": "n03",
+      "quote": "Rousseau",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Jean-Jacques Rousseau’s Confessions promises unusual candour about his failings. Such a promise itself shapes the reader’s picture of the author."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Nietzsche · German text",
+      "url": "https://www.nietzschesource.org/eKGWB/FW-91"
+    },
+    {
+      "label": "The Joyful Wisdom · 1910 edition",
+      "url": "https://www.gutenberg.org/files/52124/52124-h/52124-h.htm"
+    }
+  ]
+}

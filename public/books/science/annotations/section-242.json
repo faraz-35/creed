@@ -1,0 +1,36 @@
+{
+  "chapter": "section-242.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "quote": "Suum cuique",
+      "anchor": "heading",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Latin for “to each his own.” Knowledge complicates the idea of property because taking in another’s thought need not deprive its owner of it."
+    },
+    {
+      "id": "n02",
+      "quote": "aught",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Anything at all."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Nietzsche · German text",
+      "url": "https://www.nietzschesource.org/eKGWB/FW-242"
+    },
+    {
+      "label": "The Joyful Wisdom · 1910 edition",
+      "url": "https://www.gutenberg.org/files/52124/52124-h/52124-h.htm"
+    }
+  ]
+}

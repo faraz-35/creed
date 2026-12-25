@@ -1,0 +1,46 @@
+{
+  "chapter": "section-037.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "quote": "Newton",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Newton’s example represents the hope that the order of nature would disclose the wisdom of its creator."
+    },
+    {
+      "id": "n02",
+      "quote": "Spinoza",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Spinoza made understanding a path to freedom from the passions. Nietzsche questions whether the desire to know could itself be wholly free of passion."
+    },
+    {
+      "id": "n03",
+      "quote": "Voltaire",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A French Enlightenment writer. Here he represents the confidence that increasing knowledge will also improve morality and human happiness."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Nietzsche · German text",
+      "url": "https://www.nietzschesource.org/eKGWB/FW-37"
+    },
+    {
+      "label": "The Joyful Wisdom · 1910 edition",
+      "url": "https://www.gutenberg.org/files/52124/52124-h/52124-h.htm"
+    }
+  ]
+}

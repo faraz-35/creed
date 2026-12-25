@@ -1,0 +1,56 @@
+{
+  "chapter": "section-012.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "quote": "heavenly high jubilation",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Clara’s song in Goethe’s Egmont swings from exultation to mortal grief. The two extremes give Nietzsche a way to ask whether reducing pain also narrows pleasure."
+    },
+    {
+      "id": "n02",
+      "quote": "sidereal",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Of the stars. Whole constellations of possible pleasures may still be out of sight."
+    },
+    {
+      "id": "n03",
+      "quote": "Stoics",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "An ancient school that located happiness in virtue and treated pleasure and pain as external to moral worth. Nietzsche interprets the cost of their self-mastery in his own terms."
+    },
+    {
+      "id": "n04",
+      "quote": "casuistic",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Relying on fine distinctions about particular cases, often with the suggestion that the reasoning has become evasive."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Nietzsche · German text",
+      "url": "https://www.nietzschesource.org/eKGWB/FW-12"
+    },
+    {
+      "label": "The Joyful Wisdom · 1910 edition",
+      "url": "https://www.gutenberg.org/files/52124/52124-h/52124-h.htm"
+    }
+  ]
+}

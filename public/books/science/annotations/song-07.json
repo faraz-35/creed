@@ -1,0 +1,26 @@
+{
+  "chapter": "song-07.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "quote": "bugs",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Theocritus wrote Greek pastoral poems about herdsmen and love. The insects and stomach pains give this shepherd an unusually uncomfortable idyll."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Nietzsche · German text",
+      "url": "https://www.nietzschesource.org/eKGWB/FW"
+    },
+    {
+      "label": "The Joyful Wisdom · 1910 edition",
+      "url": "https://www.gutenberg.org/files/52124/52124-h/52124-h.htm"
+    }
+  ]
+}

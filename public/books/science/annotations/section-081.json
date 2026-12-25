@@ -1,0 +1,36 @@
+{
+  "chapter": "section-081.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "quote": "Sophocles",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "An Athenian tragedian. His characters’ closely reasoned exchanges give an unexpected answer to the mathematician who wants a play to prove something."
+    },
+    {
+      "id": "n02",
+      "quote": "Iphigenia",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The daughter of Agamemnon whom the Greek fleet’s leaders prepare to sacrifice for favourable winds. Her fate was a subject of tragedies by Euripides and later dramatists."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Nietzsche · German text",
+      "url": "https://www.nietzschesource.org/eKGWB/FW-81"
+    },
+    {
+      "label": "The Joyful Wisdom · 1910 edition",
+      "url": "https://www.gutenberg.org/files/52124/52124-h/52124-h.htm"
+    }
+  ]
+}

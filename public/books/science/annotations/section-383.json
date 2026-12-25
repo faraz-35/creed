@@ -1,0 +1,36 @@
+{
+  "chapter": "section-383.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "quote": "Minstrel's Curse",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A ballad by Ludwig Uhland in which a singer curses a violent king. The title gives the solemn philosopher an ominously dramatic choice of song."
+    },
+    {
+      "id": "n02",
+      "quote": "dance",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The interruption turns the end of the argument into a request for music. The songs that follow answer it."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Nietzsche · German text",
+      "url": "https://www.nietzschesource.org/eKGWB/FW-383"
+    },
+    {
+      "label": "The Joyful Wisdom · 1910 edition",
+      "url": "https://www.gutenberg.org/files/52124/52124-h/52124-h.htm"
+    }
+  ]
+}

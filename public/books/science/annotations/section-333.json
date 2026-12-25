@@ -1,0 +1,36 @@
+{
+  "chapter": "section-333.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "quote": "Non ridere",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Spinoza’s maxim means “Neither laugh, nor lament, nor curse, but understand.” It appears in his Political Treatise, chapter 1, §4."
+    },
+    {
+      "id": "n02",
+      "quote": "Knowing",
+      "anchor": "heading",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Nietzsche suggests that the apparent calm of understanding may be the settlement reached after the competing impulses have fought it out."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Nietzsche · German text",
+      "url": "https://www.nietzschesource.org/eKGWB/FW-333"
+    },
+    {
+      "label": "The Joyful Wisdom · 1910 edition",
+      "url": "https://www.gutenberg.org/files/52124/52124-h/52124-h.htm"
+    }
+  ]
+}

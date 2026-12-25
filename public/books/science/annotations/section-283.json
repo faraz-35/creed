@@ -1,0 +1,46 @@
+{
+  "chapter": "section-283.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "quote": "Vesuvius",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The Italian volcano whose eruption buried Pompeii and Herculaneum in 79 CE. Building on its slopes means deliberately placing one’s most lasting work at risk."
+    },
+    {
+      "id": "n02",
+      "quote": "live in danger",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The call is addressed to seekers of knowledge. They are to risk settled convictions, including their own, in pursuit of discoveries."
+    },
+    {
+      "id": "n03",
+      "quote": "timorous",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Easily frightened or unusually cautious."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Nietzsche · German text",
+      "url": "https://www.nietzschesource.org/eKGWB/FW-283"
+    },
+    {
+      "label": "The Joyful Wisdom · 1910 edition",
+      "url": "https://www.gutenberg.org/files/52124/52124-h/52124-h.htm"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "chapter": "song-05.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "quote": "swell",
+      "anchor": "p4",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The rise and fall of the water rocks the watchers to sleep. The mystery unfolds on the border of waking and dreaming."
+    },
+    {
+      "id": "n02",
+      "quote": "perchance",
+      "anchor": "p3",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Perhaps or by chance."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Nietzsche · German text",
+      "url": "https://www.nietzschesource.org/eKGWB/FW"
+    },
+    {
+      "label": "The Joyful Wisdom · 1910 edition",
+      "url": "https://www.gutenberg.org/files/52124/52124-h/52124-h.htm"
+    }
+  ]
+}

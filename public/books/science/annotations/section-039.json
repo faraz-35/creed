@@ -1,0 +1,36 @@
+{
+  "chapter": "section-039.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "quote": "physis",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Greek for nature or constitution. Small physical likes and dislikes may gradually change what a community accepts as good taste."
+    },
+    {
+      "id": "n02",
+      "quote": "hoc est ridiculum",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "“This is ridiculous.” The next Latin phrase adds “this is absurd.” The phrases sound like objective verdicts even when they express a shift in taste."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Nietzsche · German text",
+      "url": "https://www.nietzschesource.org/eKGWB/FW-39"
+    },
+    {
+      "label": "The Joyful Wisdom · 1910 edition",
+      "url": "https://www.gutenberg.org/files/52124/52124-h/52124-h.htm"
+    }
+  ]
+}

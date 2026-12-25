@@ -1,0 +1,36 @@
+{
+  "chapter": "section-281.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "quote": "Bay of Genoa",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The curve of the Italian coastline becomes a musical phrase. The eye can sense where the phrase must end just as the ear does."
+    },
+    {
+      "id": "n02",
+      "quote": "Porto fino",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Portofino is a coastal promontory east of Genoa. The shape of the headland gives the sweep of the bay a visible ending."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Nietzsche · German text",
+      "url": "https://www.nietzschesource.org/eKGWB/FW-281"
+    },
+    {
+      "label": "The Joyful Wisdom · 1910 edition",
+      "url": "https://www.gutenberg.org/files/52124/52124-h/52124-h.htm"
+    }
+  ]
+}

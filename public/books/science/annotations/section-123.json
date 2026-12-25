@@ -1,0 +1,56 @@
+{
+  "chapter": "section-123.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "quote": "more than a Means",
+      "anchor": "heading",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The passion for knowing can grow into a purpose in its own right, even when the result threatens the interests that originally encouraged inquiry."
+    },
+    {
+      "id": "n02",
+      "quote": "Pope Leo X",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A Renaissance pope and patron of humanist scholarship. A papal brief is a formal written communication. Here the praise of learning depends on the benefits it provides."
+    },
+    {
+      "id": "n03",
+      "quote": "ennui",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Boredom or weary discontent. A need for diversion can support inquiry without any deep love of truth."
+    },
+    {
+      "id": "n04",
+      "quote": "ecclesiastical",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Belonging to the Church as an organized institution."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Nietzsche · German text",
+      "url": "https://www.nietzschesource.org/eKGWB/FW-123"
+    },
+    {
+      "label": "The Joyful Wisdom · 1910 edition",
+      "url": "https://www.gutenberg.org/files/52124/52124-h/52124-h.htm"
+    }
+  ]
+}

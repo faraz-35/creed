@@ -1,0 +1,36 @@
+{
+  "chapter": "section-082.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "quote": "Esprit",
+      "anchor": "heading",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "French for wit or quickness of mind. Here it includes the pleasure of briefly escaping the demands of strict logical consistency."
+    },
+    {
+      "id": "n02",
+      "quote": "Est res magna tacere",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "“It is a great thing to keep silent.” The prolific Roman epigrammatist Martial says it in another piece of writing."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Nietzsche · German text",
+      "url": "https://www.nietzschesource.org/eKGWB/FW-82"
+    },
+    {
+      "label": "The Joyful Wisdom · 1910 edition",
+      "url": "https://www.gutenberg.org/files/52124/52124-h/52124-h.htm"
+    }
+  ]
+}

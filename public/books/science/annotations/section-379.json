@@ -1,0 +1,36 @@
+{
+  "chapter": "section-379.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "quote": "misanthrope",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Someone who hates humanity. Even hatred would commit the writer to spending a great deal of attention on the people he dislikes."
+    },
+    {
+      "id": "n02",
+      "quote": "Timon",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Timon of Athens was a legendary hater of humanity, also the subject of Shakespeare’s play. The name suggests a hostility so complete that it consumes an entire life."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Nietzsche · German text",
+      "url": "https://www.nietzschesource.org/eKGWB/FW-379"
+    },
+    {
+      "label": "The Joyful Wisdom · 1910 edition",
+      "url": "https://www.gutenberg.org/files/52124/52124-h/52124-h.htm"
+    }
+  ]
+}

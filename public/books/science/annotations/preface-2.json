@@ -1,0 +1,66 @@
+{
+  "chapter": "preface-2.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "quote": "Herr Nietzsche",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The German “Mr Nietzsche” lets the author treat his own recovery as a case for a psychologist."
+    },
+    {
+      "id": "n02",
+      "quote": "philosophical physician",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Someone who reads a whole culture’s convictions as symptoms and asks what sort of body or way of living needs them."
+    },
+    {
+      "id": "n03",
+      "quote": "health to philosophy",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The question runs in both directions. An intellectual commitment may sustain an ill person, and illness may direct that person towards a particular set of commitments."
+    },
+    {
+      "id": "n04",
+      "quote": "preponderate",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "To carry greater weight or have the stronger influence."
+    },
+    {
+      "id": "n05",
+      "quote": "hitherto",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Up to this point in time."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Nietzsche · German text",
+      "url": "https://www.nietzschesource.org/eKGWB/FW"
+    },
+    {
+      "label": "The Joyful Wisdom · 1910 edition",
+      "url": "https://www.gutenberg.org/files/52124/52124-h/52124-h.htm"
+    }
+  ]
+}

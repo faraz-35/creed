@@ -1,0 +1,46 @@
+{
+  "chapter": "section-300.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "quote": "Prometheia",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A name for the cycle of dramas about Prometheus, who stole fire for humanity. It casts the pursuit of knowledge as a succession of dangerous inventions."
+    },
+    {
+      "id": "n02",
+      "quote": "astrologers",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The hope of reading human destinies in the sky once provided a reason to make and preserve careful astronomical observations."
+    },
+    {
+      "id": "n03",
+      "quote": "Caucasus",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A mountain range between the Black and Caspian seas. In the myth Zeus has Prometheus bound there as punishment for giving fire to humanity."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Nietzsche · German text",
+      "url": "https://www.nietzschesource.org/eKGWB/FW-300"
+    },
+    {
+      "label": "The Joyful Wisdom · 1910 edition",
+      "url": "https://www.gutenberg.org/files/52124/52124-h/52124-h.htm"
+    }
+  ]
+}

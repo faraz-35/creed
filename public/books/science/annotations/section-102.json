@@ -1,0 +1,36 @@
+{
+  "chapter": "section-102.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "quote": "Philologists",
+      "anchor": "heading",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Scholars who establish what a text originally said and reconstruct the language and circumstances needed to understand it."
+    },
+    {
+      "id": "n02",
+      "quote": "in usum Delphinorum",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "“For the use of the Dauphins.” Editions of classical authors were prepared for the French royal heir. The plural imagines future readers worthy of similar care."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Nietzsche · German text",
+      "url": "https://www.nietzschesource.org/eKGWB/FW-102"
+    },
+    {
+      "label": "The Joyful Wisdom · 1910 edition",
+      "url": "https://www.gutenberg.org/files/52124/52124-h/52124-h.htm"
+    }
+  ]
+}

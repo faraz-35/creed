@@ -1,0 +1,46 @@
+{
+  "chapter": "section-153.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "quote": "Homo poeta",
+      "anchor": "heading",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Latin for “man the poet.” The author of the tragedy discovers that he also has the power to change its genre."
+    },
+    {
+      "id": "n02",
+      "quote": "dénouement",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The unravelling or resolution of a plot."
+    },
+    {
+      "id": "n03",
+      "quote": "Horace",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "In the Art of Poetry the Roman poet advises against bringing in a god unless the dramatic knot deserves such a rescuer. The Latin stage device is known as deus ex machina."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Nietzsche · German text",
+      "url": "https://www.nietzschesource.org/eKGWB/FW-153"
+    },
+    {
+      "label": "The Joyful Wisdom · 1910 edition",
+      "url": "https://www.gutenberg.org/files/52124/52124-h/52124-h.htm"
+    }
+  ]
+}

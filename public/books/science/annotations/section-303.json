@@ -1,0 +1,36 @@
+{
+  "chapter": "section-303.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "quote": "improvisation",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "As in music, a chance interruption can become the opening for a new phrase. The two men differ in how fully they can use what comes."
+    },
+    {
+      "id": "n02",
+      "quote": "infallibility",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Supposed immunity from making a mistake."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Nietzsche · German text",
+      "url": "https://www.nietzschesource.org/eKGWB/FW-303"
+    },
+    {
+      "label": "The Joyful Wisdom · 1910 edition",
+      "url": "https://www.gutenberg.org/files/52124/52124-h/52124-h.htm"
+    }
+  ]
+}

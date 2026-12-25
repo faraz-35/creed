@@ -1,0 +1,46 @@
+{
+  "chapter": "section-007.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "quote": "Laborious",
+      "anchor": "heading",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The patient workers needed to write histories of particular feelings and customs before anyone attempts a comprehensive science of morals."
+    },
+    {
+      "id": "n02",
+      "quote": "Cyclopic",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "As enormous as the stone walls the Greeks attributed to the Cyclopes, a race of mythical giants. The image describes the scale of the work still to be built."
+    },
+    {
+      "id": "n03",
+      "quote": "elucidations",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Explanations intended to make an obscure point clear."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Nietzsche · German text",
+      "url": "https://www.nietzschesource.org/eKGWB/FW-7"
+    },
+    {
+      "label": "The Joyful Wisdom · 1910 edition",
+      "url": "https://www.gutenberg.org/files/52124/52124-h/52124-h.htm"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "chapter": "section-086.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "quote": "Theatre",
+      "anchor": "heading",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "For someone who comes to the theatre already full of strong feelings, the machinery designed to manufacture an emotional climax can feel intrusive."
+    },
+    {
+      "id": "n02",
+      "quote": "Faust",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Goethe’s scholar and the hero of Byron’s Manfred are restless seekers who reach beyond ordinary human limits. The plural forms turn these singular heroes into repeatable theatrical roles."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Nietzsche · German text",
+      "url": "https://www.nietzschesource.org/eKGWB/FW-86"
+    },
+    {
+      "label": "The Joyful Wisdom · 1910 edition",
+      "url": "https://www.gutenberg.org/files/52124/52124-h/52124-h.htm"
+    }
+  ]
+}

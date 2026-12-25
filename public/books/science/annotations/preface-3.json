@@ -1,0 +1,56 @@
+{
+  "chapter": "preface-3.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "quote": "great pain",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Suffering forces a person to reexamine even the things once trusted without question. The gain he claims is depth, with no guarantee of moral improvement."
+    },
+    {
+      "id": "n02",
+      "quote": "an X",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A German expression for deceiving someone invokes changing a Roman V, five, into X, ten. Suspicion looks for such tricks even in apparent certainties."
+    },
+    {
+      "id": "n03",
+      "quote": "Nirvana",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "In Buddhism, release from the craving and ignorance that sustain suffering. Nietzsche borrows the term for an imagined retreat from desire. His usage does not exhaust its religious meaning."
+    },
+    {
+      "id": "n04",
+      "quote": "hypochondriac",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Someone preoccupied with the fear of being ill."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Nietzsche · German text",
+      "url": "https://www.nietzschesource.org/eKGWB/FW"
+    },
+    {
+      "label": "The Joyful Wisdom · 1910 edition",
+      "url": "https://www.gutenberg.org/files/52124/52124-h/52124-h.htm"
+    }
+  ]
+}

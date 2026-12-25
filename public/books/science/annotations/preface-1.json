@@ -1,0 +1,108 @@
+{
+  "chapter": "preface-1.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "quote": "thawing-wind",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A warm wind can melt snow while winter is still close. The book’s gaiety has that same uncertain timing."
+    },
+    {
+      "id": "n02",
+      "quote": "convalescence",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The period of regaining strength after illness. Even the appetite for foolishness feels like evidence of returning health."
+    },
+    {
+      "id": "n03",
+      "quote": "Incipit tragœdia",
+      "anchor": "p1",
+      "placement": "page",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Latin for “the tragedy begins.” This was the heading of §342, the end of the first edition and the beginning of Zarathustra’s story.\n\nThe first four books appeared in 1882. The expanded edition of 1887 adds this preface, Book V and the closing songs. When the preface speaks of the book’s conclusion it is looking back at the shape of the earlier edition.",
+      "title": "The ending that moved"
+    },
+    {
+      "id": "n04",
+      "quote": "incipit parodia",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "“The parody begins.” Only one word changes in the solemn Latin announcement."
+    },
+    {
+      "id": "n05",
+      "quote": "Joyful Wisdom",
+      "anchor": "p1",
+      "placement": "page",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Thomas Common’s title for Die fröhliche Wissenschaft, usually called The Gay Science today. “Gay” means joyous here. Wissenschaft includes rigorous learning in the humanities as well as the natural sciences.\n\nThe subtitle La Gaya Scienza points back to the lyric craft of the troubadours. A poet needed technical knowledge of intricate forms to produce a song that sounded light. That combination helps explain why a book about knowledge opens and closes with verse. The phrase returns in §377.",
+      "title": "Why this book has two English titles"
+    },
+    {
+      "id": "n06",
+      "quote": "Saturnalia",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A Roman December festival in honour of Saturn, marked by feasting and a temporary loosening of social rules. After long illness the spirit can finally misbehave."
+    },
+    {
+      "id": "n07",
+      "quote": "wantonness",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Unrestrained playfulness, with a hint of deliberate impropriety."
+    },
+    {
+      "id": "n08",
+      "quote": "Romanticism",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A movement in European thought, literature and music that gave intense feeling and imagination a central place. Section 370 explains why Nietzsche reconsidered his early attachment to it."
+    },
+    {
+      "id": "n09",
+      "quote": "ere",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Before, as in “ere long,” meaning soon."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Nietzsche · German text",
+      "url": "https://www.nietzschesource.org/eKGWB/FW"
+    },
+    {
+      "label": "The Joyful Wisdom · 1910 edition",
+      "url": "https://www.gutenberg.org/files/52124/52124-h/52124-h.htm"
+    }
+  ]
+}

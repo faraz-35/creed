@@ -1,0 +1,36 @@
+{
+  "chapter": "section-098.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "quote": "Brutus",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "In Shakespeare’s Julius Caesar, Brutus joins the plot to kill a man he loves because he fears what Caesar might become as king."
+    },
+    {
+      "id": "n02",
+      "quote": "jigging fool",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Brutus dismisses a poet who tries to reconcile him with Cassius. Nietzsche hears a dramatist imagining the limits of a poet’s authority."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Nietzsche · German text",
+      "url": "https://www.nietzschesource.org/eKGWB/FW-98"
+    },
+    {
+      "label": "The Joyful Wisdom · 1910 edition",
+      "url": "https://www.gutenberg.org/files/52124/52124-h/52124-h.htm"
+    }
+  ]
+}

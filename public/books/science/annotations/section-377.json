@@ -1,0 +1,46 @@
+{
+  "chapter": "section-377.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "quote": "Homeless",
+      "anchor": "heading",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A lack of allegiance to the dominant political identities of one’s day. The condition can persist while someone lives in the country of birth."
+    },
+    {
+      "id": "n02",
+      "quote": "gaya scienza",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The title evokes the “joyful art” of the medieval troubadours. Science here has the broad sense of disciplined knowledge and includes skill in making verse."
+    },
+    {
+      "id": "n03",
+      "quote": "good Europeans",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "People conscious of debts to many European traditions, including the Christian inheritance they have learned to question."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Nietzsche · German text",
+      "url": "https://www.nietzschesource.org/eKGWB/FW-377"
+    },
+    {
+      "label": "The Joyful Wisdom · 1910 edition",
+      "url": "https://www.gutenberg.org/files/52124/52124-h/52124-h.htm"
+    }
+  ]
+}

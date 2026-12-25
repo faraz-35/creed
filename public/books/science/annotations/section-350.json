@@ -1,0 +1,36 @@
+{
+  "chapter": "section-350.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "quote": "Homines Religiosi",
+      "anchor": "heading",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Latin for “religious people.” The section distinguishes criticism of the Church from the social motives that can animate an attack on its authority."
+    },
+    {
+      "id": "n02",
+      "quote": "Bedlam",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A popular name for London’s Bethlem hospital that became a word for uproar or confusion."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Nietzsche · German text",
+      "url": "https://www.nietzschesource.org/eKGWB/FW-350"
+    },
+    {
+      "label": "The Joyful Wisdom · 1910 edition",
+      "url": "https://www.gutenberg.org/files/52124/52124-h/52124-h.htm"
+    }
+  ]
+}

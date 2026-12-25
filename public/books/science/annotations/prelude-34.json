@@ -1,0 +1,36 @@
+{
+  "chapter": "prelude-34.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "quote": "primum scribere",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "“First write, then philosophize.” This reverses the priority a philosopher might claim. Seneca was a prolific Roman Stoic writer."
+    },
+    {
+      "id": "n02",
+      "quote": "sapient",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Wise or learned, here used sarcastically. The Latin heading means “Seneca and all that sort.”"
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Nietzsche · German text",
+      "url": "https://www.nietzschesource.org/eKGWB/FW"
+    },
+    {
+      "label": "The Joyful Wisdom · 1910 edition",
+      "url": "https://www.gutenberg.org/files/52124/52124-h/52124-h.htm"
+    }
+  ]
+}

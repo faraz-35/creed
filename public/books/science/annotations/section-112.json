@@ -1,0 +1,36 @@
+{
+  "chapter": "section-112.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "quote": "description",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A more exact sequence of observations can improve prediction without answering why one event should produce the next."
+    },
+    {
+      "id": "n02",
+      "quote": "Cause and Effect",
+      "anchor": "heading",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Language cuts a continuous process into two named pieces. The apparent boundary may owe something to how we describe it."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Nietzsche · German text",
+      "url": "https://www.nietzschesource.org/eKGWB/FW-112"
+    },
+    {
+      "label": "The Joyful Wisdom · 1910 edition",
+      "url": "https://www.gutenberg.org/files/52124/52124-h/52124-h.htm"
+    }
+  ]
+}

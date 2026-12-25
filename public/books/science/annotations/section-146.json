@@ -1,0 +1,46 @@
+{
+  "chapter": "section-146.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "quote": "Here I stand",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Words traditionally attributed to Luther at the Diet of Worms in 1521, when he refused to retract his writings. The exact wording is disputed."
+    },
+    {
+      "id": "n02",
+      "quote": "Septuagint",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The ancient Greek translation of the Hebrew scriptures. Nietzsche appeals to an old use of a word for “peoples” or “nations” in a speculative account of a national name."
+    },
+    {
+      "id": "n03",
+      "quote": "Ulfilas",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A fourth-century bishop associated with the Gothic translation of the Bible. Gothic is an early Germanic language."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Nietzsche · German text",
+      "url": "https://www.nietzschesource.org/eKGWB/FW-146"
+    },
+    {
+      "label": "The Joyful Wisdom · 1910 edition",
+      "url": "https://www.gutenberg.org/files/52124/52124-h/52124-h.htm"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "chapter": "section-120.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "quote": "Ariston of Chios",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "An early Stoic philosopher who treated virtue as the essential good."
+    },
+    {
+      "id": "n02",
+      "quote": "Thy virtue",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The possessive changes the formula. What counts as health depends on the particular person’s aims, capacities and history."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Nietzsche · German text",
+      "url": "https://www.nietzschesource.org/eKGWB/FW-120"
+    },
+    {
+      "label": "The Joyful Wisdom · 1910 edition",
+      "url": "https://www.gutenberg.org/files/52124/52124-h/52124-h.htm"
+    }
+  ]
+}

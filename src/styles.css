@@ -1058,3 +1058,37 @@ button {
   background: var(--bg-elev);
   font: inherit;
 }
+
+.chapter-title :is(.ann-pop, .vw-pop) {
+  top: calc(100% + 8px);
+  bottom: auto;
+  font-weight: 400;
+  letter-spacing: normal;
+}
+
+.chapter-body.verse p {
+  text-align: left;
+  text-indent: 0;
+  hyphens: none;
+  margin-bottom: 1.1em;
+}
+
+.chapter-body.verse p.first::first-letter {
+  float: none;
+  font-size: inherit;
+  padding: 0;
+  color: inherit;
+}
+
+@media (max-width: 900px) {
+  .reader[data-book="science"] :is(.ann-pop, .vw-pop) {
+    position: fixed;
+    inset: auto 0 16px;
+    margin: auto;
+    transform: none;
+    width: min(400px, 90vw);
+    max-width: none;
+    max-height: 45vh;
+    overflow-y: auto;
+  }
+}

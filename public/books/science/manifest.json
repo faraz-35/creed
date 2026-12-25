@@ -1,0 +1,3321 @@
+{
+  "book": {
+    "title": "The Gay Science",
+    "author": "Friedrich Nietzsche",
+    "translator": "Thomas Common · Poetry by Paul V. Cohn and Maude D. Petre (1910)",
+    "source": "The Joyful Wisdom (La Gaya Scienza) · Project Gutenberg #52124",
+    "edition_label": "1882 and 1887 · The Joyful Wisdom · All five books and poems",
+    "foreign_label": "Original term"
+  },
+  "parts": [
+    {
+      "n": 1,
+      "roman": "I",
+      "books": [
+        {
+          "roman": "",
+          "title": "Preface to the Second Edition",
+          "chapters": [
+            {
+              "file": "preface-1.json",
+              "n": 1,
+              "roman": "1",
+              "title": "Convalescence",
+              "order": 1
+            },
+            {
+              "file": "preface-2.json",
+              "n": 2,
+              "roman": "2",
+              "title": "The Body Behind a Philosophy",
+              "order": 2
+            },
+            {
+              "file": "preface-3.json",
+              "n": 3,
+              "roman": "3",
+              "title": "The Great Pain",
+              "order": 3
+            },
+            {
+              "file": "preface-4.json",
+              "n": 4,
+              "roman": "4",
+              "title": "The Art of Surfaces",
+              "order": 4
+            }
+          ]
+        },
+        {
+          "roman": "",
+          "title": "Jest, Ruse and Revenge · A Prelude in Rhyme",
+          "chapters": [
+            {
+              "file": "prelude-01.json",
+              "n": 1,
+              "roman": "1",
+              "title": "Invitation",
+              "order": 5
+            },
+            {
+              "file": "prelude-02.json",
+              "n": 2,
+              "roman": "2",
+              "title": "My Good Luck",
+              "order": 6
+            },
+            {
+              "file": "prelude-03.json",
+              "n": 3,
+              "roman": "3",
+              "title": "Undismayed",
+              "order": 7
+            },
+            {
+              "file": "prelude-04.json",
+              "n": 4,
+              "roman": "4",
+              "title": "Dialogue",
+              "order": 8
+            },
+            {
+              "file": "prelude-05.json",
+              "n": 5,
+              "roman": "5",
+              "title": "To the Virtuous",
+              "order": 9
+            },
+            {
+              "file": "prelude-06.json",
+              "n": 6,
+              "roman": "6",
+              "title": "Worldly Wisdom",
+              "order": 10
+            },
+            {
+              "file": "prelude-07.json",
+              "n": 7,
+              "roman": "7",
+              "title": "Vademecum—Vadetecum",
+              "order": 11
+            },
+            {
+              "file": "prelude-08.json",
+              "n": 8,
+              "roman": "8",
+              "title": "The Third Sloughing",
+              "order": 12
+            },
+            {
+              "file": "prelude-09.json",
+              "n": 9,
+              "roman": "9",
+              "title": "My Roses",
+              "order": 13
+            },
+            {
+              "file": "prelude-10.json",
+              "n": 10,
+              "roman": "10",
+              "title": "The Scorner",
+              "order": 14
+            },
+            {
+              "file": "prelude-11.json",
+              "n": 11,
+              "roman": "11",
+              "title": "The Proverb Speaks",
+              "order": 15
+            },
+            {
+              "file": "prelude-12.json",
+              "n": 12,
+              "roman": "12",
+              "title": "To a Lover of Light",
+              "order": 16
+            },
+            {
+              "file": "prelude-13.json",
+              "n": 13,
+              "roman": "13",
+              "title": "For Dancers",
+              "order": 17
+            },
+            {
+              "file": "prelude-14.json",
+              "n": 14,
+              "roman": "14",
+              "title": "The Brave Man",
+              "order": 18
+            },
+            {
+              "file": "prelude-15.json",
+              "n": 15,
+              "roman": "15",
+              "title": "Rust",
+              "order": 19
+            },
+            {
+              "file": "prelude-16.json",
+              "n": 16,
+              "roman": "16",
+              "title": "Excelsior",
+              "order": 20
+            },
+            {
+              "file": "prelude-17.json",
+              "n": 17,
+              "roman": "17",
+              "title": "The Man of Power Speaks",
+              "order": 21
+            },
+            {
+              "file": "prelude-18.json",
+              "n": 18,
+              "roman": "18",
+              "title": "Narrow Souls",
+              "order": 22
+            },
+            {
+              "file": "prelude-19.json",
+              "n": 19,
+              "roman": "19",
+              "title": "Accidentally a Seducer",
+              "order": 23
+            },
+            {
+              "file": "prelude-20.json",
+              "n": 20,
+              "roman": "20",
+              "title": "For Consideration",
+              "order": 24
+            },
+            {
+              "file": "prelude-21.json",
+              "n": 21,
+              "roman": "21",
+              "title": "Against Pride",
+              "order": 25
+            },
+            {
+              "file": "prelude-22.json",
+              "n": 22,
+              "roman": "22",
+              "title": "Man and Woman",
+              "order": 26
+            },
+            {
+              "file": "prelude-23.json",
+              "n": 23,
+              "roman": "23",
+              "title": "Interpretation",
+              "order": 27
+            },
+            {
+              "file": "prelude-24.json",
+              "n": 24,
+              "roman": "24",
+              "title": "A Cure for Pessimism",
+              "order": 28
+            },
+            {
+              "file": "prelude-25.json",
+              "n": 25,
+              "roman": "25",
+              "title": "A Request",
+              "order": 29
+            },
+            {
+              "file": "prelude-26.json",
+              "n": 26,
+              "roman": "26",
+              "title": "My Cruelty",
+              "order": 30
+            },
+            {
+              "file": "prelude-27.json",
+              "n": 27,
+              "roman": "27",
+              "title": "The Wanderer",
+              "order": 31
+            },
+            {
+              "file": "prelude-28.json",
+              "n": 28,
+              "roman": "28",
+              "title": "Encouragement for Beginners",
+              "order": 32
+            },
+            {
+              "file": "prelude-29.json",
+              "n": 29,
+              "roman": "29",
+              "title": "Planet Egoism",
+              "order": 33
+            },
+            {
+              "file": "prelude-30.json",
+              "n": 30,
+              "roman": "30",
+              "title": "The Neighbour",
+              "order": 34
+            },
+            {
+              "file": "prelude-31.json",
+              "n": 31,
+              "roman": "31",
+              "title": "The Disguised Saint",
+              "order": 35
+            },
+            {
+              "file": "prelude-32.json",
+              "n": 32,
+              "roman": "32",
+              "title": "The Slave",
+              "order": 36
+            },
+            {
+              "file": "prelude-33.json",
+              "n": 33,
+              "roman": "33",
+              "title": "The Lone One",
+              "order": 37
+            },
+            {
+              "file": "prelude-34.json",
+              "n": 34,
+              "roman": "34",
+              "title": "Seneca et hoc Genus omne",
+              "order": 38
+            },
+            {
+              "file": "prelude-35.json",
+              "n": 35,
+              "roman": "35",
+              "title": "Ice",
+              "order": 39
+            },
+            {
+              "file": "prelude-36.json",
+              "n": 36,
+              "roman": "36",
+              "title": "Youthful Writings",
+              "order": 40
+            },
+            {
+              "file": "prelude-37.json",
+              "n": 37,
+              "roman": "37",
+              "title": "Foresight",
+              "order": 41
+            },
+            {
+              "file": "prelude-38.json",
+              "n": 38,
+              "roman": "38",
+              "title": "The Pious One Speaks",
+              "order": 42
+            },
+            {
+              "file": "prelude-39.json",
+              "n": 39,
+              "roman": "39",
+              "title": "In Summer",
+              "order": 43
+            },
+            {
+              "file": "prelude-40.json",
+              "n": 40,
+              "roman": "40",
+              "title": "Without Envy",
+              "order": 44
+            },
+            {
+              "file": "prelude-41.json",
+              "n": 41,
+              "roman": "41",
+              "title": "Heraclitism",
+              "order": 45
+            },
+            {
+              "file": "prelude-42.json",
+              "n": 42,
+              "roman": "42",
+              "title": "Maxim of the Over-refined",
+              "order": 46
+            },
+            {
+              "file": "prelude-43.json",
+              "n": 43,
+              "roman": "43",
+              "title": "Exhortation",
+              "order": 47
+            },
+            {
+              "file": "prelude-44.json",
+              "n": 44,
+              "roman": "44",
+              "title": "Thorough",
+              "order": 48
+            },
+            {
+              "file": "prelude-45.json",
+              "n": 45,
+              "roman": "45",
+              "title": "The Immortals",
+              "order": 49
+            },
+            {
+              "file": "prelude-46.json",
+              "n": 46,
+              "roman": "46",
+              "title": "Verdicts of the Weary",
+              "order": 50
+            },
+            {
+              "file": "prelude-47.json",
+              "n": 47,
+              "roman": "47",
+              "title": "Descent",
+              "order": 51
+            },
+            {
+              "file": "prelude-48.json",
+              "n": 48,
+              "roman": "48",
+              "title": "Nature Silenced",
+              "order": 52
+            },
+            {
+              "file": "prelude-49.json",
+              "n": 49,
+              "roman": "49",
+              "title": "The Sage Speaks",
+              "order": 53
+            },
+            {
+              "file": "prelude-50.json",
+              "n": 50,
+              "roman": "50",
+              "title": "He lost his Head",
+              "order": 54
+            },
+            {
+              "file": "prelude-51.json",
+              "n": 51,
+              "roman": "51",
+              "title": "A Pious Wish",
+              "order": 55
+            },
+            {
+              "file": "prelude-52.json",
+              "n": 52,
+              "roman": "52",
+              "title": "Foot Writing",
+              "order": 56
+            },
+            {
+              "file": "prelude-53.json",
+              "n": 53,
+              "roman": "53",
+              "title": "\"Human, All-too-Human.\"",
+              "order": 57
+            },
+            {
+              "file": "prelude-54.json",
+              "n": 54,
+              "roman": "54",
+              "title": "To my Reader",
+              "order": 58
+            },
+            {
+              "file": "prelude-55.json",
+              "n": 55,
+              "roman": "55",
+              "title": "The Realistic Painter",
+              "order": 59
+            },
+            {
+              "file": "prelude-56.json",
+              "n": 56,
+              "roman": "56",
+              "title": "Poets' Vanity",
+              "order": 60
+            },
+            {
+              "file": "prelude-57.json",
+              "n": 57,
+              "roman": "57",
+              "title": "Taste in Choosing",
+              "order": 61
+            },
+            {
+              "file": "prelude-58.json",
+              "n": 58,
+              "roman": "58",
+              "title": "The Crooked Nose",
+              "order": 62
+            },
+            {
+              "file": "prelude-59.json",
+              "n": 59,
+              "roman": "59",
+              "title": "The Pen is Scratching",
+              "order": 63
+            },
+            {
+              "file": "prelude-60.json",
+              "n": 60,
+              "roman": "60",
+              "title": "Loftier Spirits",
+              "order": 64
+            },
+            {
+              "file": "prelude-61.json",
+              "n": 61,
+              "roman": "61",
+              "title": "The Sceptic Speaks",
+              "order": 65
+            },
+            {
+              "file": "prelude-62.json",
+              "n": 62,
+              "roman": "62",
+              "title": "Ecce Homo",
+              "order": 66
+            },
+            {
+              "file": "prelude-63.json",
+              "n": 63,
+              "roman": "63",
+              "title": "Star Morality",
+              "order": 67
+            }
+          ]
+        },
+        {
+          "roman": "",
+          "title": "Book I",
+          "chapters": [
+            {
+              "file": "section-001.json",
+              "n": 1,
+              "roman": "1",
+              "title": "The Teachers of the Object of Existence",
+              "order": 68
+            },
+            {
+              "file": "section-002.json",
+              "n": 2,
+              "roman": "2",
+              "title": "The Intellectual Conscience",
+              "order": 69
+            },
+            {
+              "file": "section-003.json",
+              "n": 3,
+              "roman": "3",
+              "title": "Noble and Ignoble",
+              "order": 70
+            },
+            {
+              "file": "section-004.json",
+              "n": 4,
+              "roman": "4",
+              "title": "That which Preserves the Species",
+              "order": 71
+            },
+            {
+              "file": "section-005.json",
+              "n": 5,
+              "roman": "5",
+              "title": "Unconditional Duties",
+              "order": 72
+            },
+            {
+              "file": "section-006.json",
+              "n": 6,
+              "roman": "6",
+              "title": "Loss of Dignity",
+              "order": 73
+            },
+            {
+              "file": "section-007.json",
+              "n": 7,
+              "roman": "7",
+              "title": "Something for the Laborious",
+              "order": 74
+            },
+            {
+              "file": "section-008.json",
+              "n": 8,
+              "roman": "8",
+              "title": "Unconscious Virtues",
+              "order": 75
+            },
+            {
+              "file": "section-009.json",
+              "n": 9,
+              "roman": "9",
+              "title": "Our Eruptions",
+              "order": 76
+            },
+            {
+              "file": "section-010.json",
+              "n": 10,
+              "roman": "10",
+              "title": "A Species of Atavism",
+              "order": 77
+            },
+            {
+              "file": "section-011.json",
+              "n": 11,
+              "roman": "11",
+              "title": "Consciousness",
+              "order": 78
+            },
+            {
+              "file": "section-012.json",
+              "n": 12,
+              "roman": "12",
+              "title": "The Goal of Science",
+              "order": 79
+            },
+            {
+              "file": "section-013.json",
+              "n": 13,
+              "roman": "13",
+              "title": "The Theory of the Sense of Power",
+              "order": 80
+            },
+            {
+              "file": "section-014.json",
+              "n": 14,
+              "roman": "14",
+              "title": "What is called Love",
+              "order": 81
+            },
+            {
+              "file": "section-015.json",
+              "n": 15,
+              "roman": "15",
+              "title": "Out of the Distance",
+              "order": 82
+            },
+            {
+              "file": "section-016.json",
+              "n": 16,
+              "roman": "16",
+              "title": "Across the Plank",
+              "order": 83
+            },
+            {
+              "file": "section-017.json",
+              "n": 17,
+              "roman": "17",
+              "title": "Motivation of Poverty",
+              "order": 84
+            },
+            {
+              "file": "section-018.json",
+              "n": 18,
+              "roman": "18",
+              "title": "Ancient Pride",
+              "order": 85
+            },
+            {
+              "file": "section-019.json",
+              "n": 19,
+              "roman": "19",
+              "title": "Evil",
+              "order": 86
+            },
+            {
+              "file": "section-020.json",
+              "n": 20,
+              "roman": "20",
+              "title": "Dignity of Folly",
+              "order": 87
+            },
+            {
+              "file": "section-021.json",
+              "n": 21,
+              "roman": "21",
+              "title": "To the Teachers of Unselfishness",
+              "order": 88
+            },
+            {
+              "file": "section-022.json",
+              "n": 22,
+              "roman": "22",
+              "title": "L'Ordre du jour pour le Roi",
+              "order": 89
+            },
+            {
+              "file": "section-023.json",
+              "n": 23,
+              "roman": "23",
+              "title": "The Characteristics of Corruption",
+              "order": 90
+            },
+            {
+              "file": "section-024.json",
+              "n": 24,
+              "roman": "24",
+              "title": "Different Dissatisfactions",
+              "order": 91
+            },
+            {
+              "file": "section-025.json",
+              "n": 25,
+              "roman": "25",
+              "title": "Not Pre-ordained to Knowledge",
+              "order": 92
+            },
+            {
+              "file": "section-026.json",
+              "n": 26,
+              "roman": "26",
+              "title": "What is Living?",
+              "order": 93
+            },
+            {
+              "file": "section-027.json",
+              "n": 27,
+              "roman": "27",
+              "title": "The Self-Renouncer",
+              "order": 94
+            },
+            {
+              "file": "section-028.json",
+              "n": 28,
+              "roman": "28",
+              "title": "Injuring with one's best Qualities",
+              "order": 95
+            },
+            {
+              "file": "section-029.json",
+              "n": 29,
+              "roman": "29",
+              "title": "Adventitious Liars",
+              "order": 96
+            },
+            {
+              "file": "section-030.json",
+              "n": 30,
+              "roman": "30",
+              "title": "The Comedy of Celebrated Men",
+              "order": 97
+            },
+            {
+              "file": "section-031.json",
+              "n": 31,
+              "roman": "31",
+              "title": "Commerce and Nobility",
+              "order": 98
+            },
+            {
+              "file": "section-032.json",
+              "n": 32,
+              "roman": "32",
+              "title": "Undesirable Disciples",
+              "order": 99
+            },
+            {
+              "file": "section-033.json",
+              "n": 33,
+              "roman": "33",
+              "title": "Outside the Lecture-room",
+              "order": 100
+            },
+            {
+              "file": "section-034.json",
+              "n": 34,
+              "roman": "34",
+              "title": "Historia abscondita",
+              "order": 101
+            },
+            {
+              "file": "section-035.json",
+              "n": 35,
+              "roman": "35",
+              "title": "Heresy and Witchcraft",
+              "order": 102
+            },
+            {
+              "file": "section-036.json",
+              "n": 36,
+              "roman": "36",
+              "title": "Last Words",
+              "order": 103
+            },
+            {
+              "file": "section-037.json",
+              "n": 37,
+              "roman": "37",
+              "title": "Owing to three Errors",
+              "order": 104
+            },
+            {
+              "file": "section-038.json",
+              "n": 38,
+              "roman": "38",
+              "title": "Explosive People",
+              "order": 105
+            },
+            {
+              "file": "section-039.json",
+              "n": 39,
+              "roman": "39",
+              "title": "Altered Taste",
+              "order": 106
+            },
+            {
+              "file": "section-040.json",
+              "n": 40,
+              "roman": "40",
+              "title": "The Lack of a noble Presence",
+              "order": 107
+            },
+            {
+              "file": "section-041.json",
+              "n": 41,
+              "roman": "41",
+              "title": "Against Remorse",
+              "order": 108
+            },
+            {
+              "file": "section-042.json",
+              "n": 42,
+              "roman": "42",
+              "title": "Work and Ennui",
+              "order": 109
+            },
+            {
+              "file": "section-043.json",
+              "n": 43,
+              "roman": "43",
+              "title": "What the Laws Betray",
+              "order": 110
+            },
+            {
+              "file": "section-044.json",
+              "n": 44,
+              "roman": "44",
+              "title": "The Believed Motive",
+              "order": 111
+            },
+            {
+              "file": "section-045.json",
+              "n": 45,
+              "roman": "45",
+              "title": "Epicurus",
+              "order": 112
+            },
+            {
+              "file": "section-046.json",
+              "n": 46,
+              "roman": "46",
+              "title": "Our Astonishment",
+              "order": 113
+            },
+            {
+              "file": "section-047.json",
+              "n": 47,
+              "roman": "47",
+              "title": "The Suppression of the Passions",
+              "order": 114
+            },
+            {
+              "file": "section-048.json",
+              "n": 48,
+              "roman": "48",
+              "title": "Knowledge of Distress",
+              "order": 115
+            },
+            {
+              "file": "section-049.json",
+              "n": 49,
+              "roman": "49",
+              "title": "Magnanimity and allied Qualities",
+              "order": 116
+            },
+            {
+              "file": "section-050.json",
+              "n": 50,
+              "roman": "50",
+              "title": "The Argument of Isolation",
+              "order": 117
+            },
+            {
+              "file": "section-051.json",
+              "n": 51,
+              "roman": "51",
+              "title": "Sense for Truth",
+              "order": 118
+            },
+            {
+              "file": "section-052.json",
+              "n": 52,
+              "roman": "52",
+              "title": "What others Know of us",
+              "order": 119
+            },
+            {
+              "file": "section-053.json",
+              "n": 53,
+              "roman": "53",
+              "title": "Where Goodness Begins",
+              "order": 120
+            },
+            {
+              "file": "section-054.json",
+              "n": 54,
+              "roman": "54",
+              "title": "The Consciousness of Appearance",
+              "order": 121
+            },
+            {
+              "file": "section-055.json",
+              "n": 55,
+              "roman": "55",
+              "title": "The Ultimate Nobility of Character",
+              "order": 122
+            },
+            {
+              "file": "section-056.json",
+              "n": 56,
+              "roman": "56",
+              "title": "The Desire for Suffering",
+              "order": 123
+            }
+          ]
+        },
+        {
+          "roman": "",
+          "title": "Book II",
+          "chapters": [
+            {
+              "file": "section-057.json",
+              "n": 57,
+              "roman": "57",
+              "title": "To the Realists",
+              "order": 124
+            },
+            {
+              "file": "section-058.json",
+              "n": 58,
+              "roman": "58",
+              "title": "Only as Creators!",
+              "order": 125
+            },
+            {
+              "file": "section-059.json",
+              "n": 59,
+              "roman": "59",
+              "title": "We Artists!",
+              "order": 126
+            },
+            {
+              "file": "section-060.json",
+              "n": 60,
+              "roman": "60",
+              "title": "Women and their Effect in the Distance",
+              "order": 127
+            },
+            {
+              "file": "section-061.json",
+              "n": 61,
+              "roman": "61",
+              "title": "In Honour of Friendship",
+              "order": 128
+            },
+            {
+              "file": "section-062.json",
+              "n": 62,
+              "roman": "62",
+              "title": "Love",
+              "order": 129
+            },
+            {
+              "file": "section-063.json",
+              "n": 63,
+              "roman": "63",
+              "title": "Woman in Music",
+              "order": 130
+            },
+            {
+              "file": "section-064.json",
+              "n": 64,
+              "roman": "64",
+              "title": "Sceptics",
+              "order": 131
+            },
+            {
+              "file": "section-065.json",
+              "n": 65,
+              "roman": "65",
+              "title": "Devotedness",
+              "order": 132
+            },
+            {
+              "file": "section-066.json",
+              "n": 66,
+              "roman": "66",
+              "title": "The Strength of the Weak",
+              "order": 133
+            },
+            {
+              "file": "section-067.json",
+              "n": 67,
+              "roman": "67",
+              "title": "Self-dissembling",
+              "order": 134
+            },
+            {
+              "file": "section-068.json",
+              "n": 68,
+              "roman": "68",
+              "title": "Will and Willingness",
+              "order": 135
+            },
+            {
+              "file": "section-069.json",
+              "n": 69,
+              "roman": "69",
+              "title": "Capacity for Revenge",
+              "order": 136
+            },
+            {
+              "file": "section-070.json",
+              "n": 70,
+              "roman": "70",
+              "title": "The Mistresses of the Masters",
+              "order": 137
+            },
+            {
+              "file": "section-071.json",
+              "n": 71,
+              "roman": "71",
+              "title": "On Female Chastity",
+              "order": 138
+            },
+            {
+              "file": "section-072.json",
+              "n": 72,
+              "roman": "72",
+              "title": "Mothers",
+              "order": 139
+            },
+            {
+              "file": "section-073.json",
+              "n": 73,
+              "roman": "73",
+              "title": "Saintly Cruelty",
+              "order": 140
+            },
+            {
+              "file": "section-074.json",
+              "n": 74,
+              "roman": "74",
+              "title": "The Unsuccessful",
+              "order": 141
+            },
+            {
+              "file": "section-075.json",
+              "n": 75,
+              "roman": "75",
+              "title": "The Third Sex",
+              "order": 142
+            },
+            {
+              "file": "section-076.json",
+              "n": 76,
+              "roman": "76",
+              "title": "The greatest Danger",
+              "order": 143
+            },
+            {
+              "file": "section-077.json",
+              "n": 77,
+              "roman": "77",
+              "title": "The Animal with good Conscience",
+              "order": 144
+            },
+            {
+              "file": "section-078.json",
+              "n": 78,
+              "roman": "78",
+              "title": "What we should be Grateful for",
+              "order": 145
+            },
+            {
+              "file": "section-079.json",
+              "n": 79,
+              "roman": "79",
+              "title": "The Charm of Imperfection",
+              "order": 146
+            },
+            {
+              "file": "section-080.json",
+              "n": 80,
+              "roman": "80",
+              "title": "Art and Nature",
+              "order": 147
+            },
+            {
+              "file": "section-081.json",
+              "n": 81,
+              "roman": "81",
+              "title": "Grecian Taste",
+              "order": 148
+            },
+            {
+              "file": "section-082.json",
+              "n": 82,
+              "roman": "82",
+              "title": "Esprit Un-Grecian",
+              "order": 149
+            },
+            {
+              "file": "section-083.json",
+              "n": 83,
+              "roman": "83",
+              "title": "Translations",
+              "order": 150
+            },
+            {
+              "file": "section-084.json",
+              "n": 84,
+              "roman": "84",
+              "title": "The Origin of Poetry",
+              "order": 151
+            },
+            {
+              "file": "section-085.json",
+              "n": 85,
+              "roman": "85",
+              "title": "The Good and the Beautiful",
+              "order": 152
+            },
+            {
+              "file": "section-086.json",
+              "n": 86,
+              "roman": "86",
+              "title": "The Theatre",
+              "order": 153
+            },
+            {
+              "file": "section-087.json",
+              "n": 87,
+              "roman": "87",
+              "title": "The Conceit of Artists",
+              "order": 154
+            },
+            {
+              "file": "section-088.json",
+              "n": 88,
+              "roman": "88",
+              "title": "Earnestness for the Truth",
+              "order": 155
+            },
+            {
+              "file": "section-089.json",
+              "n": 89,
+              "roman": "89",
+              "title": "Now and Formerly",
+              "order": 156
+            },
+            {
+              "file": "section-090.json",
+              "n": 90,
+              "roman": "90",
+              "title": "Lights and Shades",
+              "order": 157
+            },
+            {
+              "file": "section-091.json",
+              "n": 91,
+              "roman": "91",
+              "title": "Precaution",
+              "order": 158
+            },
+            {
+              "file": "section-092.json",
+              "n": 92,
+              "roman": "92",
+              "title": "Prose and Poetry",
+              "order": 159
+            },
+            {
+              "file": "section-093.json",
+              "n": 93,
+              "roman": "93",
+              "title": "But why, then, do you Write?",
+              "order": 160
+            },
+            {
+              "file": "section-094.json",
+              "n": 94,
+              "roman": "94",
+              "title": "Growth after Death",
+              "order": 161
+            },
+            {
+              "file": "section-095.json",
+              "n": 95,
+              "roman": "95",
+              "title": "Chamfort",
+              "order": 162
+            },
+            {
+              "file": "section-096.json",
+              "n": 96,
+              "roman": "96",
+              "title": "Two Orators",
+              "order": 163
+            },
+            {
+              "file": "section-097.json",
+              "n": 97,
+              "roman": "97",
+              "title": "The Loquacity of Authors",
+              "order": 164
+            },
+            {
+              "file": "section-098.json",
+              "n": 98,
+              "roman": "98",
+              "title": "In Honour of Shakespeare",
+              "order": 165
+            },
+            {
+              "file": "section-099.json",
+              "n": 99,
+              "roman": "99",
+              "title": "The Followers of Schopenhauer",
+              "order": 166
+            },
+            {
+              "file": "section-100.json",
+              "n": 100,
+              "roman": "100",
+              "title": "Learning to do Homage",
+              "order": 167
+            },
+            {
+              "file": "section-101.json",
+              "n": 101,
+              "roman": "101",
+              "title": "Voltaire",
+              "order": 168
+            },
+            {
+              "file": "section-102.json",
+              "n": 102,
+              "roman": "102",
+              "title": "A Word for Philologists",
+              "order": 169
+            },
+            {
+              "file": "section-103.json",
+              "n": 103,
+              "roman": "103",
+              "title": "German Music",
+              "order": 170
+            },
+            {
+              "file": "section-104.json",
+              "n": 104,
+              "roman": "104",
+              "title": "The Tone of the German Language",
+              "order": 171
+            },
+            {
+              "file": "section-105.json",
+              "n": 105,
+              "roman": "105",
+              "title": "The Germans as Artists",
+              "order": 172
+            },
+            {
+              "file": "section-106.json",
+              "n": 106,
+              "roman": "106",
+              "title": "Music as Advocate",
+              "order": 173
+            },
+            {
+              "file": "section-107.json",
+              "n": 107,
+              "roman": "107",
+              "title": "Our Ultimate Gratitude to Art",
+              "order": 174
+            }
+          ]
+        },
+        {
+          "roman": "",
+          "title": "Book III",
+          "chapters": [
+            {
+              "file": "section-108.json",
+              "n": 108,
+              "roman": "108",
+              "title": "New Struggles",
+              "order": 175
+            },
+            {
+              "file": "section-109.json",
+              "n": 109,
+              "roman": "109",
+              "title": "Let us be on our Guard",
+              "order": 176
+            },
+            {
+              "file": "section-110.json",
+              "n": 110,
+              "roman": "110",
+              "title": "Origin of Knowledge",
+              "order": 177
+            },
+            {
+              "file": "section-111.json",
+              "n": 111,
+              "roman": "111",
+              "title": "Origin of the Logical",
+              "order": 178
+            },
+            {
+              "file": "section-112.json",
+              "n": 112,
+              "roman": "112",
+              "title": "Cause and Effect",
+              "order": 179
+            },
+            {
+              "file": "section-113.json",
+              "n": 113,
+              "roman": "113",
+              "title": "The Theory of Poisons",
+              "order": 180
+            },
+            {
+              "file": "section-114.json",
+              "n": 114,
+              "roman": "114",
+              "title": "The Extent of the Moral",
+              "order": 181
+            },
+            {
+              "file": "section-115.json",
+              "n": 115,
+              "roman": "115",
+              "title": "The Four Errors",
+              "order": 182
+            },
+            {
+              "file": "section-116.json",
+              "n": 116,
+              "roman": "116",
+              "title": "Herd-Instinct",
+              "order": 183
+            },
+            {
+              "file": "section-117.json",
+              "n": 117,
+              "roman": "117",
+              "title": "The Herd's Sting of Conscience",
+              "order": 184
+            },
+            {
+              "file": "section-118.json",
+              "n": 118,
+              "roman": "118",
+              "title": "Benevolence",
+              "order": 185
+            },
+            {
+              "file": "section-119.json",
+              "n": 119,
+              "roman": "119",
+              "title": "No Altruism!",
+              "order": 186
+            },
+            {
+              "file": "section-120.json",
+              "n": 120,
+              "roman": "120",
+              "title": "Health of the Soul",
+              "order": 187
+            },
+            {
+              "file": "section-121.json",
+              "n": 121,
+              "roman": "121",
+              "title": "Life no Argument",
+              "order": 188
+            },
+            {
+              "file": "section-122.json",
+              "n": 122,
+              "roman": "122",
+              "title": "The Element of Moral Scepticism in Christianity",
+              "order": 189
+            },
+            {
+              "file": "section-123.json",
+              "n": 123,
+              "roman": "123",
+              "title": "Knowledge more than a Means",
+              "order": 190
+            },
+            {
+              "file": "section-124.json",
+              "n": 124,
+              "roman": "124",
+              "title": "In the Horizon of the Infinite",
+              "order": 191
+            },
+            {
+              "file": "section-125.json",
+              "n": 125,
+              "roman": "125",
+              "title": "The Madman",
+              "order": 192
+            },
+            {
+              "file": "section-126.json",
+              "n": 126,
+              "roman": "126",
+              "title": "Mystical Explanations",
+              "order": 193
+            },
+            {
+              "file": "section-127.json",
+              "n": 127,
+              "roman": "127",
+              "title": "After-Effect of the most Ancient Religiousness",
+              "order": 194
+            },
+            {
+              "file": "section-128.json",
+              "n": 128,
+              "roman": "128",
+              "title": "The Value of Prayer",
+              "order": 195
+            },
+            {
+              "file": "section-129.json",
+              "n": 129,
+              "roman": "129",
+              "title": "The Conditions for God",
+              "order": 196
+            },
+            {
+              "file": "section-130.json",
+              "n": 130,
+              "roman": "130",
+              "title": "A Dangerous Resolution",
+              "order": 197
+            },
+            {
+              "file": "section-131.json",
+              "n": 131,
+              "roman": "131",
+              "title": "Christianity and Suicide",
+              "order": 198
+            },
+            {
+              "file": "section-132.json",
+              "n": 132,
+              "roman": "132",
+              "title": "Against Christianity",
+              "order": 199
+            },
+            {
+              "file": "section-133.json",
+              "n": 133,
+              "roman": "133",
+              "title": "Axioms",
+              "order": 200
+            },
+            {
+              "file": "section-134.json",
+              "n": 134,
+              "roman": "134",
+              "title": "Pessimists as Victims",
+              "order": 201
+            },
+            {
+              "file": "section-135.json",
+              "n": 135,
+              "roman": "135",
+              "title": "Origin of Sin",
+              "order": 202
+            },
+            {
+              "file": "section-136.json",
+              "n": 136,
+              "roman": "136",
+              "title": "The Chosen People",
+              "order": 203
+            },
+            {
+              "file": "section-137.json",
+              "n": 137,
+              "roman": "137",
+              "title": "Spoken in Parable",
+              "order": 204
+            },
+            {
+              "file": "section-138.json",
+              "n": 138,
+              "roman": "138",
+              "title": "The Error of Christ",
+              "order": 205
+            },
+            {
+              "file": "section-139.json",
+              "n": 139,
+              "roman": "139",
+              "title": "Colour of the Passions",
+              "order": 206
+            },
+            {
+              "file": "section-140.json",
+              "n": 140,
+              "roman": "140",
+              "title": "Too Jewish",
+              "order": 207
+            },
+            {
+              "file": "section-141.json",
+              "n": 141,
+              "roman": "141",
+              "title": "Too Oriental",
+              "order": 208
+            },
+            {
+              "file": "section-142.json",
+              "n": 142,
+              "roman": "142",
+              "title": "Frankincense",
+              "order": 209
+            },
+            {
+              "file": "section-143.json",
+              "n": 143,
+              "roman": "143",
+              "title": "The Greatest Utility of Polytheism",
+              "order": 210
+            },
+            {
+              "file": "section-144.json",
+              "n": 144,
+              "roman": "144",
+              "title": "Religious Wars",
+              "order": 211
+            },
+            {
+              "file": "section-145.json",
+              "n": 145,
+              "roman": "145",
+              "title": "Danger of Vegetarians",
+              "order": 212
+            },
+            {
+              "file": "section-146.json",
+              "n": 146,
+              "roman": "146",
+              "title": "German Hopes",
+              "order": 213
+            },
+            {
+              "file": "section-147.json",
+              "n": 147,
+              "roman": "147",
+              "title": "Question and Answer",
+              "order": 214
+            },
+            {
+              "file": "section-148.json",
+              "n": 148,
+              "roman": "148",
+              "title": "Where Reformations Originate",
+              "order": 215
+            },
+            {
+              "file": "section-149.json",
+              "n": 149,
+              "roman": "149",
+              "title": "The Failure of Reformations",
+              "order": 216
+            },
+            {
+              "file": "section-150.json",
+              "n": 150,
+              "roman": "150",
+              "title": "Criticism of Saints",
+              "order": 217
+            },
+            {
+              "file": "section-151.json",
+              "n": 151,
+              "roman": "151",
+              "title": "The Origin of Religion",
+              "order": 218
+            },
+            {
+              "file": "section-152.json",
+              "n": 152,
+              "roman": "152",
+              "title": "The greatest Change",
+              "order": 219
+            },
+            {
+              "file": "section-153.json",
+              "n": 153,
+              "roman": "153",
+              "title": "Homo poeta",
+              "order": 220
+            },
+            {
+              "file": "section-154.json",
+              "n": 154,
+              "roman": "154",
+              "title": "Differences in the Dangerousness of Life",
+              "order": 221
+            },
+            {
+              "file": "section-155.json",
+              "n": 155,
+              "roman": "155",
+              "title": "What we Lack",
+              "order": 222
+            },
+            {
+              "file": "section-156.json",
+              "n": 156,
+              "roman": "156",
+              "title": "The most Influential Person",
+              "order": 223
+            },
+            {
+              "file": "section-157.json",
+              "n": 157,
+              "roman": "157",
+              "title": "Mentiri",
+              "order": 224
+            },
+            {
+              "file": "section-158.json",
+              "n": 158,
+              "roman": "158",
+              "title": "An Inconvenient Peculiarity",
+              "order": 225
+            },
+            {
+              "file": "section-159.json",
+              "n": 159,
+              "roman": "159",
+              "title": "Every Virtue has its Time",
+              "order": 226
+            },
+            {
+              "file": "section-160.json",
+              "n": 160,
+              "roman": "160",
+              "title": "In Intercourse with Virtues",
+              "order": 227
+            },
+            {
+              "file": "section-161.json",
+              "n": 161,
+              "roman": "161",
+              "title": "To the Admirers of the Age",
+              "order": 228
+            },
+            {
+              "file": "section-162.json",
+              "n": 162,
+              "roman": "162",
+              "title": "Egoism",
+              "order": 229
+            },
+            {
+              "file": "section-163.json",
+              "n": 163,
+              "roman": "163",
+              "title": "After a Great Victory",
+              "order": 230
+            },
+            {
+              "file": "section-164.json",
+              "n": 164,
+              "roman": "164",
+              "title": "Those who Seek Repose",
+              "order": 231
+            },
+            {
+              "file": "section-165.json",
+              "n": 165,
+              "roman": "165",
+              "title": "The Happiness of Renunciation",
+              "order": 232
+            },
+            {
+              "file": "section-166.json",
+              "n": 166,
+              "roman": "166",
+              "title": "Always in our own Society",
+              "order": 233
+            },
+            {
+              "file": "section-167.json",
+              "n": 167,
+              "roman": "167",
+              "title": "Misanthropy and Philanthropy",
+              "order": 234
+            },
+            {
+              "file": "section-168.json",
+              "n": 168,
+              "roman": "168",
+              "title": "Concerning an Invalid",
+              "order": 235
+            },
+            {
+              "file": "section-169.json",
+              "n": 169,
+              "roman": "169",
+              "title": "Avowed Enemies",
+              "order": 236
+            },
+            {
+              "file": "section-170.json",
+              "n": 170,
+              "roman": "170",
+              "title": "With the Multitude",
+              "order": 237
+            },
+            {
+              "file": "section-171.json",
+              "n": 171,
+              "roman": "171",
+              "title": "Fame",
+              "order": 238
+            },
+            {
+              "file": "section-172.json",
+              "n": 172,
+              "roman": "172",
+              "title": "The Perverter of Taste",
+              "order": 239
+            },
+            {
+              "file": "section-173.json",
+              "n": 173,
+              "roman": "173",
+              "title": "To be Profound and to Appear Profound",
+              "order": 240
+            },
+            {
+              "file": "section-174.json",
+              "n": 174,
+              "roman": "174",
+              "title": "Apart",
+              "order": 241
+            },
+            {
+              "file": "section-175.json",
+              "n": 175,
+              "roman": "175",
+              "title": "Concerning Eloquence",
+              "order": 242
+            },
+            {
+              "file": "section-176.json",
+              "n": 176,
+              "roman": "176",
+              "title": "Compassion",
+              "order": 243
+            },
+            {
+              "file": "section-177.json",
+              "n": 177,
+              "roman": "177",
+              "title": "On \"Educational Matters.\"",
+              "order": 244
+            },
+            {
+              "file": "section-178.json",
+              "n": 178,
+              "roman": "178",
+              "title": "For Moral Enlightenment",
+              "order": 245
+            },
+            {
+              "file": "section-179.json",
+              "n": 179,
+              "roman": "179",
+              "title": "Thoughts",
+              "order": 246
+            },
+            {
+              "file": "section-180.json",
+              "n": 180,
+              "roman": "180",
+              "title": "The Good Time for Free Spirits",
+              "order": 247
+            },
+            {
+              "file": "section-181.json",
+              "n": 181,
+              "roman": "181",
+              "title": "Following and Leading",
+              "order": 248
+            },
+            {
+              "file": "section-182.json",
+              "n": 182,
+              "roman": "182",
+              "title": "In Solitude",
+              "order": 249
+            },
+            {
+              "file": "section-183.json",
+              "n": 183,
+              "roman": "183",
+              "title": "The Music of the Best Future",
+              "order": 250
+            },
+            {
+              "file": "section-184.json",
+              "n": 184,
+              "roman": "184",
+              "title": "Justice",
+              "order": 251
+            },
+            {
+              "file": "section-185.json",
+              "n": 185,
+              "roman": "185",
+              "title": "Poor",
+              "order": 252
+            },
+            {
+              "file": "section-186.json",
+              "n": 186,
+              "roman": "186",
+              "title": "Bad Conscience",
+              "order": 253
+            },
+            {
+              "file": "section-187.json",
+              "n": 187,
+              "roman": "187",
+              "title": "Offensiveness in Expression",
+              "order": 254
+            },
+            {
+              "file": "section-188.json",
+              "n": 188,
+              "roman": "188",
+              "title": "Work",
+              "order": 255
+            },
+            {
+              "file": "section-189.json",
+              "n": 189,
+              "roman": "189",
+              "title": "The Thinker",
+              "order": 256
+            },
+            {
+              "file": "section-190.json",
+              "n": 190,
+              "roman": "190",
+              "title": "Against Eulogisers",
+              "order": 257
+            },
+            {
+              "file": "section-191.json",
+              "n": 191,
+              "roman": "191",
+              "title": "Against many a Vindication",
+              "order": 258
+            },
+            {
+              "file": "section-192.json",
+              "n": 192,
+              "roman": "192",
+              "title": "The Good-natured",
+              "order": 259
+            },
+            {
+              "file": "section-193.json",
+              "n": 193,
+              "roman": "193",
+              "title": "Kant's Joke",
+              "order": 260
+            },
+            {
+              "file": "section-194.json",
+              "n": 194,
+              "roman": "194",
+              "title": "The \"Open-hearted\" Man",
+              "order": 261
+            },
+            {
+              "file": "section-195.json",
+              "n": 195,
+              "roman": "195",
+              "title": "Laughable!",
+              "order": 262
+            },
+            {
+              "file": "section-196.json",
+              "n": 196,
+              "roman": "196",
+              "title": "The Limits of our Sense of Hearing",
+              "order": 263
+            },
+            {
+              "file": "section-197.json",
+              "n": 197,
+              "roman": "197",
+              "title": "Caution therefore!",
+              "order": 264
+            },
+            {
+              "file": "section-198.json",
+              "n": 198,
+              "roman": "198",
+              "title": "Vexation of the Proud Man",
+              "order": 265
+            },
+            {
+              "file": "section-199.json",
+              "n": 199,
+              "roman": "199",
+              "title": "Liberality",
+              "order": 266
+            },
+            {
+              "file": "section-200.json",
+              "n": 200,
+              "roman": "200",
+              "title": "Laughing",
+              "order": 267
+            },
+            {
+              "file": "section-201.json",
+              "n": 201,
+              "roman": "201",
+              "title": "In Applause",
+              "order": 268
+            },
+            {
+              "file": "section-202.json",
+              "n": 202,
+              "roman": "202",
+              "title": "A Spendthrift",
+              "order": 269
+            },
+            {
+              "file": "section-203.json",
+              "n": 203,
+              "roman": "203",
+              "title": "Hic niger est",
+              "order": 270
+            },
+            {
+              "file": "section-204.json",
+              "n": 204,
+              "roman": "204",
+              "title": "Beggars and Courtesy",
+              "order": 271
+            },
+            {
+              "file": "section-205.json",
+              "n": 205,
+              "roman": "205",
+              "title": "Need",
+              "order": 272
+            },
+            {
+              "file": "section-206.json",
+              "n": 206,
+              "roman": "206",
+              "title": "During the Rain",
+              "order": 273
+            },
+            {
+              "file": "section-207.json",
+              "n": 207,
+              "roman": "207",
+              "title": "The Envious Man",
+              "order": 274
+            },
+            {
+              "file": "section-208.json",
+              "n": 208,
+              "roman": "208",
+              "title": "A Great Man!",
+              "order": 275
+            },
+            {
+              "file": "section-209.json",
+              "n": 209,
+              "roman": "209",
+              "title": "A Mode of Asking for Reasons",
+              "order": 276
+            },
+            {
+              "file": "section-210.json",
+              "n": 210,
+              "roman": "210",
+              "title": "Moderation in Diligence",
+              "order": 277
+            },
+            {
+              "file": "section-211.json",
+              "n": 211,
+              "roman": "211",
+              "title": "Secret Enemies",
+              "order": 278
+            },
+            {
+              "file": "section-212.json",
+              "n": 212,
+              "roman": "212",
+              "title": "Not Letting oneself be Deluded",
+              "order": 279
+            },
+            {
+              "file": "section-213.json",
+              "n": 213,
+              "roman": "213",
+              "title": "The Way to Happiness",
+              "order": 280
+            },
+            {
+              "file": "section-214.json",
+              "n": 214,
+              "roman": "214",
+              "title": "Faith Saves",
+              "order": 281
+            },
+            {
+              "file": "section-215.json",
+              "n": 215,
+              "roman": "215",
+              "title": "The Ideal and the Material",
+              "order": 282
+            },
+            {
+              "file": "section-216.json",
+              "n": 216,
+              "roman": "216",
+              "title": "Danger in the Voice",
+              "order": 283
+            },
+            {
+              "file": "section-217.json",
+              "n": 217,
+              "roman": "217",
+              "title": "Cause and Effect",
+              "order": 284
+            },
+            {
+              "file": "section-218.json",
+              "n": 218,
+              "roman": "218",
+              "title": "My Antipathy",
+              "order": 285
+            },
+            {
+              "file": "section-219.json",
+              "n": 219,
+              "roman": "219",
+              "title": "The Object of Punishment",
+              "order": 286
+            },
+            {
+              "file": "section-220.json",
+              "n": 220,
+              "roman": "220",
+              "title": "Sacrifice",
+              "order": 287
+            },
+            {
+              "file": "section-221.json",
+              "n": 221,
+              "roman": "221",
+              "title": "Consideration",
+              "order": 288
+            },
+            {
+              "file": "section-222.json",
+              "n": 222,
+              "roman": "222",
+              "title": "Poet and Liar",
+              "order": 289
+            },
+            {
+              "file": "section-223.json",
+              "n": 223,
+              "roman": "223",
+              "title": "Vicariousness of the Senses",
+              "order": 290
+            },
+            {
+              "file": "section-224.json",
+              "n": 224,
+              "roman": "224",
+              "title": "Animal Criticism",
+              "order": 291
+            },
+            {
+              "file": "section-225.json",
+              "n": 225,
+              "roman": "225",
+              "title": "The Natural",
+              "order": 292
+            },
+            {
+              "file": "section-226.json",
+              "n": 226,
+              "roman": "226",
+              "title": "The Distrustful and their Style",
+              "order": 293
+            },
+            {
+              "file": "section-227.json",
+              "n": 227,
+              "roman": "227",
+              "title": "Fallacy, Fallacy",
+              "order": 294
+            },
+            {
+              "file": "section-228.json",
+              "n": 228,
+              "roman": "228",
+              "title": "Against Mediators",
+              "order": 295
+            },
+            {
+              "file": "section-229.json",
+              "n": 229,
+              "roman": "229",
+              "title": "Obstinacy and Loyalty",
+              "order": 296
+            },
+            {
+              "file": "section-230.json",
+              "n": 230,
+              "roman": "230",
+              "title": "Lack of Reserve",
+              "order": 297
+            },
+            {
+              "file": "section-231.json",
+              "n": 231,
+              "roman": "231",
+              "title": "The \"Plodders.\"",
+              "order": 298
+            },
+            {
+              "file": "section-232.json",
+              "n": 232,
+              "roman": "232",
+              "title": "Dreaming",
+              "order": 299
+            },
+            {
+              "file": "section-233.json",
+              "n": 233,
+              "roman": "233",
+              "title": "The most Dangerous Point of View",
+              "order": 300
+            },
+            {
+              "file": "section-234.json",
+              "n": 234,
+              "roman": "234",
+              "title": "Consolatory Words of a Musician",
+              "order": 301
+            },
+            {
+              "file": "section-235.json",
+              "n": 235,
+              "roman": "235",
+              "title": "Spirit and Character",
+              "order": 302
+            },
+            {
+              "file": "section-236.json",
+              "n": 236,
+              "roman": "236",
+              "title": "To Move the Multitude",
+              "order": 303
+            },
+            {
+              "file": "section-237.json",
+              "n": 237,
+              "roman": "237",
+              "title": "The Polite Man",
+              "order": 304
+            },
+            {
+              "file": "section-238.json",
+              "n": 238,
+              "roman": "238",
+              "title": "Without Envy",
+              "order": 305
+            },
+            {
+              "file": "section-239.json",
+              "n": 239,
+              "roman": "239",
+              "title": "The Joyless Person",
+              "order": 306
+            },
+            {
+              "file": "section-240.json",
+              "n": 240,
+              "roman": "240",
+              "title": "On the Sea-Shore",
+              "order": 307
+            },
+            {
+              "file": "section-241.json",
+              "n": 241,
+              "roman": "241",
+              "title": "Work and Artist",
+              "order": 308
+            },
+            {
+              "file": "section-242.json",
+              "n": 242,
+              "roman": "242",
+              "title": "Suum cuique",
+              "order": 309
+            },
+            {
+              "file": "section-243.json",
+              "n": 243,
+              "roman": "243",
+              "title": "Origin of \"Good\" and \"Bad.\"",
+              "order": 310
+            },
+            {
+              "file": "section-244.json",
+              "n": 244,
+              "roman": "244",
+              "title": "Thoughts and Words",
+              "order": 311
+            },
+            {
+              "file": "section-245.json",
+              "n": 245,
+              "roman": "245",
+              "title": "Praise in Choice",
+              "order": 312
+            },
+            {
+              "file": "section-246.json",
+              "n": 246,
+              "roman": "246",
+              "title": "Mathematics",
+              "order": 313
+            },
+            {
+              "file": "section-247.json",
+              "n": 247,
+              "roman": "247",
+              "title": "Habits",
+              "order": 314
+            },
+            {
+              "file": "section-248.json",
+              "n": 248,
+              "roman": "248",
+              "title": "Books",
+              "order": 315
+            },
+            {
+              "file": "section-249.json",
+              "n": 249,
+              "roman": "249",
+              "title": "The Sigh of the Seeker of Knowledge",
+              "order": 316
+            },
+            {
+              "file": "section-250.json",
+              "n": 250,
+              "roman": "250",
+              "title": "Guilt",
+              "order": 317
+            },
+            {
+              "file": "section-251.json",
+              "n": 251,
+              "roman": "251",
+              "title": "Misunderstood Sufferers",
+              "order": 318
+            },
+            {
+              "file": "section-252.json",
+              "n": 252,
+              "roman": "252",
+              "title": "Better to be in Debt",
+              "order": 319
+            },
+            {
+              "file": "section-253.json",
+              "n": 253,
+              "roman": "253",
+              "title": "Always at Home",
+              "order": 320
+            },
+            {
+              "file": "section-254.json",
+              "n": 254,
+              "roman": "254",
+              "title": "Against Embarrassment",
+              "order": 321
+            },
+            {
+              "file": "section-255.json",
+              "n": 255,
+              "roman": "255",
+              "title": "Imitators",
+              "order": 322
+            },
+            {
+              "file": "section-256.json",
+              "n": 256,
+              "roman": "256",
+              "title": "Skinniness",
+              "order": 323
+            },
+            {
+              "file": "section-257.json",
+              "n": 257,
+              "roman": "257",
+              "title": "From Experience",
+              "order": 324
+            },
+            {
+              "file": "section-258.json",
+              "n": 258,
+              "roman": "258",
+              "title": "The Deniers of Chance",
+              "order": 325
+            },
+            {
+              "file": "section-259.json",
+              "n": 259,
+              "roman": "259",
+              "title": "From Paradise",
+              "order": 326
+            },
+            {
+              "file": "section-260.json",
+              "n": 260,
+              "roman": "260",
+              "title": "One times One",
+              "order": 327
+            },
+            {
+              "file": "section-261.json",
+              "n": 261,
+              "roman": "261",
+              "title": "Originality",
+              "order": 328
+            },
+            {
+              "file": "section-262.json",
+              "n": 262,
+              "roman": "262",
+              "title": "Sub specie æterni",
+              "order": 329
+            },
+            {
+              "file": "section-263.json",
+              "n": 263,
+              "roman": "263",
+              "title": "Without Vanity",
+              "order": 330
+            },
+            {
+              "file": "section-264.json",
+              "n": 264,
+              "roman": "264",
+              "title": "What we Do",
+              "order": 331
+            },
+            {
+              "file": "section-265.json",
+              "n": 265,
+              "roman": "265",
+              "title": "Ultimate Scepticism",
+              "order": 332
+            },
+            {
+              "file": "section-266.json",
+              "n": 266,
+              "roman": "266",
+              "title": "Where Cruelty is Necessary",
+              "order": 333
+            },
+            {
+              "file": "section-267.json",
+              "n": 267,
+              "roman": "267",
+              "title": "With a high Aim",
+              "order": 334
+            },
+            {
+              "file": "section-268.json",
+              "n": 268,
+              "roman": "268",
+              "title": "What makes Heroic?",
+              "order": 335
+            },
+            {
+              "file": "section-269.json",
+              "n": 269,
+              "roman": "269",
+              "title": "What dost thou Believe in?",
+              "order": 336
+            },
+            {
+              "file": "section-270.json",
+              "n": 270,
+              "roman": "270",
+              "title": "What Saith thy Conscience?",
+              "order": 337
+            },
+            {
+              "file": "section-271.json",
+              "n": 271,
+              "roman": "271",
+              "title": "Where are thy Greatest Dangers?",
+              "order": 338
+            },
+            {
+              "file": "section-272.json",
+              "n": 272,
+              "roman": "272",
+              "title": "What dost thou Love in others?",
+              "order": 339
+            },
+            {
+              "file": "section-273.json",
+              "n": 273,
+              "roman": "273",
+              "title": "Whom dost thou call Bad?",
+              "order": 340
+            },
+            {
+              "file": "section-274.json",
+              "n": 274,
+              "roman": "274",
+              "title": "What dost thou think most humane?",
+              "order": 341
+            },
+            {
+              "file": "section-275.json",
+              "n": 275,
+              "roman": "275",
+              "title": "What is the Seal of Attained Liberty?",
+              "order": 342
+            }
+          ]
+        },
+        {
+          "roman": "",
+          "title": "Book IV · Sanctus Januarius",
+          "chapters": [
+            {
+              "file": "opening-4.json",
+              "n": 1,
+              "roman": "",
+              "title": "Sanctus Januarius",
+              "order": 343
+            },
+            {
+              "file": "section-276.json",
+              "n": 276,
+              "roman": "276",
+              "title": "For the New Year",
+              "order": 344
+            },
+            {
+              "file": "section-277.json",
+              "n": 277,
+              "roman": "277",
+              "title": "Personal Providence",
+              "order": 345
+            },
+            {
+              "file": "section-278.json",
+              "n": 278,
+              "roman": "278",
+              "title": "The Thought of Death",
+              "order": 346
+            },
+            {
+              "file": "section-279.json",
+              "n": 279,
+              "roman": "279",
+              "title": "Stellar Friendship",
+              "order": 347
+            },
+            {
+              "file": "section-280.json",
+              "n": 280,
+              "roman": "280",
+              "title": "Architecture for Thinkers",
+              "order": 348
+            },
+            {
+              "file": "section-281.json",
+              "n": 281,
+              "roman": "281",
+              "title": "Knowing how to Find the End",
+              "order": 349
+            },
+            {
+              "file": "section-282.json",
+              "n": 282,
+              "roman": "282",
+              "title": "The Gait",
+              "order": 350
+            },
+            {
+              "file": "section-283.json",
+              "n": 283,
+              "roman": "283",
+              "title": "Pioneers",
+              "order": 351
+            },
+            {
+              "file": "section-284.json",
+              "n": 284,
+              "roman": "284",
+              "title": "Belief in Oneself",
+              "order": 352
+            },
+            {
+              "file": "section-285.json",
+              "n": 285,
+              "roman": "285",
+              "title": "Excelsior!",
+              "order": 353
+            },
+            {
+              "file": "section-286.json",
+              "n": 286,
+              "roman": "286",
+              "title": "A Digression",
+              "order": 354
+            },
+            {
+              "file": "section-287.json",
+              "n": 287,
+              "roman": "287",
+              "title": "Love of Blindness",
+              "order": 355
+            },
+            {
+              "file": "section-288.json",
+              "n": 288,
+              "roman": "288",
+              "title": "Lofty Moods",
+              "order": 356
+            },
+            {
+              "file": "section-289.json",
+              "n": 289,
+              "roman": "289",
+              "title": "Aboard Ship!",
+              "order": 357
+            },
+            {
+              "file": "section-290.json",
+              "n": 290,
+              "roman": "290",
+              "title": "One Thing is Needful",
+              "order": 358
+            },
+            {
+              "file": "section-291.json",
+              "n": 291,
+              "roman": "291",
+              "title": "Genoa",
+              "order": 359
+            },
+            {
+              "file": "section-292.json",
+              "n": 292,
+              "roman": "292",
+              "title": "To the Preachers of Morality",
+              "order": 360
+            },
+            {
+              "file": "section-293.json",
+              "n": 293,
+              "roman": "293",
+              "title": "Our Atmosphere",
+              "order": 361
+            },
+            {
+              "file": "section-294.json",
+              "n": 294,
+              "roman": "294",
+              "title": "Against the Disparagers of Nature",
+              "order": 362
+            },
+            {
+              "file": "section-295.json",
+              "n": 295,
+              "roman": "295",
+              "title": "Short-lived Habits",
+              "order": 363
+            },
+            {
+              "file": "section-296.json",
+              "n": 296,
+              "roman": "296",
+              "title": "A Fixed Reputation",
+              "order": 364
+            },
+            {
+              "file": "section-297.json",
+              "n": 297,
+              "roman": "297",
+              "title": "Ability to Contradict",
+              "order": 365
+            },
+            {
+              "file": "section-298.json",
+              "n": 298,
+              "roman": "298",
+              "title": "A Sigh",
+              "order": 366
+            },
+            {
+              "file": "section-299.json",
+              "n": 299,
+              "roman": "299",
+              "title": "What one should Learn from Artists",
+              "order": 367
+            },
+            {
+              "file": "section-300.json",
+              "n": 300,
+              "roman": "300",
+              "title": "Prelude to Science",
+              "order": 368
+            },
+            {
+              "file": "section-301.json",
+              "n": 301,
+              "roman": "301",
+              "title": "Illusion of the Contemplative",
+              "order": 369
+            },
+            {
+              "file": "section-302.json",
+              "n": 302,
+              "roman": "302",
+              "title": "The Danger of the Happiest Ones",
+              "order": 370
+            },
+            {
+              "file": "section-303.json",
+              "n": 303,
+              "roman": "303",
+              "title": "Two Happy Ones",
+              "order": 371
+            },
+            {
+              "file": "section-304.json",
+              "n": 304,
+              "roman": "304",
+              "title": "In Doing we Leave Undone",
+              "order": 372
+            },
+            {
+              "file": "section-305.json",
+              "n": 305,
+              "roman": "305",
+              "title": "Self-control",
+              "order": 373
+            },
+            {
+              "file": "section-306.json",
+              "n": 306,
+              "roman": "306",
+              "title": "Stoic and Epicurean",
+              "order": 374
+            },
+            {
+              "file": "section-307.json",
+              "n": 307,
+              "roman": "307",
+              "title": "In Favour of Criticism",
+              "order": 375
+            },
+            {
+              "file": "section-308.json",
+              "n": 308,
+              "roman": "308",
+              "title": "The History of each Day",
+              "order": 376
+            },
+            {
+              "file": "section-309.json",
+              "n": 309,
+              "roman": "309",
+              "title": "Out of the Seventh Solitude",
+              "order": 377
+            },
+            {
+              "file": "section-310.json",
+              "n": 310,
+              "roman": "310",
+              "title": "Will and Wave",
+              "order": 378
+            },
+            {
+              "file": "section-311.json",
+              "n": 311,
+              "roman": "311",
+              "title": "Broken Lights",
+              "order": 379
+            },
+            {
+              "file": "section-312.json",
+              "n": 312,
+              "roman": "312",
+              "title": "My Dog",
+              "order": 380
+            },
+            {
+              "file": "section-313.json",
+              "n": 313,
+              "roman": "313",
+              "title": "No Picture of a Martyr",
+              "order": 381
+            },
+            {
+              "file": "section-314.json",
+              "n": 314,
+              "roman": "314",
+              "title": "New Domestic Animals",
+              "order": 382
+            },
+            {
+              "file": "section-315.json",
+              "n": 315,
+              "roman": "315",
+              "title": "The Last Hour",
+              "order": 383
+            },
+            {
+              "file": "section-316.json",
+              "n": 316,
+              "roman": "316",
+              "title": "Prophetic Men",
+              "order": 384
+            },
+            {
+              "file": "section-317.json",
+              "n": 317,
+              "roman": "317",
+              "title": "Retrospect",
+              "order": 385
+            },
+            {
+              "file": "section-318.json",
+              "n": 318,
+              "roman": "318",
+              "title": "Wisdom in Pain",
+              "order": 386
+            },
+            {
+              "file": "section-319.json",
+              "n": 319,
+              "roman": "319",
+              "title": "As Interpreters of our Experiences",
+              "order": 387
+            },
+            {
+              "file": "section-320.json",
+              "n": 320,
+              "roman": "320",
+              "title": "On Meeting Again",
+              "order": 388
+            },
+            {
+              "file": "section-321.json",
+              "n": 321,
+              "roman": "321",
+              "title": "A New Precaution",
+              "order": 389
+            },
+            {
+              "file": "section-322.json",
+              "n": 322,
+              "roman": "322",
+              "title": "A Simile",
+              "order": 390
+            },
+            {
+              "file": "section-323.json",
+              "n": 323,
+              "roman": "323",
+              "title": "Happiness in Destiny",
+              "order": 391
+            },
+            {
+              "file": "section-324.json",
+              "n": 324,
+              "roman": "324",
+              "title": "In Media Vita",
+              "order": 392
+            },
+            {
+              "file": "section-325.json",
+              "n": 325,
+              "roman": "325",
+              "title": "What Belongs to Greatness",
+              "order": 393
+            },
+            {
+              "file": "section-326.json",
+              "n": 326,
+              "roman": "326",
+              "title": "Physicians of the Soul and Pain",
+              "order": 394
+            },
+            {
+              "file": "section-327.json",
+              "n": 327,
+              "roman": "327",
+              "title": "Taking Things Seriously",
+              "order": 395
+            },
+            {
+              "file": "section-328.json",
+              "n": 328,
+              "roman": "328",
+              "title": "Doing Harm to Stupidity",
+              "order": 396
+            },
+            {
+              "file": "section-329.json",
+              "n": 329,
+              "roman": "329",
+              "title": "Leisure and Idleness",
+              "order": 397
+            },
+            {
+              "file": "section-330.json",
+              "n": 330,
+              "roman": "330",
+              "title": "Applause",
+              "order": 398
+            },
+            {
+              "file": "section-331.json",
+              "n": 331,
+              "roman": "331",
+              "title": "Better Deaf than Deafened",
+              "order": 399
+            },
+            {
+              "file": "section-332.json",
+              "n": 332,
+              "roman": "332",
+              "title": "The Evil Hour",
+              "order": 400
+            },
+            {
+              "file": "section-333.json",
+              "n": 333,
+              "roman": "333",
+              "title": "What does Knowing Mean?",
+              "order": 401
+            },
+            {
+              "file": "section-334.json",
+              "n": 334,
+              "roman": "334",
+              "title": "One must Learn to Love",
+              "order": 402
+            },
+            {
+              "file": "section-335.json",
+              "n": 335,
+              "roman": "335",
+              "title": "Cheers for Physics!",
+              "order": 403
+            },
+            {
+              "file": "section-336.json",
+              "n": 336,
+              "roman": "336",
+              "title": "Avarice of Nature",
+              "order": 404
+            },
+            {
+              "file": "section-337.json",
+              "n": 337,
+              "roman": "337",
+              "title": "Future \"Humanity.\"",
+              "order": 405
+            },
+            {
+              "file": "section-338.json",
+              "n": 338,
+              "roman": "338",
+              "title": "The Will to Suffering and the Compassionate",
+              "order": 406
+            },
+            {
+              "file": "section-339.json",
+              "n": 339,
+              "roman": "339",
+              "title": "Vita femina",
+              "order": 407
+            },
+            {
+              "file": "section-340.json",
+              "n": 340,
+              "roman": "340",
+              "title": "The Dying Socrates",
+              "order": 408
+            },
+            {
+              "file": "section-341.json",
+              "n": 341,
+              "roman": "341",
+              "title": "The Heaviest Burden",
+              "order": 409
+            },
+            {
+              "file": "section-342.json",
+              "n": 342,
+              "roman": "342",
+              "title": "Incipit Tragœdia",
+              "order": 410
+            }
+          ]
+        },
+        {
+          "roman": "",
+          "title": "Book V · We Fearless Ones",
+          "chapters": [
+            {
+              "file": "opening-5.json",
+              "n": 1,
+              "roman": "",
+              "title": "Turenne’s Epigraph",
+              "order": 411
+            },
+            {
+              "file": "section-343.json",
+              "n": 343,
+              "roman": "343",
+              "title": "What our Cheerfulness Signifies",
+              "order": 412
+            },
+            {
+              "file": "section-344.json",
+              "n": 344,
+              "roman": "344",
+              "title": "To what Extent even We are still Pious",
+              "order": 413
+            },
+            {
+              "file": "section-345.json",
+              "n": 345,
+              "roman": "345",
+              "title": "Morality as a Problem",
+              "order": 414
+            },
+            {
+              "file": "section-346.json",
+              "n": 346,
+              "roman": "346",
+              "title": "Our Note of Interrogation",
+              "order": 415
+            },
+            {
+              "file": "section-347.json",
+              "n": 347,
+              "roman": "347",
+              "title": "Believers and their Need of Belief",
+              "order": 416
+            },
+            {
+              "file": "section-348.json",
+              "n": 348,
+              "roman": "348",
+              "title": "The Origin of the Learned",
+              "order": 417
+            },
+            {
+              "file": "section-349.json",
+              "n": 349,
+              "roman": "349",
+              "title": "The Origin of the Learned once more",
+              "order": 418
+            },
+            {
+              "file": "section-350.json",
+              "n": 350,
+              "roman": "350",
+              "title": "In Honour of Homines Religiosi",
+              "order": 419
+            },
+            {
+              "file": "section-351.json",
+              "n": 351,
+              "roman": "351",
+              "title": "In Honour of Priestly Natures",
+              "order": 420
+            },
+            {
+              "file": "section-352.json",
+              "n": 352,
+              "roman": "352",
+              "title": "Why we can hardly Dispense with Morality",
+              "order": 421
+            },
+            {
+              "file": "section-353.json",
+              "n": 353,
+              "roman": "353",
+              "title": "The Origin of Religions",
+              "order": 422
+            },
+            {
+              "file": "section-354.json",
+              "n": 354,
+              "roman": "354",
+              "title": "The \"Genius of the Species.\"",
+              "order": 423
+            },
+            {
+              "file": "section-355.json",
+              "n": 355,
+              "roman": "355",
+              "title": "The Origin of our Conception of \"Knowledge\"",
+              "order": 424
+            },
+            {
+              "file": "section-356.json",
+              "n": 356,
+              "roman": "356",
+              "title": "In what Manner Europe will always become \"more Artistic.\"",
+              "order": 425
+            },
+            {
+              "file": "section-357.json",
+              "n": 357,
+              "roman": "357",
+              "title": "The old Problem: \"What is German?\"",
+              "order": 426
+            },
+            {
+              "file": "section-358.json",
+              "n": 358,
+              "roman": "358",
+              "title": "The Peasant Revolt of the Spirit",
+              "order": 427
+            },
+            {
+              "file": "section-359.json",
+              "n": 359,
+              "roman": "359",
+              "title": "Vengeance on Intellect, and other Backgrounds of Morality",
+              "order": 428
+            },
+            {
+              "file": "section-360.json",
+              "n": 360,
+              "roman": "360",
+              "title": "Two Kinds of Causes which are Confounded",
+              "order": 429
+            },
+            {
+              "file": "section-361.json",
+              "n": 361,
+              "roman": "361",
+              "title": "The Problem of the Actor",
+              "order": 430
+            },
+            {
+              "file": "section-362.json",
+              "n": 362,
+              "roman": "362",
+              "title": "My Belief in the Virilising of Europe",
+              "order": 431
+            },
+            {
+              "file": "section-363.json",
+              "n": 363,
+              "roman": "363",
+              "title": "How each Sex has its Prejudice about Love",
+              "order": 432
+            },
+            {
+              "file": "section-364.json",
+              "n": 364,
+              "roman": "364",
+              "title": "The Anchorite Speaks",
+              "order": 433
+            },
+            {
+              "file": "section-365.json",
+              "n": 365,
+              "roman": "365",
+              "title": "The Anchorite Speaks once more",
+              "order": 434
+            },
+            {
+              "file": "section-366.json",
+              "n": 366,
+              "roman": "366",
+              "title": "At the Sight of a Learned Book",
+              "order": 435
+            },
+            {
+              "file": "section-367.json",
+              "n": 367,
+              "roman": "367",
+              "title": "How one has to Distinguish first of all in Works of Art",
+              "order": 436
+            },
+            {
+              "file": "section-368.json",
+              "n": 368,
+              "roman": "368",
+              "title": "The Cynic Speaks",
+              "order": 437
+            },
+            {
+              "file": "section-369.json",
+              "n": 369,
+              "roman": "369",
+              "title": "Juxtapositions in us",
+              "order": 438
+            },
+            {
+              "file": "section-370.json",
+              "n": 370,
+              "roman": "370",
+              "title": "What is Romanticism?",
+              "order": 439
+            },
+            {
+              "file": "section-371.json",
+              "n": 371,
+              "roman": "371",
+              "title": "We Unintelligible Ones",
+              "order": 440
+            },
+            {
+              "file": "section-372.json",
+              "n": 372,
+              "roman": "372",
+              "title": "Why we are not Idealists",
+              "order": 441
+            },
+            {
+              "file": "section-373.json",
+              "n": 373,
+              "roman": "373",
+              "title": "\"Science\" as Prejudice",
+              "order": 442
+            },
+            {
+              "file": "section-374.json",
+              "n": 374,
+              "roman": "374",
+              "title": "Our new \"Infinite\"",
+              "order": 443
+            },
+            {
+              "file": "section-375.json",
+              "n": 375,
+              "roman": "375",
+              "title": "Why we Seem to be Epicureans",
+              "order": 444
+            },
+            {
+              "file": "section-376.json",
+              "n": 376,
+              "roman": "376",
+              "title": "Our Slow Periods",
+              "order": 445
+            },
+            {
+              "file": "section-377.json",
+              "n": 377,
+              "roman": "377",
+              "title": "We Homeless Ones",
+              "order": 446
+            },
+            {
+              "file": "section-378.json",
+              "n": 378,
+              "roman": "378",
+              "title": "\"And once more Grow Clear.\"",
+              "order": 447
+            },
+            {
+              "file": "section-379.json",
+              "n": 379,
+              "roman": "379",
+              "title": "The Fool's Interruption",
+              "order": 448
+            },
+            {
+              "file": "section-380.json",
+              "n": 380,
+              "roman": "380",
+              "title": "\"The Wanderer\" Speaks",
+              "order": 449
+            },
+            {
+              "file": "section-381.json",
+              "n": 381,
+              "roman": "381",
+              "title": "The Question of Intelligibility",
+              "order": 450
+            },
+            {
+              "file": "section-382.json",
+              "n": 382,
+              "roman": "382",
+              "title": "Great Healthiness",
+              "order": 451
+            },
+            {
+              "file": "section-383.json",
+              "n": 383,
+              "roman": "383",
+              "title": "Epilogue",
+              "order": 452
+            }
+          ]
+        },
+        {
+          "roman": "",
+          "title": "Songs of Prince Free-as-a-Bird",
+          "chapters": [
+            {
+              "file": "song-01.json",
+              "n": 1,
+              "roman": "1",
+              "title": "To Goethe",
+              "order": 453
+            },
+            {
+              "file": "song-02.json",
+              "n": 2,
+              "roman": "2",
+              "title": "The Poet's Call",
+              "order": 454
+            },
+            {
+              "file": "song-03.json",
+              "n": 3,
+              "roman": "3",
+              "title": "In The South",
+              "order": 455
+            },
+            {
+              "file": "song-04.json",
+              "n": 4,
+              "roman": "4",
+              "title": "Beppa The Pious",
+              "order": 456
+            },
+            {
+              "file": "song-05.json",
+              "n": 5,
+              "roman": "5",
+              "title": "The Boat Of Mystery",
+              "order": 457
+            },
+            {
+              "file": "song-06.json",
+              "n": 6,
+              "roman": "6",
+              "title": "An Avowal Of Love",
+              "order": 458
+            },
+            {
+              "file": "song-07.json",
+              "n": 7,
+              "roman": "7",
+              "title": "Song Of A Theocritean Goatherd",
+              "order": 459
+            },
+            {
+              "file": "song-08.json",
+              "n": 8,
+              "roman": "8",
+              "title": "The Fool's Dilemma",
+              "order": 460
+            },
+            {
+              "file": "song-09.json",
+              "n": 9,
+              "roman": "9",
+              "title": "Rimus Remedium",
+              "order": 461
+            },
+            {
+              "file": "song-10.json",
+              "n": 10,
+              "roman": "10",
+              "title": "My Bliss",
+              "order": 462
+            },
+            {
+              "file": "song-11.json",
+              "n": 11,
+              "roman": "11",
+              "title": "Columbus Redivivus",
+              "order": 463
+            },
+            {
+              "file": "song-12.json",
+              "n": 12,
+              "roman": "12",
+              "title": "Sils-Maria",
+              "order": 464
+            },
+            {
+              "file": "song-13.json",
+              "n": 13,
+              "roman": "13",
+              "title": "A Dancing Song To The Mistral Wind",
+              "order": 465
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "chapter": "prelude-24.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "quote": "dyspepsia",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Indigestion. The joke diagnoses a verdict on the whole world as a complaint of the stomach."
+    },
+    {
+      "id": "n02",
+      "quote": "naught",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Nothing."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Nietzsche · German text",
+      "url": "https://www.nietzschesource.org/eKGWB/FW"
+    },
+    {
+      "label": "The Joyful Wisdom · 1910 edition",
+      "url": "https://www.gutenberg.org/files/52124/52124-h/52124-h.htm"
+    }
+  ]
+}

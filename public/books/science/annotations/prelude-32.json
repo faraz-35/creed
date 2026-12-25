@@ -1,0 +1,36 @@
+{
+  "chapter": "prelude-32.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "quote": "chain",
+      "anchor": "p2",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Every sound recalls bondage. The listener brings his history to what he hears."
+    },
+    {
+      "id": "n02",
+      "quote": "whence",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "From what place, source or cause."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Nietzsche · German text",
+      "url": "https://www.nietzschesource.org/eKGWB/FW"
+    },
+    {
+      "label": "The Joyful Wisdom · 1910 edition",
+      "url": "https://www.gutenberg.org/files/52124/52124-h/52124-h.htm"
+    }
+  ]
+}

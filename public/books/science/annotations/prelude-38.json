@@ -1,0 +1,36 @@
+{
+  "chapter": "prelude-38.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "quote": "halting hoof",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A limp gives away the devil in folklore. The believer suspects a devilish trick in the reversal of creator and creature."
+    },
+    {
+      "id": "n02",
+      "quote": "ye",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "An older plural form of “you,” used to address several people."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Nietzsche · German text",
+      "url": "https://www.nietzschesource.org/eKGWB/FW"
+    },
+    {
+      "label": "The Joyful Wisdom · 1910 edition",
+      "url": "https://www.gutenberg.org/files/52124/52124-h/52124-h.htm"
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "chapter": "section-092.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "quote": "masters of prose",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Writing verse trains the ear in rhythm and constraint. Even a writer who abandons metre can carry that training into prose."
+    },
+    {
+      "id": "n02",
+      "quote": "Giacomo Leopardi",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "An Italian lyric poet and essayist. His prose includes philosophical dialogues combining bleak conclusions with an exact sense of comic timing."
+    },
+    {
+      "id": "n03",
+      "quote": "Emerson",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Ralph Waldo Emerson was an American essayist and poet known for compressed, often aphoristic prose."
+    },
+    {
+      "id": "n04",
+      "quote": "Imaginary Conversations",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Walter Savage Landor wrote fictional dialogues between figures from different periods of history, inventing a distinctive prose voice for each."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Nietzsche · German text",
+      "url": "https://www.nietzschesource.org/eKGWB/FW-92"
+    },
+    {
+      "label": "The Joyful Wisdom · 1910 edition",
+      "url": "https://www.gutenberg.org/files/52124/52124-h/52124-h.htm"
+    }
+  ]
+}
