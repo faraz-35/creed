@@ -2,6 +2,36 @@
   "chapter": "scene-39.json",
   "annotations": [
     {
+      "id": "n13",
+      "anchor": "p6",
+      "quote": "Sphinxes",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Greek sphinxes pose riddles. The Egyptian sphinx is a guardian, often shown with a lion’s body and a human head."
+    },
+    {
+      "id": "n17",
+      "anchor": "p7",
+      "quote": "wingèd",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Winged. The accent signals a separate final syllable."
+    },
+    {
+      "id": "n18",
+      "anchor": "p15",
+      "quote": "ye",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "You, originally plural."
+    },
+    {
       "id": "n01",
       "anchor": "p16",
       "quote": "GRIFFIN",
@@ -10,6 +40,26 @@
       "confidence": "certain",
       "spoiler": false,
       "note": "A creature with an eagle’s head and wings and a lion’s body. Ancient accounts put griffins on guard over gold in the far north."
+    },
+    {
+      "id": "n19",
+      "anchor": "p20",
+      "quote": "lineage",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Family descent or ancestry."
+    },
+    {
+      "id": "n20",
+      "anchor": "p21",
+      "quote": "grewsome",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "An older spelling of gruesome."
     },
     {
       "id": "n02",
@@ -22,6 +72,16 @@
       "note": "Herodotus tells of enormous ants that throw up gold-bearing sand as they burrow. The little workers have a claim on the treasure too."
     },
     {
+      "id": "n14",
+      "anchor": "p36",
+      "quote": "Arimaspians",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The legendary one-eyed people of the far north, said to steal gold from griffins."
+    },
+    {
       "id": "n03",
       "anchor": "p40",
       "quote": "ARIMASPIAN",
@@ -30,6 +90,16 @@
       "confidence": "certain",
       "spoiler": false,
       "note": "The Arimaspians were a legendary one-eyed people said to steal gold from the griffins."
+    },
+    {
+      "id": "n21",
+      "anchor": "p42",
+      "quote": "to-morrow",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Tomorrow."
     },
     {
       "id": "n04",
@@ -42,6 +112,256 @@
       "note": "A creature with a woman’s head and a lion’s body. The Sphinx of Thebes killed travellers who could not answer her riddle."
     },
     {
+      "id": "n22",
+      "anchor": "p50",
+      "quote": "thou",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "You, addressing one person."
+    },
+    {
+      "id": "n23",
+      "anchor": "p51",
+      "quote": "thee",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "You, as the object of a verb or preposition."
+    },
+    {
+      "id": "n24",
+      "anchor": "p51",
+      "quote": "thy",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Your, addressing one person."
+    },
+    {
+      "id": "n25",
+      "anchor": "p53",
+      "quote": "manifold",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Many and varied."
+    },
+    {
+      "id": "n06",
+      "anchor": "p54",
+      "quote": "Britons",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A joke at the expense of British travellers and antiquarians who toured ancient battlefields and ruins."
+    },
+    {
+      "id": "n26",
+      "anchor": "p57",
+      "quote": "Drear",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Dreary or gloomy."
+    },
+    {
+      "id": "n27",
+      "anchor": "p60",
+      "quote": "Iniquity",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Wickedness or injustice."
+    },
+    {
+      "id": "n28",
+      "anchor": "p66",
+      "quote": "Canst",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Can, with “thou.”."
+    },
+    {
+      "id": "n29",
+      "anchor": "p67",
+      "quote": "say'st",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Say."
+    },
+    {
+      "id": "n30",
+      "anchor": "p71",
+      "quote": "'gainst",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Against."
+    },
+    {
+      "id": "n31",
+      "anchor": "p73",
+      "quote": "propound",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Put forward for consideration."
+    },
+    {
+      "id": "n32",
+      "anchor": "p75",
+      "quote": "Propound",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Put forward for consideration."
+    },
+    {
+      "id": "n33",
+      "anchor": "p75",
+      "quote": "enigma",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A puzzle or mystery."
+    },
+    {
+      "id": "n34",
+      "anchor": "p76",
+      "quote": "'twere",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "It were or it would be."
+    },
+    {
+      "id": "n35",
+      "anchor": "p77",
+      "quote": "fathom",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Understand or make sense of something. As a measure of depth, six feet."
+    },
+    {
+      "id": "n36",
+      "anchor": "p77",
+      "quote": "art",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Are, with “thou.”"
+    },
+    {
+      "id": "n37",
+      "anchor": "p78",
+      "quote": "heedful",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Attentive or watchful."
+    },
+    {
+      "id": "n38",
+      "anchor": "p79",
+      "quote": "needful",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Necessary."
+    },
+    {
+      "id": "n39",
+      "anchor": "p80",
+      "quote": "foil",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Thwart an attempt, or a contrast that brings out another quality."
+    },
+    {
+      "id": "n40",
+      "anchor": "p81",
+      "quote": "beguile",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Charm or deceive."
+    },
+    {
+      "id": "n12",
+      "anchor": "p82",
+      "quote": "Zeus",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The Greek sky god, known to the Romans as Jupiter or Jove."
+    },
+    {
+      "id": "n41",
+      "anchor": "p85",
+      "quote": "abide",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Remain or endure."
+    },
+    {
+      "id": "n42",
+      "anchor": "p98",
+      "quote": "Ere",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Before."
+    },
+    {
+      "id": "n43",
+      "anchor": "p105",
+      "quote": "churl",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A rude or mean person."
+    },
+    {
+      "id": "n44",
+      "anchor": "p105",
+      "quote": "rue",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Regret bitterly."
+    },
+    {
       "id": "n05",
       "anchor": "p109",
       "quote": "Sirens",
@@ -50,6 +370,466 @@
       "confidence": "certain",
       "spoiler": false,
       "note": "In the Odyssey the Sirens lure sailors with the promise of knowledge in song. The audience here can hear the invitation and the warnings together."
+    },
+    {
+      "id": "n45",
+      "anchor": "p109",
+      "quote": "preludise",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Play or improvise an introductory piece of music."
+    },
+    {
+      "id": "n46",
+      "anchor": "p111",
+      "quote": "yonder",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Over there."
+    },
+    {
+      "id": "n47",
+      "anchor": "p111",
+      "quote": "bough",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A large tree branch."
+    },
+    {
+      "id": "n48",
+      "anchor": "p117",
+      "quote": "wilt",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Will, with “thou.”"
+    },
+    {
+      "id": "n49",
+      "anchor": "p119",
+      "quote": "Hark",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Listen!"
+    },
+    {
+      "id": "n50",
+      "anchor": "p119",
+      "quote": "sprightly",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Lively and energetic."
+    },
+    {
+      "id": "n51",
+      "anchor": "p121",
+      "quote": "throng",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A crowd or to crowd around."
+    },
+    {
+      "id": "n52",
+      "anchor": "p128",
+      "quote": "Shouldst",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Should, with “thou.”."
+    },
+    {
+      "id": "n53",
+      "anchor": "p132",
+      "quote": "welkin",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The sky or vault of heaven."
+    },
+    {
+      "id": "n54",
+      "anchor": "p134",
+      "quote": "mirth",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Merriment or joy."
+    },
+    {
+      "id": "x82",
+      "anchor": "p140",
+      "quote": "caterwauling",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A harsh, noisy wailing, like the sound of cats."
+    },
+    {
+      "id": "n55",
+      "anchor": "p144",
+      "quote": "hast",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Have, with “thou.”"
+    },
+    {
+      "id": "n56",
+      "anchor": "p145",
+      "quote": "leathern",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Made of leather."
+    },
+    {
+      "id": "n57",
+      "anchor": "p146",
+      "quote": "thine",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Your or yours, addressing one person."
+    },
+    {
+      "id": "n58",
+      "anchor": "p146",
+      "quote": "enow",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Enough."
+    },
+    {
+      "id": "n59",
+      "anchor": "p149",
+      "quote": "Where'er",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Wherever."
+    },
+    {
+      "id": "n07",
+      "anchor": "p154",
+      "quote": "Œdipus",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The Greek hero who answered the Sphinx’s riddle about a creature that walks on four, two and then three legs. The answer is a human being."
+    },
+    {
+      "id": "n60",
+      "anchor": "p154",
+      "quote": "yore",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Long ago, in former times."
+    },
+    {
+      "id": "n08",
+      "anchor": "p156",
+      "quote": "Ulysses",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Odysseus, the hero of Homer’s Odyssey. He heard the Sirens safely by having his crew tie him to the mast while they stopped their ears with wax."
+    },
+    {
+      "id": "n61",
+      "anchor": "p156",
+      "quote": "hempen",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Made of hemp fibre."
+    },
+    {
+      "id": "n62",
+      "anchor": "p160",
+      "quote": "'twas",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "It was."
+    },
+    {
+      "id": "n63",
+      "anchor": "p170",
+      "quote": "e'er",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Ever."
+    },
+    {
+      "id": "n64",
+      "anchor": "p171",
+      "quote": "hath",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Has."
+    },
+    {
+      "id": "n65",
+      "anchor": "p174",
+      "quote": "slain",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Killed or kill."
+    },
+    {
+      "id": "n66",
+      "anchor": "p175",
+      "quote": "mayst",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "May, with “thou.”."
+    },
+    {
+      "id": "n67",
+      "anchor": "p176",
+      "quote": "hereabout",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "In this neighbourhood."
+    },
+    {
+      "id": "n68",
+      "anchor": "p177",
+      "quote": "mayst",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "May, with “thou.”."
+    },
+    {
+      "id": "n69",
+      "anchor": "p183",
+      "quote": "unto",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "To or towards."
+    },
+    {
+      "id": "n09",
+      "anchor": "p204",
+      "quote": "Stymphalides",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The Stymphalian birds, dangerous creatures driven from the lake of Stymphalus by Hercules as one of his labours."
+    },
+    {
+      "id": "n70",
+      "anchor": "p208",
+      "quote": "fain",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Gladly or willingly."
+    },
+    {
+      "id": "n71",
+      "anchor": "p210",
+      "quote": "akin",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Related or similar."
+    },
+    {
+      "id": "n10",
+      "anchor": "p216",
+      "quote": "Lernean",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The many-headed Hydra of Lerna. Hercules killed it with the help of Iolaus, who cauterized the necks to prevent new heads growing."
+    },
+    {
+      "id": "n72",
+      "anchor": "p219",
+      "quote": "awry",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Crooked or off course."
+    },
+    {
+      "id": "n73",
+      "anchor": "p221",
+      "quote": "Yon",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "That one over there."
+    },
+    {
+      "id": "n74",
+      "anchor": "p224",
+      "quote": "visage",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A face or facial expression."
+    },
+    {
+      "id": "n15",
+      "anchor": "p225",
+      "quote": "Lamiæ",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Female monsters of classical legend who could assume alluring shapes."
+    },
+    {
+      "id": "n75",
+      "anchor": "p227",
+      "quote": "Revel",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A noisy celebration, often involving drinking and dancing."
+    },
+    {
+      "id": "n16",
+      "anchor": "p228",
+      "quote": "Goatfoot",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "An epithet recalling the goat-footed god Pan and the cloven hoof of the Christian devil."
+    },
+    {
+      "id": "n76",
+      "anchor": "p230",
+      "quote": "hereabout",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "In this neighbourhood."
+    },
+    {
+      "id": "n77",
+      "anchor": "p233",
+      "quote": "revel",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A noisy celebration, often involving drinking and dancing."
+    },
+    {
+      "id": "n78",
+      "anchor": "p233",
+      "quote": "rout",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A noisy or disorderly crowd."
+    },
+    {
+      "id": "n79",
+      "anchor": "p235",
+      "quote": "kith",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Acquaintances and relatives respectively."
+    },
+    {
+      "id": "n11",
+      "anchor": "p240",
+      "quote": "Pyramids",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The Egyptian sphinx is usually a royal guardian. Goethe brings that image together with the riddle-asking Sphinx of Greek legend."
+    },
+    {
+      "id": "n80",
+      "anchor": "p241",
+      "quote": "dree",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Endure or suffer. The nations undergo their fate."
+    },
+    {
+      "id": "n81",
+      "anchor": "p242",
+      "quote": "whit",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A very small amount."
+    },
+    {
+      "id": "n82",
+      "anchor": "p243",
+      "quote": "o'er",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Over."
     }
   ],
   "commentary": {},

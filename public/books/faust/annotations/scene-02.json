@@ -2,6 +2,16 @@
   "chapter": "scene-02.json",
   "annotations": [
     {
+      "id": "n02",
+      "anchor": "p2",
+      "quote": "Merryman",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The comic player. Between the manager’s box office and the poet’s wish for lasting fame, his concern is what an actor can do with a living audience tonight."
+    },
+    {
       "id": "n01",
       "anchor": "p11",
       "quote": "booth",
@@ -12,14 +22,24 @@
       "note": "A temporary playhouse such as a travelling company might put up at a fair. The manager measures success first by whether it stays dry and fills with paying customers."
     },
     {
-      "id": "n02",
-      "anchor": "p2",
-      "quote": "Merryman",
+      "id": "n11",
+      "anchor": "p16",
+      "quote": "ne'er",
       "placement": "inline",
-      "type": "idea",
+      "type": "vocab",
       "confidence": "certain",
       "spoiler": false,
-      "note": "The comic player. Between the manager’s box office and the poet’s wish for lasting fame, his concern is what an actor can do with a living audience tonight."
+      "note": "Never."
+    },
+    {
+      "id": "n12",
+      "anchor": "p17",
+      "quote": "'Tis",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "It is."
     },
     {
       "id": "n03",
@@ -42,6 +62,396 @@
       "note": "The struggle at the ticket window resembles a scramble for bread. The rhyme lets theatrical appetite verge on physical hunger."
     },
     {
+      "id": "n13",
+      "anchor": "p30",
+      "quote": "thou",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "You, addressing one person."
+    },
+    {
+      "id": "n14",
+      "anchor": "p32",
+      "quote": "yonder",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Over there."
+    },
+    {
+      "id": "n15",
+      "anchor": "p32",
+      "quote": "motley",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A mixture of colours or kinds, or the traditional costume of a court fool."
+    },
+    {
+      "id": "n16",
+      "anchor": "p34",
+      "quote": "Yon",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "That one over there."
+    },
+    {
+      "id": "n17",
+      "anchor": "p35",
+      "quote": "perforce",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Of necessity, by force of circumstances."
+    },
+    {
+      "id": "n18",
+      "anchor": "p37",
+      "quote": "hath",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Has."
+    },
+    {
+      "id": "n19",
+      "anchor": "p37",
+      "quote": "bard",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A poet or singer of heroic songs."
+    },
+    {
+      "id": "n20",
+      "anchor": "p39",
+      "quote": "blest",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Blessed."
+    },
+    {
+      "id": "n21",
+      "anchor": "p42",
+      "quote": "perchance",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Perhaps."
+    },
+    {
+      "id": "n22",
+      "anchor": "p43",
+      "quote": "tumult",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A noisy disturbance."
+    },
+    {
+      "id": "n23",
+      "anchor": "p44",
+      "quote": "Oft",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Often."
+    },
+    {
+      "id": "n24",
+      "anchor": "p44",
+      "quote": "throes",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A severe spasm of pain or a struggle."
+    },
+    {
+      "id": "n25",
+      "anchor": "p47",
+      "quote": "rapture",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Carried away in intense delight or contemplation."
+    },
+    {
+      "id": "n26",
+      "anchor": "p49",
+      "quote": "prate",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Talk foolishly or at length."
+    },
+    {
+      "id": "n27",
+      "anchor": "p53",
+      "quote": "jovial",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Cheerful and sociable."
+    },
+    {
+      "id": "n28",
+      "anchor": "p58",
+      "quote": "caprice",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A sudden whim or change of mind."
+    },
+    {
+      "id": "n29",
+      "anchor": "p63",
+      "quote": "Coragio",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Italian for courage. Used as an encouragement to take heart."
+    },
+    {
+      "id": "n30",
+      "anchor": "p76",
+      "quote": "sublime",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Exalted or awe-inspiring."
+    },
+    {
+      "id": "n31",
+      "anchor": "p79",
+      "quote": "sop",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A morsel soaked in liquid."
+    },
+    {
+      "id": "n32",
+      "anchor": "p83",
+      "quote": "ragout",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A strongly flavoured stew."
+    },
+    {
+      "id": "n33",
+      "anchor": "p89",
+      "quote": "unrivet",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Unfasten or free from a restraint."
+    },
+    {
+      "id": "n34",
+      "anchor": "p92",
+      "quote": "vulgar",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Common or ordinary. The word can also suggest a lack of refinement."
+    },
+    {
+      "id": "n35",
+      "anchor": "p92",
+      "quote": "handicraftsman",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A skilled worker who makes things by hand."
+    },
+    {
+      "id": "n36",
+      "anchor": "p95",
+      "quote": "paltry",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Insignificant, meagre or contemptible."
+    },
+    {
+      "id": "n37",
+      "anchor": "p101",
+      "quote": "Woe'er",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Whoever."
+    },
+    {
+      "id": "n38",
+      "anchor": "p105",
+      "quote": "respite",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A pause or temporary relief."
+    },
+    {
+      "id": "n39",
+      "anchor": "p106",
+      "quote": "ennui",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Boredom or weariness with life."
+    },
+    {
+      "id": "n40",
+      "anchor": "p110",
+      "quote": "masquerade",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A gathering where people wear masks and costumes."
+    },
+    {
+      "id": "n41",
+      "anchor": "p111",
+      "quote": "dissipation",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Wasteful indulgence or the scattering of something."
+    },
+    {
+      "id": "n42",
+      "anchor": "p114",
+      "quote": "arrayed",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Dressed or arranged in order."
+    },
+    {
+      "id": "n43",
+      "anchor": "p116",
+      "quote": "vie",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Compete or rival one another."
+    },
+    {
+      "id": "n44",
+      "anchor": "p121",
+      "quote": "bumper",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A glass filled to the brim, often for a toast."
+    },
+    {
+      "id": "n45",
+      "anchor": "p127",
+      "quote": "wench",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A young woman or servant, often used dismissively."
+    },
+    {
+      "id": "n46",
+      "anchor": "p128",
+      "quote": "ye",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "You, originally plural."
+    },
+    {
+      "id": "n08",
+      "anchor": "p129",
+      "quote": "Muses",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The nine Greek goddesses of the arts and learning. Putting them on the rack means forcing inspiration to serve the theatre schedule."
+    },
+    {
+      "id": "n10",
+      "anchor": "p129",
+      "quote": "rack",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A torture device that stretches the victim’s limbs. The poet pictures the manager demanding inspiration by force."
+    },
+    {
+      "id": "n47",
+      "anchor": "p136",
+      "quote": "amiss",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Wrong, out of order or mistaken."
+    },
+    {
+      "id": "n48",
+      "anchor": "p140",
+      "quote": "Lackey",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A servant or an unquestioningly obedient follower."
+    },
+    {
+      "id": "n49",
+      "anchor": "p141",
+      "quote": "thy",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Your, addressing one person."
+    },
+    {
       "id": "n05",
       "anchor": "p141",
       "quote": "behest",
@@ -50,6 +460,436 @@
       "confidence": "certain",
       "spoiler": false,
       "note": "An order or urgent request. The poet resents taking instructions about what to create."
+    },
+    {
+      "id": "n50",
+      "anchor": "p142",
+      "quote": "'Twere",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "It were or it would be."
+    },
+    {
+      "id": "n51",
+      "anchor": "p144",
+      "quote": "Endowment",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Provide with a gift, quality or source of income."
+    },
+    {
+      "id": "n52",
+      "anchor": "p146",
+      "quote": "quail",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Shrink back in fear."
+    },
+    {
+      "id": "n53",
+      "anchor": "p155",
+      "quote": "throng",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A crowd or to crowd around."
+    },
+    {
+      "id": "n54",
+      "anchor": "p160",
+      "quote": "sublime",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Exalted or awe-inspiring."
+    },
+    {
+      "id": "n55",
+      "anchor": "p161",
+      "quote": "tempest",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A violent storm."
+    },
+    {
+      "id": "n56",
+      "anchor": "p162",
+      "quote": "roseate",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Rose-coloured or optimistic."
+    },
+    {
+      "id": "n57",
+      "anchor": "p165",
+      "quote": "doth",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Does."
+    },
+    {
+      "id": "n09",
+      "anchor": "p167",
+      "quote": "Olympus",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The mountain home of the Greek gods. The poet asks what gives a work a claim to divine approval."
+    },
+    {
+      "id": "n58",
+      "anchor": "p168",
+      "quote": "bard",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A poet or singer of heroic songs."
+    },
+    {
+      "id": "n59",
+      "anchor": "p171",
+      "quote": "bard",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A poet or singer of heroic songs."
+    },
+    {
+      "id": "n60",
+      "anchor": "p173",
+      "quote": "accident",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A property that can change while the thing itself remains the same. Also an unexpected event."
+    },
+    {
+      "id": "n61",
+      "anchor": "p173",
+      "quote": "smitten",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Struck or afflicted."
+    },
+    {
+      "id": "n62",
+      "anchor": "p177",
+      "quote": "presto",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Very quickly, a musical instruction."
+    },
+    {
+      "id": "n63",
+      "anchor": "p177",
+      "quote": "lo",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Look! Behold!"
+    },
+    {
+      "id": "n64",
+      "anchor": "p180",
+      "quote": "strife",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Conflict or bitter disagreement."
+    },
+    {
+      "id": "n65",
+      "anchor": "p183",
+      "quote": "where'er",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Wherever."
+    },
+    {
+      "id": "n66",
+      "anchor": "p184",
+      "quote": "motley",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A mixture of colours or kinds, or the traditional costume of a court fool."
+    },
+    {
+      "id": "n67",
+      "anchor": "p187",
+      "quote": "'Neath",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Beneath."
+    },
+    {
+      "id": "n68",
+      "anchor": "p191",
+      "quote": "edify",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Instruct or improve someone morally."
+    },
+    {
+      "id": "n69",
+      "anchor": "p192",
+      "quote": "prime",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The finest or foremost. The best of the young crowd into the theatre."
+    },
+    {
+      "id": "n70",
+      "anchor": "p195",
+      "quote": "withal",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Also, besides or at the same time."
+    },
+    {
+      "id": "n71",
+      "anchor": "p196",
+      "quote": "mirth",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Merriment or joy."
+    },
+    {
+      "id": "n72",
+      "anchor": "p197",
+      "quote": "behold",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Look at or see."
+    },
+    {
+      "id": "n73",
+      "anchor": "p201",
+      "quote": "reverence",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Deep respect or honour."
+    },
+    {
+      "id": "n74",
+      "anchor": "p203",
+      "quote": "howe'er",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "However."
+    },
+    {
+      "id": "x90",
+      "anchor": "p209",
+      "quote": "lays",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Poems or songs, especially short narrative poems."
+    },
+    {
+      "id": "n75",
+      "anchor": "p218",
+      "quote": "vale",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A valley."
+    },
+    {
+      "id": "n76",
+      "anchor": "p219",
+      "quote": "Nought",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Nothing."
+    },
+    {
+      "id": "n77",
+      "anchor": "p219",
+      "quote": "sooth",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Truth. “In sooth” means “in truth.”"
+    },
+    {
+      "id": "n78",
+      "anchor": "p222",
+      "quote": "blest",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Blessed."
+    },
+    {
+      "id": "n79",
+      "anchor": "p229",
+      "quote": "foes",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "An enemy."
+    },
+    {
+      "id": "n80",
+      "anchor": "p230",
+      "quote": "wench",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A young woman or servant, often used dismissively."
+    },
+    {
+      "id": "n81",
+      "anchor": "p232",
+      "quote": "nigh",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Near or almost."
+    },
+    {
+      "id": "n82",
+      "anchor": "p236",
+      "quote": "lyre",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "An ancient stringed instrument with a crossbar."
+    },
+    {
+      "id": "n83",
+      "anchor": "p240",
+      "quote": "vocation",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A calling or occupation."
+    },
+    {
+      "id": "n84",
+      "anchor": "p246",
+      "quote": "fain",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Gladly or willingly."
+    },
+    {
+      "id": "n85",
+      "anchor": "p250",
+      "quote": "'twill",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "It will."
+    },
+    {
+      "id": "n86",
+      "anchor": "p256",
+      "quote": "wot",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Know or knew."
+    },
+    {
+      "id": "n87",
+      "anchor": "p258",
+      "quote": "morrow",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The following day."
+    },
+    {
+      "id": "n88",
+      "anchor": "p261",
+      "quote": "forelock",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A lock of hair over the forehead."
+    },
+    {
+      "id": "n89",
+      "anchor": "p272",
+      "quote": "withal",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Also, besides or at the same time."
+    },
+    {
+      "id": "n90",
+      "anchor": "p273",
+      "quote": "crag",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A steep, rugged rock."
     },
     {
       "id": "n06",

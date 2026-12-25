@@ -12,14 +12,784 @@
       "note": "The Emperor’s military adviser reads the battlefield in terms of terrain and troop positions. The audience is also privy to a second set of arrangements."
     },
     {
-      "id": "n02",
-      "anchor": "p225",
-      "quote": "SUTLER WOMAN",
+      "id": "n13",
+      "anchor": "p3",
+      "quote": "'twas",
       "placement": "inline",
       "type": "vocab",
       "confidence": "certain",
       "spoiler": false,
-      "note": "A civilian trader who follows an army selling food, drink and other supplies to the soldiers."
+      "note": "It was."
+    },
+    {
+      "id": "n14",
+      "anchor": "p6",
+      "quote": "'Twill",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "It will."
+    },
+    {
+      "id": "n15",
+      "anchor": "p11",
+      "quote": "liege",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A lord to whom loyalty is owed."
+    },
+    {
+      "id": "n16",
+      "anchor": "p14",
+      "quote": "foe",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "An enemy."
+    },
+    {
+      "id": "n17",
+      "anchor": "p16",
+      "quote": "nigh",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Near or almost."
+    },
+    {
+      "id": "n18",
+      "anchor": "p18",
+      "quote": "Nought",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Nothing."
+    },
+    {
+      "id": "n19",
+      "anchor": "p18",
+      "quote": "stout",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Strong or sturdy, sometimes thickset."
+    },
+    {
+      "id": "n20",
+      "anchor": "p19",
+      "quote": "Stout",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Strong or sturdy, sometimes thickset."
+    },
+    {
+      "id": "n21",
+      "anchor": "p21",
+      "quote": "rood",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "An old measure of land, equal to a quarter of an acre. The plain spreads over a large area."
+    },
+    {
+      "id": "n22",
+      "anchor": "p22",
+      "quote": "phalanx",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A tightly ordered group of soldiers."
+    },
+    {
+      "id": "n23",
+      "anchor": "p25",
+      "quote": "fro",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Back, as in “to and fro.”."
+    },
+    {
+      "id": "n24",
+      "anchor": "p34",
+      "quote": "stout",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Strong or sturdy, sometimes thickset."
+    },
+    {
+      "id": "n25",
+      "anchor": "p35",
+      "quote": "Yon",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "That one over there."
+    },
+    {
+      "id": "n26",
+      "anchor": "p40",
+      "quote": "kin",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Acquaintances and relatives respectively."
+    },
+    {
+      "id": "n27",
+      "anchor": "p43",
+      "quote": "reverence",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Deep respect or honour."
+    },
+    {
+      "id": "n28",
+      "anchor": "p52",
+      "quote": "guile",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Cunning or deceit."
+    },
+    {
+      "id": "n29",
+      "anchor": "p53",
+      "quote": "artful",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Clever, skilful or sly."
+    },
+    {
+      "id": "n30",
+      "anchor": "p56",
+      "quote": "thee",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "You, as the object of a verb or preposition."
+    },
+    {
+      "id": "n31",
+      "anchor": "p59",
+      "quote": "peril",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Serious danger."
+    },
+    {
+      "id": "n32",
+      "anchor": "p70",
+      "quote": "Tumult",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A noisy disturbance."
+    },
+    {
+      "id": "n33",
+      "anchor": "p74",
+      "quote": "O'er",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Over."
+    },
+    {
+      "id": "n34",
+      "anchor": "p78",
+      "quote": "boon",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A favour or blessing."
+    },
+    {
+      "id": "n35",
+      "anchor": "p81",
+      "quote": "casque",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A helmet."
+    },
+    {
+      "id": "n36",
+      "anchor": "p82",
+      "quote": "fête",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A festival or celebration."
+    },
+    {
+      "id": "n37",
+      "anchor": "p84",
+      "quote": "tilt",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A jousting contest, a thrust or a slope."
+    },
+    {
+      "id": "n38",
+      "anchor": "p88",
+      "quote": "mould",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Shape or form, or the material in which something is cast."
+    },
+    {
+      "id": "n39",
+      "anchor": "p89",
+      "quote": "yonder",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Over there."
+    },
+    {
+      "id": "n40",
+      "anchor": "p90",
+      "quote": "direful",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Terrible or causing dread."
+    },
+    {
+      "id": "n41",
+      "anchor": "p94",
+      "quote": "visor",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The face guard of a helmet."
+    },
+    {
+      "id": "n42",
+      "anchor": "p96",
+      "quote": "Behold",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Look at or see."
+    },
+    {
+      "id": "n43",
+      "anchor": "p96",
+      "quote": "unchid",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Without being rebuked."
+    },
+    {
+      "id": "n44",
+      "anchor": "p96",
+      "quote": "withal",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Also, besides or at the same time."
+    },
+    {
+      "id": "n45",
+      "anchor": "p98",
+      "quote": "thou",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "You, addressing one person."
+    },
+    {
+      "id": "n46",
+      "anchor": "p98",
+      "quote": "knowest",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Know."
+    },
+    {
+      "id": "n47",
+      "anchor": "p98",
+      "quote": "brood",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A group of offspring or to think anxiously."
+    },
+    {
+      "id": "n48",
+      "anchor": "p103",
+      "quote": "labyrinthine",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A maze or something intricate and difficult to navigate."
+    },
+    {
+      "id": "n49",
+      "anchor": "p104",
+      "quote": "'Mid",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "In the middle of."
+    },
+    {
+      "id": "n50",
+      "anchor": "p115",
+      "quote": "sorcerer",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A person who uses magic."
+    },
+    {
+      "id": "n11",
+      "anchor": "p115",
+      "quote": "Sabine",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The Sabines were an ancient people of central Italy. Norcia lies near their historic territory."
+    },
+    {
+      "id": "n05",
+      "anchor": "p115",
+      "quote": "Norcia",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "An Italian town associated in medieval legend with magic and the nearby Sibyl’s cave. Faust speaks of a sorcerer placed in the Emperor’s service."
+    },
+    {
+      "id": "n51",
+      "anchor": "p116",
+      "quote": "Hast",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Have, with “thou.”"
+    },
+    {
+      "id": "n52",
+      "anchor": "p116",
+      "quote": "thy",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Your, addressing one person."
+    },
+    {
+      "id": "n53",
+      "anchor": "p117",
+      "quote": "dire",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Terrible or fearful."
+    },
+    {
+      "id": "n54",
+      "anchor": "p118",
+      "quote": "brushwood",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Small branches or low, tangled shrubs."
+    },
+    {
+      "id": "n55",
+      "anchor": "p120",
+      "quote": "brimstone",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Sulphur, associated with the fire of Hell."
+    },
+    {
+      "id": "n56",
+      "anchor": "p122",
+      "quote": "didst",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Did, with “thou.”."
+    },
+    {
+      "id": "n57",
+      "anchor": "p123",
+      "quote": "ne'er",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Never."
+    },
+    {
+      "id": "n58",
+      "anchor": "p132",
+      "quote": "festal",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Relating to a celebration or festival."
+    },
+    {
+      "id": "n59",
+      "anchor": "p134",
+      "quote": "throng",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A crowd or to crowd around."
+    },
+    {
+      "id": "n60",
+      "anchor": "p141",
+      "quote": "stalwart",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Strong, brave or dependable."
+    },
+    {
+      "id": "n61",
+      "anchor": "p152",
+      "quote": "liege",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A lord to whom loyalty is owed."
+    },
+    {
+      "id": "n62",
+      "anchor": "p153",
+      "quote": "dight",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Dressed or adorned."
+    },
+    {
+      "id": "n63",
+      "anchor": "p155",
+      "quote": "avail",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Be of use or help."
+    },
+    {
+      "id": "n64",
+      "anchor": "p156",
+      "quote": "torpid",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Inactive or sluggish."
+    },
+    {
+      "id": "n65",
+      "anchor": "p158",
+      "quote": "anew",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Again or afresh."
+    },
+    {
+      "id": "n66",
+      "anchor": "p159",
+      "quote": "stalwart",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Strong, brave or dependable."
+    },
+    {
+      "id": "n67",
+      "anchor": "p162",
+      "quote": "Parry",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Turn aside an opponent’s blow."
+    },
+    {
+      "id": "n68",
+      "anchor": "p164",
+      "quote": "foemen",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "An enemy or enemies."
+    },
+    {
+      "id": "n69",
+      "anchor": "p172",
+      "quote": "scorn",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Contempt or to treat with contempt."
+    },
+    {
+      "id": "n70",
+      "anchor": "p172",
+      "quote": "scoff",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Mock or someone who mocks."
+    },
+    {
+      "id": "n71",
+      "anchor": "p174",
+      "quote": "Pshaw",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "An expression of impatience or dismissal."
+    },
+    {
+      "id": "n72",
+      "anchor": "p174",
+      "quote": "flout",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Treat with contempt or openly disregard."
+    },
+    {
+      "id": "n73",
+      "anchor": "p175",
+      "quote": "yon",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "That one over there."
+    },
+    {
+      "id": "n74",
+      "anchor": "p175",
+      "quote": "vale",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A valley."
+    },
+    {
+      "id": "n75",
+      "anchor": "p177",
+      "quote": "Pshaw",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "An expression of impatience or dismissal."
+    },
+    {
+      "id": "n76",
+      "anchor": "p181",
+      "quote": "foe",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "An enemy."
+    },
+    {
+      "id": "n77",
+      "anchor": "p186",
+      "quote": "thine",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Your or yours, addressing one person."
+    },
+    {
+      "id": "n78",
+      "anchor": "p190",
+      "quote": "ere",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Before."
+    },
+    {
+      "id": "n79",
+      "anchor": "p193",
+      "quote": "blithe",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Cheerful and carefree."
+    },
+    {
+      "id": "n80",
+      "anchor": "p201",
+      "quote": "mazzard",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A joking name for the head or skull."
+    },
+    {
+      "id": "n81",
+      "anchor": "p203",
+      "quote": "cleft",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A split or opening."
+    },
+    {
+      "id": "n82",
+      "anchor": "p203",
+      "quote": "chine",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The spine or backbone."
+    },
+    {
+      "id": "n83",
+      "anchor": "p203",
+      "quote": "brisket",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The breast or lower chest."
+    },
+    {
+      "id": "n84",
+      "anchor": "p205",
+      "quote": "mace",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A heavy club or a staff of authority."
+    },
+    {
+      "id": "n85",
+      "anchor": "p206",
+      "quote": "foes",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "An enemy."
+    },
+    {
+      "id": "n86",
+      "anchor": "p206",
+      "quote": "amain",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "With full force or at great speed."
+    },
+    {
+      "id": "n87",
+      "anchor": "p210",
+      "quote": "phalanx",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A tightly ordered group of soldiers."
+    },
+    {
+      "id": "n88",
+      "anchor": "p211",
+      "quote": "foe",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "An enemy."
     },
     {
       "id": "n03",
@@ -32,6 +802,616 @@
       "note": "The quick-handed member of the trio appears here under a slightly different English name. He and Pillage-Fast see a battle as a chance to stock up."
     },
     {
+      "id": "n89",
+      "anchor": "p220",
+      "quote": "pillage",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Rob or plunder, especially in war."
+    },
+    {
+      "id": "n90",
+      "anchor": "p224",
+      "quote": "phalanx",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A tightly ordered group of soldiers."
+    },
+    {
+      "id": "n91",
+      "anchor": "p225",
+      "quote": "PILLAGE",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Rob or plunder, especially in war."
+    },
+    {
+      "id": "n02",
+      "anchor": "p225",
+      "quote": "SUTLER WOMAN",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A civilian trader who follows an army selling food, drink and other supplies to the soldiers."
+    },
+    {
+      "id": "n92",
+      "anchor": "p229",
+      "quote": "drab",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A dull colour or an old insult for a woman."
+    },
+    {
+      "id": "n93",
+      "anchor": "p230",
+      "quote": "gripe",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Grasp tightly or complain."
+    },
+    {
+      "id": "n94",
+      "anchor": "p233",
+      "quote": "Exeunt",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Latin stage direction meaning “they leave.”."
+    },
+    {
+      "id": "n95",
+      "anchor": "p237",
+      "quote": "foe",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "An enemy."
+    },
+    {
+      "id": "n96",
+      "anchor": "p241",
+      "quote": "yon",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "That one over there."
+    },
+    {
+      "id": "n97",
+      "anchor": "p253",
+      "quote": "cleft",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A split or opening."
+    },
+    {
+      "id": "n98",
+      "anchor": "p256",
+      "quote": "casque",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A helmet."
+    },
+    {
+      "id": "x161",
+      "anchor": "p256",
+      "quote": "cuirass",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A piece of armour protecting the chest and back."
+    },
+    {
+      "id": "n99",
+      "anchor": "p257",
+      "quote": "bulwark",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A defensive wall or a protection."
+    },
+    {
+      "id": "n100",
+      "anchor": "p260",
+      "quote": "whence",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "From where."
+    },
+    {
+      "id": "n101",
+      "anchor": "p262",
+      "quote": "armouries",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Places where weapons are stored."
+    },
+    {
+      "id": "n102",
+      "anchor": "p265",
+      "quote": "yore",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Long ago, in former times."
+    },
+    {
+      "id": "n103",
+      "anchor": "p269",
+      "quote": "arrayed",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Dressed or arranged in order."
+    },
+    {
+      "id": "n104",
+      "anchor": "p272",
+      "quote": "Hark",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Listen!"
+    },
+    {
+      "id": "n105",
+      "anchor": "p273",
+      "quote": "'gainst",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Against."
+    },
+    {
+      "id": "n106",
+      "anchor": "p273",
+      "quote": "din",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A loud, prolonged noise."
+    },
+    {
+      "id": "n107",
+      "anchor": "p277",
+      "quote": "Fain",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Gladly or willingly."
+    },
+    {
+      "id": "n108",
+      "anchor": "p277",
+      "quote": "fray",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A fight or quarrel."
+    },
+    {
+      "id": "n109",
+      "anchor": "p280",
+      "quote": "meseems",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "It seems to me."
+    },
+    {
+      "id": "n110",
+      "anchor": "p281",
+      "quote": "fitful",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Irregular or intermittent."
+    },
+    {
+      "id": "n111",
+      "anchor": "p282",
+      "quote": "ruddy",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Reddish in colour."
+    },
+    {
+      "id": "n112",
+      "anchor": "p287",
+      "quote": "stoutly",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Boldly or firmly."
+    },
+    {
+      "id": "n12",
+      "anchor": "p297",
+      "quote": "Sicily",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The coast of Sicily was famous for mirages. A distant display of unlikely shapes can be explained as an optical effect."
+    },
+    {
+      "id": "n113",
+      "anchor": "p297",
+      "quote": "abound",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Be plentiful or present in large numbers."
+    },
+    {
+      "id": "n114",
+      "anchor": "p302",
+      "quote": "fro",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Back, as in “to and fro.”."
+    },
+    {
+      "id": "n115",
+      "anchor": "p309",
+      "quote": "flamelet",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A small flame."
+    },
+    {
+      "id": "n116",
+      "anchor": "p309",
+      "quote": "flit",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Move lightly and quickly."
+    },
+    {
+      "id": "n06",
+      "anchor": "p314",
+      "quote": "Twins",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Castor and Pollux, protectors of sailors. The paired lights now called St Elmo’s fire were associated with their presence."
+    },
+    {
+      "id": "n117",
+      "anchor": "p323",
+      "quote": "doth",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Does."
+    },
+    {
+      "id": "n118",
+      "anchor": "p326",
+      "quote": "art",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Are, with “thou.”"
+    },
+    {
+      "id": "n119",
+      "anchor": "p340",
+      "quote": "methinks",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "It seems to me."
+    },
+    {
+      "id": "n120",
+      "anchor": "p341",
+      "quote": "anon",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Soon or presently."
+    },
+    {
+      "id": "x162",
+      "anchor": "p346",
+      "quote": "augurs",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "People who interpret omens, or signs of a future event."
+    },
+    {
+      "id": "n121",
+      "anchor": "p354",
+      "quote": "Rend",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Tear or torn apart. Rent can also mean payment for use of property."
+    },
+    {
+      "id": "n122",
+      "anchor": "p357",
+      "quote": "rent",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Tear or torn apart. Rent can also mean payment for use of property."
+    },
+    {
+      "id": "n123",
+      "anchor": "p361",
+      "quote": "portend",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Give a sign of something to come."
+    },
+    {
+      "id": "n124",
+      "anchor": "p370",
+      "quote": "dire",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Terrible or fearful."
+    },
+    {
+      "id": "n125",
+      "anchor": "p371",
+      "quote": "phalanx",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A tightly ordered group of soldiers."
+    },
+    {
+      "id": "n126",
+      "anchor": "p376",
+      "quote": "fray",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A fight or quarrel."
+    },
+    {
+      "id": "n127",
+      "anchor": "p381",
+      "quote": "amiss",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Wrong, out of order or mistaken."
+    },
+    {
+      "id": "n128",
+      "anchor": "p383",
+      "quote": "foe",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "An enemy."
+    },
+    {
+      "id": "n129",
+      "anchor": "p386",
+      "quote": "foe",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "An enemy."
+    },
+    {
+      "id": "n130",
+      "anchor": "p387",
+      "quote": "belike",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Probably or perhaps."
+    },
+    {
+      "id": "x163",
+      "anchor": "p390",
+      "quote": "sleights",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Clever tricks, especially those involving quick movements of the hands."
+    },
+    {
+      "id": "n07",
+      "anchor": "p393",
+      "quote": "ravens",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The two birds at the devil’s ears recall Odin’s ravens, Huginn and Muninn, who fly over the world and report what they see."
+    },
+    {
+      "id": "n131",
+      "anchor": "p397",
+      "quote": "presage",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A sign of what is coming, or to foretell."
+    },
+    {
+      "id": "n132",
+      "anchor": "p398",
+      "quote": "Hither",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "To this place."
+    },
+    {
+      "id": "n133",
+      "anchor": "p398",
+      "quote": "swarthy",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Dark in complexion."
+    },
+    {
+      "id": "n134",
+      "anchor": "p404",
+      "quote": "sage",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A wise person, often Virgil in this poem."
+    },
+    {
+      "id": "n135",
+      "anchor": "p411",
+      "quote": "pigeon-post",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A system of sending messages by homing pigeon."
+    },
+    {
+      "id": "n136",
+      "anchor": "p414",
+      "quote": "pinch",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Squeeze or steal, or a difficult situation."
+    },
+    {
+      "id": "n137",
+      "anchor": "p422",
+      "quote": "'Tis",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "It is."
+    },
+    {
+      "id": "n138",
+      "anchor": "p432",
+      "quote": "counsel",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Advice or a consultation."
+    },
+    {
+      "id": "n139",
+      "anchor": "p439",
+      "quote": "Perchance",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Perhaps."
+    },
+    {
+      "id": "n140",
+      "anchor": "p446",
+      "quote": "betide",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Happen to."
+    },
+    {
+      "id": "n141",
+      "anchor": "p456",
+      "quote": "apt",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Suitable, inclined or quick to learn."
+    },
+    {
+      "id": "n08",
+      "anchor": "p457",
+      "quote": "Undines",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Water spirits in Renaissance elemental lore. The earlier spell in Faust’s study named one of them."
+    },
+    {
       "id": "n04",
       "anchor": "p458",
       "quote": "semblance of a flood",
@@ -40,6 +1420,236 @@
       "confidence": "certain",
       "spoiler": false,
       "note": "The spirits need only make the enemy believe water is coming. The opposing armies can look at the same stretch of ground and see different things."
+    },
+    {
+      "id": "n142",
+      "anchor": "p458",
+      "quote": "entreat",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Ask earnestly or an urgent plea."
+    },
+    {
+      "id": "n143",
+      "anchor": "p469",
+      "quote": "Yon",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "That one over there."
+    },
+    {
+      "id": "n144",
+      "anchor": "p474",
+      "quote": "Brook",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A small stream, or to tolerate."
+    },
+    {
+      "id": "n145",
+      "anchor": "p474",
+      "quote": "brook",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A small stream, or to tolerate."
+    },
+    {
+      "id": "n146",
+      "anchor": "p474",
+      "quote": "headlong",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Head first or recklessly."
+    },
+    {
+      "id": "n147",
+      "anchor": "p486",
+      "quote": "hap",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Chance, luck or an occurrence."
+    },
+    {
+      "id": "n148",
+      "anchor": "p487",
+      "quote": "headlong",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Head first or recklessly."
+    },
+    {
+      "id": "n149",
+      "anchor": "p491",
+      "quote": "rout",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A panicked retreat or a decisive defeat."
+    },
+    {
+      "id": "n150",
+      "anchor": "p504",
+      "quote": "brushwood",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Small branches or low, tangled shrubs."
+    },
+    {
+      "id": "n151",
+      "anchor": "p506",
+      "quote": "ween",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Think or suppose."
+    },
+    {
+      "id": "n152",
+      "anchor": "p510",
+      "quote": "foe",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "An enemy."
+    },
+    {
+      "id": "n153",
+      "anchor": "p520",
+      "quote": "discordant",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Conflict or lack of harmony."
+    },
+    {
+      "id": "x164",
+      "anchor": "p525",
+      "quote": "cuirass",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A piece of armour protecting the chest and back."
+    },
+    {
+      "id": "n09",
+      "anchor": "p526",
+      "quote": "Guelphs",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Medieval supporters of the papacy in Italian political struggles. Their quarrel with the Ghibellines supplies a model for renewed civil conflict."
+    },
+    {
+      "id": "n10",
+      "anchor": "p526",
+      "quote": "Ghibellines",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Partisans of the Holy Roman Emperor in opposition to the Guelphs."
+    },
+    {
+      "id": "n154",
+      "anchor": "p527",
+      "quote": "tilt",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A jousting contest, a thrust or a slope."
+    },
+    {
+      "id": "n155",
+      "anchor": "p528",
+      "quote": "rancour",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Deep, lasting bitterness."
+    },
+    {
+      "id": "n156",
+      "anchor": "p529",
+      "quote": "implacable",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Impossible to appease."
+    },
+    {
+      "id": "n157",
+      "anchor": "p530",
+      "quote": "tumult",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A noisy disturbance."
+    },
+    {
+      "id": "n158",
+      "anchor": "p531",
+      "quote": "fête",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A festival or celebration."
+    },
+    {
+      "id": "n159",
+      "anchor": "p533",
+      "quote": "throe",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A severe spasm of pain or a struggle."
+    },
+    {
+      "id": "n160",
+      "anchor": "p536",
+      "quote": "vale",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A valley."
+    },
+    {
+      "id": "n161",
+      "anchor": "p537",
+      "quote": "tumult",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A noisy disturbance."
     }
   ],
   "commentary": {},

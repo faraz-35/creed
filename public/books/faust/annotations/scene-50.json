@@ -2,6 +2,36 @@
   "chapter": "scene-50.json",
   "annotations": [
     {
+      "id": "n03",
+      "anchor": "p8",
+      "quote": "fain",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Gladly or willingly."
+    },
+    {
+      "id": "n04",
+      "anchor": "p11",
+      "quote": "Ay",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Yes or indeed."
+    },
+    {
+      "id": "n05",
+      "anchor": "p18",
+      "quote": "herald",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "An official who makes public announcements."
+    },
+    {
       "id": "n01",
       "anchor": "p29",
       "quote": "Human victims",
@@ -12,6 +42,26 @@
       "note": "Baucis heard cries at night and saw the finished works in the morning. Her account of the human cost is a suspicion voiced by a witness with a limited view."
     },
     {
+      "id": "n06",
+      "anchor": "p30",
+      "quote": "borne",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Carried or endured."
+    },
+    {
+      "id": "n07",
+      "anchor": "p32",
+      "quote": "'Twas",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "It was."
+    },
+    {
       "id": "n02",
       "anchor": "p32",
       "quote": "canal",
@@ -20,6 +70,36 @@
       "confidence": "certain",
       "spoiler": false,
       "note": "The channel brings ships inland across ground that used to be underwater. The sea has been driven back and given a new route in."
+    },
+    {
+      "id": "n08",
+      "anchor": "p32",
+      "quote": "morn",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Morning or the following day."
+    },
+    {
+      "id": "n09",
+      "anchor": "p34",
+      "quote": "cot",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A small cottage or a simple bed."
+    },
+    {
+      "id": "n10",
+      "anchor": "p41",
+      "quote": "knoll",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A small rounded hill."
     }
   ],
   "commentary": {},

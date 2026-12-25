@@ -2,6 +2,16 @@
   "chapter": "scene-26.json",
   "annotations": [
     {
+      "id": "n05",
+      "anchor": "p3",
+      "quote": "fro",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Back, as in “to and fro.”."
+    },
+    {
       "id": "n01",
       "anchor": "p3",
       "quote": "immured",
@@ -22,6 +32,76 @@
       "note": "A person accused or convicted of wrongdoing."
     },
     {
+      "id": "n06",
+      "anchor": "p3",
+      "quote": "thou",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "You, addressing one person."
+    },
+    {
+      "id": "n07",
+      "anchor": "p3",
+      "quote": "hast",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Have, with “thou.”"
+    },
+    {
+      "id": "n08",
+      "anchor": "p3",
+      "quote": "Ay",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Yes or indeed."
+    },
+    {
+      "id": "n09",
+      "anchor": "p3",
+      "quote": "thy",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Your, addressing one person."
+    },
+    {
+      "id": "n10",
+      "anchor": "p3",
+      "quote": "irremediable",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Impossible to put right."
+    },
+    {
+      "id": "n11",
+      "anchor": "p3",
+      "quote": "wert",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Were, with “thou.”"
+    },
+    {
+      "id": "n12",
+      "anchor": "p3",
+      "quote": "vapid",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Dull or lacking spirit."
+    },
+    {
       "id": "n03",
       "anchor": "p5",
       "quote": "She is not the first",
@@ -32,6 +112,156 @@
       "note": "Mephistopheles offers frequency as a reason to feel less. Faust hears the much more terrible implication that this has happened to others."
     },
     {
+      "id": "n13",
+      "anchor": "p7",
+      "quote": "semblance",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "An outward appearance or likeness."
+    },
+    {
+      "id": "n14",
+      "anchor": "p7",
+      "quote": "gambol",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Skip or play about."
+    },
+    {
+      "id": "n15",
+      "anchor": "p7",
+      "quote": "wayfarer",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A traveller on foot."
+    },
+    {
+      "id": "n16",
+      "anchor": "p7",
+      "quote": "spurn",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Reject contemptuously."
+    },
+    {
+      "id": "n17",
+      "anchor": "p7",
+      "quote": "accursèd",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Cursed or condemned."
+    },
+    {
+      "id": "n18",
+      "anchor": "p7",
+      "quote": "grinnest",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Grin."
+    },
+    {
+      "id": "n19",
+      "anchor": "p9",
+      "quote": "fellowship",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Companionship or a group with a shared purpose."
+    },
+    {
+      "id": "n20",
+      "anchor": "p11",
+      "quote": "Gnash",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Grind the teeth together."
+    },
+    {
+      "id": "n21",
+      "anchor": "p11",
+      "quote": "sublime",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Exalted or awe-inspiring."
+    },
+    {
+      "id": "n22",
+      "anchor": "p11",
+      "quote": "didst",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Did, with “thou.”."
+    },
+    {
+      "id": "n23",
+      "anchor": "p11",
+      "quote": "deign",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Consent to do something considered beneath one’s dignity."
+    },
+    {
+      "id": "n24",
+      "anchor": "p11",
+      "quote": "knowest",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Know."
+    },
+    {
+      "id": "n25",
+      "anchor": "p11",
+      "quote": "yoke-fellow",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A companion who shares a burden or task."
+    },
+    {
+      "id": "n26",
+      "anchor": "p15",
+      "quote": "thee",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "You, as the object of a verb or preposition."
+    },
+    {
+      "id": "n27",
+      "anchor": "p15",
+      "quote": "smite",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Strike hard."
+    },
+    {
       "id": "n04",
       "anchor": "p17",
       "quote": "Who caused her ruin",
@@ -40,6 +270,46 @@
       "confidence": "certain",
       "spoiler": false,
       "note": "The devil separates the power to open a prison from responsibility for the actions that brought someone there. The scene has dropped the verse forms of the preceding revel."
+    },
+    {
+      "id": "n28",
+      "anchor": "p19",
+      "quote": "Wouldst",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Would, with “thou.”."
+    },
+    {
+      "id": "n29",
+      "anchor": "p19",
+      "quote": "'Tis",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "It is."
+    },
+    {
+      "id": "n30",
+      "anchor": "p19",
+      "quote": "tyrant",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "An oppressive ruler."
+    },
+    {
+      "id": "n31",
+      "anchor": "p25",
+      "quote": "thither",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "To that place."
     }
   ],
   "commentary": {},

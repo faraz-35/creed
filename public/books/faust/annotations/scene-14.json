@@ -2,6 +2,36 @@
   "chapter": "scene-14.json",
   "annotations": [
     {
+      "id": "n06",
+      "anchor": "p6",
+      "quote": "quarry",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A place where stone is cut, or the object of a hunt."
+    },
+    {
+      "id": "n07",
+      "anchor": "p19",
+      "quote": "depone",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Give evidence under oath."
+    },
+    {
+      "id": "n05",
+      "anchor": "p21",
+      "quote": "Padua",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The Italian city where Mephistopheles claims that Martha’s husband is buried. Faust is asked to swear to a place he has never visited."
+    },
+    {
       "id": "n01",
       "anchor": "p26",
       "quote": "Sancta simplicitas",
@@ -10,6 +40,16 @@
       "confidence": "certain",
       "spoiler": false,
       "note": "Latin for “holy simplicity!” An ironic exclamation at someone’s innocence or naïveté."
+    },
+    {
+      "id": "n08",
+      "anchor": "p33",
+      "quote": "borne",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Carried or endured."
     },
     {
       "id": "n02",
@@ -22,6 +62,96 @@
       "note": "Faust objects to swearing to a death he did not see. Mephistopheles asks how much first-hand knowledge supported his confident lectures about the universe."
     },
     {
+      "id": "n09",
+      "anchor": "p35",
+      "quote": "therein",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "In it or in that place."
+    },
+    {
+      "id": "n10",
+      "anchor": "p37",
+      "quote": "Ay",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Yes or indeed."
+    },
+    {
+      "id": "n04",
+      "anchor": "p41",
+      "quote": "Herr",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "German for Mr or sir, a title of respect."
+    },
+    {
+      "id": "n11",
+      "anchor": "p43",
+      "quote": "sophist",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A teacher or clever debater, often accused of using deceptive reasoning."
+    },
+    {
+      "id": "n12",
+      "anchor": "p43",
+      "quote": "thou",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "You, addressing one person."
+    },
+    {
+      "id": "n13",
+      "anchor": "p43",
+      "quote": "wilt",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Will, with “thou.”"
+    },
+    {
+      "id": "n14",
+      "anchor": "p44",
+      "quote": "sophist",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A teacher or clever debater, often accused of using deceptive reasoning."
+    },
+    {
+      "id": "n15",
+      "anchor": "p48",
+      "quote": "To-morrow",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Tomorrow."
+    },
+    {
+      "id": "n16",
+      "anchor": "p49",
+      "quote": "beguile",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Charm or deceive."
+    },
+    {
       "id": "n03",
       "anchor": "p56",
       "quote": "eternal truth and love",
@@ -30,6 +160,56 @@
       "confidence": "certain",
       "spoiler": false,
       "note": "A promise of endless love is another statement about something Faust has no means of verifying. The devil makes courtship sound like testimony under oath."
+    },
+    {
+      "id": "n17",
+      "anchor": "p60",
+      "quote": "fiend",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A demon or evil spirit."
+    },
+    {
+      "id": "n18",
+      "anchor": "p73",
+      "quote": "fiend",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A demon or evil spirit."
+    },
+    {
+      "id": "n19",
+      "anchor": "p73",
+      "quote": "infernal",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Belonging to hell, or devilish."
+    },
+    {
+      "id": "n20",
+      "anchor": "p79",
+      "quote": "babblement",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Empty or confused chatter."
+    },
+    {
+      "id": "n21",
+      "anchor": "p80",
+      "quote": "art",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Are, with “thou.”"
     }
   ],
   "commentary": {},

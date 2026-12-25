@@ -22,14 +22,24 @@
       "note": "Latin for “Mother of Sorrows,” the Virgin Mary grieving for her crucified son. Margaret brings flowers to an image of a mother who knows suffering."
     },
     {
-      "id": "n03",
-      "anchor": "p9",
-      "quote": "sword",
+      "id": "n06",
+      "anchor": "p4",
+      "quote": "thou",
       "placement": "inline",
-      "type": "allusion",
+      "type": "vocab",
       "confidence": "certain",
       "spoiler": false,
-      "note": "In Luke 2:35 Simeon tells Mary a sword will pierce her own soul. Images of the sorrowing Virgin often make that wound visible."
+      "note": "You, addressing one person."
+    },
+    {
+      "id": "n07",
+      "anchor": "p5",
+      "quote": "borest",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Bore."
     },
     {
       "id": "n04",
@@ -40,6 +50,156 @@
       "confidence": "certain",
       "spoiler": false,
       "note": "Gentle and compassionate. Margaret asks for a merciful look."
+    },
+    {
+      "id": "n08",
+      "anchor": "p8",
+      "quote": "Thy",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Your, addressing one person."
+    },
+    {
+      "id": "n05",
+      "anchor": "p8",
+      "quote": "Son",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Jesus. The image shows Mary looking on at the death of her son, a scene of grief Margaret can address in prayer."
+    },
+    {
+      "id": "n03",
+      "anchor": "p9",
+      "quote": "sword",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "In Luke 2:35 Simeon tells Mary a sword will pierce her own soul. Images of the sorrowing Virgin often make that wound visible."
+    },
+    {
+      "id": "n09",
+      "anchor": "p9",
+      "quote": "thine",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Your or yours, addressing one person."
+    },
+    {
+      "id": "n10",
+      "anchor": "p10",
+      "quote": "gazest",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Gaze."
+    },
+    {
+      "id": "n11",
+      "anchor": "p11",
+      "quote": "upraisest",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Raise up."
+    },
+    {
+      "id": "n12",
+      "anchor": "p18",
+      "quote": "knowest",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Know."
+    },
+    {
+      "id": "n13",
+      "anchor": "p19",
+      "quote": "wheresoe'er",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Wherever."
+    },
+    {
+      "id": "n14",
+      "anchor": "p21",
+      "quote": "bosom",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Chest or heart."
+    },
+    {
+      "id": "n15",
+      "anchor": "p27",
+      "quote": "morn",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Morning or the following day."
+    },
+    {
+      "id": "n16",
+      "anchor": "p28",
+      "quote": "thee",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "You, as the object of a verb or preposition."
+    },
+    {
+      "id": "n17",
+      "anchor": "p31",
+      "quote": "woebegone",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Sorrowful or miserable."
+    },
+    {
+      "id": "n18",
+      "anchor": "p37",
+      "quote": "borest",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Bore."
+    },
+    {
+      "id": "n19",
+      "anchor": "p38",
+      "quote": "countenance",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Face or expression. As a verb, allow."
+    },
+    {
+      "id": "n20",
+      "anchor": "p38",
+      "quote": "benign",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Kind, gracious or benevolent."
     }
   ],
   "commentary": {},

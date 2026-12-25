@@ -2,6 +2,26 @@
   "chapter": "scene-52.json",
   "annotations": [
     {
+      "id": "n05",
+      "anchor": "p16",
+      "quote": "whate'er",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Whatever."
+    },
+    {
+      "id": "n06",
+      "anchor": "p17",
+      "quote": "Ye",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "You, originally plural."
+    },
+    {
       "id": "n01",
       "anchor": "p24",
       "quote": "Fire-flakes",
@@ -10,6 +30,166 @@
       "confidence": "certain",
       "spoiler": false,
       "note": "The watchman can pick out individual sparks in the dark. His gift forces him to follow the destruction of a place he loves in detail."
+    },
+    {
+      "id": "n07",
+      "anchor": "p28",
+      "quote": "cot",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A small cottage or a simple bed."
+    },
+    {
+      "id": "n08",
+      "anchor": "p31",
+      "quote": "succour",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Aid or relief in distress."
+    },
+    {
+      "id": "n09",
+      "anchor": "p33",
+      "quote": "Erst",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Formerly or previously."
+    },
+    {
+      "id": "n10",
+      "anchor": "p35",
+      "quote": "dire",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Terrible or fearful."
+    },
+    {
+      "id": "x31",
+      "anchor": "p39",
+      "quote": "'Scape",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Escape."
+    },
+    {
+      "id": "n11",
+      "anchor": "p39",
+      "quote": "yon",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "That one over there."
+    },
+    {
+      "id": "n12",
+      "anchor": "p41",
+      "quote": "'Twixt",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Between."
+    },
+    {
+      "id": "n13",
+      "anchor": "p42",
+      "quote": "boughs",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A large tree branch."
+    },
+    {
+      "id": "n14",
+      "anchor": "p53",
+      "quote": "erewhile",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A little while ago."
+    },
+    {
+      "id": "n15",
+      "anchor": "p54",
+      "quote": "hath",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Has."
+    },
+    {
+      "id": "n16",
+      "anchor": "p57",
+      "quote": "Aloft",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Up in the air or high above."
+    },
+    {
+      "id": "n17",
+      "anchor": "p59",
+      "quote": "warder",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A guard or watchman."
+    },
+    {
+      "id": "n18",
+      "anchor": "p61",
+      "quote": "linden",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A lime tree, valued for its fragrant flowers and shade."
+    },
+    {
+      "id": "n19",
+      "anchor": "p67",
+      "quote": "beholding",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Saw, see or look at."
+    },
+    {
+      "id": "n20",
+      "anchor": "p70",
+      "quote": "hie",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Hurry or hasten."
+    },
+    {
+      "id": "n21",
+      "anchor": "p71",
+      "quote": "awry",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Crooked or off course."
     },
     {
       "id": "n02",
@@ -22,6 +202,46 @@
       "note": "The visitor who came to give thanks for his rescue is still at the cottage."
     },
     {
+      "id": "n22",
+      "anchor": "p86",
+      "quote": "scrimmage",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A confused fight or scuffle."
+    },
+    {
+      "id": "n23",
+      "anchor": "p88",
+      "quote": "thatch",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Straw or reeds used to cover a roof."
+    },
+    {
+      "id": "n24",
+      "anchor": "p88",
+      "quote": "'Tis",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "It is."
+    },
+    {
+      "id": "n25",
+      "anchor": "p89",
+      "quote": "pyre",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A pile of wood for burning a body."
+    },
+    {
       "id": "n03",
       "anchor": "p92",
       "quote": "exchange",
@@ -32,6 +252,56 @@
       "note": "Faust had another dwelling in mind for the couple. The companions treated the demand to remove them as permission to use force."
     },
     {
+      "id": "n26",
+      "anchor": "p94",
+      "quote": "mong",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Among."
+    },
+    {
+      "id": "n27",
+      "anchor": "p98",
+      "quote": "befall",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Happen to someone."
+    },
+    {
+      "id": "n28",
+      "anchor": "p100",
+      "quote": "Exeunt",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Latin stage direction meaning “they leave.”."
+    },
+    {
+      "id": "n29",
+      "anchor": "p102",
+      "quote": "sheen",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A soft shine."
+    },
+    {
+      "id": "n30",
+      "anchor": "p103",
+      "quote": "smoulder",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Burn slowly without a flame."
+    },
+    {
       "id": "n04",
       "anchor": "p105",
       "quote": "smoke",
@@ -40,6 +310,16 @@
       "confidence": "certain",
       "spoiler": false,
       "note": "The drifting smoke joins the visible fire below to what Faust begins to see approaching his own house."
+    },
+    {
+      "id": "n31",
+      "anchor": "p106",
+      "quote": "hest",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "An order or command."
     }
   ],
   "commentary": {},

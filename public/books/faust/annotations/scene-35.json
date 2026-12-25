@@ -2,6 +2,336 @@
   "chapter": "scene-35.json",
   "annotations": [
     {
+      "id": "n09",
+      "anchor": "p2",
+      "quote": "HERALD",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The court official who announces the coming spectacle and keeps the audience in order."
+    },
+    {
+      "id": "n10",
+      "anchor": "p3",
+      "quote": "vocation",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A calling or occupation."
+    },
+    {
+      "id": "n11",
+      "anchor": "p9",
+      "quote": "behold",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Look at or see."
+    },
+    {
+      "id": "n12",
+      "anchor": "p12",
+      "quote": "throng",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A crowd or to crowd around."
+    },
+    {
+      "id": "n13",
+      "anchor": "p20",
+      "quote": "liege",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A lord to whom loyalty is owed."
+    },
+    {
+      "id": "n14",
+      "anchor": "p20",
+      "quote": "Ye",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "You, originally plural."
+    },
+    {
+      "id": "n15",
+      "anchor": "p22",
+      "quote": "'twere",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "It were or it would be."
+    },
+    {
+      "id": "n16",
+      "anchor": "p26",
+      "quote": "proscenium",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The front of the stage, near the audience."
+    },
+    {
+      "id": "n17",
+      "anchor": "p32",
+      "quote": "Thou",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "You, addressing one person."
+    },
+    {
+      "id": "n18",
+      "anchor": "p32",
+      "quote": "canst",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Can, with “thou.”."
+    },
+    {
+      "id": "n19",
+      "anchor": "p33",
+      "quote": "wilt",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Will, with “thou.”"
+    },
+    {
+      "id": "n20",
+      "anchor": "p35",
+      "quote": "sleight",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Skill or dexterity, especially in a trick."
+    },
+    {
+      "id": "n05",
+      "anchor": "p37",
+      "quote": "Atlas",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The Titan condemned to support the heavens. The temple columns carry their stone burden as he carried the sky."
+    },
+    {
+      "id": "n21",
+      "anchor": "p37",
+      "quote": "erewhile",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A little while ago."
+    },
+    {
+      "id": "n22",
+      "anchor": "p37",
+      "quote": "upbore",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Held or carried up."
+    },
+    {
+      "id": "n23",
+      "anchor": "p43",
+      "quote": "'Tis",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "It is."
+    },
+    {
+      "id": "n24",
+      "anchor": "p44",
+      "quote": "unwieldy",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Difficult to handle because of size or shape."
+    },
+    {
+      "id": "n25",
+      "anchor": "p46",
+      "quote": "nought",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Nothing."
+    },
+    {
+      "id": "n26",
+      "anchor": "p47",
+      "quote": "fraught",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Filled or laden with something."
+    },
+    {
+      "id": "n27",
+      "anchor": "p55",
+      "quote": "credulity",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Readiness to believe things too easily."
+    },
+    {
+      "id": "n28",
+      "anchor": "p56",
+      "quote": "proscenium",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The front of the stage, near the audience."
+    },
+    {
+      "id": "n29",
+      "anchor": "p60",
+      "quote": "incense",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Fragrant material burned in worship, or to anger."
+    },
+    {
+      "id": "n30",
+      "anchor": "p62",
+      "quote": "pageant",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "An elaborate public spectacle or procession."
+    },
+    {
+      "id": "n08",
+      "anchor": "p65",
+      "quote": "Mothers",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The mysterious powers to whom Faust went in the dark gallery. The invocation addresses them as custodians of forms."
+    },
+    {
+      "id": "n31",
+      "anchor": "p67",
+      "quote": "communion",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Intimate fellowship or the Christian rite of sharing bread and wine."
+    },
+    {
+      "id": "n32",
+      "anchor": "p68",
+      "quote": "rife",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Widespread or abundant."
+    },
+    {
+      "id": "n33",
+      "anchor": "p69",
+      "quote": "yore",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Long ago, in former times."
+    },
+    {
+      "id": "n34",
+      "anchor": "p70",
+      "quote": "'twill",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "It will."
+    },
+    {
+      "id": "n35",
+      "anchor": "p71",
+      "quote": "apportion",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Divide into shares."
+    },
+    {
+      "id": "n36",
+      "anchor": "p72",
+      "quote": "'Twixt",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Between."
+    },
+    {
+      "id": "n37",
+      "anchor": "p73",
+      "quote": "borne",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Carried or endured."
+    },
+    {
+      "id": "n38",
+      "anchor": "p75",
+      "quote": "doth",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Does."
+    },
+    {
+      "id": "n39",
+      "anchor": "p75",
+      "quote": "profuse",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Abundant or lavish."
+    },
+    {
       "id": "n01",
       "anchor": "p78",
       "quote": "golden key",
@@ -12,6 +342,436 @@
       "note": "The object that guided Faust in solitude now operates in full view of a court audience. Its first effect is theatrical smoke."
     },
     {
+      "id": "x88",
+      "anchor": "p78",
+      "quote": "lays",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Poems or songs, especially short narrative poems."
+    },
+    {
+      "id": "n40",
+      "anchor": "p79",
+      "quote": "dusky",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Dim or dark in colour."
+    },
+    {
+      "id": "n41",
+      "anchor": "p83",
+      "quote": "Hark",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Listen!"
+    },
+    {
+      "id": "n42",
+      "anchor": "p84",
+      "quote": "aërial",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Of the air or suspended in it."
+    },
+    {
+      "id": "n43",
+      "anchor": "p86",
+      "quote": "triglyph",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A carved block with vertical grooves in the frieze of a Doric temple."
+    },
+    {
+      "id": "n44",
+      "anchor": "p100",
+      "quote": "chalice",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A drinking cup, often used in religious ceremonies."
+    },
+    {
+      "id": "n45",
+      "anchor": "p100",
+      "quote": "fain",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Gladly or willingly."
+    },
+    {
+      "id": "n46",
+      "anchor": "p110",
+      "quote": "clad",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Dressed or covered."
+    },
+    {
+      "id": "n47",
+      "anchor": "p116",
+      "quote": "o'er",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Over."
+    },
+    {
+      "id": "n48",
+      "anchor": "p117",
+      "quote": "CHAMBERLAIN",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A court official responsible for a ruler’s household or private rooms."
+    },
+    {
+      "id": "n49",
+      "anchor": "p118",
+      "quote": "Fie",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "An exclamation of disgust or disapproval."
+    },
+    {
+      "id": "n50",
+      "anchor": "p121",
+      "quote": "CHAMBERLAIN",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A court official responsible for a ruler’s household or private rooms."
+    },
+    {
+      "id": "n51",
+      "anchor": "p125",
+      "quote": "CHAMBERLAIN",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A court official responsible for a ruler’s household or private rooms."
+    },
+    {
+      "id": "n52",
+      "anchor": "p128",
+      "quote": "slumber",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Sleep."
+    },
+    {
+      "id": "n53",
+      "anchor": "p129",
+      "quote": "CHAMBERLAIN",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A court official responsible for a ruler’s household or private rooms."
+    },
+    {
+      "id": "n54",
+      "anchor": "p133",
+      "quote": "incense",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Fragrant material burned in worship, or to anger."
+    },
+    {
+      "id": "n55",
+      "anchor": "p136",
+      "quote": "forsooth",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Indeed or in truth."
+    },
+    {
+      "id": "n56",
+      "anchor": "p140",
+      "quote": "ambrosia",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The food of the gods in Greek myth."
+    },
+    {
+      "id": "n57",
+      "anchor": "p144",
+      "quote": "Soh",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A call to attract attention or urge someone on."
+    },
+    {
+      "id": "n58",
+      "anchor": "p147",
+      "quote": "avow",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Declare openly or an open admission."
+    },
+    {
+      "id": "n59",
+      "anchor": "p150",
+      "quote": "yore",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Long ago, in former times."
+    },
+    {
+      "id": "n60",
+      "anchor": "p151",
+      "quote": "thenceforth",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "From that time onward."
+    },
+    {
+      "id": "n61",
+      "anchor": "p154",
+      "quote": "trancèd",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A state of absorption or apparent unconsciousness."
+    },
+    {
+      "id": "n62",
+      "anchor": "p156",
+      "quote": "hath",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Has."
+    },
+    {
+      "id": "n63",
+      "anchor": "p160",
+      "quote": "palsy",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Paralysis or uncontrolled trembling."
+    },
+    {
+      "id": "n64",
+      "anchor": "p160",
+      "quote": "blight",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Damage or spoil, especially the growth of plants."
+    },
+    {
+      "id": "n65",
+      "anchor": "p160",
+      "quote": "benumb",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Make numb or dull the senses."
+    },
+    {
+      "id": "n66",
+      "anchor": "p161",
+      "quote": "e'er",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Ever."
+    },
+    {
+      "id": "n67",
+      "anchor": "p161",
+      "quote": "thine",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Your or yours, addressing one person."
+    },
+    {
+      "id": "n68",
+      "anchor": "p164",
+      "quote": "thy",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Your, addressing one person."
+    },
+    {
+      "id": "n69",
+      "anchor": "p165",
+      "quote": "thee",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "You, as the object of a verb or preposition."
+    },
+    {
+      "id": "n70",
+      "anchor": "p166",
+      "quote": "Pent",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Shut in or confined."
+    },
+    {
+      "id": "n71",
+      "anchor": "p174",
+      "quote": "DIPLOMATIST",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A diplomat."
+    },
+    {
+      "id": "n72",
+      "anchor": "p176",
+      "quote": "Methinks",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "It seems to me."
+    },
+    {
+      "id": "n06",
+      "anchor": "p184",
+      "quote": "Endymion",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A beautiful shepherd loved by the moon goddess Selene, here called Luna. She visits him as he sleeps."
+    },
+    {
+      "id": "n07",
+      "anchor": "p184",
+      "quote": "Luna",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The Roman moon goddess. The comparison turns the court’s interest in a beautiful sleeping youth into a mythological scene."
+    },
+    {
+      "id": "n73",
+      "anchor": "p189",
+      "quote": "DUENNA",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "An older woman who supervises a young woman."
+    },
+    {
+      "id": "n74",
+      "anchor": "p192",
+      "quote": "boon",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A favour or blessing."
+    },
+    {
+      "id": "n75",
+      "anchor": "p195",
+      "quote": "whate'er",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Whatever."
+    },
+    {
+      "id": "n76",
+      "anchor": "p213",
+      "quote": "wanton",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Unrestrained, especially in sexual conduct."
+    },
+    {
+      "id": "n77",
+      "anchor": "p213",
+      "quote": "minx",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "An impertinent or flirtatious young woman."
+    },
+    {
+      "id": "n78",
+      "anchor": "p229",
+      "quote": "apt",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Suitable, inclined or quick to learn."
+    },
+    {
+      "id": "n79",
+      "anchor": "p229",
+      "quote": "astray",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Off the right path."
+    },
+    {
       "id": "n02",
       "anchor": "p232",
       "quote": "Troy's graybeards",
@@ -20,6 +780,56 @@
       "confidence": "certain",
       "spoiler": false,
       "note": "In Book III of the Iliad the old men at the Scaean gates see Helen and understand why men would fight so long for her. They still wish she would go home."
+    },
+    {
+      "id": "n80",
+      "anchor": "p234",
+      "quote": "enchanteth",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Enchants."
+    },
+    {
+      "id": "n81",
+      "anchor": "p238",
+      "quote": "stalwart",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Strong, brave or dependable."
+    },
+    {
+      "id": "n82",
+      "anchor": "p241",
+      "quote": "Audacious",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Bold to the point of recklessness."
+    },
+    {
+      "id": "n83",
+      "anchor": "p242",
+      "quote": "darest",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Dare."
+    },
+    {
+      "id": "n84",
+      "anchor": "p247",
+      "quote": "pageant",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "An elaborate public spectacle or procession."
     },
     {
       "id": "n03",
@@ -40,6 +850,46 @@
       "confidence": "certain",
       "spoiler": false,
       "note": "Faust reaches for the instrument that made the vision possible. He wants to intervene in the event he was asked to put on show."
+    },
+    {
+      "id": "n85",
+      "anchor": "p251",
+      "quote": "drear",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Dreary or gloomy."
+    },
+    {
+      "id": "n86",
+      "anchor": "p256",
+      "quote": "afar",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "At or from a distance."
+    },
+    {
+      "id": "n87",
+      "anchor": "p266",
+      "quote": "lo",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Look! Behold!"
+    },
+    {
+      "id": "n88",
+      "anchor": "p273",
+      "quote": "Tumult",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A noisy disturbance."
     }
   ],
   "commentary": {},

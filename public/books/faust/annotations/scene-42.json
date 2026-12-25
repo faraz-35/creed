@@ -2,6 +2,96 @@
   "chapter": "scene-42.json",
   "annotations": [
     {
+      "id": "n30",
+      "anchor": "p1",
+      "quote": "Zenith",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The point directly overhead."
+    },
+    {
+      "id": "n31",
+      "anchor": "p4",
+      "quote": "Thou",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "You, addressing one person."
+    },
+    {
+      "id": "n32",
+      "anchor": "p4",
+      "quote": "erst",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Formerly or previously."
+    },
+    {
+      "id": "n33",
+      "anchor": "p8",
+      "quote": "thy",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Your, addressing one person."
+    },
+    {
+      "id": "n34",
+      "anchor": "p8",
+      "quote": "lave",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Wash or bathe."
+    },
+    {
+      "id": "n35",
+      "anchor": "p10",
+      "quote": "illume",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Light up."
+    },
+    {
+      "id": "n36",
+      "anchor": "p10",
+      "quote": "yon",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "That one over there."
+    },
+    {
+      "id": "n37",
+      "anchor": "p10",
+      "quote": "throng",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A crowd or to crowd around."
+    },
+    {
+      "id": "n38",
+      "anchor": "p12",
+      "quote": "vassals",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A person who owes service to a lord."
+    },
+    {
       "id": "n01",
       "anchor": "p14",
       "quote": "NEREIDS",
@@ -10,6 +100,196 @@
       "confidence": "certain",
       "spoiler": false,
       "note": "Daughters of the sea god Nereus. Tritons, their companions here, are sea creatures with human torsos and fish tails."
+    },
+    {
+      "id": "n39",
+      "anchor": "p17",
+      "quote": "o'er",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Over."
+    },
+    {
+      "id": "n40",
+      "anchor": "p20",
+      "quote": "Fathom",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Understand or make sense of something. As a measure of depth, six feet."
+    },
+    {
+      "id": "n41",
+      "anchor": "p22",
+      "quote": "hither",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "To this place."
+    },
+    {
+      "id": "n42",
+      "anchor": "p23",
+      "quote": "behold",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Look at or see."
+    },
+    {
+      "id": "n43",
+      "anchor": "p25",
+      "quote": "diadem",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A royal crown or headband."
+    },
+    {
+      "id": "n44",
+      "anchor": "p27",
+      "quote": "fruitage",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Fruit or the result of an effort."
+    },
+    {
+      "id": "n45",
+      "anchor": "p28",
+      "quote": "argosies",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Large merchant ships laden with goods."
+    },
+    {
+      "id": "n46",
+      "anchor": "p36",
+      "quote": "ye",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "You, originally plural."
+    },
+    {
+      "id": "n47",
+      "anchor": "p36",
+      "quote": "throng",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A crowd or to crowd around."
+    },
+    {
+      "id": "n48",
+      "anchor": "p37",
+      "quote": "Fain",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Gladly or willingly."
+    },
+    {
+      "id": "n49",
+      "anchor": "p40",
+      "quote": "Ere",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Before."
+    },
+    {
+      "id": "n50",
+      "anchor": "p43",
+      "quote": "needful",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Necessary."
+    },
+    {
+      "id": "n10",
+      "anchor": "p49",
+      "quote": "Samothrace",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "An island in the northern Aegean famous for mystery rites devoted to the Great Gods."
+    },
+    {
+      "id": "n11",
+      "anchor": "p52",
+      "quote": "Cabiri",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Mysterious deities associated with Samothrace and the safety of sailors. Ancient accounts disagree about their number and identities."
+    },
+    {
+      "id": "n51",
+      "anchor": "p54",
+      "quote": "beget",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Bring into existence or father a child."
+    },
+    {
+      "id": "n52",
+      "anchor": "p54",
+      "quote": "alway",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Always."
+    },
+    {
+      "id": "n53",
+      "anchor": "p56",
+      "quote": "Deign",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Consent to do something considered beneath one’s dignity."
+    },
+    {
+      "id": "n54",
+      "anchor": "p58",
+      "quote": "tarry",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Delay or remain."
+    },
+    {
+      "id": "n55",
+      "anchor": "p62",
+      "quote": "Fain",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Gladly or willingly."
     },
     {
       "id": "n02",
@@ -22,44 +302,344 @@
       "note": "The prophetic Old Man of the Sea. His experience of giving sound advice to heroic visitors has left him doubtful about the usefulness of prophecy."
     },
     {
-      "id": "n03",
-      "anchor": "p327",
-      "quote": "TELCHINES OF RHODES",
+      "id": "n56",
+      "anchor": "p63",
+      "quote": "hereabout",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "In this neighbourhood."
+    },
+    {
+      "id": "n57",
+      "anchor": "p64",
+      "quote": "carle",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A fellow or rustic man, often used contemptuously."
+    },
+    {
+      "id": "n58",
+      "anchor": "p66",
+      "quote": "Churl",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A rude or mean person."
+    },
+    {
+      "id": "n59",
+      "anchor": "p68",
+      "quote": "unto",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "To or towards."
+    },
+    {
+      "id": "n60",
+      "anchor": "p69",
+      "quote": "reverence",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Deep respect or honour."
+    },
+    {
+      "id": "n61",
+      "anchor": "p83",
+      "quote": "deemed",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Think or judge."
+    },
+    {
+      "id": "n62",
+      "anchor": "p85",
+      "quote": "thriven",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Grown or prospered."
+    },
+    {
+      "id": "n63",
+      "anchor": "p89",
+      "quote": "thee",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "You, as the object of a verb or preposition."
+    },
+    {
+      "id": "n64",
+      "anchor": "p90",
+      "quote": "sage",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A wise person, often Virgil in this poem."
+    },
+    {
+      "id": "n65",
+      "anchor": "p92",
+      "quote": "Whate'er",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Whatever."
+    },
+    {
+      "id": "n66",
+      "anchor": "p92",
+      "quote": "counsel",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Advice or a consultation."
+    },
+    {
+      "id": "n67",
+      "anchor": "p94",
+      "quote": "Counsel",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Advice or a consultation."
+    },
+    {
+      "id": "n68",
+      "anchor": "p94",
+      "quote": "counsel",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Advice or a consultation."
+    },
+    {
+      "id": "n69",
+      "anchor": "p94",
+      "quote": "e'er",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Ever."
+    },
+    {
+      "id": "n70",
+      "anchor": "p94",
+      "quote": "availed",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Be of use or help."
+    },
+    {
+      "id": "n71",
+      "anchor": "p96",
+      "quote": "Oft",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Often."
+    },
+    {
+      "id": "n24",
+      "anchor": "p98",
+      "quote": "Paris",
       "placement": "inline",
       "type": "allusion",
       "confidence": "certain",
       "spoiler": false,
-      "note": "Legendary smiths and magicians of Rhodes, the island sacred to the sun god Helios. They give their craft a place in the festival of the sea."
+      "note": "The Trojan prince who took Helen from her husband Menelaus. Nereus describes his futile attempt to warn him."
     },
     {
-      "id": "n04",
-      "anchor": "p428",
-      "quote": "PSYLLI AND MARSI",
+      "id": "n72",
+      "anchor": "p100",
+      "quote": "trod",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Stepped or walked on."
+    },
+    {
+      "id": "n73",
+      "anchor": "p102",
+      "quote": "lurid",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Ghastly or unnaturally bright."
+    },
+    {
+      "id": "n25",
+      "anchor": "p104",
+      "quote": "Troy",
       "placement": "inline",
       "type": "allusion",
       "confidence": "certain",
       "spoiler": false,
-      "note": "Ancient writers credited the Psylli of North Africa and the Marsi of Italy with powers over snakes and their venom."
+      "note": "The city destroyed after the Greeks besieged it to recover Helen."
     },
     {
-      "id": "n05",
-      "anchor": "p145",
-      "quote": "Proteus",
+      "id": "n74",
+      "anchor": "p106",
+      "quote": "ribald",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Coarse or indecent."
+    },
+    {
+      "id": "n75",
+      "anchor": "p108",
+      "quote": "fray",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A fight or quarrel."
+    },
+    {
+      "id": "n12",
+      "anchor": "p109",
+      "quote": "Pindus",
       "placement": "inline",
       "type": "allusion",
       "confidence": "certain",
       "spoiler": false,
-      "note": "In Book IV of the Odyssey the sea god changes shape to evade questions. His talent makes him a natural adviser to a being in search of a body."
+      "note": "A mountain range running through mainland Greece."
     },
     {
-      "id": "n06",
-      "anchor": "p386",
-      "quote": "Proteus-dolphin",
+      "id": "n76",
+      "anchor": "p111",
+      "quote": "wiles",
       "placement": "inline",
-      "type": "idea",
+      "type": "vocab",
       "confidence": "certain",
       "spoiler": false,
-      "note": "The philosopher can propose a watery beginning for life. Proteus can actually take Homunculus there on his back."
+      "note": "A trick or cunning scheme."
+    },
+    {
+      "id": "n13",
+      "anchor": "p111",
+      "quote": "Cyclops",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Polyphemus, the one-eyed giant who loved the sea nymph Galatea. Nereus recalls the suitors of his daughters."
+    },
+    {
+      "id": "n77",
+      "anchor": "p114",
+      "quote": "billows",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A large rolling wave."
+    },
+    {
+      "id": "n78",
+      "anchor": "p117",
+      "quote": "sage",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A wise person, often Virgil in this poem."
+    },
+    {
+      "id": "n79",
+      "anchor": "p117",
+      "quote": "fraught",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Filled or laden with something."
+    },
+    {
+      "id": "n80",
+      "anchor": "p121",
+      "quote": "boon",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A favour or blessing."
+    },
+    {
+      "id": "n81",
+      "anchor": "p125",
+      "quote": "'tis",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "It is."
+    },
+    {
+      "id": "n14",
+      "anchor": "p128",
+      "quote": "Dorides",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Daughters of Doris, the sea goddess married to Nereus. The name identifies the sea nymphs through their mother."
+    },
+    {
+      "id": "n20",
+      "anchor": "p132",
+      "quote": "Neptune",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Roman counterpart of Poseidon, god of the sea. His three-pronged trident is the emblem of his power."
+    },
+    {
+      "id": "n82",
+      "anchor": "p132",
+      "quote": "steeds",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A horse for riding."
+    },
+    {
+      "id": "n83",
+      "anchor": "p135",
+      "quote": "'Mid",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "In the middle of."
     },
     {
       "id": "n07",
@@ -72,6 +652,966 @@
       "note": "One of the Nereids, famous in ancient poetry for the love she inspired in the Cyclops Polyphemus. Here she rides over the water in a shell."
     },
     {
+      "id": "n15",
+      "anchor": "p137",
+      "quote": "Paphos",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A town in Cyprus sacred to Aphrodite. The sea spirits have transferred their celebration of beauty to Galatea."
+    },
+    {
+      "id": "n16",
+      "anchor": "p138",
+      "quote": "Aphrodite",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The Greek goddess of love, called Venus by the Romans. In Hesiod she rises from the sea foam."
+    },
+    {
+      "id": "n05",
+      "anchor": "p145",
+      "quote": "Proteus",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "In Book IV of the Odyssey the sea god changes shape to evade questions. His talent makes him a natural adviser to a being in search of a body."
+    },
+    {
+      "id": "n84",
+      "anchor": "p147",
+      "quote": "yonder",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Over there."
+    },
+    {
+      "id": "n85",
+      "anchor": "p161",
+      "quote": "billowy",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Rising and falling in waves."
+    },
+    {
+      "id": "n17",
+      "anchor": "p172",
+      "quote": "Chelone's",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Chelone means tortoise in Greek. The image is of a huge shell carrying the mysterious gods."
+    },
+    {
+      "id": "n86",
+      "anchor": "p180",
+      "quote": "reverence",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Deep respect or honour."
+    },
+    {
+      "id": "n87",
+      "anchor": "p181",
+      "quote": "primal",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Original or belonging to the earliest ages."
+    },
+    {
+      "id": "n88",
+      "anchor": "p181",
+      "quote": "eld",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Old age or ancient times."
+    },
+    {
+      "id": "n89",
+      "anchor": "p184",
+      "quote": "revel",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A noisy celebration, often involving drinking and dancing."
+    },
+    {
+      "id": "n90",
+      "anchor": "p227",
+      "quote": "olden",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Former or long past."
+    },
+    {
+      "id": "n91",
+      "anchor": "p228",
+      "quote": "sublime",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Exalted or awe-inspiring."
+    },
+    {
+      "id": "n92",
+      "anchor": "p229",
+      "quote": "soe'er",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Soever, used for emphasis in phrases such as “how great soever.”."
+    },
+    {
+      "id": "n18",
+      "anchor": "p230",
+      "quote": "Golden Fleece",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The fleece Jason and the Argonauts brought back from Colchis. The chorus treats the gods as an even greater prize."
+    },
+    {
+      "id": "n93",
+      "anchor": "p233",
+      "quote": "Fleece",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A sheep’s wool or resembling it."
+    },
+    {
+      "id": "n94",
+      "anchor": "p237",
+      "quote": "uncouth",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Strange or unfamiliar, sometimes rude."
+    },
+    {
+      "id": "n95",
+      "anchor": "p238",
+      "quote": "Vile",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Base or contemptible."
+    },
+    {
+      "id": "n96",
+      "anchor": "p246",
+      "quote": "fabler",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A teller of invented tales."
+    },
+    {
+      "id": "n97",
+      "anchor": "p249",
+      "quote": "art",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Are, with “thou.”"
+    },
+    {
+      "id": "n98",
+      "anchor": "p264",
+      "quote": "wheresoever",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Wherever."
+    },
+    {
+      "id": "n99",
+      "anchor": "p288",
+      "quote": "fain",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Gladly or willingly."
+    },
+    {
+      "id": "n100",
+      "anchor": "p301",
+      "quote": "methinks",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "It seems to me."
+    },
+    {
+      "id": "n101",
+      "anchor": "p302",
+      "quote": "hermaphrodite",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "In older mythology, a being combining male and female characteristics."
+    },
+    {
+      "id": "n102",
+      "anchor": "p307",
+      "quote": "anew",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Again or afresh."
+    },
+    {
+      "id": "n103",
+      "anchor": "p310",
+      "quote": "thence",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "From that place or time."
+    },
+    {
+      "id": "n104",
+      "anchor": "p314",
+      "quote": "rapture",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Carried away in intense delight or contemplation."
+    },
+    {
+      "id": "n105",
+      "anchor": "p319",
+      "quote": "ineffable",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Too great to express in words."
+    },
+    {
+      "id": "n106",
+      "anchor": "p320",
+      "quote": "yon",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "That one over there."
+    },
+    {
+      "id": "n03",
+      "anchor": "p327",
+      "quote": "TELCHINES OF RHODES",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Legendary smiths and magicians of Rhodes, the island sacred to the sun god Helios. They give their craft a place in the festival of the sea."
+    },
+    {
+      "id": "n19",
+      "anchor": "p328",
+      "quote": "Hippocampi",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Mythical sea horses with the foreparts of horses and the tails of fish, often shown drawing Neptune’s chariot."
+    },
+    {
+      "id": "n28",
+      "anchor": "p328",
+      "quote": "Trident",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The three-pronged spear of the sea god Neptune, or Poseidon in Greek mythology."
+    },
+    {
+      "id": "n107",
+      "anchor": "p333",
+      "quote": "armament",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Military equipment or weapons."
+    },
+    {
+      "id": "n108",
+      "anchor": "p336",
+      "quote": "bark",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A small sailing ship."
+    },
+    {
+      "id": "n109",
+      "anchor": "p336",
+      "quote": "'twixt",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Between."
+    },
+    {
+      "id": "n110",
+      "anchor": "p336",
+      "quote": "billow",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A large rolling wave."
+    },
+    {
+      "id": "n111",
+      "anchor": "p337",
+      "quote": "fro",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Back, as in “to and fro.”."
+    },
+    {
+      "id": "n112",
+      "anchor": "p338",
+      "quote": "sceptre",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A ceremonial staff symbolizing royal authority."
+    },
+    {
+      "id": "n113",
+      "anchor": "p339",
+      "quote": "gambol",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Skip or play about."
+    },
+    {
+      "id": "n21",
+      "anchor": "p341",
+      "quote": "Helios",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The Greek sun god, patron of Rhodes. The Telchines associate their island with his light."
+    },
+    {
+      "id": "n114",
+      "anchor": "p342",
+      "quote": "Blest",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Blessed."
+    },
+    {
+      "id": "n115",
+      "anchor": "p344",
+      "quote": "homage",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A public mark of respect or allegiance."
+    },
+    {
+      "id": "n116",
+      "anchor": "p347",
+      "quote": "hearest",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Hear."
+    },
+    {
+      "id": "n117",
+      "anchor": "p348",
+      "quote": "thine",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Your or yours, addressing one person."
+    },
+    {
+      "id": "n118",
+      "anchor": "p348",
+      "quote": "dost",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Do, with “thou.”"
+    },
+    {
+      "id": "n119",
+      "anchor": "p349",
+      "quote": "Whence",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "From where."
+    },
+    {
+      "id": "n120",
+      "anchor": "p349",
+      "quote": "unto",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "To or towards."
+    },
+    {
+      "id": "n26",
+      "anchor": "p349",
+      "quote": "Pæans",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Songs of praise or triumph, originally associated with Apollo."
+    },
+    {
+      "id": "n121",
+      "anchor": "p353",
+      "quote": "beauteous",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Beautiful."
+    },
+    {
+      "id": "n122",
+      "anchor": "p355",
+      "quote": "zephyr",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A gentle breeze, originally the west wind."
+    },
+    {
+      "id": "n123",
+      "anchor": "p356",
+      "quote": "manifold",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Many and varied."
+    },
+    {
+      "id": "n124",
+      "anchor": "p356",
+      "quote": "beholds",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Saw, see or look at."
+    },
+    {
+      "id": "n125",
+      "anchor": "p364",
+      "quote": "mould",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Shape or form, or the material in which something is cast."
+    },
+    {
+      "id": "n126",
+      "anchor": "p366",
+      "quote": "Straightway",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Immediately."
+    },
+    {
+      "id": "n127",
+      "anchor": "p371",
+      "quote": "throes",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A severe spasm of pain or a struggle."
+    },
+    {
+      "id": "n128",
+      "anchor": "p373",
+      "quote": "billows",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A large rolling wave."
+    },
+    {
+      "id": "n129",
+      "anchor": "p378",
+      "quote": "anon",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Soon or presently."
+    },
+    {
+      "id": "n130",
+      "anchor": "p385",
+      "quote": "Shalt",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Shall, with “thou.”"
+    },
+    {
+      "id": "n06",
+      "anchor": "p386",
+      "quote": "Proteus-dolphin",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The philosopher can propose a watery beginning for life. Proteus can actually take Homunculus there on his back."
+    },
+    {
+      "id": "n131",
+      "anchor": "p389",
+      "quote": "abide",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Remain or endure."
+    },
+    {
+      "id": "n132",
+      "anchor": "p390",
+      "quote": "blithe",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Cheerful and carefree."
+    },
+    {
+      "id": "n133",
+      "anchor": "p399",
+      "quote": "perchance",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Perhaps."
+    },
+    {
+      "id": "n134",
+      "anchor": "p402",
+      "quote": "Mongst",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Among."
+    },
+    {
+      "id": "n135",
+      "anchor": "p405",
+      "quote": "Lo",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Look! Behold!"
+    },
+    {
+      "id": "n136",
+      "anchor": "p406",
+      "quote": "circlet",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A small ring or band, often worn on the head."
+    },
+    {
+      "id": "n137",
+      "anchor": "p412",
+      "quote": "alloy",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A mixture of metals, or to dilute something pure."
+    },
+    {
+      "id": "n138",
+      "anchor": "p415",
+      "quote": "deem",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Think or judge."
+    },
+    {
+      "id": "n04",
+      "anchor": "p428",
+      "quote": "PSYLLI AND MARSI",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Ancient writers credited the Psylli of North Africa and the Marsi of Italy with powers over snakes and their venom."
+    },
+    {
+      "id": "n27",
+      "anchor": "p430",
+      "quote": "Cyprus",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The island sacred to Aphrodite. Paphos on its southwestern coast was a centre of her cult."
+    },
+    {
+      "id": "n29",
+      "anchor": "p432",
+      "quote": "Seismos",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The earthquake personified. The sea festival recalls the tumult that broke up the landscape earlier in the night."
+    },
+    {
+      "id": "n22",
+      "anchor": "p434",
+      "quote": "Cypris's",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Cypris means the lady of Cyprus, a title of Aphrodite. Her golden chariot announces the island’s goddess."
+    },
+    {
+      "id": "n139",
+      "anchor": "p435",
+      "quote": "olden",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Former or long past."
+    },
+    {
+      "id": "n140",
+      "anchor": "p442",
+      "quote": "wingèd",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Winged. The accent signals a separate final syllable."
+    },
+    {
+      "id": "n141",
+      "anchor": "p444",
+      "quote": "incessant",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Continuing without pause."
+    },
+    {
+      "id": "n142",
+      "anchor": "p446",
+      "quote": "thitherward",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Towards that place."
+    },
+    {
+      "id": "n143",
+      "anchor": "p450",
+      "quote": "herald",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "An official who makes public announcements."
+    },
+    {
+      "id": "n144",
+      "anchor": "p468",
+      "quote": "sire",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Father."
+    },
+    {
+      "id": "n145",
+      "anchor": "p471",
+      "quote": "billow",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A large rolling wave."
+    },
+    {
+      "id": "n146",
+      "anchor": "p472",
+      "quote": "tempest",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A violent storm."
+    },
+    {
+      "id": "n147",
+      "anchor": "p472",
+      "quote": "wrack",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Destruction or ruin."
+    },
+    {
+      "id": "n148",
+      "anchor": "p473",
+      "quote": "rushy",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Covered with rushes, tall plants growing in wet ground."
+    },
+    {
+      "id": "n149",
+      "anchor": "p477",
+      "quote": "requite",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Repay or return a kindness or injury."
+    },
+    {
+      "id": "n150",
+      "anchor": "p484",
+      "quote": "blest",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Blessed."
+    },
+    {
+      "id": "n151",
+      "anchor": "p489",
+      "quote": "mould",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Shape or form, or the material in which something is cast."
+    },
+    {
+      "id": "n152",
+      "anchor": "p491",
+      "quote": "Bestow",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Gives or grants."
+    },
+    {
+      "id": "n23",
+      "anchor": "p491",
+      "quote": "Zeus",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The Greek king of the gods. His union with Leda in the form of a swan belongs to the story of Helen’s birth."
+    },
+    {
+      "id": "n153",
+      "anchor": "p499",
+      "quote": "boon",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A favour or blessing."
+    },
+    {
+      "id": "n154",
+      "anchor": "p503",
+      "quote": "Stout",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Strong or sturdy, sometimes thickset."
+    },
+    {
+      "id": "n155",
+      "anchor": "p504",
+      "quote": "ne'er",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Never."
+    },
+    {
+      "id": "n156",
+      "anchor": "p518",
+      "quote": "doth",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Does."
+    },
+    {
+      "id": "n157",
+      "anchor": "p518",
+      "quote": "requite",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Repay or return a kindness or injury."
+    },
+    {
+      "id": "n158",
+      "anchor": "p528",
+      "quote": "disspread",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Spread out."
+    },
+    {
+      "id": "n159",
+      "anchor": "p536",
+      "quote": "amain",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "With full force or at great speed."
+    },
+    {
+      "id": "n160",
+      "anchor": "p548",
+      "quote": "cynosure",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The focus of everyone’s attention."
+    },
+    {
+      "id": "n161",
+      "anchor": "p554",
+      "quote": "whereon",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "On which."
+    },
+    {
+      "id": "n162",
+      "anchor": "p561",
+      "quote": "lo",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Look! Behold!"
+    },
+    {
+      "id": "n163",
+      "anchor": "p577",
+      "quote": "eddy",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A small swirling current of water or air."
+    },
+    {
       "id": "n08",
       "anchor": "p578",
       "quote": "Eros",
@@ -80,6 +1620,26 @@
       "confidence": "certain",
       "spoiler": false,
       "note": "The Greek power of desire. In Hesiod’s Theogony Eros is among the first beings to appear, making union and generation possible."
+    },
+    {
+      "id": "n164",
+      "anchor": "p579",
+      "quote": "billows",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A large rolling wave."
+    },
+    {
+      "id": "n165",
+      "anchor": "p582",
+      "quote": "befall",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Happen to someone."
     },
     {
       "id": "n09",

@@ -12,6 +12,86 @@
       "note": "Shabbily or dishonourably. Martha is complaining about how her absent husband has treated her."
     },
     {
+      "id": "n04",
+      "anchor": "p11",
+      "quote": "certificate",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Without evidence of her husband’s death Martha cannot safely regard herself as free to marry again."
+    },
+    {
+      "id": "n11",
+      "anchor": "p17",
+      "quote": "ails",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Trouble or cause pain."
+    },
+    {
+      "id": "n12",
+      "anchor": "p20",
+      "quote": "casket",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A small box for precious objects."
+    },
+    {
+      "id": "n13",
+      "anchor": "p44",
+      "quote": "peal",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A loud ringing sound, especially of bells."
+    },
+    {
+      "id": "n14",
+      "anchor": "p54",
+      "quote": "'tis",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "It is."
+    },
+    {
+      "id": "n10",
+      "anchor": "p61",
+      "quote": "Schwerdtlein",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Martha’s married name, literally “little sword” in an older spelling of German."
+    },
+    {
+      "id": "n15",
+      "anchor": "p80",
+      "quote": "urbane",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Polished and courteous."
+    },
+    {
+      "id": "n16",
+      "anchor": "p89",
+      "quote": "lackaday",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "An exclamation of regret, like alas."
+    },
+    {
       "id": "n02",
       "anchor": "p103",
       "quote": "Padua",
@@ -20,6 +100,46 @@
       "confidence": "certain",
       "spoiler": false,
       "note": "A city in northern Italy. Placing a supposed grave far away makes the story convenient and hard for Martha to check."
+    },
+    {
+      "id": "n17",
+      "anchor": "p103",
+      "quote": "repose",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Rest or peace."
+    },
+    {
+      "id": "n06",
+      "anchor": "p104",
+      "quote": "Saint Antonio's",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The Basilica of Saint Anthony of Padua, a major pilgrimage church. Its prestige makes the invented burial sound respectable."
+    },
+    {
+      "id": "n18",
+      "anchor": "p105",
+      "quote": "consecrated",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Set apart as sacred."
+    },
+    {
+      "id": "n19",
+      "anchor": "p108",
+      "quote": "nought",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Nothing."
     },
     {
       "id": "n03",
@@ -32,14 +152,264 @@
       "note": "Services offered for the soul of the dead. The number gives Martha a new financial burden along with the news of her supposed widowhood."
     },
     {
-      "id": "n04",
-      "anchor": "p11",
-      "quote": "certificate",
+      "id": "n20",
+      "anchor": "p115",
+      "quote": "Ne'er",
       "placement": "inline",
-      "type": "idea",
+      "type": "vocab",
       "confidence": "certain",
       "spoiler": false,
-      "note": "Without evidence of her husband’s death Martha cannot safely regard herself as free to marry again."
+      "note": "Never."
+    },
+    {
+      "id": "n21",
+      "anchor": "p117",
+      "quote": "handicraftsman",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A skilled worker who makes things by hand."
+    },
+    {
+      "id": "n22",
+      "anchor": "p119",
+      "quote": "hoard",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A hidden store of valuables, or to accumulate them."
+    },
+    {
+      "id": "n23",
+      "anchor": "p125",
+      "quote": "deplore",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Regret deeply."
+    },
+    {
+      "id": "n24",
+      "anchor": "p129",
+      "quote": "repose",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Rest or peace."
+    },
+    {
+      "id": "n25",
+      "anchor": "p132",
+      "quote": "ay",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Yes or indeed."
+    },
+    {
+      "id": "n26",
+      "anchor": "p136",
+      "quote": "gallant",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Brave, courteous or a fashionable admirer."
+    },
+    {
+      "id": "n27",
+      "anchor": "p137",
+      "quote": "boon",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A favour or blessing."
+    },
+    {
+      "id": "n28",
+      "anchor": "p149",
+      "quote": "dung",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Animal excrement."
+    },
+    {
+      "id": "n29",
+      "anchor": "p159",
+      "quote": "ere",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Before."
+    },
+    {
+      "id": "n30",
+      "anchor": "p166",
+      "quote": "knave",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A dishonest fellow or a servant."
+    },
+    {
+      "id": "n31",
+      "anchor": "p180",
+      "quote": "dejection",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Low spirits."
+    },
+    {
+      "id": "n07",
+      "anchor": "p182",
+      "quote": "Malta",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The Mediterranean island was the base of the Knights of Saint John, who fought Ottoman shipping. The tale sounds plausible for a sailor."
+    },
+    {
+      "id": "n08",
+      "anchor": "p185",
+      "quote": "Turkish galley",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A long vessel propelled by oars and sails. The story of capturing Ottoman treasure sets up the question of an inheritance."
+    },
+    {
+      "id": "n32",
+      "anchor": "p185",
+      "quote": "stoutly",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Boldly or firmly."
+    },
+    {
+      "id": "n09",
+      "anchor": "p186",
+      "quote": "Sultan",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The Ottoman ruler. The treasure supposedly belonged to him before it fell into the sailors’ hands."
+    },
+    {
+      "id": "n33",
+      "anchor": "p187",
+      "quote": "Valour",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Brave or courage."
+    },
+    {
+      "id": "n34",
+      "anchor": "p188",
+      "quote": "'twas",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "It was."
+    },
+    {
+      "id": "n35",
+      "anchor": "p194",
+      "quote": "forlorn",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Abandoned, lonely or miserable."
+    },
+    {
+      "id": "n36",
+      "anchor": "p195",
+      "quote": "damsel",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A young unmarried woman."
+    },
+    {
+      "id": "n37",
+      "anchor": "p199",
+      "quote": "Wretch",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A miserable or contemptible person."
+    },
+    {
+      "id": "n38",
+      "anchor": "p206",
+      "quote": "chaste",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Sexually pure or restrained."
+    },
+    {
+      "id": "n39",
+      "anchor": "p210",
+      "quote": "durst",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Dared."
+    },
+    {
+      "id": "x42",
+      "anchor": "p217",
+      "quote": "curst",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Cursed or condemned."
+    },
+    {
+      "id": "n40",
+      "anchor": "p220",
+      "quote": "wretch",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A miserable or contemptible person."
+    },
+    {
+      "id": "n41",
+      "anchor": "p246",
+      "quote": "'Twould",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "It would."
     },
     {
       "id": "n05",
@@ -50,6 +420,16 @@
       "confidence": "certain",
       "spoiler": false,
       "note": "A second witness would lend the report legal weight. The need for corroboration gives Mephistopheles a reason to bring Faust to Martha’s garden."
+    },
+    {
+      "id": "n42",
+      "anchor": "p254",
+      "quote": "magistrate",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "An official who administers the law."
     }
   ],
   "commentary": {},

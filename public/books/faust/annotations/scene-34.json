@@ -2,6 +2,56 @@
   "chapter": "scene-34.json",
   "annotations": [
     {
+      "id": "n05",
+      "anchor": "p1",
+      "quote": "Courtiers",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Someone who attends a ruler’s court."
+    },
+    {
+      "id": "n06",
+      "anchor": "p2",
+      "quote": "CHAMBERLAIN",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A court official responsible for a ruler’s household or private rooms."
+    },
+    {
+      "id": "n07",
+      "anchor": "p14",
+      "quote": "vulgar",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Common or ordinary. The word can also suggest a lack of refinement."
+    },
+    {
+      "id": "x22",
+      "anchor": "p15",
+      "quote": "sleights",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Clever tricks, especially those involving quick movements of the hands."
+    },
+    {
+      "id": "n08",
+      "anchor": "p24",
+      "quote": "'tis",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "It is."
+    },
+    {
       "id": "n01",
       "anchor": "p25",
       "quote": "freckles",
@@ -10,6 +60,36 @@
       "confidence": "certain",
       "spoiler": false,
       "note": "The court has seen enough magic to start treating the devil as a specialist in private cosmetic troubles."
+    },
+    {
+      "id": "n09",
+      "anchor": "p26",
+      "quote": "tawny",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Yellowish brown."
+    },
+    {
+      "id": "n10",
+      "anchor": "p43",
+      "quote": "'twixt",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Between."
+    },
+    {
+      "id": "n11",
+      "anchor": "p46",
+      "quote": "woof",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The lengthwise threads of a loom and the threads woven across them."
     },
     {
       "id": "n02",
@@ -22,6 +102,26 @@
       "note": "A comic version of the old principle that like cures like. The patient must put her own foot to work under the table."
     },
     {
+      "id": "n12",
+      "anchor": "p50",
+      "quote": "'Twas",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "It was."
+    },
+    {
+      "id": "n13",
+      "anchor": "p54",
+      "quote": "e'er",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Ever."
+    },
+    {
       "id": "n03",
       "anchor": "p55",
       "quote": "swain",
@@ -30,6 +130,106 @@
       "confidence": "certain",
       "spoiler": false,
       "note": "A young man courting a woman, especially in the language of pastoral love poetry."
+    },
+    {
+      "id": "n14",
+      "anchor": "p59",
+      "quote": "throes",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A severe spasm of pain or a struggle."
+    },
+    {
+      "id": "n15",
+      "anchor": "p66",
+      "quote": "wight",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A person or living being."
+    },
+    {
+      "id": "n16",
+      "anchor": "p67",
+      "quote": "bosom",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Chest or heart."
+    },
+    {
+      "id": "n04",
+      "anchor": "p79",
+      "quote": "PAGE",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A young attendant at court. His position lets him approach figures of rank with a personal request."
+    },
+    {
+      "id": "n17",
+      "anchor": "p86",
+      "quote": "mong",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Among."
+    },
+    {
+      "id": "n18",
+      "anchor": "p95",
+      "quote": "motley",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A mixture of colours or kinds, or the traditional costume of a court fool."
+    },
+    {
+      "id": "n19",
+      "anchor": "p96",
+      "quote": "arcades",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Rows of arches carried on columns."
+    },
+    {
+      "id": "n20",
+      "anchor": "p97",
+      "quote": "baronial",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Belonging to a baron or a noble household."
+    },
+    {
+      "id": "n21",
+      "anchor": "p97",
+      "quote": "throng",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A crowd or to crowd around."
+    },
+    {
+      "id": "n22",
+      "anchor": "p100",
+      "quote": "niche",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A recess in a wall for a statue or picture."
     }
   ],
   "commentary": {},

@@ -23,6 +23,26 @@
       "title": "What Margaret asks Henry"
     },
     {
+      "id": "n08",
+      "anchor": "p13",
+      "quote": "bereave",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Deprive someone of a loved one or a possession."
+    },
+    {
+      "id": "n09",
+      "anchor": "p20",
+      "quote": "sacraments",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A sacred rite understood as conveying divine grace."
+    },
+    {
       "id": "n03",
       "anchor": "p25",
       "quote": "shrift",
@@ -31,6 +51,136 @@
       "confidence": "certain",
       "spoiler": false,
       "note": "Confession to a priest and the absolution that follows. Margaret asks about concrete religious practices."
+    },
+    {
+      "id": "n10",
+      "anchor": "p30",
+      "quote": "sage",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A wise person, often Virgil in this poem."
+    },
+    {
+      "id": "n06",
+      "anchor": "p43",
+      "quote": "All-Embracer",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A name for God as the power that holds all things together. Faust tries to convey a feeling without committing himself to a creed."
+    },
+    {
+      "id": "n07",
+      "anchor": "p44",
+      "quote": "All-Sustainer",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A name for God as the power that keeps all things in existence. Faust asks Margaret to recognize this power in their shared experience."
+    },
+    {
+      "id": "n11",
+      "anchor": "p46",
+      "quote": "Thee",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "You, as the object of a verb or preposition."
+    },
+    {
+      "id": "n12",
+      "anchor": "p48",
+      "quote": "Doth",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Does."
+    },
+    {
+      "id": "n13",
+      "anchor": "p53",
+      "quote": "thy",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Your, addressing one person."
+    },
+    {
+      "id": "n14",
+      "anchor": "p55",
+      "quote": "wain",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A wagon or cart."
+    },
+    {
+      "id": "n15",
+      "anchor": "p56",
+      "quote": "thence",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "From that place or time."
+    },
+    {
+      "id": "n16",
+      "anchor": "p56",
+      "quote": "unto",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "To or towards."
+    },
+    {
+      "id": "n17",
+      "anchor": "p57",
+      "quote": "thou",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "You, addressing one person."
+    },
+    {
+      "id": "n18",
+      "anchor": "p57",
+      "quote": "art",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Are, with “thou.”"
+    },
+    {
+      "id": "n19",
+      "anchor": "p58",
+      "quote": "whatsoe'er",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Whatever."
+    },
+    {
+      "id": "n20",
+      "anchor": "p58",
+      "quote": "wilt",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Will, with “thou.”"
     },
     {
       "id": "n04",
@@ -43,6 +193,136 @@
       "note": "Faust thinks a name can obscure an experience as smoke obscures light. Margaret wants to know whether the two of them actually share a faith."
     },
     {
+      "id": "n21",
+      "anchor": "p70",
+      "quote": "O'er",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Over."
+    },
+    {
+      "id": "n22",
+      "anchor": "p75",
+      "quote": "amiss",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Wrong, out of order or mistaken."
+    },
+    {
+      "id": "n23",
+      "anchor": "p90",
+      "quote": "loathsome",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Repulsive."
+    },
+    {
+      "id": "n24",
+      "anchor": "p90",
+      "quote": "visage",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A face or facial expression."
+    },
+    {
+      "id": "n25",
+      "anchor": "p94",
+      "quote": "congeal",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Thicken or solidify."
+    },
+    {
+      "id": "n26",
+      "anchor": "p96",
+      "quote": "howsoe'er",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "However."
+    },
+    {
+      "id": "n27",
+      "anchor": "p98",
+      "quote": "knave",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A dishonest fellow or a servant."
+    },
+    {
+      "id": "n28",
+      "anchor": "p108",
+      "quote": "'tis",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "It is."
+    },
+    {
+      "id": "n29",
+      "anchor": "p123",
+      "quote": "antipathy",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A strong aversion or dislike."
+    },
+    {
+      "id": "n30",
+      "anchor": "p127",
+      "quote": "ne'er",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Never."
+    },
+    {
+      "id": "n31",
+      "anchor": "p129",
+      "quote": "Bosom",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Chest or heart."
+    },
+    {
+      "id": "n32",
+      "anchor": "p129",
+      "quote": "bosom",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Chest or heart."
+    },
+    {
+      "id": "n33",
+      "anchor": "p138",
+      "quote": "phial",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A small glass bottle or vessel."
+    },
+    {
       "id": "n05",
       "anchor": "p139",
       "quote": "Three drops",
@@ -51,6 +331,126 @@
       "confidence": "certain",
       "spoiler": false,
       "note": "The small, exact dose makes a stranger’s assurance about a sleeping draught sound safe enough to trust."
+    },
+    {
+      "id": "n34",
+      "anchor": "p143",
+      "quote": "Thou'rt",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "You are."
+    },
+    {
+      "id": "n35",
+      "anchor": "p151",
+      "quote": "aught",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Anything."
+    },
+    {
+      "id": "n36",
+      "anchor": "p158",
+      "quote": "hast",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Have, with “thou.”"
+    },
+    {
+      "id": "n37",
+      "anchor": "p162",
+      "quote": "stiffish",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Rather stiff or strong."
+    },
+    {
+      "id": "n38",
+      "anchor": "p163",
+      "quote": "'twill",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "It will."
+    },
+    {
+      "id": "n39",
+      "anchor": "p168",
+      "quote": "humdrum",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Dull and monotonous."
+    },
+    {
+      "id": "n40",
+      "anchor": "p172",
+      "quote": "dost",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Do, with “thou.”"
+    },
+    {
+      "id": "n41",
+      "anchor": "p177",
+      "quote": "dole",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Sorrow or suffering."
+    },
+    {
+      "id": "n42",
+      "anchor": "p179",
+      "quote": "supersensual",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Beyond the reach of the physical senses."
+    },
+    {
+      "id": "n43",
+      "anchor": "p180",
+      "quote": "dowdy",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Unfashionable or shabby."
+    },
+    {
+      "id": "n44",
+      "anchor": "p182",
+      "quote": "vile",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Base or contemptible."
+    },
+    {
+      "id": "n45",
+      "anchor": "p184",
+      "quote": "physiognomy",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The features of a face, or the practice of reading character from them."
     }
   ],
   "commentary": {},

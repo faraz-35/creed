@@ -2,6 +2,46 @@
   "chapter": "scene-33.json",
   "annotations": [
     {
+      "id": "n08",
+      "anchor": "p6",
+      "quote": "motley",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A mixture of colours or kinds, or the traditional costume of a court fool."
+    },
+    {
+      "id": "n09",
+      "anchor": "p8",
+      "quote": "Tush",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "An expression of impatience or disbelief."
+    },
+    {
+      "id": "n10",
+      "anchor": "p8",
+      "quote": "tush",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "An expression of impatience or disbelief."
+    },
+    {
+      "id": "n11",
+      "anchor": "p13",
+      "quote": "chamberlain",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A court official responsible for a ruler’s household or private rooms."
+    },
+    {
       "id": "n01",
       "anchor": "p15",
       "quote": "Paris",
@@ -10,6 +50,126 @@
       "confidence": "certain",
       "spoiler": false,
       "note": "The Trojan prince who carried Helen away from Sparta. The Emperor wants to see the famous pair together as a spectacle."
+    },
+    {
+      "id": "x61",
+      "anchor": "p23",
+      "quote": "sleights",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Clever tricks, especially those involving quick movements of the hands."
+    },
+    {
+      "id": "n12",
+      "anchor": "p25",
+      "quote": "tout",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Solicit customers or praise something insistently."
+    },
+    {
+      "id": "n13",
+      "anchor": "p25",
+      "quote": "prix",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "French for price or prize."
+    },
+    {
+      "id": "n14",
+      "anchor": "p33",
+      "quote": "'tis",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "It is."
+    },
+    {
+      "id": "n15",
+      "anchor": "p44",
+      "quote": "sire",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Father or originator. Faust calls the devil the source of every hindrance."
+    },
+    {
+      "id": "n16",
+      "anchor": "p45",
+      "quote": "anew",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Again or afresh."
+    },
+    {
+      "id": "n17",
+      "anchor": "p47",
+      "quote": "ere",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Before."
+    },
+    {
+      "id": "n18",
+      "anchor": "p49",
+      "quote": "heathen",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "An older religious term for a person or people outside the speaker’s faith."
+    },
+    {
+      "id": "n19",
+      "anchor": "p49",
+      "quote": "gentry",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "People of high social standing below the nobility."
+    },
+    {
+      "id": "n20",
+      "anchor": "p55",
+      "quote": "loath",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Unwilling or reluctant."
+    },
+    {
+      "id": "n21",
+      "anchor": "p56",
+      "quote": "supernal",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Heavenly or from above."
+    },
+    {
+      "id": "n03",
+      "anchor": "p59",
+      "quote": "space is not",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Ordinary directions fail here. To descend and to rise could describe the same journey when there is no fixed point from which to measure distance."
     },
     {
       "id": "n02",
@@ -23,14 +183,224 @@
       "title": "A place without directions"
     },
     {
-      "id": "n03",
-      "anchor": "p59",
-      "quote": "space is not",
+      "id": "n06",
+      "anchor": "p64",
+      "quote": "Mothers",
       "placement": "inline",
-      "type": "idea",
+      "type": "allusion",
       "confidence": "certain",
       "spoiler": false,
-      "note": "Ordinary directions fail here. To descend and to rise could describe the same journey when there is no fixed point from which to measure distance."
+      "note": "The name comes from a brief report in Plutarch’s Life of Marcellus about goddesses worshipped at Engyium in Sicily."
+    },
+    {
+      "id": "n22",
+      "anchor": "p66",
+      "quote": "Afeared",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Afraid."
+    },
+    {
+      "id": "n23",
+      "anchor": "p71",
+      "quote": "loath",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Unwilling or reluctant."
+    },
+    {
+      "id": "n24",
+      "anchor": "p75",
+      "quote": "whither",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "To what place."
+    },
+    {
+      "id": "n25",
+      "anchor": "p82",
+      "quote": "thy",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Your, addressing one person."
+    },
+    {
+      "id": "n26",
+      "anchor": "p83",
+      "quote": "Shalt",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Shall, with “thou.”"
+    },
+    {
+      "id": "n27",
+      "anchor": "p83",
+      "quote": "thou",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "You, addressing one person."
+    },
+    {
+      "id": "n28",
+      "anchor": "p84",
+      "quote": "Canst",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Can, with “thou.”."
+    },
+    {
+      "id": "n07",
+      "anchor": "p88",
+      "quote": "Witches-kitchen",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A reminder of the scene in Part I where a potion and a mirror first turned Faust’s attention to the ideal of beauty."
+    },
+    {
+      "id": "n29",
+      "anchor": "p92",
+      "quote": "vacuity",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Emptiness or lack of substance."
+    },
+    {
+      "id": "n30",
+      "anchor": "p94",
+      "quote": "Strife",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Conflict or bitter disagreement."
+    },
+    {
+      "id": "n31",
+      "anchor": "p97",
+      "quote": "aghast",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Shocked or horrified."
+    },
+    {
+      "id": "n32",
+      "anchor": "p100",
+      "quote": "wert",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Were, with “thou.”"
+    },
+    {
+      "id": "n33",
+      "anchor": "p101",
+      "quote": "thee",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "You, as the object of a verb or preposition."
+    },
+    {
+      "id": "n34",
+      "anchor": "p103",
+      "quote": "Thou'dst",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "You would or you had."
+    },
+    {
+      "id": "n35",
+      "anchor": "p104",
+      "quote": "shouldst",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Should, with “thou.”."
+    },
+    {
+      "id": "n36",
+      "anchor": "p105",
+      "quote": "O'er",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Over."
+    },
+    {
+      "id": "n37",
+      "anchor": "p107",
+      "quote": "afar",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "At or from a distance."
+    },
+    {
+      "id": "n38",
+      "anchor": "p112",
+      "quote": "e'er",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Ever."
+    },
+    {
+      "id": "n39",
+      "anchor": "p112",
+      "quote": "neophyte",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A beginner or newly admitted member."
+    },
+    {
+      "id": "n40",
+      "anchor": "p114",
+      "quote": "vacuity",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Emptiness or lack of substance."
+    },
+    {
+      "id": "n41",
+      "anchor": "p118",
+      "quote": "Nought",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Nothing."
     },
     {
       "id": "n04",
@@ -43,6 +413,96 @@
       "note": "The key responds to the presence of the Mothers. It serves as both a guide and a tool for bringing something back."
     },
     {
+      "id": "n42",
+      "anchor": "p124",
+      "quote": "bauble",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A trinket or small ornament of little value."
+    },
+    {
+      "id": "n43",
+      "anchor": "p132",
+      "quote": "'twill",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "It will."
+    },
+    {
+      "id": "n44",
+      "anchor": "p138",
+      "quote": "Art",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Are, with “thou.”"
+    },
+    {
+      "id": "n45",
+      "anchor": "p138",
+      "quote": "pedant",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A person excessively concerned with rules and book learning, or that manner of thinking."
+    },
+    {
+      "id": "n46",
+      "anchor": "p143",
+      "quote": "covet",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Desire something belonging to another."
+    },
+    {
+      "id": "n47",
+      "anchor": "p143",
+      "quote": "adamantine",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A legendary stone of extreme hardness. As an adjective, unbreakable."
+    },
+    {
+      "id": "n48",
+      "anchor": "p145",
+      "quote": "Howe'er",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "However."
+    },
+    {
+      "id": "n49",
+      "anchor": "p151",
+      "quote": "revel",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A noisy celebration, often involving drinking and dancing."
+    },
+    {
+      "id": "n50",
+      "anchor": "p153",
+      "quote": "flit",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Move lightly and quickly."
+    },
+    {
       "id": "n05",
       "anchor": "p160",
       "quote": "tripod",
@@ -51,6 +511,126 @@
       "confidence": "certain",
       "spoiler": false,
       "note": "A three-legged stand for a vessel. In Greek religious practice a tripod is especially associated with the oracle of Apollo at Delphi."
+    },
+    {
+      "id": "n51",
+      "anchor": "p160",
+      "quote": "hast",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Have, with “thou.”"
+    },
+    {
+      "id": "n52",
+      "anchor": "p161",
+      "quote": "nethermost",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Lowest or deepest."
+    },
+    {
+      "id": "n53",
+      "anchor": "p162",
+      "quote": "unto",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "To or towards."
+    },
+    {
+      "id": "n54",
+      "anchor": "p163",
+      "quote": "fro",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Back, as in “to and fro.”."
+    },
+    {
+      "id": "n55",
+      "anchor": "p167",
+      "quote": "behold",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Look at or see."
+    },
+    {
+      "id": "n56",
+      "anchor": "p168",
+      "quote": "quail",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Shrink back in fear."
+    },
+    {
+      "id": "n57",
+      "anchor": "p168",
+      "quote": "peril",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Serious danger."
+    },
+    {
+      "id": "n58",
+      "anchor": "p172",
+      "quote": "Ay",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Yes or indeed."
+    },
+    {
+      "id": "n59",
+      "anchor": "p176",
+      "quote": "mayest",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "May."
+    },
+    {
+      "id": "n60",
+      "anchor": "p180",
+      "quote": "Forthwith",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Immediately."
+    },
+    {
+      "id": "x62",
+      "anchor": "p180",
+      "quote": "sleights",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Clever tricks, especially those involving quick movements of the hands."
+    },
+    {
+      "id": "n61",
+      "anchor": "p181",
+      "quote": "incense",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Fragrant material burned in worship, or to anger."
     }
   ],
   "commentary": {},

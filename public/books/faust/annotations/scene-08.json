@@ -2,16 +2,6 @@
   "chapter": "scene-08.json",
   "annotations": [
     {
-      "id": "n01",
-      "anchor": "p145",
-      "quote": "Leipzig",
-      "placement": "inline",
-      "type": "allusion",
-      "confidence": "certain",
-      "spoiler": false,
-      "note": "A university and trading city in Saxony. Auerbach’s Cellar is a real tavern there, connected with stories of Faust riding a wine barrel out of the cellar."
-    },
-    {
       "id": "n02",
       "anchor": "p1",
       "quote": "Boon Companions",
@@ -20,6 +10,176 @@
       "confidence": "certain",
       "spoiler": false,
       "note": "Friends who enjoy drinking and making merry together."
+    },
+    {
+      "id": "n19",
+      "anchor": "p6",
+      "quote": "egad",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A mild oath expressing surprise."
+    },
+    {
+      "id": "n20",
+      "anchor": "p20",
+      "quote": "swill",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Drink greedily or in large quantities."
+    },
+    {
+      "id": "n21",
+      "anchor": "p21",
+      "quote": "huzza",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A cheer of triumph or approval."
+    },
+    {
+      "id": "n08",
+      "anchor": "p36",
+      "quote": "Roman Empire",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The Holy Roman Empire, a loose association of territories in central Europe. The drinkers sing about the burden of governing it."
+    },
+    {
+      "id": "n22",
+      "anchor": "p39",
+      "quote": "Fie",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "An exclamation of disgust or disapproval."
+    },
+    {
+      "id": "n23",
+      "anchor": "p39",
+      "quote": "fie",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "An exclamation of disgust or disapproval."
+    },
+    {
+      "id": "n09",
+      "anchor": "p44",
+      "quote": "Kaiser",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "German for emperor, from the name Caesar. The drinker is relieved to have neither the ruler’s nor his chief minister’s responsibilities."
+    },
+    {
+      "id": "n10",
+      "anchor": "p46",
+      "quote": "elect a Pope",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A mock election gives the drinking party the dignity of the cardinals who choose a pope. The right to wear the crown is a drinking honour."
+    },
+    {
+      "id": "n24",
+      "anchor": "p57",
+      "quote": "'Tis",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "It is."
+    },
+    {
+      "id": "n25",
+      "anchor": "p66",
+      "quote": "din",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A loud, prolonged noise."
+    },
+    {
+      "id": "n26",
+      "anchor": "p69",
+      "quote": "hobgoblin",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A mischievous household spirit."
+    },
+    {
+      "id": "n27",
+      "anchor": "p71",
+      "quote": "buck-goat",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A male goat."
+    },
+    {
+      "id": "n11",
+      "anchor": "p71",
+      "quote": "Blocksberg",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A traditional name for the Brocken, the Harz peak associated with witches’ gatherings."
+    },
+    {
+      "id": "n28",
+      "anchor": "p73",
+      "quote": "stout",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Strong or sturdy, sometimes thickset."
+    },
+    {
+      "id": "n29",
+      "anchor": "p74",
+      "quote": "arrant",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Complete or thorough, usually in a negative sense."
+    },
+    {
+      "id": "n30",
+      "anchor": "p74",
+      "quote": "jade",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A worn-out horse or an insulting term for a woman."
+    },
+    {
+      "id": "n31",
+      "anchor": "p83",
+      "quote": "doleful",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Grief, sorrow or mournfulness."
     },
     {
       "id": "n03",
@@ -32,6 +192,106 @@
       "note": "Brander’s song turns the movements of a poisoned animal into a cruel parody of a lover’s suffering."
     },
     {
+      "id": "n32",
+      "anchor": "p88",
+      "quote": "paunch",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A large belly or having one."
+    },
+    {
+      "id": "n12",
+      "anchor": "p90",
+      "quote": "Luther's",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Martin Luther, the German reformer, was popularly pictured as a stout man. His size becomes a measure for a well-fed rat."
+    },
+    {
+      "id": "n33",
+      "anchor": "p99",
+      "quote": "nought",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Nothing."
+    },
+    {
+      "id": "n34",
+      "anchor": "p99",
+      "quote": "availed",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Be of use or help."
+    },
+    {
+      "id": "n35",
+      "anchor": "p101",
+      "quote": "'Twas",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "It was."
+    },
+    {
+      "id": "n36",
+      "anchor": "p107",
+      "quote": "hearth",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The floor of a fireplace, or the home it warms."
+    },
+    {
+      "id": "n37",
+      "anchor": "p108",
+      "quote": "woful",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Sorrowful or miserable."
+    },
+    {
+      "id": "n38",
+      "anchor": "p136",
+      "quote": "ail",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Trouble or cause pain."
+    },
+    {
+      "id": "n39",
+      "anchor": "p141",
+      "quote": "deportment",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Manner of carrying oneself or behaving."
+    },
+    {
+      "id": "n01",
+      "anchor": "p145",
+      "quote": "Leipzig",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A university and trading city in Saxony. Auerbach’s Cellar is a real tavern there, connected with stories of Faust riding a wine barrel out of the cellar."
+    },
+    {
       "id": "n04",
       "anchor": "p145",
       "quote": "Paris in small",
@@ -40,6 +300,106 @@
       "confidence": "certain",
       "spoiler": false,
       "note": "The drinker claims his university town has all the sophistication of the French capital in miniature."
+    },
+    {
+      "id": "n40",
+      "anchor": "p154",
+      "quote": "haughty",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Proud and disdainful."
+    },
+    {
+      "id": "n41",
+      "anchor": "p163",
+      "quote": "surmise",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A guess or inference from incomplete evidence."
+    },
+    {
+      "id": "n42",
+      "anchor": "p169",
+      "quote": "askance",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Sideways, often with suspicion."
+    },
+    {
+      "id": "n13",
+      "anchor": "p178",
+      "quote": "Rippach",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A village on the road to Leipzig. The question about Squire Hans is a local joke intended to make the strangers look provincial."
+    },
+    {
+      "id": "n14",
+      "anchor": "p179",
+      "quote": "Squire Hans",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Hans von Rippach, a proverbial figure of fun. Mephistopheles disarms the joke by claiming to know him personally."
+    },
+    {
+      "id": "n43",
+      "anchor": "p196",
+      "quote": "o'er",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Over."
+    },
+    {
+      "id": "n44",
+      "anchor": "p199",
+      "quote": "connoisseur",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A knowledgeable judge of art, food or other refined pleasures."
+    },
+    {
+      "id": "n45",
+      "anchor": "p203",
+      "quote": "stave",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A verse of a song. The drinkers are asking for a performance."
+    },
+    {
+      "id": "n46",
+      "anchor": "p210",
+      "quote": "beauteous",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Beautiful."
+    },
+    {
+      "id": "n47",
+      "anchor": "p213",
+      "quote": "lusty",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Strong and vigorous, sometimes full of desire."
     },
     {
       "id": "n05",
@@ -52,6 +412,206 @@
       "note": "The king’s favourite can bite everyone with impunity. Court patronage makes the smallest creature in the room the one nobody dares to touch."
     },
     {
+      "id": "n48",
+      "anchor": "p220",
+      "quote": "lusty",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Strong and vigorous, sometimes full of desire."
+    },
+    {
+      "id": "n17",
+      "anchor": "p228",
+      "quote": "Snip",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A joking name for a tailor, from the sound of scissors cutting cloth."
+    },
+    {
+      "id": "n49",
+      "anchor": "p235",
+      "quote": "arrayed",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Dressed or arranged in order."
+    },
+    {
+      "id": "n50",
+      "anchor": "p238",
+      "quote": "Prime",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "First in rank. The flea has become the king’s chief minister."
+    },
+    {
+      "id": "n51",
+      "anchor": "p238",
+      "quote": "anon",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Soon or presently."
+    },
+    {
+      "id": "n52",
+      "anchor": "p247",
+      "quote": "Howe'er",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "However."
+    },
+    {
+      "id": "n53",
+      "anchor": "p248",
+      "quote": "scruple",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A doubt about whether an act is right."
+    },
+    {
+      "id": "n54",
+      "anchor": "p251",
+      "quote": "scruple",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A doubt about whether an act is right."
+    },
+    {
+      "id": "n55",
+      "anchor": "p262",
+      "quote": "Huzza",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A cheer of triumph or approval."
+    },
+    {
+      "id": "n56",
+      "anchor": "p264",
+      "quote": "bumper",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A glass filled to the brim, often for a toast."
+    },
+    {
+      "id": "n57",
+      "anchor": "p269",
+      "quote": "apt",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Suitable, inclined or quick to learn."
+    },
+    {
+      "id": "n58",
+      "anchor": "p277",
+      "quote": "tipple",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Drink alcohol, especially habitually."
+    },
+    {
+      "id": "n59",
+      "anchor": "p281",
+      "quote": "Soho",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A call to attract attention or urge someone on."
+    },
+    {
+      "id": "n18",
+      "anchor": "p281",
+      "quote": "Rhine",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The river that gives Rhenish wine its name. The drinkers celebrate it as a symbol of their homeland."
+    },
+    {
+      "id": "n60",
+      "anchor": "p283",
+      "quote": "gimlet",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A small hand tool for boring holes."
+    },
+    {
+      "id": "n61",
+      "anchor": "p288",
+      "quote": "yonder",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Over there."
+    },
+    {
+      "id": "n62",
+      "anchor": "p290",
+      "quote": "gimlet",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A small hand tool for boring holes."
+    },
+    {
+      "id": "n63",
+      "anchor": "p295",
+      "quote": "heady",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Intoxicating or overexciting."
+    },
+    {
+      "id": "n16",
+      "anchor": "p300",
+      "quote": "Rhenish",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Wine from the Rhine region. The drinkers each get to specify the origin of their wine."
+    },
+    {
+      "id": "n64",
+      "anchor": "p307",
+      "quote": "Pshaw",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "An expression of impatience or dismissal."
+    },
+    {
       "id": "n06",
       "anchor": "p314",
       "quote": "stoppers",
@@ -62,6 +622,96 @@
       "note": "The drinkers stop holes in an ordinary table as though they were tapping separate casks. The trick makes each guest’s choice of wine appear on demand."
     },
     {
+      "id": "n65",
+      "anchor": "p318",
+      "quote": "abide",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Remain or endure."
+    },
+    {
+      "id": "n66",
+      "anchor": "p319",
+      "quote": "scruple",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A doubt about whether an act is right."
+    },
+    {
+      "id": "n15",
+      "anchor": "p326",
+      "quote": "Tokay",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A prized Hungarian wine from Tokaj, famous for its sweet varieties."
+    },
+    {
+      "id": "n67",
+      "anchor": "p333",
+      "quote": "ado",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Fuss, trouble or commotion."
+    },
+    {
+      "id": "n68",
+      "anchor": "p362",
+      "quote": "blest",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Blessed."
+    },
+    {
+      "id": "n69",
+      "anchor": "p368",
+      "quote": "anon",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Soon or presently."
+    },
+    {
+      "id": "n70",
+      "anchor": "p370",
+      "quote": "spilt",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Spilled."
+    },
+    {
+      "id": "n71",
+      "anchor": "p371",
+      "quote": "shent",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Ruined or undone. The drinkers think they are in terrible danger."
+    },
+    {
+      "id": "n72",
+      "anchor": "p373",
+      "quote": "adjuring",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Urging someone solemnly, often by invoking a sacred name."
+    },
+    {
       "id": "n07",
       "anchor": "p375",
       "quote": "topers",
@@ -70,6 +720,146 @@
       "confidence": "certain",
       "spoiler": false,
       "note": "Habitual heavy drinkers."
+    },
+    {
+      "id": "n73",
+      "anchor": "p377",
+      "quote": "purgatorial",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Relating to purification after death."
+    },
+    {
+      "id": "n74",
+      "anchor": "p389",
+      "quote": "vat",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A large container for liquid."
+    },
+    {
+      "id": "n75",
+      "anchor": "p392",
+      "quote": "fain",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Gladly or willingly."
+    },
+    {
+      "id": "n76",
+      "anchor": "p392",
+      "quote": "saucy",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Impertinent or cheeky."
+    },
+    {
+      "id": "n77",
+      "anchor": "p394",
+      "quote": "thrash",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Beat or strike repeatedly."
+    },
+    {
+      "id": "n78",
+      "anchor": "p400",
+      "quote": "gizzard",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A bird’s muscular stomach."
+    },
+    {
+      "id": "n79",
+      "anchor": "p404",
+      "quote": "delude",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Deceive into believing something false."
+    },
+    {
+      "id": "n80",
+      "anchor": "p407",
+      "quote": "ye",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "You, originally plural."
+    },
+    {
+      "id": "n81",
+      "anchor": "p418",
+      "quote": "brandish",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Wave a weapon about threateningly."
+    },
+    {
+      "id": "n82",
+      "anchor": "p425",
+      "quote": "topers",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A habitual heavy drinker."
+    },
+    {
+      "id": "n83",
+      "anchor": "p439",
+      "quote": "ails",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Trouble or cause pain."
+    },
+    {
+      "id": "n84",
+      "anchor": "p442",
+      "quote": "knave",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A dishonest fellow or a servant."
+    },
+    {
+      "id": "n85",
+      "anchor": "p444",
+      "quote": "astride",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "With one leg on each side."
+    },
+    {
+      "id": "n86",
+      "anchor": "p445",
+      "quote": "wine-tun",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A very large wine cask."
     }
   ],
   "commentary": {},

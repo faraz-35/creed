@@ -2,6 +2,76 @@
   "chapter": "scene-32.json",
   "annotations": [
     {
+      "id": "n13",
+      "anchor": "p3",
+      "quote": "Dost",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Do, with “thou.”"
+    },
+    {
+      "id": "n14",
+      "anchor": "p3",
+      "quote": "thou",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "You, addressing one person."
+    },
+    {
+      "id": "n15",
+      "anchor": "p5",
+      "quote": "beckoning",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Signalled by a gesture to come closer."
+    },
+    {
+      "id": "n16",
+      "anchor": "p8",
+      "quote": "methought",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "It seemed to me."
+    },
+    {
+      "id": "n17",
+      "anchor": "p9",
+      "quote": "Girt",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Encircle or fasten. A girdle is a belt."
+    },
+    {
+      "id": "n18",
+      "anchor": "p10",
+      "quote": "chasm",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A deep gap or cleft."
+    },
+    {
+      "id": "n19",
+      "anchor": "p18",
+      "quote": "obeisance",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A gesture of respect, such as a bow."
+    },
+    {
       "id": "n01",
       "anchor": "p20",
       "quote": "Salamanders",
@@ -10,6 +80,186 @@
       "confidence": "certain",
       "spoiler": false,
       "note": "In Renaissance lore salamanders were the spirits belonging to fire. The Emperor remembers the flames as a kingdom he ruled."
+    },
+    {
+      "id": "n20",
+      "anchor": "p24",
+      "quote": "hast",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Have, with “thou.”"
+    },
+    {
+      "id": "n21",
+      "anchor": "p25",
+      "quote": "billows",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A large rolling wave."
+    },
+    {
+      "id": "n22",
+      "anchor": "p26",
+      "quote": "shalt",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Shall, with “thou.”"
+    },
+    {
+      "id": "n23",
+      "anchor": "p27",
+      "quote": "Ere",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Before."
+    },
+    {
+      "id": "n24",
+      "anchor": "p27",
+      "quote": "o'er",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Over."
+    },
+    {
+      "id": "n25",
+      "anchor": "p30",
+      "quote": "thee",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "You, as the object of a verb or preposition."
+    },
+    {
+      "id": "n26",
+      "anchor": "p33",
+      "quote": "fro",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Back, as in “to and fro.”."
+    },
+    {
+      "id": "n27",
+      "anchor": "p34",
+      "quote": "sheen",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A soft shine."
+    },
+    {
+      "id": "n28",
+      "anchor": "p34",
+      "quote": "throng",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A crowd or to crowd around."
+    },
+    {
+      "id": "n29",
+      "anchor": "p37",
+      "quote": "canst",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Can, with “thou.”."
+    },
+    {
+      "id": "n30",
+      "anchor": "p38",
+      "quote": "thy",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Your, addressing one person."
+    },
+    {
+      "id": "n31",
+      "anchor": "p39",
+      "quote": "throng",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A crowd or to crowd around."
+    },
+    {
+      "id": "n32",
+      "anchor": "p40",
+      "quote": "art",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Are, with “thou.”"
+    },
+    {
+      "id": "n33",
+      "anchor": "p41",
+      "quote": "abode",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A dwelling or place of residence."
+    },
+    {
+      "id": "n07",
+      "anchor": "p42",
+      "quote": "Nereids",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The sea nymphs who are daughters of Nereus. The Emperor recalls the fire as if it were an ocean."
+    },
+    {
+      "id": "n34",
+      "anchor": "p43",
+      "quote": "amorous",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Moved by love or sexual desire."
+    },
+    {
+      "id": "n35",
+      "anchor": "p44",
+      "quote": "sage",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A wise person, often Virgil in this poem."
+    },
+    {
+      "id": "n08",
+      "anchor": "p44",
+      "quote": "Thetis",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A sea goddess who tried to escape the mortal Peleus by changing shape. Their marriage produced Achilles."
     },
     {
       "id": "n02",
@@ -22,6 +272,166 @@
       "note": "The mortal who married the sea goddess Thetis. Their son was Achilles."
     },
     {
+      "id": "n36",
+      "anchor": "p46",
+      "quote": "Anon",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Soon or presently."
+    },
+    {
+      "id": "n12",
+      "anchor": "p46",
+      "quote": "Olympus",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The mountain home of the Greek gods. The Emperor imagines the spectacle as an entry into their world."
+    },
+    {
+      "id": "n37",
+      "anchor": "p51",
+      "quote": "liege",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A lord to whom loyalty is owed."
+    },
+    {
+      "id": "n38",
+      "anchor": "p51",
+      "quote": "thine",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Your or yours, addressing one person."
+    },
+    {
+      "id": "n39",
+      "anchor": "p53",
+      "quote": "hither",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "To this place."
+    },
+    {
+      "id": "n10",
+      "anchor": "p54",
+      "quote": "Arabian Nights",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The Thousand and One Nights, a collection of tales known in Europe for fabulous transformations and riches."
+    },
+    {
+      "id": "n09",
+      "anchor": "p55",
+      "quote": "Scheherezade",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The storyteller of the Thousand and One Nights who keeps herself alive by leaving the king eager for the next instalment."
+    },
+    {
+      "id": "n40",
+      "anchor": "p58",
+      "quote": "dispirit",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Discourage or rob of confidence."
+    },
+    {
+      "id": "n41",
+      "anchor": "p58",
+      "quote": "oft",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Often."
+    },
+    {
+      "id": "n42",
+      "anchor": "p66",
+      "quote": "usurer",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A lender at interest. In Dante’s moral vocabulary usury means taking interest on a loan."
+    },
+    {
+      "id": "n43",
+      "anchor": "p71",
+      "quote": "Arrears",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Overdue payments."
+    },
+    {
+      "id": "n44",
+      "anchor": "p71",
+      "quote": "sou",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A small French coin."
+    },
+    {
+      "id": "n45",
+      "anchor": "p73",
+      "quote": "trooper",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A soldier, especially one who serves on horseback."
+    },
+    {
+      "id": "n46",
+      "anchor": "p74",
+      "quote": "wench",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A young woman or servant, often used dismissively."
+    },
+    {
+      "id": "n47",
+      "anchor": "p74",
+      "quote": "tapster",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A person who draws and serves drinks in a tavern."
+    },
+    {
+      "id": "n48",
+      "anchor": "p83",
+      "quote": "'Tis",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "It is."
+    },
+    {
       "id": "n03",
       "anchor": "p86",
       "quote": "scroll",
@@ -30,6 +440,16 @@
       "confidence": "certain",
       "spoiler": false,
       "note": "A rolled document. What the court is about to read aloud has the force of a financial promise."
+    },
+    {
+      "id": "n49",
+      "anchor": "p89",
+      "quote": "concerneth",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Concerns."
     },
     {
       "id": "n04",
@@ -43,6 +463,36 @@
       "title": "What backs the Emperor’s notes"
     },
     {
+      "id": "n50",
+      "anchor": "p92",
+      "quote": "doth",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Does."
+    },
+    {
+      "id": "n51",
+      "anchor": "p96",
+      "quote": "surmise",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A guess or inference from incomplete evidence."
+    },
+    {
+      "id": "n52",
+      "anchor": "p98",
+      "quote": "condign",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Fully deserved, especially of punishment."
+    },
+    {
       "id": "n05",
       "anchor": "p100",
       "quote": "thyself didst sign",
@@ -53,6 +503,66 @@
       "note": "The Emperor thought he was playing a part at the festival. His signature still carries all the authority of his office."
     },
     {
+      "id": "n53",
+      "anchor": "p101",
+      "quote": "didst",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Did, with “thou.”."
+    },
+    {
+      "id": "n11",
+      "anchor": "p101",
+      "quote": "Pan",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The woodland god whose costume the Emperor wore. The signature given in disguise carries the authority of the actual ruler."
+    },
+    {
+      "id": "n54",
+      "anchor": "p103",
+      "quote": "thou'lt",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "You will or you shall."
+    },
+    {
+      "id": "n55",
+      "anchor": "p104",
+      "quote": "revel",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A noisy celebration, often involving drinking and dancing."
+    },
+    {
+      "id": "n56",
+      "anchor": "p104",
+      "quote": "weal",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Well-being or prosperity."
+    },
+    {
+      "id": "n57",
+      "anchor": "p105",
+      "quote": "mad'st",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Made."
+    },
+    {
       "id": "n06",
       "anchor": "p106",
       "quote": "multiplied",
@@ -61,6 +571,496 @@
       "confidence": "certain",
       "spoiler": false,
       "note": "A single signature has been reproduced on many notes. The speed of copying makes the money available throughout the capital almost overnight."
+    },
+    {
+      "id": "n58",
+      "anchor": "p111",
+      "quote": "'twas",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "It was."
+    },
+    {
+      "id": "n59",
+      "anchor": "p112",
+      "quote": "lustihead",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Vigour, liveliness or youthful energy."
+    },
+    {
+      "id": "n60",
+      "anchor": "p116",
+      "quote": "scrip",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A small bag carried by a traveller."
+    },
+    {
+      "id": "n61",
+      "anchor": "p122",
+      "quote": "'Twere",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "It were or it would be."
+    },
+    {
+      "id": "n62",
+      "anchor": "p127",
+      "quote": "Thence",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "From that place or time."
+    },
+    {
+      "id": "n63",
+      "anchor": "p129",
+      "quote": "bran-new",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Brand new."
+    },
+    {
+      "id": "n64",
+      "anchor": "p130",
+      "quote": "mercer",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A dealer in textiles, especially silk."
+    },
+    {
+      "id": "n65",
+      "anchor": "p135",
+      "quote": "clad",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Dressed or covered."
+    },
+    {
+      "id": "n66",
+      "anchor": "p139",
+      "quote": "eloquence",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Fluent, persuasive speech."
+    },
+    {
+      "id": "n67",
+      "anchor": "p140",
+      "quote": "scrip",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A small bag carried by a traveller."
+    },
+    {
+      "id": "n68",
+      "anchor": "p142",
+      "quote": "billet-doux",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "French for a love letter."
+    },
+    {
+      "id": "n69",
+      "anchor": "p147",
+      "quote": "derogate",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Diminish the standing or authority of something."
+    },
+    {
+      "id": "n70",
+      "anchor": "p149",
+      "quote": "superflux",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "An excess or surplus beyond what is needed."
+    },
+    {
+      "id": "n71",
+      "anchor": "p160",
+      "quote": "chaffer",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Bargain or haggle."
+    },
+    {
+      "id": "n72",
+      "anchor": "p161",
+      "quote": "revel",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A noisy celebration, often involving drinking and dancing."
+    },
+    {
+      "id": "n73",
+      "anchor": "p164",
+      "quote": "Chalice",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A drinking cup, often used in religious ceremonies."
+    },
+    {
+      "id": "n74",
+      "anchor": "p166",
+      "quote": "scoff",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Mock or someone who mocks."
+    },
+    {
+      "id": "n75",
+      "anchor": "p167",
+      "quote": "nought",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Nothing."
+    },
+    {
+      "id": "n76",
+      "anchor": "p168",
+      "quote": "henceforth",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "From now on."
+    },
+    {
+      "id": "n77",
+      "anchor": "p169",
+      "quote": "abound",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Be plentiful or present in large numbers."
+    },
+    {
+      "id": "n78",
+      "anchor": "p171",
+      "quote": "boon",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A favour or blessing."
+    },
+    {
+      "id": "n79",
+      "anchor": "p172",
+      "quote": "guerdon",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A reward or recompense."
+    },
+    {
+      "id": "n80",
+      "anchor": "p173",
+      "quote": "nether",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Lower or farther down."
+    },
+    {
+      "id": "n81",
+      "anchor": "p175",
+      "quote": "hoard",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A hidden store of valuables, or to accumulate them."
+    },
+    {
+      "id": "n82",
+      "anchor": "p182",
+      "quote": "'Twixt",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Between."
+    },
+    {
+      "id": "n83",
+      "anchor": "p182",
+      "quote": "strife",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Conflict or bitter disagreement."
+    },
+    {
+      "id": "n84",
+      "anchor": "p183",
+      "quote": "sorcerer",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A person who uses magic."
+    },
+    {
+      "id": "n85",
+      "anchor": "p187",
+      "quote": "avow",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Declare openly or an open admission."
+    },
+    {
+      "id": "n86",
+      "anchor": "p190",
+      "quote": "mirth",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Merriment or joy."
+    },
+    {
+      "id": "n87",
+      "anchor": "p192",
+      "quote": "même",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "French for same or even."
+    },
+    {
+      "id": "n88",
+      "anchor": "p192",
+      "quote": "jeu",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "French for game or play."
+    },
+    {
+      "id": "n89",
+      "anchor": "p193",
+      "quote": "Straightway",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Immediately."
+    },
+    {
+      "id": "n90",
+      "anchor": "p195",
+      "quote": "même",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "French for same or even."
+    },
+    {
+      "id": "n91",
+      "anchor": "p195",
+      "quote": "jeu",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "French for game or play."
+    },
+    {
+      "id": "n92",
+      "anchor": "p196",
+      "quote": "choicest",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Of the finest quality."
+    },
+    {
+      "id": "n93",
+      "anchor": "p198",
+      "quote": "même",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "French for same or even."
+    },
+    {
+      "id": "n94",
+      "anchor": "p198",
+      "quote": "jeu",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "French for game or play."
+    },
+    {
+      "id": "n95",
+      "anchor": "p200",
+      "quote": "BANNERET",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A knight entitled to lead troops under his own banner."
+    },
+    {
+      "id": "n96",
+      "anchor": "p203",
+      "quote": "BANNERET",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A knight entitled to lead troops under his own banner."
+    },
+    {
+      "id": "n97",
+      "anchor": "p204",
+      "quote": "même",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "French for same or even."
+    },
+    {
+      "id": "n98",
+      "anchor": "p204",
+      "quote": "jeu",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "French for game or play."
+    },
+    {
+      "id": "n99",
+      "anchor": "p208",
+      "quote": "surmise",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A guess or inference from incomplete evidence."
+    },
+    {
+      "id": "n100",
+      "anchor": "p209",
+      "quote": "howe'er",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "However."
+    },
+    {
+      "id": "n101",
+      "anchor": "p229",
+      "quote": "paunch",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A large belly or having one."
+    },
+    {
+      "id": "n102",
+      "anchor": "p231",
+      "quote": "ne'er",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Never."
+    },
+    {
+      "id": "n103",
+      "anchor": "p237",
+      "quote": "knave",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A dishonest fellow or a servant."
+    },
+    {
+      "id": "n104",
+      "anchor": "p242",
+      "quote": "bid",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Tell, command or invite. Bade is the past tense."
+    },
+    {
+      "id": "n105",
+      "anchor": "p242",
+      "quote": "'Twill",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "It will."
+    },
+    {
+      "id": "n106",
+      "anchor": "p242",
+      "quote": "amiss",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Wrong, out of order or mistaken."
     }
   ],
   "commentary": {},

@@ -2,6 +2,16 @@
   "chapter": "scene-01.json",
   "annotations": [
     {
+      "id": "n06",
+      "anchor": "p1",
+      "quote": "Ye",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "You, originally plural."
+    },
+    {
       "id": "n01",
       "anchor": "p1",
       "quote": "dim forms",
@@ -12,14 +22,74 @@
       "note": "The poet addresses the figures of a play he began in his youth. They return with the faces of the people who first heard him read it."
     },
     {
-      "id": "n02",
-      "anchor": "p27",
-      "quote": "Æolian harp",
+      "id": "n07",
+      "anchor": "p4",
+      "quote": "cleave",
       "placement": "inline",
-      "type": "allusion",
+      "type": "vocab",
       "confidence": "certain",
       "spoiler": false,
-      "note": "An instrument whose strings vibrate in the wind, named for Aeolus, keeper of the winds. The poet hears his song beginning again as if a breath from elsewhere had set it moving."
+      "note": "Split apart or cling closely, depending on the construction."
+    },
+    {
+      "id": "n08",
+      "anchor": "p5",
+      "quote": "throng",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A crowd or to crowd around."
+    },
+    {
+      "id": "n09",
+      "anchor": "p7",
+      "quote": "waft",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Carry gently through the air."
+    },
+    {
+      "id": "x18",
+      "anchor": "p11",
+      "quote": "lays",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Poems or songs, especially short narrative poems."
+    },
+    {
+      "id": "n10",
+      "anchor": "p13",
+      "quote": "o'er",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Over."
+    },
+    {
+      "id": "n11",
+      "anchor": "p14",
+      "quote": "anew",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Again or afresh."
+    },
+    {
+      "id": "x19",
+      "anchor": "p18",
+      "quote": "lays",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Poems or songs, especially short narrative poems."
     },
     {
       "id": "n03",
@@ -32,6 +102,26 @@
       "note": "Verses. The older sense comes from counting the beats of a metrical line."
     },
     {
+      "id": "n12",
+      "anchor": "p22",
+      "quote": "pang",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A sudden sharp pain."
+    },
+    {
+      "id": "x20",
+      "anchor": "p23",
+      "quote": "lays",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Poems or songs, especially short narrative poems."
+    },
+    {
       "id": "n04",
       "anchor": "p23",
       "quote": "of yore",
@@ -42,6 +132,66 @@
       "note": "In former times. The poet remembers a circle of listeners now scattered or dead."
     },
     {
+      "id": "n13",
+      "anchor": "p25",
+      "quote": "unwonted",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Unusual or unfamiliar."
+    },
+    {
+      "id": "n14",
+      "anchor": "p26",
+      "quote": "yonder",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Over there."
+    },
+    {
+      "id": "n02",
+      "anchor": "p27",
+      "quote": "Æolian harp",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "An instrument whose strings vibrate in the wind, named for Aeolus, keeper of the winds. The poet hears his song beginning again as if a breath from elsewhere had set it moving."
+    },
+    {
+      "id": "n15",
+      "anchor": "p28",
+      "quote": "fitful",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Irregular or intermittent."
+    },
+    {
+      "id": "n16",
+      "anchor": "p28",
+      "quote": "cadence",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The rhythm or rise and fall of speech or music."
+    },
+    {
+      "id": "n17",
+      "anchor": "p29",
+      "quote": "throng",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A crowd or to crowd around."
+    },
+    {
       "id": "n05",
       "anchor": "p32",
       "quote": "vanished",
@@ -50,6 +200,16 @@
       "confidence": "certain",
       "spoiler": false,
       "note": "The last two lines exchange the places of near and far. Remembering brings the lost company closer than the people actually present."
+    },
+    {
+      "id": "n18",
+      "anchor": "p32",
+      "quote": "anew",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Again or afresh."
     }
   ],
   "commentary": {},

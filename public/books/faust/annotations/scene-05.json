@@ -12,6 +12,386 @@
       "note": "Manual tradesmen or artisans. The crowd leaving the city gate mixes different occupations and social ranks."
     },
     {
+      "id": "n08",
+      "anchor": "p5",
+      "quote": "Jägerhaus",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "German for a hunter’s lodge. The walkers name competing destinations for their holiday outing."
+    },
+    {
+      "id": "n09",
+      "anchor": "p9",
+      "quote": "Wasserhof",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Literally a water court or waterside farm. A local destination for the Sunday crowd."
+    },
+    {
+      "id": "n10",
+      "anchor": "p17",
+      "quote": "Burgdorf",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Literally castle village. The speaker recommends the entertainment there."
+    },
+    {
+      "id": "n15",
+      "anchor": "p22",
+      "quote": "pestilent",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Harmful or troublesome, or spreading disease."
+    },
+    {
+      "id": "n16",
+      "anchor": "p22",
+      "quote": "spacegrace",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A variant spelling of scapegrace, an unruly or disreputable person."
+    },
+    {
+      "id": "n17",
+      "anchor": "p29",
+      "quote": "yonder",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Over there."
+    },
+    {
+      "id": "n18",
+      "anchor": "p42",
+      "quote": "wench",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A young woman or servant, often used dismissively."
+    },
+    {
+      "id": "n19",
+      "anchor": "p45",
+      "quote": "'Tis",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "It is."
+    },
+    {
+      "id": "n20",
+      "anchor": "p54",
+      "quote": "demure",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Quietly modest or reserved."
+    },
+    {
+      "id": "n21",
+      "anchor": "p62",
+      "quote": "burgomaster",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The mayor of a town."
+    },
+    {
+      "id": "n22",
+      "anchor": "p74",
+      "quote": "entreat",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Ask earnestly or an urgent plea."
+    },
+    {
+      "id": "n11",
+      "anchor": "p84",
+      "quote": "Turkey",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "An example of foreign war enjoyed at a safe distance. The citizen wants news of fighting and a quiet life at home."
+    },
+    {
+      "id": "n23",
+      "anchor": "p90",
+      "quote": "Ay",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Yes or indeed."
+    },
+    {
+      "id": "n24",
+      "anchor": "p91",
+      "quote": "cleave",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Split apart or cling closely, depending on the construction."
+    },
+    {
+      "id": "x122",
+      "anchor": "p91",
+      "quote": "pates",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Heads, usually in a humorous sense."
+    },
+    {
+      "id": "n25",
+      "anchor": "p92",
+      "quote": "topsy-turvy",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Upside down or in confusion."
+    },
+    {
+      "id": "n26",
+      "anchor": "p97",
+      "quote": "smitten",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Struck or afflicted."
+    },
+    {
+      "id": "n27",
+      "anchor": "p98",
+      "quote": "haughty",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Proud and disdainful."
+    },
+    {
+      "id": "n28",
+      "anchor": "p98",
+      "quote": "wot",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Know or knew."
+    },
+    {
+      "id": "n12",
+      "anchor": "p103",
+      "quote": "Saint Andrew's Eve",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The night of November 29. In German folk custom a girl could use a mirror or another divination ritual to glimpse a future husband."
+    },
+    {
+      "id": "n29",
+      "anchor": "p114",
+      "quote": "morn",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Morning or the following day."
+    },
+    {
+      "id": "n30",
+      "anchor": "p115",
+      "quote": "scorn",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Contempt or to treat with contempt."
+    },
+    {
+      "id": "n31",
+      "anchor": "p119",
+      "quote": "appal",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Fill with horror or dismay."
+    },
+    {
+      "id": "n32",
+      "anchor": "p123",
+      "quote": "escalade",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "An assault on a wall using ladders."
+    },
+    {
+      "id": "n33",
+      "anchor": "p127",
+      "quote": "appal",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Fill with horror or dismay."
+    },
+    {
+      "id": "n34",
+      "anchor": "p132",
+      "quote": "rill",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A small stream."
+    },
+    {
+      "id": "n35",
+      "anchor": "p137",
+      "quote": "appalled",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Fill with horror or dismay."
+    },
+    {
+      "id": "n36",
+      "anchor": "p148",
+      "quote": "motley",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A mixture of colours or kinds, or the traditional costume of a court fool."
+    },
+    {
+      "id": "n13",
+      "anchor": "p151",
+      "quote": "Saviour's rising",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The resurrection of Christ. The crowd’s literal emergence from cramped streets into spring sunlight gives the feast a second meaning."
+    },
+    {
+      "id": "n37",
+      "anchor": "p152",
+      "quote": "ween",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Think or suppose."
+    },
+    {
+      "id": "n38",
+      "anchor": "p159",
+      "quote": "amain",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "With full force or at great speed."
+    },
+    {
+      "id": "n39",
+      "anchor": "p162",
+      "quote": "shallop",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A small, light boat."
+    },
+    {
+      "id": "n40",
+      "anchor": "p164",
+      "quote": "Laden",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Heavily loaded or burdened."
+    },
+    {
+      "id": "n41",
+      "anchor": "p167",
+      "quote": "Hark",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Listen!"
+    },
+    {
+      "id": "n42",
+      "anchor": "p167",
+      "quote": "din",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A loud, prolonged noise."
+    },
+    {
+      "id": "n43",
+      "anchor": "p175",
+      "quote": "foe",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "An enemy."
+    },
+    {
+      "id": "n44",
+      "anchor": "p177",
+      "quote": "loathe",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Feel intense disgust for."
+    },
+    {
+      "id": "n45",
+      "anchor": "p179",
+      "quote": "forsooth",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Indeed or in truth."
+    },
+    {
       "id": "n02",
       "anchor": "p180",
       "quote": "LINDEN",
@@ -20,6 +400,246 @@
       "confidence": "certain",
       "spoiler": false,
       "note": "The lime tree, traditionally a gathering place for village dancing and festivities in German-speaking lands."
+    },
+    {
+      "id": "n46",
+      "anchor": "p185",
+      "quote": "linden",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A lime tree, valued for its fragrant flowers and shade."
+    },
+    {
+      "id": "n47",
+      "anchor": "p187",
+      "quote": "Huzza",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A cheer of triumph or approval."
+    },
+    {
+      "id": "n48",
+      "anchor": "p187",
+      "quote": "huzza",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A cheer of triumph or approval."
+    },
+    {
+      "id": "n49",
+      "anchor": "p188",
+      "quote": "huzza",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A cheer of triumph or approval."
+    },
+    {
+      "id": "n50",
+      "anchor": "p189",
+      "quote": "sprightly",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Lively and energetic."
+    },
+    {
+      "id": "n51",
+      "anchor": "p191",
+      "quote": "damsel",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A young unmarried woman."
+    },
+    {
+      "id": "n52",
+      "anchor": "p193",
+      "quote": "buxom",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Full-figured or healthy and lively."
+    },
+    {
+      "id": "n53",
+      "anchor": "p193",
+      "quote": "wench",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A young woman or servant, often used dismissively."
+    },
+    {
+      "id": "n54",
+      "anchor": "p194",
+      "quote": "oaf",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A foolish or clumsy person."
+    },
+    {
+      "id": "n55",
+      "anchor": "p195",
+      "quote": "Huzza",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A cheer of triumph or approval."
+    },
+    {
+      "id": "n56",
+      "anchor": "p195",
+      "quote": "huzza",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A cheer of triumph or approval."
+    },
+    {
+      "id": "n57",
+      "anchor": "p196",
+      "quote": "huzza",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A cheer of triumph or approval."
+    },
+    {
+      "id": "n58",
+      "anchor": "p203",
+      "quote": "Huzza",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A cheer of triumph or approval."
+    },
+    {
+      "id": "n59",
+      "anchor": "p203",
+      "quote": "huzza",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A cheer of triumph or approval."
+    },
+    {
+      "id": "n60",
+      "anchor": "p204",
+      "quote": "huzza",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A cheer of triumph or approval."
+    },
+    {
+      "id": "n61",
+      "anchor": "p206",
+      "quote": "saucy",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Impertinent or cheeky."
+    },
+    {
+      "id": "n62",
+      "anchor": "p210",
+      "quote": "linden",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A lime tree, valued for its fragrant flowers and shade."
+    },
+    {
+      "id": "n63",
+      "anchor": "p211",
+      "quote": "Huzza",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A cheer of triumph or approval."
+    },
+    {
+      "id": "n64",
+      "anchor": "p211",
+      "quote": "huzza",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A cheer of triumph or approval."
+    },
+    {
+      "id": "n65",
+      "anchor": "p212",
+      "quote": "huzza",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A cheer of triumph or approval."
+    },
+    {
+      "id": "n66",
+      "anchor": "p216",
+      "quote": "scorn",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Contempt or to treat with contempt."
+    },
+    {
+      "id": "n67",
+      "anchor": "p219",
+      "quote": "ware",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Goods for sale, or be on guard."
+    },
+    {
+      "id": "n68",
+      "anchor": "p231",
+      "quote": "mirth",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Merriment or joy."
+    },
+    {
+      "id": "n69",
+      "anchor": "p234",
+      "quote": "hale",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Healthy and strong."
     },
     {
       "id": "n03",
@@ -32,6 +652,56 @@
       "note": "The villagers remember Faust and his father as healers who braved an epidemic. Faust remembers the same visits from the side of those administering an uncertain remedy."
     },
     {
+      "id": "n70",
+      "anchor": "p250",
+      "quote": "homage",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A public mark of respect or allegiance."
+    },
+    {
+      "id": "n71",
+      "anchor": "p251",
+      "quote": "counsel",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Advice or a consultation."
+    },
+    {
+      "id": "n72",
+      "anchor": "p269",
+      "quote": "wrapt",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Wrapped or absorbed in thought."
+    },
+    {
+      "id": "n73",
+      "anchor": "p274",
+      "quote": "Cessation",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "An ending or pause."
+    },
+    {
+      "id": "n74",
+      "anchor": "p278",
+      "quote": "repute",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Reputation or standing."
+    },
+    {
       "id": "n04",
       "anchor": "p287",
       "quote": "Lion Red",
@@ -42,6 +712,16 @@
       "note": "Alchemical recipes gave substances animal and human names. A marriage in a heated bath describes a chemical operation in the language of a wedding."
     },
     {
+      "id": "n75",
+      "anchor": "p288",
+      "quote": "tepid",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Lukewarm."
+    },
+    {
       "id": "n05",
       "anchor": "p288",
       "quote": "Lily",
@@ -50,6 +730,256 @@
       "confidence": "certain",
       "spoiler": false,
       "note": "The white partner of the red lion. The wedding chambers are vessels through which the mixture passes."
+    },
+    {
+      "id": "n14",
+      "anchor": "p291",
+      "quote": "Youthful Queen",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The product of the alchemical union. The elaborate wedding language conceals the ingredients and the medical risk."
+    },
+    {
+      "id": "n76",
+      "anchor": "p292",
+      "quote": "motley",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A mixture of colours or kinds, or the traditional costume of a court fool."
+    },
+    {
+      "id": "n77",
+      "anchor": "p295",
+      "quote": "mongst",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Among."
+    },
+    {
+      "id": "n78",
+      "anchor": "p295",
+      "quote": "wrought",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Made, worked or brought about."
+    },
+    {
+      "id": "n79",
+      "anchor": "p297",
+      "quote": "pestilence",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A deadly epidemic."
+    },
+    {
+      "id": "n80",
+      "anchor": "p316",
+      "quote": "o'errun",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Overrun."
+    },
+    {
+      "id": "n81",
+      "anchor": "p317",
+      "quote": "girt",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Encircle or fasten. A girdle is a belt."
+    },
+    {
+      "id": "n82",
+      "anchor": "p320",
+      "quote": "lo",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Look! Behold!"
+    },
+    {
+      "id": "n83",
+      "anchor": "p325",
+      "quote": "vale",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A valley."
+    },
+    {
+      "id": "n84",
+      "anchor": "p326",
+      "quote": "brook",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A small stream, or to tolerate."
+    },
+    {
+      "id": "n85",
+      "anchor": "p327",
+      "quote": "chasm",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A deep gap or cleft."
+    },
+    {
+      "id": "n86",
+      "anchor": "p329",
+      "quote": "Lo",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Look! Behold!"
+    },
+    {
+      "id": "n87",
+      "anchor": "p330",
+      "quote": "smitten",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Struck or afflicted."
+    },
+    {
+      "id": "n88",
+      "anchor": "p338",
+      "quote": "Corporeal",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Bodily or material."
+    },
+    {
+      "id": "n89",
+      "anchor": "p341",
+      "quote": "morn",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Morning or the following day."
+    },
+    {
+      "id": "n90",
+      "anchor": "p342",
+      "quote": "trill",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Rapidly alternate two musical notes."
+    },
+    {
+      "id": "n91",
+      "anchor": "p343",
+      "quote": "o'er",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Over."
+    },
+    {
+      "id": "n92",
+      "anchor": "p343",
+      "quote": "clad",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Dressed or covered."
+    },
+    {
+      "id": "n93",
+      "anchor": "p343",
+      "quote": "drear",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Dreary or gloomy."
+    },
+    {
+      "id": "n94",
+      "anchor": "p344",
+      "quote": "afar",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "At or from a distance."
+    },
+    {
+      "id": "n95",
+      "anchor": "p351",
+      "quote": "ne'er",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Never."
+    },
+    {
+      "id": "n96",
+      "anchor": "p353",
+      "quote": "Waft",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Carry gently through the air."
+    },
+    {
+      "id": "n97",
+      "anchor": "p355",
+      "quote": "assuage",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Ease or relieve pain."
+    },
+    {
+      "id": "n98",
+      "anchor": "p359",
+      "quote": "thou",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "You, addressing one person."
+    },
+    {
+      "id": "n99",
+      "anchor": "p359",
+      "quote": "hast",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Have, with “thou.”"
     },
     {
       "id": "n06",
@@ -63,6 +993,156 @@
       "title": "The body in the landscape"
     },
     {
+      "id": "n100",
+      "anchor": "p361",
+      "quote": "bosom",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Chest or heart."
+    },
+    {
+      "id": "n101",
+      "anchor": "p368",
+      "quote": "'twixt",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Between."
+    },
+    {
+      "id": "n102",
+      "anchor": "p371",
+      "quote": "mantle",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A loose cloak or covering."
+    },
+    {
+      "id": "n103",
+      "anchor": "p372",
+      "quote": "waft",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Carry gently through the air."
+    },
+    {
+      "id": "n104",
+      "anchor": "p374",
+      "quote": "pall",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A covering or a ceremonial woollen band worn by an archbishop."
+    },
+    {
+      "id": "n105",
+      "anchor": "p376",
+      "quote": "throng",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A crowd or to crowd around."
+    },
+    {
+      "id": "n106",
+      "anchor": "p376",
+      "quote": "invoke",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Call on for help or appeal to."
+    },
+    {
+      "id": "n107",
+      "anchor": "p380",
+      "quote": "lo",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Look! Behold!"
+    },
+    {
+      "id": "n108",
+      "anchor": "p381",
+      "quote": "arrowy",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Swift or straight as an arrow."
+    },
+    {
+      "id": "n109",
+      "anchor": "p389",
+      "quote": "awry",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Crooked or off course."
+    },
+    {
+      "id": "n110",
+      "anchor": "p392",
+      "quote": "wrapt",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Wrapped or absorbed in thought."
+    },
+    {
+      "id": "n111",
+      "anchor": "p398",
+      "quote": "Seest",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "See."
+    },
+    {
+      "id": "n112",
+      "anchor": "p398",
+      "quote": "yon",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "That one over there."
+    },
+    {
+      "id": "n113",
+      "anchor": "p402",
+      "quote": "tak'st",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Take."
+    },
+    {
+      "id": "n114",
+      "anchor": "p407",
+      "quote": "doth",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Does."
+    },
+    {
       "id": "n07",
       "anchor": "p407",
       "quote": "spiral circles",
@@ -71,6 +1151,86 @@
       "confidence": "certain",
       "spoiler": false,
       "note": "Faust sees a narrowing magical circuit where Wagner sees the ordinary movements of a dog picking up a scent."
+    },
+    {
+      "id": "n115",
+      "anchor": "p408",
+      "quote": "circuit",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A journey around something or a complete turn."
+    },
+    {
+      "id": "n116",
+      "anchor": "p408",
+      "quote": "nigh",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Near or almost."
+    },
+    {
+      "id": "n117",
+      "anchor": "p408",
+      "quote": "nigher",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Nearer."
+    },
+    {
+      "id": "n118",
+      "anchor": "p412",
+      "quote": "Nought",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Nothing."
+    },
+    {
+      "id": "n119",
+      "anchor": "p427",
+      "quote": "hither",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "To this place."
+    },
+    {
+      "id": "n120",
+      "anchor": "p429",
+      "quote": "frolicsome",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Playful or lively."
+    },
+    {
+      "id": "n121",
+      "anchor": "p435",
+      "quote": "Thou'rt",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "You are."
+    },
+    {
+      "id": "n122",
+      "anchor": "p439",
+      "quote": "sage",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A wise person, often Virgil in this poem."
     }
   ],
   "commentary": {},

@@ -2,6 +2,36 @@
   "chapter": "scene-15.json",
   "annotations": [
     {
+      "id": "n06",
+      "anchor": "p10",
+      "quote": "thine",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Your or yours, addressing one person."
+    },
+    {
+      "id": "n07",
+      "anchor": "p11",
+      "quote": "lore",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Knowledge or learning."
+    },
+    {
+      "id": "n08",
+      "anchor": "p14",
+      "quote": "'Tis",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "It is."
+    },
+    {
       "id": "n01",
       "anchor": "p17",
       "quote": "niggardly",
@@ -10,6 +40,56 @@
       "confidence": "certain",
       "spoiler": false,
       "note": "Reluctant to spend even when money is available."
+    },
+    {
+      "id": "n09",
+      "anchor": "p26",
+      "quote": "rove",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Wander from place to place."
+    },
+    {
+      "id": "n10",
+      "anchor": "p46",
+      "quote": "conceit",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A thought, idea or belief. Here the proud conceit is the hope that the mind can grasp everything."
+    },
+    {
+      "id": "n11",
+      "anchor": "p67",
+      "quote": "morn",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Morning or the following day."
+    },
+    {
+      "id": "n12",
+      "anchor": "p70",
+      "quote": "pinch",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Squeeze or steal, or a difficult situation."
+    },
+    {
+      "id": "n13",
+      "anchor": "p75",
+      "quote": "bestead",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Placed in a particular situation, often a difficult one."
     },
     {
       "id": "n02",
@@ -22,6 +102,96 @@
       "note": "Margaret has already done much of the work of a mother. Her account of the child explains why her hands and her daily schedule matter to her."
     },
     {
+      "id": "n14",
+      "anchor": "p87",
+      "quote": "'twas",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "It was."
+    },
+    {
+      "id": "n15",
+      "anchor": "p89",
+      "quote": "forlorn",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Abandoned, lonely or miserable."
+    },
+    {
+      "id": "n16",
+      "anchor": "p99",
+      "quote": "blest",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Blessed."
+    },
+    {
+      "id": "n17",
+      "anchor": "p128",
+      "quote": "hearth",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The floor of a fireplace, or the home it warms."
+    },
+    {
+      "id": "n18",
+      "anchor": "p155",
+      "quote": "impertinence",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Rudeness or an inappropriate remark."
+    },
+    {
+      "id": "n05",
+      "anchor": "p157",
+      "quote": "Cathedral",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The church setting makes Margaret’s religious obligations part of the lovers’ conversation."
+    },
+    {
+      "id": "n19",
+      "anchor": "p159",
+      "quote": "aback",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Backwards, or taken by surprise."
+    },
+    {
+      "id": "n20",
+      "anchor": "p160",
+      "quote": "e'er",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Ever."
+    },
+    {
+      "id": "n21",
+      "anchor": "p164",
+      "quote": "mien",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A person’s appearance or manner."
+    },
+    {
       "id": "n03",
       "anchor": "p175",
       "quote": "star-flower",
@@ -32,6 +202,36 @@
       "note": "A flower with petals radiating from a centre. Each petal removed changes the answer to a question about love."
     },
     {
+      "id": "n22",
+      "anchor": "p177",
+      "quote": "nosegay",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A small bunch of fragrant flowers."
+    },
+    {
+      "id": "n23",
+      "anchor": "p186",
+      "quote": "thou",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "You, addressing one person."
+    },
+    {
+      "id": "n24",
+      "anchor": "p186",
+      "quote": "art",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Are, with “thou.”"
+    },
+    {
       "id": "n04",
       "anchor": "p188",
       "quote": "He loves me",
@@ -40,6 +240,96 @@
       "confidence": "certain",
       "spoiler": false,
       "note": "The game leaves the declaration to chance. Faust can take up the answer Margaret has already spoken without making the first declaration himself."
+    },
+    {
+      "id": "n25",
+      "anchor": "p197",
+      "quote": "thee",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "You, as the object of a verb or preposition."
+    },
+    {
+      "id": "n26",
+      "anchor": "p198",
+      "quote": "revelation",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Disclosure of something hidden, especially divine truth."
+    },
+    {
+      "id": "n27",
+      "anchor": "p199",
+      "quote": "Dost",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Do, with “thou.”"
+    },
+    {
+      "id": "n28",
+      "anchor": "p200",
+      "quote": "portend",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Give a sign of something to come."
+    },
+    {
+      "id": "n29",
+      "anchor": "p204",
+      "quote": "a-tremble",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Trembling."
+    },
+    {
+      "id": "n30",
+      "anchor": "p210",
+      "quote": "rapture",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Carried away in intense delight or contemplation."
+    },
+    {
+      "id": "n31",
+      "anchor": "p222",
+      "quote": "nought",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Nothing."
+    },
+    {
+      "id": "n32",
+      "anchor": "p231",
+      "quote": "yonder",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Over there."
+    },
+    {
+      "id": "n33",
+      "anchor": "p233",
+      "quote": "methinks",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "It seems to me."
     }
   ],
   "commentary": {},

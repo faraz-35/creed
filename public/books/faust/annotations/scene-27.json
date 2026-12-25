@@ -2,6 +2,16 @@
   "chapter": "scene-27.json",
   "annotations": [
     {
+      "id": "n05",
+      "anchor": "p3",
+      "quote": "yonder",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Over there."
+    },
+    {
       "id": "n01",
       "anchor": "p3",
       "quote": "Ravenstone",
@@ -10,6 +20,16 @@
       "confidence": "certain",
       "spoiler": false,
       "note": "The Rabenstein was a raised place of execution. Ravens gathered where bodies were exposed. The riders recognize the site even in the dark."
+    },
+    {
+      "id": "n04",
+      "anchor": "p9",
+      "quote": "Witches' Guild",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A guild was an organized body of people practising the same trade. The witches become a professional company conducting a ritual."
     },
     {
       "id": "n02",

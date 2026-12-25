@@ -2,6 +2,56 @@
   "chapter": "scene-36.json",
   "annotations": [
     {
+      "id": "n10",
+      "anchor": "p4",
+      "quote": "wretch",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A miserable or contemptible person."
+    },
+    {
+      "id": "n09",
+      "anchor": "p6",
+      "quote": "Helen",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Helen of Troy. The speaker jokes about how long it takes to recover from the effects of seeing her."
+    },
+    {
+      "id": "n11",
+      "anchor": "p9",
+      "quote": "Where'er",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Wherever."
+    },
+    {
+      "id": "n12",
+      "anchor": "p11",
+      "quote": "methinks",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "It seems to me."
+    },
+    {
+      "id": "n13",
+      "anchor": "p16",
+      "quote": "withal",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Also, besides or at the same time."
+    },
+    {
       "id": "n01",
       "anchor": "p31",
       "quote": "pelisse",
@@ -10,6 +60,116 @@
       "confidence": "certain",
       "spoiler": false,
       "note": "A long outer garment, often lined with fur. The moths make the passage of time visible when the old academic gown comes down."
+    },
+    {
+      "id": "n14",
+      "anchor": "p33",
+      "quote": "thy",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Your, addressing one person."
+    },
+    {
+      "id": "n15",
+      "anchor": "p36",
+      "quote": "thee",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "You, as the object of a verb or preposition."
+    },
+    {
+      "id": "n16",
+      "anchor": "p38",
+      "quote": "Thou",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "You, addressing one person."
+    },
+    {
+      "id": "n17",
+      "anchor": "p40",
+      "quote": "Behold",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Look at or see."
+    },
+    {
+      "id": "n18",
+      "anchor": "p41",
+      "quote": "bosom",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Chest or heart."
+    },
+    {
+      "id": "n19",
+      "anchor": "p46",
+      "quote": "'Tis",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "It is."
+    },
+    {
+      "id": "n20",
+      "anchor": "p48",
+      "quote": "tag-rag",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A disorderly crowd or rabble."
+    },
+    {
+      "id": "n21",
+      "anchor": "p52",
+      "quote": "yon",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "That one over there."
+    },
+    {
+      "id": "n22",
+      "anchor": "p55",
+      "quote": "yonder",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Over there."
+    },
+    {
+      "id": "n23",
+      "anchor": "p58",
+      "quote": "pelisse",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A long cloak or outer garment, often lined with fur."
+    },
+    {
+      "id": "n24",
+      "anchor": "p61",
+      "quote": "avails",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Be of use or help."
     },
     {
       "id": "n02",
@@ -22,6 +182,206 @@
       "note": "Latin for an attendant. In a scholar’s household this was an assistant of the kind Wagner once was to Faust."
     },
     {
+      "id": "n25",
+      "anchor": "p66",
+      "quote": "clamour",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A loud outcry or ringing noise."
+    },
+    {
+      "id": "n26",
+      "anchor": "p71",
+      "quote": "lath",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A thin strip of wood."
+    },
+    {
+      "id": "n27",
+      "anchor": "p72",
+      "quote": "cantrip",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A magic spell or trick."
+    },
+    {
+      "id": "n28",
+      "anchor": "p74",
+      "quote": "ne'er",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Never."
+    },
+    {
+      "id": "n29",
+      "anchor": "p75",
+      "quote": "pelisse",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A long cloak or outer garment, often lined with fur."
+    },
+    {
+      "id": "n30",
+      "anchor": "p81",
+      "quote": "hither",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "To this place."
+    },
+    {
+      "id": "n05",
+      "anchor": "p81",
+      "quote": "Nicodemus",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The Pharisee who came to Jesus by night in John 3. The Latin exchange makes the assistant’s name sound like the beginning of a religious service."
+    },
+    {
+      "id": "n06",
+      "anchor": "p83",
+      "quote": "Oremus",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Latin for “Let us pray.” It introduces a prayer in the liturgy. Mephistopheles puts it off."
+    },
+    {
+      "id": "n31",
+      "anchor": "p101",
+      "quote": "omniscience",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Knowledge of everything."
+    },
+    {
+      "id": "n32",
+      "anchor": "p101",
+      "quote": "athirst",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Thirsty or eager for something."
+    },
+    {
+      "id": "n07",
+      "anchor": "p104",
+      "quote": "Saint Peter",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "In Matthew 16:19 Christ promises Peter the keys of the kingdom of heaven. The assistant gives Wagner comparable authority over access to knowledge."
+    },
+    {
+      "id": "n33",
+      "anchor": "p112",
+      "quote": "dictum",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A pronouncement or authoritative saying."
+    },
+    {
+      "id": "n34",
+      "anchor": "p112",
+      "quote": "gainsay",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Deny or contradict."
+    },
+    {
+      "id": "n35",
+      "anchor": "p114",
+      "quote": "spurn",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Reject contemptuously."
+    },
+    {
+      "id": "n36",
+      "anchor": "p125",
+      "quote": "astral",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Relating to stars or heavenly bodies."
+    },
+    {
+      "id": "n37",
+      "anchor": "p136",
+      "quote": "pent",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Shut in or confined."
+    },
+    {
+      "id": "n38",
+      "anchor": "p138",
+      "quote": "brook",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A small stream, or to tolerate."
+    },
+    {
+      "id": "n39",
+      "anchor": "p146",
+      "quote": "admittance",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Permission to enter."
+    },
+    {
+      "id": "n40",
+      "anchor": "p149",
+      "quote": "hark",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Listen!"
+    },
+    {
+      "id": "n41",
+      "anchor": "p152",
+      "quote": "dogma",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A doctrine accepted as authoritative."
+    },
+    {
       "id": "n03",
       "anchor": "p153",
       "quote": "BACCALAUREUS",
@@ -32,6 +392,226 @@
       "note": "A university bachelor. The nervous prospective student who once took advice from Mephistopheles in this room has returned with a degree."
     },
     {
+      "id": "n42",
+      "anchor": "p158",
+      "quote": "heretofore",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Until now or formerly."
+    },
+    {
+      "id": "n43",
+      "anchor": "p177",
+      "quote": "yon",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "That one over there."
+    },
+    {
+      "id": "n44",
+      "anchor": "p178",
+      "quote": "clear-obscure",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The contrast of light and shade in painting, called chiaroscuro."
+    },
+    {
+      "id": "n45",
+      "anchor": "p181",
+      "quote": "garb",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Clothing or outward appearance."
+    },
+    {
+      "id": "n08",
+      "anchor": "p188",
+      "quote": "Lethe's",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Lethe, the river of forgetting in the underworld. Its waters could wash away the memory of the old academic world."
+    },
+    {
+      "id": "n46",
+      "anchor": "p189",
+      "quote": "pate",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The head, usually in a joking or disparaging sense."
+    },
+    {
+      "id": "n47",
+      "anchor": "p191",
+      "quote": "thrall",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A slave or a state of bondage."
+    },
+    {
+      "id": "n48",
+      "anchor": "p215",
+      "quote": "eschew",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Deliberately avoid."
+    },
+    {
+      "id": "n49",
+      "anchor": "p219",
+      "quote": "dunce",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A person thought slow to learn."
+    },
+    {
+      "id": "n50",
+      "anchor": "p221",
+      "quote": "knave",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A dishonest fellow or a servant."
+    },
+    {
+      "id": "n51",
+      "anchor": "p231",
+      "quote": "Psha",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "An expression of impatience or dismissal."
+    },
+    {
+      "id": "n52",
+      "anchor": "p246",
+      "quote": "pate",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The head, usually in a joking or disparaging sense."
+    },
+    {
+      "id": "n53",
+      "anchor": "p254",
+      "quote": "proscenium",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The front of the stage, near the audience."
+    },
+    {
+      "id": "n54",
+      "anchor": "p256",
+      "quote": "mongst",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Among."
+    },
+    {
+      "id": "n55",
+      "anchor": "p260",
+      "quote": "forsooth",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Indeed or in truth."
+    },
+    {
+      "id": "n56",
+      "anchor": "p262",
+      "quote": "rife",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Widespread or abundant."
+    },
+    {
+      "id": "n57",
+      "anchor": "p265",
+      "quote": "stalwart",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Strong, brave or dependable."
+    },
+    {
+      "id": "n58",
+      "anchor": "p269",
+      "quote": "ague",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A fever with repeated chills."
+    },
+    {
+      "id": "n59",
+      "anchor": "p271",
+      "quote": "o'er",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Over."
+    },
+    {
+      "id": "n60",
+      "anchor": "p273",
+      "quote": "'Twere",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "It were or it would be."
+    },
+    {
+      "id": "n61",
+      "anchor": "p273",
+      "quote": "betimes",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Early or in good time."
+    },
+    {
+      "id": "n62",
+      "anchor": "p273",
+      "quote": "slay",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Killed or kill."
+    },
+    {
       "id": "n04",
       "anchor": "p283",
       "quote": "The world was not",
@@ -40,6 +620,66 @@
       "confidence": "certain",
       "spoiler": false,
       "note": "A boastful version of philosophical idealism. The graduate takes the dependence of experience on a perceiving self to mean that he personally created the universe."
+    },
+    {
+      "id": "n63",
+      "anchor": "p287",
+      "quote": "verdure",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Green with vegetation or green foliage."
+    },
+    {
+      "id": "n64",
+      "anchor": "p288",
+      "quote": "primal",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Original or belonging to the earliest ages."
+    },
+    {
+      "id": "n65",
+      "anchor": "p290",
+      "quote": "deliverance",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Rescue or release."
+    },
+    {
+      "id": "n66",
+      "anchor": "p290",
+      "quote": "wrought",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Made, worked or brought about."
+    },
+    {
+      "id": "n67",
+      "anchor": "p291",
+      "quote": "fetters",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A chain or restraint, especially for the feet."
+    },
+    {
+      "id": "n68",
+      "anchor": "p291",
+      "quote": "pedantic",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A person excessively concerned with rules and book learning, or that manner of thinking."
     }
   ],
   "commentary": {},

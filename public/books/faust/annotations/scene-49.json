@@ -12,6 +12,76 @@
       "note": "The stranger returns to thank the people who saved him from a wreck. He remembers the house by its position in relation to the sea."
     },
     {
+      "id": "n06",
+      "anchor": "p6",
+      "quote": "'Tis",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "It is."
+    },
+    {
+      "id": "n07",
+      "anchor": "p7",
+      "quote": "cot",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A small cottage or a simple bed."
+    },
+    {
+      "id": "n08",
+      "anchor": "p8",
+      "quote": "billows",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A large rolling wave."
+    },
+    {
+      "id": "n09",
+      "anchor": "p8",
+      "quote": "tempest",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A violent storm."
+    },
+    {
+      "id": "n10",
+      "anchor": "p10",
+      "quote": "fain",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Gladly or willingly."
+    },
+    {
+      "id": "n11",
+      "anchor": "p14",
+      "quote": "ye",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "You, originally plural."
+    },
+    {
+      "id": "n12",
+      "anchor": "p16",
+      "quote": "e'er",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Ever."
+    },
+    {
       "id": "n02",
       "anchor": "p18",
       "quote": "BAUCIS",
@@ -21,6 +91,46 @@
       "spoiler": false,
       "note": "In Book VIII of Ovid’s Metamorphoses the elderly Baucis and Philemon welcome two strangers into their poor cottage. The visitors turn out to be Jupiter and Mercury.\n\nOvid’s travellers have already tried a thousand doors. The old couple offer what they have, right down to propping up a wobbly table with a potsherd. When a flood covers the neighbourhood, the hospitable cottage survives as a temple.\n\nGoethe’s visitor is a mortal who remembers a rescue. Here too the house stands above a landscape transformed by water, though this time land has taken the place of sea.",
       "title": "The house that opened its doors"
+    },
+    {
+      "id": "n13",
+      "anchor": "p25",
+      "quote": "thou",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "You, addressing one person."
+    },
+    {
+      "id": "n14",
+      "anchor": "p29",
+      "quote": "Art",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Are, with “thou.”"
+    },
+    {
+      "id": "n05",
+      "anchor": "p32",
+      "quote": "Philemon",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "In Ovid’s Metamorphoses Philemon and Baucis welcome Jupiter and Mercury in disguise. Their wish to die together ends in a transformation into neighbouring trees."
+    },
+    {
+      "id": "n04",
+      "anchor": "p33",
+      "quote": "main",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The open sea. The wanderer remembers Philemon going into the water to recover his belongings."
     },
     {
       "id": "n03",
@@ -33,14 +143,84 @@
       "note": "The sound once told a shipwrecked man where to find help. It marks the place by ear even after the coastline has changed."
     },
     {
-      "id": "n04",
-      "anchor": "p33",
-      "quote": "main",
+      "id": "n15",
+      "anchor": "p36",
+      "quote": "dire",
       "placement": "inline",
       "type": "vocab",
       "confidence": "certain",
       "spoiler": false,
-      "note": "The open sea. The wanderer remembers Philemon going into the water to recover his belongings."
+      "note": "Terrible or fearful."
+    },
+    {
+      "id": "n16",
+      "anchor": "p37",
+      "quote": "deliverance",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Rescue or release."
+    },
+    {
+      "id": "n17",
+      "anchor": "p50",
+      "quote": "billows",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A large rolling wave."
+    },
+    {
+      "id": "n18",
+      "anchor": "p55",
+      "quote": "yore",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Long ago, in former times."
+    },
+    {
+      "id": "n19",
+      "anchor": "p61",
+      "quote": "stead",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Place or position."
+    },
+    {
+      "id": "n20",
+      "anchor": "p62",
+      "quote": "nigh",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Near or almost."
+    },
+    {
+      "id": "n21",
+      "anchor": "p63",
+      "quote": "mead",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A meadow or a drink made from honey."
+    },
+    {
+      "id": "n22",
+      "anchor": "p70",
+      "quote": "yonder",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Over there."
     }
   ],
   "commentary": {},

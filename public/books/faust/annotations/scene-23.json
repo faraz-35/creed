@@ -2,6 +2,16 @@
   "chapter": "scene-23.json",
   "annotations": [
     {
+      "id": "n08",
+      "anchor": "p1",
+      "quote": "Organ",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The organ supplies the sound of the church service while the Evil Spirit speaks close to Margaret."
+    },
+    {
       "id": "n01",
       "anchor": "p2",
       "quote": "Evil Spirit",
@@ -12,6 +22,76 @@
       "note": "The audience hears an accusation just behind Margaret while the rest of the congregation hears the service. The two voices begin to answer one another."
     },
     {
+      "id": "n12",
+      "anchor": "p4",
+      "quote": "thee",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "You, as the object of a verb or preposition."
+    },
+    {
+      "id": "n13",
+      "anchor": "p5",
+      "quote": "thou",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "You, addressing one person."
+    },
+    {
+      "id": "n14",
+      "anchor": "p6",
+      "quote": "Camest",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Came."
+    },
+    {
+      "id": "n15",
+      "anchor": "p8",
+      "quote": "Didst",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Did, with “thou.”."
+    },
+    {
+      "id": "n16",
+      "anchor": "p8",
+      "quote": "prattle",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Talk foolishly or at length."
+    },
+    {
+      "id": "n17",
+      "anchor": "p12",
+      "quote": "thy",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Your, addressing one person."
+    },
+    {
+      "id": "n18",
+      "anchor": "p18",
+      "quote": "'neath",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Beneath."
+    },
+    {
       "id": "n02",
       "anchor": "p19",
       "quote": "quickening",
@@ -20,6 +100,16 @@
       "confidence": "certain",
       "spoiler": false,
       "note": "The first movements of a child felt during pregnancy. The accusation draws attention to something the congregation cannot see."
+    },
+    {
+      "id": "n19",
+      "anchor": "p26",
+      "quote": "o'er",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Over."
     },
     {
       "id": "n03",
@@ -43,6 +133,36 @@
       "note": "“It will dissolve the world into ashes.” The vast public catastrophe of the hymn sounds like a private sentence to Margaret."
     },
     {
+      "id": "x21",
+      "anchor": "p32",
+      "quote": "lays",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Poems or songs, especially short narrative poems."
+    },
+    {
+      "id": "n20",
+      "anchor": "p34",
+      "quote": "fro",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Back, as in “to and fro.”."
+    },
+    {
+      "id": "n21",
+      "anchor": "p37",
+      "quote": "anew",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Again or afresh."
+    },
+    {
       "id": "n05",
       "anchor": "p47",
       "quote": "Judex ergo cum sedebit",
@@ -53,6 +173,26 @@
       "note": "“When therefore the Judge takes his seat.” The next lines promise that everything hidden will appear and nothing will go unpunished."
     },
     {
+      "id": "n09",
+      "anchor": "p48",
+      "quote": "Quidquid latet adparebit",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "“Whatever lies hidden will appear.” The choir sings of the disclosure of secrets at the Last Judgment."
+    },
+    {
+      "id": "n10",
+      "anchor": "p49",
+      "quote": "Nil inultum remanebit",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "“Nothing will remain unpunished.” The line completes the promise of judgment."
+    },
+    {
       "id": "n06",
       "anchor": "p62",
       "quote": "Quid sum miser tunc dicturus",
@@ -61,6 +201,16 @@
       "confidence": "certain",
       "spoiler": false,
       "note": "“What shall I, wretched one, say then?” The choir changes from describing judgment to speaking in the first person."
+    },
+    {
+      "id": "n11",
+      "anchor": "p64",
+      "quote": "Cum vix justus sit securus",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "“When even the righteous can scarcely feel secure.” The singer fears that innocence itself may offer little assurance."
     },
     {
       "id": "n07",

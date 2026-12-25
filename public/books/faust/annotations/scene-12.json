@@ -2,6 +2,56 @@
   "chapter": "scene-12.json",
   "annotations": [
     {
+      "id": "n07",
+      "anchor": "p1",
+      "quote": "wrapt",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Wrapped or absorbed in thought."
+    },
+    {
+      "id": "n03",
+      "anchor": "p4",
+      "quote": "fell",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Fierce, cruel or destructive. Mephistopheles is cursing with all the resources of a lover in a rage."
+    },
+    {
+      "id": "n08",
+      "anchor": "p10",
+      "quote": "ne'er",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Never."
+    },
+    {
+      "id": "n09",
+      "anchor": "p15",
+      "quote": "befallen",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Happened to someone."
+    },
+    {
+      "id": "n10",
+      "anchor": "p18",
+      "quote": "'tis",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "It is."
+    },
+    {
       "id": "n01",
       "anchor": "p19",
       "quote": "jewels",
@@ -10,6 +60,106 @@
       "confidence": "certain",
       "spoiler": false,
       "note": "Margaret’s mother has diverted the first gift to the Church. A second gift will need a place where the mother cannot see it."
+    },
+    {
+      "id": "n04",
+      "anchor": "p26",
+      "quote": "Book of Common Prayer",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Martin’s English term for a devotional book. Margaret’s mother has been praying when the jewels come to light."
+    },
+    {
+      "id": "n11",
+      "anchor": "p28",
+      "quote": "demure",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Quietly modest or reserved."
+    },
+    {
+      "id": "n12",
+      "anchor": "p31",
+      "quote": "profane",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Outside the sacred sphere, or to dishonour something sacred."
+    },
+    {
+      "id": "n13",
+      "anchor": "p34",
+      "quote": "Quoth",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Said."
+    },
+    {
+      "id": "n14",
+      "anchor": "p37",
+      "quote": "consecrate",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Set apart as sacred."
+    },
+    {
+      "id": "n15",
+      "anchor": "p38",
+      "quote": "recompense",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Repayment or reward."
+    },
+    {
+      "id": "n06",
+      "anchor": "p40",
+      "quote": "Gretchen",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The affectionate German diminutive of Margarete. Martin usually calls her Margaret."
+    },
+    {
+      "id": "n16",
+      "anchor": "p44",
+      "quote": "parson",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A clergyman in charge of a parish."
+    },
+    {
+      "id": "n17",
+      "anchor": "p47",
+      "quote": "beheld",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Saw or looked at."
+    },
+    {
+      "id": "n18",
+      "anchor": "p48",
+      "quote": "Quoth",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Said."
     },
     {
       "id": "n02",
@@ -22,14 +172,74 @@
       "note": "Mephistopheles turns the religious practice of offering valuables to the Church into a joke about an institution with an unusually good appetite."
     },
     {
-      "id": "n03",
-      "anchor": "p4",
-      "quote": "fell",
+      "id": "n19",
+      "anchor": "p52",
+      "quote": "grange",
       "placement": "inline",
       "type": "vocab",
       "confidence": "certain",
       "spoiler": false,
-      "note": "Fierce, cruel or destructive. Mephistopheles is cursing with all the resources of a lover in a rage."
+      "note": "A farmhouse or landed estate."
+    },
+    {
+      "id": "n20",
+      "anchor": "p54",
+      "quote": "pelf",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Wealth or money, especially when sought greedily."
+    },
+    {
+      "id": "n21",
+      "anchor": "p60",
+      "quote": "eke",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Also, or to add to something."
+    },
+    {
+      "id": "n05",
+      "anchor": "p60",
+      "quote": "Jew",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The devil invokes a stereotype about Jewish greed. The target of the joke is the Church’s appetite for wealth."
+    },
+    {
+      "id": "n22",
+      "anchor": "p62",
+      "quote": "amain",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "With full force or at great speed."
+    },
+    {
+      "id": "n23",
+      "anchor": "p66",
+      "quote": "casket",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A small box for precious objects."
+    },
+    {
+      "id": "n24",
+      "anchor": "p80",
+      "quote": "fret",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Worry, irritate or wear away."
     }
   ],
   "commentary": {},

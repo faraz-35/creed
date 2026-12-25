@@ -2,6 +2,176 @@
   "chapter": "scene-48.json",
   "annotations": [
     {
+      "id": "n16",
+      "anchor": "p1",
+      "quote": "Pillage",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Rob or plunder, especially in war."
+    },
+    {
+      "id": "n17",
+      "anchor": "p2",
+      "quote": "PILLAGE",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Rob or plunder, especially in war."
+    },
+    {
+      "id": "n18",
+      "anchor": "p6",
+      "quote": "PILLAGE",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Rob or plunder, especially in war."
+    },
+    {
+      "id": "n19",
+      "anchor": "p12",
+      "quote": "PILLAGE",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Rob or plunder, especially in war."
+    },
+    {
+      "id": "n06",
+      "anchor": "p16",
+      "quote": "Morgenstern",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "German for morning star. A medieval striking weapon with a spiked metal head."
+    },
+    {
+      "id": "n20",
+      "anchor": "p18",
+      "quote": "PILLAGE",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Rob or plunder, especially in war."
+    },
+    {
+      "id": "n21",
+      "anchor": "p29",
+      "quote": "niggard",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A miser, someone reluctant to give."
+    },
+    {
+      "id": "n22",
+      "anchor": "p31",
+      "quote": "PILLAGE",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Rob or plunder, especially in war."
+    },
+    {
+      "id": "n23",
+      "anchor": "p32",
+      "quote": "'Tis",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "It is."
+    },
+    {
+      "id": "n24",
+      "anchor": "p38",
+      "quote": "PILLAGE",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Rob or plunder, especially in war."
+    },
+    {
+      "id": "n25",
+      "anchor": "p39",
+      "quote": "Alack",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "An expression of regret."
+    },
+    {
+      "id": "n26",
+      "anchor": "p39",
+      "quote": "alack",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "An expression of regret."
+    },
+    {
+      "id": "n27",
+      "anchor": "p39",
+      "quote": "Whew",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "An exclamation of surprise or relief."
+    },
+    {
+      "id": "n28",
+      "anchor": "p43",
+      "quote": "aheap",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "In a heap."
+    },
+    {
+      "id": "n29",
+      "anchor": "p45",
+      "quote": "PILLAGE",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Rob or plunder, especially in war."
+    },
+    {
+      "id": "n30",
+      "anchor": "p48",
+      "quote": "amiss",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Wrong, out of order or mistaken."
+    },
+    {
+      "id": "n31",
+      "anchor": "p52",
+      "quote": "Alack",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "An expression of regret."
+    },
+    {
       "id": "n01",
       "anchor": "p55",
       "quote": "HALBERDIERS",
@@ -10,6 +180,296 @@
       "confidence": "certain",
       "spoiler": false,
       "note": "Guards carrying halberds, long shafts fitted with an axe blade, a point and a hook."
+    },
+    {
+      "id": "n32",
+      "anchor": "p58",
+      "quote": "treasure-trove",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Hidden valuables discovered by chance."
+    },
+    {
+      "id": "n33",
+      "anchor": "p61",
+      "quote": "booty",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Goods taken by force."
+    },
+    {
+      "id": "n34",
+      "anchor": "p64",
+      "quote": "HALBERDIERS",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A soldier armed with a pole weapon combining a spear and an axe."
+    },
+    {
+      "id": "n35",
+      "anchor": "p66",
+      "quote": "quotha",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A mocking “he says!” The speaker doubts the other man’s claim to be a soldier."
+    },
+    {
+      "id": "n36",
+      "anchor": "p74",
+      "quote": "Pillage",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Rob or plunder, especially in war."
+    },
+    {
+      "id": "n37",
+      "anchor": "p77",
+      "quote": "Exeunt",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Latin stage direction meaning “they leave.”."
+    },
+    {
+      "id": "n38",
+      "anchor": "p78",
+      "quote": "HALBERDIER",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A soldier armed with a pole weapon combining a spear and an axe."
+    },
+    {
+      "id": "n39",
+      "anchor": "p79",
+      "quote": "saucy",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Impertinent or cheeky."
+    },
+    {
+      "id": "n40",
+      "anchor": "p79",
+      "quote": "knave",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A dishonest fellow or a servant."
+    },
+    {
+      "id": "n41",
+      "anchor": "p80",
+      "quote": "pate",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The head, usually in a joking or disparaging sense."
+    },
+    {
+      "id": "n42",
+      "anchor": "p81",
+      "quote": "HALBERDIER",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A soldier armed with a pole weapon combining a spear and an axe."
+    },
+    {
+      "id": "n43",
+      "anchor": "p84",
+      "quote": "HALBERDIER",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A soldier armed with a pole weapon combining a spear and an axe."
+    },
+    {
+      "id": "n44",
+      "anchor": "p86",
+      "quote": "'Twas",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "It was."
+    },
+    {
+      "id": "n45",
+      "anchor": "p87",
+      "quote": "HALBERDIER",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A soldier armed with a pole weapon combining a spear and an axe."
+    },
+    {
+      "id": "n46",
+      "anchor": "p88",
+      "quote": "fathom",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Understand or make sense of something. As a measure of depth, six feet."
+    },
+    {
+      "id": "n47",
+      "anchor": "p93",
+      "quote": "foeman",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "An enemy or enemies."
+    },
+    {
+      "id": "n48",
+      "anchor": "p98",
+      "quote": "Halberdiers",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A soldier armed with a pole weapon combining a spear and an axe."
+    },
+    {
+      "id": "n49",
+      "anchor": "p100",
+      "quote": "rout",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A disorderly flight from battle."
+    },
+    {
+      "id": "n50",
+      "anchor": "p101",
+      "quote": "foe",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "An enemy."
+    },
+    {
+      "id": "x142",
+      "anchor": "p108",
+      "quote": "sleights",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Clever tricks, especially those involving quick movements of the hands."
+    },
+    {
+      "id": "n51",
+      "anchor": "p108",
+      "quote": "jugglery",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Trickery or sleight of hand."
+    },
+    {
+      "id": "n52",
+      "anchor": "p108",
+      "quote": "wrought",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Made, worked or brought about."
+    },
+    {
+      "id": "n53",
+      "anchor": "p110",
+      "quote": "accidents",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A property that can change while the thing itself remains the same. Also an unexpected event."
+    },
+    {
+      "id": "n54",
+      "anchor": "p113",
+      "quote": "foeman",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "An enemy or enemies."
+    },
+    {
+      "id": "n55",
+      "anchor": "p114",
+      "quote": "scorn",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Contempt or to treat with contempt."
+    },
+    {
+      "id": "n56",
+      "anchor": "p116",
+      "quote": "accord",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Agreement, or to grant or agree."
+    },
+    {
+      "id": "n57",
+      "anchor": "p117",
+      "quote": "Thee",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "You, as the object of a verb or preposition."
+    },
+    {
+      "id": "n58",
+      "anchor": "p123",
+      "quote": "ye",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "You, originally plural."
+    },
+    {
+      "id": "n59",
+      "anchor": "p127",
+      "quote": "thou",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "You, addressing one person."
     },
     {
       "id": "n02",
@@ -22,14 +482,354 @@
       "note": "The highest ceremonial offices of the Holy Roman Empire were linked to princes who elected the ruler. The speeches turn practical duties at the sovereign’s table into hereditary honours."
     },
     {
-      "id": "n03",
-      "anchor": "p212",
-      "quote": "tithe",
+      "id": "n60",
+      "anchor": "p128",
+      "quote": "henceforth",
       "placement": "inline",
       "type": "vocab",
       "confidence": "certain",
       "spoiler": false,
-      "note": "A levy of a tenth, traditionally paid to the Church from the produce of the land."
+      "note": "From now on."
+    },
+    {
+      "id": "n61",
+      "anchor": "p128",
+      "quote": "thy",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Your, addressing one person."
+    },
+    {
+      "id": "n62",
+      "anchor": "p138",
+      "quote": "doth",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Does."
+    },
+    {
+      "id": "n63",
+      "anchor": "p138",
+      "quote": "valiant",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Brave or courage."
+    },
+    {
+      "id": "n12",
+      "anchor": "p139",
+      "quote": "Arch-Chamberlain",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "An imperial court officer responsible for the ruler’s household and ceremonial service."
+    },
+    {
+      "id": "n64",
+      "anchor": "p142",
+      "quote": "Henceforth",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "From now on."
+    },
+    {
+      "id": "n65",
+      "anchor": "p144",
+      "quote": "CHAMBERLAIN",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A court official responsible for a ruler’s household or private rooms."
+    },
+    {
+      "id": "n66",
+      "anchor": "p145",
+      "quote": "bringeth",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Brings."
+    },
+    {
+      "id": "n67",
+      "anchor": "p149",
+      "quote": "peradventure",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Perhaps."
+    },
+    {
+      "id": "n68",
+      "anchor": "p154",
+      "quote": "sooth",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Truth. “In sooth” means “in truth.”"
+    },
+    {
+      "id": "n13",
+      "anchor": "p157",
+      "quote": "Arch-Steward",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A high officer supervising the service of the ruler’s table."
+    },
+    {
+      "id": "n69",
+      "anchor": "p157",
+      "quote": "Henceforward",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "From now on."
+    },
+    {
+      "id": "n70",
+      "anchor": "p160",
+      "quote": "heedful",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Attentive or watchful."
+    },
+    {
+      "id": "n71",
+      "anchor": "p162",
+      "quote": "forego",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Go before or give up, depending on context."
+    },
+    {
+      "id": "n72",
+      "anchor": "p162",
+      "quote": "appetite",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A desire or natural inclination towards something."
+    },
+    {
+      "id": "n73",
+      "anchor": "p162",
+      "quote": "whet",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Sharpen or stimulate."
+    },
+    {
+      "id": "n74",
+      "anchor": "p166",
+      "quote": "wherewith",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "With which."
+    },
+    {
+      "id": "n75",
+      "anchor": "p170",
+      "quote": "revelry",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Festive enjoyment, especially noisy drinking and dancing."
+    },
+    {
+      "id": "n76",
+      "anchor": "p170",
+      "quote": "perforce",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Of necessity, by force of circumstances."
+    },
+    {
+      "id": "n77",
+      "anchor": "p171",
+      "quote": "cupbearer",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "An official who serves a ruler’s drink."
+    },
+    {
+      "id": "n14",
+      "anchor": "p172",
+      "quote": "Arch-Cupbearer",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A ceremonial office responsible for serving the sovereign’s drink."
+    },
+    {
+      "id": "n78",
+      "anchor": "p172",
+      "quote": "henceforth",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "From now on."
+    },
+    {
+      "id": "n79",
+      "anchor": "p172",
+      "quote": "thine",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Your or yours, addressing one person."
+    },
+    {
+      "id": "n80",
+      "anchor": "p173",
+      "quote": "choicest",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Of the finest quality."
+    },
+    {
+      "id": "n81",
+      "anchor": "p175",
+      "quote": "mirth",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Merriment or joy."
+    },
+    {
+      "id": "n82",
+      "anchor": "p176",
+      "quote": "CUPBEARER",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "An official who serves a ruler’s drink."
+    },
+    {
+      "id": "n83",
+      "anchor": "p177",
+      "quote": "liege",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A lord to whom loyalty is owed."
+    },
+    {
+      "id": "n84",
+      "anchor": "p178",
+      "quote": "ere",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Before."
+    },
+    {
+      "id": "n85",
+      "anchor": "p181",
+      "quote": "silvern",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Made of silver or silver-coloured."
+    },
+    {
+      "id": "n86",
+      "anchor": "p182",
+      "quote": "beaker",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A drinking cup or a vessel for liquids."
+    },
+    {
+      "id": "n07",
+      "anchor": "p183",
+      "quote": "Venetian",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Venice, especially the island of Murano, was famous for fine glass. A ceremonial cup becomes a mark of rank."
+    },
+    {
+      "id": "n87",
+      "anchor": "p183",
+      "quote": "wherein",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "In which."
+    },
+    {
+      "id": "n88",
+      "anchor": "p184",
+      "quote": "ne'er",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Never."
+    },
+    {
+      "id": "n89",
+      "anchor": "p186",
+      "quote": "Sire",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A respectful title for a ruler. “Holy Sire” refers to the pope."
+    },
+    {
+      "id": "n08",
+      "anchor": "p191",
+      "quote": "Sign-Manual's",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The sovereign’s own signature, required to give force to an order."
     },
     {
       "id": "n04",
@@ -42,6 +842,526 @@
       "note": "The archbishop who asks for guarantees on behalf of the Church is also the official responsible for putting imperial decisions into legal form."
     },
     {
+      "id": "n90",
+      "anchor": "p196",
+      "quote": "keystone",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The central stone at the top of an arch that holds the other stones in place."
+    },
+    {
+      "id": "n91",
+      "anchor": "p198",
+      "quote": "seest",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "See."
+    },
+    {
+      "id": "n15",
+      "anchor": "p200",
+      "quote": "Five",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The five officers are the four secular dignitaries and the archbishop as chancellor. Their titles recall the ceremonial offices of the Holy Roman Empire."
+    },
+    {
+      "id": "n92",
+      "anchor": "p200",
+      "quote": "sagacity",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Practical wisdom or good judgment."
+    },
+    {
+      "id": "n93",
+      "anchor": "p201",
+      "quote": "weal",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Well-being or prosperity."
+    },
+    {
+      "id": "n94",
+      "anchor": "p205",
+      "quote": "stanch",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Stop the flow of blood or water."
+    },
+    {
+      "id": "n95",
+      "anchor": "p206",
+      "quote": "whene'er",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Whenever."
+    },
+    {
+      "id": "n96",
+      "anchor": "p209",
+      "quote": "wont",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Accustomed or habitual."
+    },
+    {
+      "id": "n97",
+      "anchor": "p211",
+      "quote": "e'er",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Ever."
+    },
+    {
+      "id": "n98",
+      "anchor": "p212",
+      "quote": "impost",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A tax or duty."
+    },
+    {
+      "id": "n03",
+      "anchor": "p212",
+      "quote": "tithe",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A levy of a tenth, traditionally paid to the Church from the produce of the land."
+    },
+    {
+      "id": "n99",
+      "anchor": "p230",
+      "quote": "vassals",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A person who owes service to a lord."
+    },
+    {
+      "id": "n100",
+      "anchor": "p236",
+      "quote": "o'er",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Over."
+    },
+    {
+      "id": "n101",
+      "anchor": "p236",
+      "quote": "dominion",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Rule or territory under a ruler."
+    },
+    {
+      "id": "n102",
+      "anchor": "p241",
+      "quote": "fraught",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Filled or laden with something."
+    },
+    {
+      "id": "n103",
+      "anchor": "p242",
+      "quote": "weal",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Well-being or prosperity."
+    },
+    {
+      "id": "n11",
+      "anchor": "p243",
+      "quote": "Chancery",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The office that drafts and authenticates official documents. The rewards of victory must be put into writing."
+    },
+    {
+      "id": "n104",
+      "anchor": "p244",
+      "quote": "liege",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A lord to whom loyalty is owed."
+    },
+    {
+      "id": "n105",
+      "anchor": "p248",
+      "quote": "Temporal",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Belonging to time or earthly affairs."
+    },
+    {
+      "id": "n106",
+      "anchor": "p250",
+      "quote": "liege",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A lord to whom loyalty is owed."
+    },
+    {
+      "id": "n107",
+      "anchor": "p251",
+      "quote": "impelled",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Drive or urge forward."
+    },
+    {
+      "id": "n09",
+      "anchor": "p257",
+      "quote": "Satanas",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A Latin form of Satan. The archbishop speaks of the Emperor’s alliance with the devil in the language of ecclesiastical condemnation."
+    },
+    {
+      "id": "n108",
+      "anchor": "p258",
+      "quote": "thou'rt",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "You are."
+    },
+    {
+      "id": "n109",
+      "anchor": "p259",
+      "quote": "Sire",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A respectful title for a ruler. “Holy Sire” refers to the pope."
+    },
+    {
+      "id": "n110",
+      "anchor": "p262",
+      "quote": "wert",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Were, with “thou.”"
+    },
+    {
+      "id": "n111",
+      "anchor": "p263",
+      "quote": "hadst",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Had, with “thou.”."
+    },
+    {
+      "id": "n112",
+      "anchor": "p263",
+      "quote": "Sorcerer",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A person who uses magic."
+    },
+    {
+      "id": "n113",
+      "anchor": "p264",
+      "quote": "diadem",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A royal crown or headband."
+    },
+    {
+      "id": "n114",
+      "anchor": "p265",
+      "quote": "accursèd",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Cursed or condemned."
+    },
+    {
+      "id": "n115",
+      "anchor": "p270",
+      "quote": "didst",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Did, with “thou.”."
+    },
+    {
+      "id": "n116",
+      "anchor": "p273",
+      "quote": "verdure",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Green with vegetation or green foliage."
+    },
+    {
+      "id": "n117",
+      "anchor": "p273",
+      "quote": "clad",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Dressed or covered."
+    },
+    {
+      "id": "n118",
+      "anchor": "p274",
+      "quote": "Pellucid",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Clear enough to see through."
+    },
+    {
+      "id": "n119",
+      "anchor": "p274",
+      "quote": "withal",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Also, besides or at the same time."
+    },
+    {
+      "id": "n120",
+      "anchor": "p276",
+      "quote": "vale",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A valley."
+    },
+    {
+      "id": "n121",
+      "anchor": "p277",
+      "quote": "penitence",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Remorse for wrongdoing or a person who repents."
+    },
+    {
+      "id": "n122",
+      "anchor": "p283",
+      "quote": "unto",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "To or towards."
+    },
+    {
+      "id": "n123",
+      "anchor": "p287",
+      "quote": "nave",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The central part of a church or the hub of a wheel."
+    },
+    {
+      "id": "n124",
+      "anchor": "p288",
+      "quote": "zeal",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Eager devotion."
+    },
+    {
+      "id": "n125",
+      "anchor": "p289",
+      "quote": "peal",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A loud ringing sound, especially of bells."
+    },
+    {
+      "id": "n126",
+      "anchor": "p291",
+      "quote": "throng",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A crowd or to crowd around."
+    },
+    {
+      "id": "n127",
+      "anchor": "p296",
+      "quote": "expiate",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Make amends for wrongdoing or the act of doing so."
+    },
+    {
+      "id": "n128",
+      "anchor": "p296",
+      "quote": "wrought",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Made, worked or brought about."
+    },
+    {
+      "id": "n129",
+      "anchor": "p306",
+      "quote": "Tithes",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A tenth part of produce or income paid to the Church."
+    },
+    {
+      "id": "n130",
+      "anchor": "p310",
+      "quote": "hast",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Have, with “thou.”"
+    },
+    {
+      "id": "n131",
+      "anchor": "p310",
+      "quote": "wilt",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Will, with “thou.”"
+    },
+    {
+      "id": "n132",
+      "anchor": "p310",
+      "quote": "allot",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Assign a share or portion."
+    },
+    {
+      "id": "n133",
+      "anchor": "p313",
+      "quote": "pulpit",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A raised stand for a preacher."
+    },
+    {
+      "id": "n134",
+      "anchor": "p317",
+      "quote": "dire",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Terrible or fearful."
+    },
+    {
+      "id": "n135",
+      "anchor": "p317",
+      "quote": "penance",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "An act of repentance or a discipline imposed for sin."
+    },
+    {
+      "id": "n136",
+      "anchor": "p320",
+      "quote": "obeisance",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A gesture of respect, such as a bow."
+    },
+    {
+      "id": "n137",
+      "anchor": "p321",
+      "quote": "liege",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A lord to whom loyalty is owed."
+    },
+    {
       "id": "n05",
       "anchor": "p321",
       "quote": "seashore",
@@ -50,6 +1370,66 @@
       "confidence": "certain",
       "spoiler": false,
       "note": "The grant gives Faust a claim to land he still has to create. The archbishop is already negotiating for a share of its future yield."
+    },
+    {
+      "id": "n138",
+      "anchor": "p321",
+      "quote": "vile",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Base or contemptible."
+    },
+    {
+      "id": "n10",
+      "anchor": "p322",
+      "quote": "Ban",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Here the Church’s sentence of excommunication, excluding a person from communion."
+    },
+    {
+      "id": "n139",
+      "anchor": "p323",
+      "quote": "contrition",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Sincere sorrow for wrongdoing."
+    },
+    {
+      "id": "n140",
+      "anchor": "p324",
+      "quote": "tithes",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A tenth part of produce or income paid to the Church."
+    },
+    {
+      "id": "n141",
+      "anchor": "p324",
+      "quote": "endow",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Provide with a gift, quality or source of income."
+    },
+    {
+      "id": "n142",
+      "anchor": "p329",
+      "quote": "gainsay",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Deny or contradict."
     }
   ],
   "commentary": {},

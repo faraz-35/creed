@@ -2,6 +2,526 @@
   "chapter": "scene-07.json",
   "annotations": [
     {
+      "id": "n22",
+      "anchor": "p5",
+      "quote": "'Tis",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "It is."
+    },
+    {
+      "id": "n23",
+      "anchor": "p9",
+      "quote": "Thrice",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Three times."
+    },
+    {
+      "id": "n24",
+      "anchor": "p17",
+      "quote": "Behold",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Look at or see."
+    },
+    {
+      "id": "n25",
+      "anchor": "p17",
+      "quote": "springald",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A lively young man, often with a suggestion of inexperience."
+    },
+    {
+      "id": "n26",
+      "anchor": "p18",
+      "quote": "jerkin",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A short, close-fitting jacket, often sleeveless."
+    },
+    {
+      "id": "n27",
+      "anchor": "p21",
+      "quote": "rapier",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A narrow pointed sword used for thrusting."
+    },
+    {
+      "id": "n28",
+      "anchor": "p22",
+      "quote": "prithee",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Please, from “I pray thee.”"
+    },
+    {
+      "id": "n29",
+      "anchor": "p24",
+      "quote": "trammel",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A restraint or hindrance."
+    },
+    {
+      "id": "n30",
+      "anchor": "p27",
+      "quote": "dire",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Terrible or fearful."
+    },
+    {
+      "id": "n31",
+      "anchor": "p32",
+      "quote": "Thou",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "You, addressing one person."
+    },
+    {
+      "id": "n32",
+      "anchor": "p32",
+      "quote": "shalt",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Shall, with “thou.”"
+    },
+    {
+      "id": "n33",
+      "anchor": "p36",
+      "quote": "cadence",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The rhythm or rise and fall of speech or music."
+    },
+    {
+      "id": "n34",
+      "anchor": "p36",
+      "quote": "drear",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Dreary or gloomy."
+    },
+    {
+      "id": "n35",
+      "anchor": "p39",
+      "quote": "ne'er",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Never."
+    },
+    {
+      "id": "n36",
+      "anchor": "p41",
+      "quote": "froward",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Stubbornly contrary."
+    },
+    {
+      "id": "n37",
+      "anchor": "p43",
+      "quote": "paltry",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Insignificant, meagre or contemptible."
+    },
+    {
+      "id": "n38",
+      "anchor": "p47",
+      "quote": "repose",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Rest or peace."
+    },
+    {
+      "id": "n39",
+      "anchor": "p49",
+      "quote": "abides",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Remain, wait or endure."
+    },
+    {
+      "id": "n16",
+      "anchor": "p51",
+      "quote": "faculty",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A university division such as law, medicine or theology. The student is choosing a course of study."
+    },
+    {
+      "id": "n40",
+      "anchor": "p60",
+      "quote": "bosom",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Chest or heart."
+    },
+    {
+      "id": "n41",
+      "anchor": "p62",
+      "quote": "'neath",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Beneath."
+    },
+    {
+      "id": "n42",
+      "anchor": "p70",
+      "quote": "Omniscient",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "All-knowing."
+    },
+    {
+      "id": "x159",
+      "anchor": "p70",
+      "quote": "'scape",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Escape."
+    },
+    {
+      "id": "n43",
+      "anchor": "p74",
+      "quote": "Beguiled",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Charm or deceive."
+    },
+    {
+      "id": "n44",
+      "anchor": "p76",
+      "quote": "whate'er",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Whatever."
+    },
+    {
+      "id": "n45",
+      "anchor": "p76",
+      "quote": "doth",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Does."
+    },
+    {
+      "id": "x160",
+      "anchor": "p80",
+      "quote": "curst",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Cursed or condemned."
+    },
+    {
+      "id": "n46",
+      "anchor": "p80",
+      "quote": "conceit",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A thought, idea or belief. Here the proud conceit is the hope that the mind can grasp everything."
+    },
+    {
+      "id": "x161",
+      "anchor": "p82",
+      "quote": "Curst",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Cursed or condemned."
+    },
+    {
+      "id": "n47",
+      "anchor": "p83",
+      "quote": "palter",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Speak evasively or deceive by half-truths."
+    },
+    {
+      "id": "x162",
+      "anchor": "p84",
+      "quote": "Curst",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Cursed or condemned."
+    },
+    {
+      "id": "x163",
+      "anchor": "p86",
+      "quote": "Curst",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Cursed or condemned."
+    },
+    {
+      "id": "n48",
+      "anchor": "p86",
+      "quote": "deem",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Think or judge."
+    },
+    {
+      "id": "n11",
+      "anchor": "p88",
+      "quote": "Mammon",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Wealth personified as a rival master to God in Matthew 6:24. Faust curses both hoarded treasure and the pleasures it buys."
+    },
+    {
+      "id": "x164",
+      "anchor": "p88",
+      "quote": "curst",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Cursed or condemned."
+    },
+    {
+      "id": "n49",
+      "anchor": "p88",
+      "quote": "pelf",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Money or riches, especially when sought greedily."
+    },
+    {
+      "id": "n50",
+      "anchor": "p89",
+      "quote": "renown",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Fame or distinction."
+    },
+    {
+      "id": "n51",
+      "anchor": "p90",
+      "quote": "sot",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A habitual drunkard or a foolish person."
+    },
+    {
+      "id": "n52",
+      "anchor": "p92",
+      "quote": "balsamic",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Fragrant or soothing like a medicinal resin."
+    },
+    {
+      "id": "n53",
+      "anchor": "p93",
+      "quote": "thrall",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A slave or a state of bondage."
+    },
+    {
+      "id": "n54",
+      "anchor": "p98",
+      "quote": "hast",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Have, with “thou.”"
+    },
+    {
+      "id": "n55",
+      "anchor": "p111",
+      "quote": "thine",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Your or yours, addressing one person."
+    },
+    {
+      "id": "n56",
+      "anchor": "p111",
+      "quote": "bosom",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Chest or heart."
+    },
+    {
+      "id": "n57",
+      "anchor": "p119",
+      "quote": "Hark",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Listen!"
+    },
+    {
+      "id": "n58",
+      "anchor": "p119",
+      "quote": "sagacity",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Practical wisdom or good judgment."
+    },
+    {
+      "id": "n59",
+      "anchor": "p120",
+      "quote": "thee",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "You, as the object of a verb or preposition."
+    },
+    {
+      "id": "n60",
+      "anchor": "p129",
+      "quote": "mongst",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Among."
+    },
+    {
+      "id": "n61",
+      "anchor": "p131",
+      "quote": "mong",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Among."
+    },
+    {
+      "id": "n62",
+      "anchor": "p131",
+      "quote": "rabble",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A disorderly crowd."
+    },
+    {
+      "id": "n63",
+      "anchor": "p131",
+      "quote": "rout",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A noisy or disorderly crowd."
+    },
+    {
+      "id": "n64",
+      "anchor": "p133",
+      "quote": "fellowship",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Companionship or a group with a shared purpose."
+    },
+    {
+      "id": "n65",
+      "anchor": "p150",
+      "quote": "trow",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Think, believe or suppose."
+    },
+    {
       "id": "n01",
       "anchor": "p152",
       "quote": "I bind myself",
@@ -12,6 +532,16 @@
       "note": "Mephistopheles proposes an exchange of service. He will obey Faust here and expects Faust to serve him when the two meet in the next world."
     },
     {
+      "id": "n66",
+      "anchor": "p153",
+      "quote": "whatsoe'er",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Whatever."
+    },
+    {
       "id": "n02",
       "anchor": "p154",
       "quote": "yonder",
@@ -20,6 +550,206 @@
       "confidence": "certain",
       "spoiler": false,
       "note": "Over there. In this exchange the deliberately vague destination is the afterlife."
+    },
+    {
+      "id": "n67",
+      "anchor": "p157",
+      "quote": "yonder",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Over there."
+    },
+    {
+      "id": "n68",
+      "anchor": "p161",
+      "quote": "Yon",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "That one over there."
+    },
+    {
+      "id": "n69",
+      "anchor": "p163",
+      "quote": "guise",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Appearance or manner."
+    },
+    {
+      "id": "n70",
+      "anchor": "p164",
+      "quote": "prate",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Talk foolishly or at length."
+    },
+    {
+      "id": "n71",
+      "anchor": "p165",
+      "quote": "hereafter",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "After this, or the life after death."
+    },
+    {
+      "id": "x165",
+      "anchor": "p170",
+      "quote": "sleights",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Clever tricks, especially those involving quick movements of the hands."
+    },
+    {
+      "id": "n72",
+      "anchor": "p172",
+      "quote": "hath",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Has."
+    },
+    {
+      "id": "n73",
+      "anchor": "p174",
+      "quote": "wilt",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Will, with “thou.”"
+    },
+    {
+      "id": "n74",
+      "anchor": "p177",
+      "quote": "satisfieth",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Satisfies."
+    },
+    {
+      "id": "n75",
+      "anchor": "p178",
+      "quote": "ruddy",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Reddish in colour."
+    },
+    {
+      "id": "n76",
+      "anchor": "p179",
+      "quote": "quicksilver",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Mercury, the metal that is liquid at room temperature."
+    },
+    {
+      "id": "n77",
+      "anchor": "p185",
+      "quote": "ere",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Before."
+    },
+    {
+      "id": "n78",
+      "anchor": "p186",
+      "quote": "anew",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Again or afresh."
+    },
+    {
+      "id": "n79",
+      "anchor": "p190",
+      "quote": "nigh",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Near or almost."
+    },
+    {
+      "id": "n80",
+      "anchor": "p193",
+      "quote": "e'er",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Ever."
+    },
+    {
+      "id": "n81",
+      "anchor": "p195",
+      "quote": "thy",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Your, addressing one person."
+    },
+    {
+      "id": "n82",
+      "anchor": "p195",
+      "quote": "wile",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A trick or cunning scheme."
+    },
+    {
+      "id": "n83",
+      "anchor": "p196",
+      "quote": "scorn",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Contempt or to treat with contempt."
+    },
+    {
+      "id": "n84",
+      "anchor": "p197",
+      "quote": "beguile",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Charm or deceive."
+    },
+    {
+      "id": "n85",
+      "anchor": "p199",
+      "quote": "say'st",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Say."
     },
     {
       "id": "n03",
@@ -43,6 +773,16 @@
       "note": "The German is “Verweile doch! du bist so schön!” Faust imagines speaking to a moment as if it were a beautiful visitor already on the point of leaving."
     },
     {
+      "id": "n86",
+      "anchor": "p205",
+      "quote": "art",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Are, with “thou.”"
+    },
+    {
       "id": "n05",
       "anchor": "p210",
       "quote": "index",
@@ -51,6 +791,126 @@
       "confidence": "certain",
       "spoiler": false,
       "note": "The hand of a clock. Its fall makes the ending of a life visible in the machinery of time."
+    },
+    {
+      "id": "n87",
+      "anchor": "p216",
+      "quote": "pact",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A formal agreement."
+    },
+    {
+      "id": "n88",
+      "anchor": "p225",
+      "quote": "Pedant",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A person excessively concerned with rules and book learning, or that manner of thinking."
+    },
+    {
+      "id": "n89",
+      "anchor": "p232",
+      "quote": "fetter",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A chain or restraint, especially for the feet."
+    },
+    {
+      "id": "n90",
+      "anchor": "p234",
+      "quote": "pang",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A sudden sharp pain."
+    },
+    {
+      "id": "n91",
+      "anchor": "p235",
+      "quote": "Blest",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Blessed."
+    },
+    {
+      "id": "n92",
+      "anchor": "p235",
+      "quote": "replete",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Filled or fully supplied."
+    },
+    {
+      "id": "n93",
+      "anchor": "p236",
+      "quote": "rue",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Regret bitterly."
+    },
+    {
+      "id": "n94",
+      "anchor": "p238",
+      "quote": "spectre",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A ghost or apparition."
+    },
+    {
+      "id": "n95",
+      "anchor": "p244",
+      "quote": "whiche'er",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Whichever."
+    },
+    {
+      "id": "n96",
+      "anchor": "p246",
+      "quote": "eloquence",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Fluent, persuasive speech."
+    },
+    {
+      "id": "n97",
+      "anchor": "p247",
+      "quote": "savour",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Taste, smell or a trace of a quality."
+    },
+    {
+      "id": "n98",
+      "anchor": "p248",
+      "quote": "Pshaw",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "An expression of impatience or dismissal."
     },
     {
       "id": "n06",
@@ -63,6 +923,376 @@
       "note": "The signature draws on stories in which a compact with the devil is written in the signer’s blood. The document now contains something of the living person."
     },
     {
+      "id": "x166",
+      "anchor": "p267",
+      "quote": "sleights",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Clever tricks, especially those involving quick movements of the hands."
+    },
+    {
+      "id": "n99",
+      "anchor": "p272",
+      "quote": "adown",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Down or downwards."
+    },
+    {
+      "id": "n100",
+      "anchor": "p276",
+      "quote": "stint",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Limit or restrict."
+    },
+    {
+      "id": "n101",
+      "anchor": "p285",
+      "quote": "dote",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Love excessively or lapse into foolishness."
+    },
+    {
+      "id": "n102",
+      "anchor": "p285",
+      "quote": "o'er",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Over."
+    },
+    {
+      "id": "n103",
+      "anchor": "p288",
+      "quote": "Henceforth",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "From now on."
+    },
+    {
+      "id": "n104",
+      "anchor": "p289",
+      "quote": "dole",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A share or lot. Faust wants to experience everything that falls to the lot of humanity."
+    },
+    {
+      "id": "n105",
+      "anchor": "p297",
+      "quote": "cud",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Food an animal brings back up to chew again. Here the image suggests thinking something over."
+    },
+    {
+      "id": "n106",
+      "anchor": "p298",
+      "quote": "bier",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A frame carrying a corpse."
+    },
+    {
+      "id": "n107",
+      "anchor": "p300",
+      "quote": "leaven",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A substance that makes dough rise, figuratively an influence that transforms something."
+    },
+    {
+      "id": "n108",
+      "anchor": "p319",
+      "quote": "hind",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A female deer, a farm worker or the rear part."
+    },
+    {
+      "id": "n109",
+      "anchor": "p323",
+      "quote": "cunning",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Skilful or sly."
+    },
+    {
+      "id": "n110",
+      "anchor": "p328",
+      "quote": "sooth",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Truth. “In sooth” means “in truth.”"
+    },
+    {
+      "id": "n111",
+      "anchor": "p328",
+      "quote": "wight",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A person or living being."
+    },
+    {
+      "id": "n12",
+      "anchor": "p329",
+      "quote": "Sir Microcosmus",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A mock title for the human being as a miniature universe. Mephistopheles contrasts the name with the student’s very ordinary limitations."
+    },
+    {
+      "id": "n112",
+      "anchor": "p329",
+      "quote": "hight",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Called or named."
+    },
+    {
+      "id": "n113",
+      "anchor": "p336",
+      "quote": "periwig",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "An elaborate wig."
+    },
+    {
+      "id": "n114",
+      "anchor": "p337",
+      "quote": "cubit",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A length based on the forearm, from elbow to fingertip."
+    },
+    {
+      "id": "n115",
+      "anchor": "p344",
+      "quote": "hairbreadth",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "An extremely small distance, as thin as a hair."
+    },
+    {
+      "id": "n21",
+      "anchor": "p345",
+      "quote": "Infinite",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "What has no boundary or limit. Faust finds that adding height to his body cannot bring him appreciably nearer to it."
+    },
+    {
+      "id": "n116",
+      "anchor": "p351",
+      "quote": "deuce",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "An exclamation or mild name for the devil."
+    },
+    {
+      "id": "n117",
+      "anchor": "p361",
+      "quote": "wretch",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A miserable or contemptible person."
+    },
+    {
+      "id": "n118",
+      "anchor": "p369",
+      "quote": "dire",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Terrible or fearful."
+    },
+    {
+      "id": "n119",
+      "anchor": "p371",
+      "quote": "dunce",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A person thought slow to learn."
+    },
+    {
+      "id": "n120",
+      "anchor": "p372",
+      "quote": "Paunch",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A large belly or having one."
+    },
+    {
+      "id": "n121",
+      "anchor": "p392",
+      "quote": "scorn",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Contempt or to treat with contempt."
+    },
+    {
+      "id": "n122",
+      "anchor": "p396",
+      "quote": "necromantic",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Relating to magic that summons or consults the dead."
+    },
+    {
+      "id": "n123",
+      "anchor": "p396",
+      "quote": "lore",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Knowledge or learning."
+    },
+    {
+      "id": "n124",
+      "anchor": "p400",
+      "quote": "thrall",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A slave or a state of bondage."
+    },
+    {
+      "id": "n125",
+      "anchor": "p410",
+      "quote": "whet",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Sharpen or stimulate."
+    },
+    {
+      "id": "n126",
+      "anchor": "p414",
+      "quote": "hereafter",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "After this, or the life after death."
+    },
+    {
+      "id": "n127",
+      "anchor": "p417",
+      "quote": "perforce",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Of necessity, by force of circumstances."
+    },
+    {
+      "id": "n128",
+      "anchor": "p423",
+      "quote": "reverence",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Deep respect or honour."
+    },
+    {
+      "id": "n129",
+      "anchor": "p435",
+      "quote": "whate'er",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Whatever."
+    },
+    {
+      "id": "n130",
+      "anchor": "p457",
+      "quote": "clamber",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Climb awkwardly using hands and feet."
+    },
+    {
+      "id": "n131",
+      "anchor": "p483",
+      "quote": "counsel",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Advice or a consultation."
+    },
+    {
+      "id": "n19",
+      "anchor": "p484",
+      "quote": "Logic",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The study of valid reasoning. Mephistopheles turns its formal rules into an image of physical restraint."
+    },
+    {
       "id": "n07",
       "anchor": "p486",
       "quote": "Spanish boots",
@@ -73,6 +1303,136 @@
       "note": "A historical instrument of torture that compressed the legs. The mock lecturer imagines a logic course fitting the mind with just such a device."
     },
     {
+      "id": "n132",
+      "anchor": "p487",
+      "quote": "henceforth",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "From now on."
+    },
+    {
+      "id": "n133",
+      "anchor": "p488",
+      "quote": "'Twill",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "It will."
+    },
+    {
+      "id": "n20",
+      "anchor": "p490",
+      "quote": "Will-o'-Wisping",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Moving like a will-o’-the-wisp, a wandering light said to lure travellers astray. The student’s thoughts are being trained into straighter paths."
+    },
+    {
+      "id": "n134",
+      "anchor": "p490",
+      "quote": "fro",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Back, as in “to and fro.”."
+    },
+    {
+      "id": "n135",
+      "anchor": "p499",
+      "quote": "treddle",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A foot-operated lever, now usually spelled treadle."
+    },
+    {
+      "id": "n136",
+      "anchor": "p505",
+      "quote": "lo",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Look! Behold!"
+    },
+    {
+      "id": "n137",
+      "anchor": "p512",
+      "quote": "Ergo",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Latin for therefore."
+    },
+    {
+      "id": "n138",
+      "anchor": "p527",
+      "quote": "chemic",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Chemical or alchemical."
+    },
+    {
+      "id": "n13",
+      "anchor": "p528",
+      "quote": "Naturæ Encheiresis",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The “handiwork of nature,” a Greek and Latin expression associated with Goethe’s chemistry teacher Jacob Reinbold Spielmann. The joke is that naming the process cannot restore the living whole."
+    },
+    {
+      "id": "n139",
+      "anchor": "p536",
+      "quote": "aright",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Correctly or in the proper way."
+    },
+    {
+      "id": "n14",
+      "anchor": "p544",
+      "quote": "Metaphysics",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The branch of philosophy concerned with reality, being and first principles. The mock lecturer recommends words that can be used even when the ideas remain unclear."
+    },
+    {
+      "id": "n18",
+      "anchor": "p558",
+      "quote": "Holy Ghost",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The Holy Spirit. The devil advises the student to take notes as if the lecturer’s every word were divinely inspired."
+    },
+    {
+      "id": "n15",
+      "anchor": "p568",
+      "quote": "Jurisprudence",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The study of law. The student hears how legal rules survive a change in the circumstances that once justified them."
+    },
+    {
       "id": "n08",
       "anchor": "p572",
       "quote": "Laws are transmitted",
@@ -81,6 +1441,166 @@
       "confidence": "certain",
       "spoiler": false,
       "note": "The student wants to study justice. His adviser describes inherited law as a burden passed on by one generation to people living in different conditions."
+    },
+    {
+      "id": "n140",
+      "anchor": "p577",
+      "quote": "beneficence",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Generosity or the practice of doing good."
+    },
+    {
+      "id": "n141",
+      "anchor": "p579",
+      "quote": "rue",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Regret bitterly."
+    },
+    {
+      "id": "n142",
+      "anchor": "p586",
+      "quote": "Vouchsafe",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Grant as a favour."
+    },
+    {
+      "id": "n143",
+      "anchor": "p591",
+      "quote": "lore",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Knowledge or learning."
+    },
+    {
+      "id": "n144",
+      "anchor": "p593",
+      "quote": "astray",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Off the right path."
+    },
+    {
+      "id": "n145",
+      "anchor": "p603",
+      "quote": "anon",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Soon or presently."
+    },
+    {
+      "id": "n146",
+      "anchor": "p604",
+      "quote": "fane",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A temple or shrine."
+    },
+    {
+      "id": "n147",
+      "anchor": "p610",
+      "quote": "'twere",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "It were or it would be."
+    },
+    {
+      "id": "n148",
+      "anchor": "p618",
+      "quote": "jot",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A tiny amount."
+    },
+    {
+      "id": "n149",
+      "anchor": "p618",
+      "quote": "tittle",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A tiny mark or the smallest amount."
+    },
+    {
+      "id": "n150",
+      "anchor": "p623",
+      "quote": "fain",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Gladly or willingly."
+    },
+    {
+      "id": "n151",
+      "anchor": "p646",
+      "quote": "mettle",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Courage, spirit or strength of character."
+    },
+    {
+      "id": "n152",
+      "anchor": "p653",
+      "quote": "Whate'er",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Whatever."
+    },
+    {
+      "id": "n153",
+      "anchor": "p655",
+      "quote": "demure",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Quietly modest or reserved."
+    },
+    {
+      "id": "n154",
+      "anchor": "p658",
+      "quote": "instil",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Introduce gradually, as a belief or habit."
+    },
+    {
+      "id": "n155",
+      "anchor": "p662",
+      "quote": "tête-â-tête",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A private conversation between two people. The usual French spelling is tête-à-tête."
     },
     {
       "id": "n09",
@@ -101,6 +1621,56 @@
       "confidence": "certain",
       "spoiler": false,
       "note": "Latin for “You will be like God, knowing good and evil.” Mephistopheles signs the student’s book with the serpent’s promise to Eve in Genesis 3:5."
+    },
+    {
+      "id": "n17",
+      "anchor": "p690",
+      "quote": "scientes bonum et malum",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Latin for “knowing good and evil.” This completes the serpent’s promise in Genesis 3:5."
+    },
+    {
+      "id": "n156",
+      "anchor": "p704",
+      "quote": "revel",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A noisy celebration, often involving drinking and dancing."
+    },
+    {
+      "id": "n157",
+      "anchor": "p704",
+      "quote": "circuit",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A journey around something or a complete turn."
+    },
+    {
+      "id": "n158",
+      "anchor": "p725",
+      "quote": "cumber",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Burden or hinder."
+    },
+    {
+      "id": "n159",
+      "anchor": "p728",
+      "quote": "waft",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Carry gently through the air."
     }
   ],
   "commentary": {},

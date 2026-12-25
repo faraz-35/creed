@@ -2,6 +2,36 @@
   "chapter": "scene-28.json",
   "annotations": [
     {
+      "id": "n06",
+      "anchor": "p5",
+      "quote": "dank",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Unpleasantly damp and cold."
+    },
+    {
+      "id": "n07",
+      "anchor": "p9",
+      "quote": "death-knell",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The sound of a bell announcing a death."
+    },
+    {
+      "id": "n08",
+      "anchor": "p11",
+      "quote": "wanton",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Unrestrained, especially in sexual conduct."
+    },
+    {
       "id": "n01",
       "anchor": "p19",
       "quote": "woodbird",
@@ -10,6 +40,56 @@
       "confidence": "certain",
       "spoiler": false,
       "note": "The prison song belongs to the tale known as The Juniper Tree. A murdered child returns as a singing bird and tells the household what happened."
+    },
+    {
+      "id": "n09",
+      "anchor": "p20",
+      "quote": "bonnie",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Pretty, pleasing or healthy-looking."
+    },
+    {
+      "id": "n10",
+      "anchor": "p29",
+      "quote": "pallet",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A simple mattress or bed."
+    },
+    {
+      "id": "n11",
+      "anchor": "p33",
+      "quote": "thee",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "You, as the object of a verb or preposition."
+    },
+    {
+      "id": "n12",
+      "anchor": "p36",
+      "quote": "thou",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "You, addressing one person."
+    },
+    {
+      "id": "n13",
+      "anchor": "p38",
+      "quote": "Thou'lt",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "You will or you shall."
     },
     {
       "id": "n02",
@@ -22,14 +102,464 @@
       "note": "Chains fastened around the ankles. Freeing the body is the one part of the rescue Faust knows how to carry out."
     },
     {
-      "id": "n03",
-      "anchor": "p218",
-      "quote": "Thy child",
+      "id": "n14",
+      "anchor": "p44",
+      "quote": "'tis",
       "placement": "inline",
-      "type": "idea",
+      "type": "vocab",
       "confidence": "certain",
       "spoiler": false,
-      "note": "A shift into the present tense of a remembered emergency. Margaret addresses Faust as though he could still intervene at the water."
+      "note": "It is."
+    },
+    {
+      "id": "n15",
+      "anchor": "p46",
+      "quote": "to-morrow",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Tomorrow."
+    },
+    {
+      "id": "n16",
+      "anchor": "p57",
+      "quote": "implore",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Beg earnestly."
+    },
+    {
+      "id": "n17",
+      "anchor": "p66",
+      "quote": "vex",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Annoy or trouble."
+    },
+    {
+      "id": "n18",
+      "anchor": "p68",
+      "quote": "blithe",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Cheerful and carefree."
+    },
+    {
+      "id": "n19",
+      "anchor": "p70",
+      "quote": "flout",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Treat with contempt or openly disregard."
+    },
+    {
+      "id": "n20",
+      "anchor": "p72",
+      "quote": "bade",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Ordered, invited or told."
+    },
+    {
+      "id": "n21",
+      "anchor": "p75",
+      "quote": "Thy",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Your, addressing one person."
+    },
+    {
+      "id": "n22",
+      "anchor": "p75",
+      "quote": "prostrate",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Lying face down, often in worship."
+    },
+    {
+      "id": "n23",
+      "anchor": "p76",
+      "quote": "rend",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Tear or torn apart. Rent can also mean payment for use of property."
+    },
+    {
+      "id": "n24",
+      "anchor": "p84",
+      "quote": "fiend",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A demon or evil spirit."
+    },
+    {
+      "id": "n25",
+      "anchor": "p86",
+      "quote": "din",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A loud, prolonged noise."
+    },
+    {
+      "id": "n26",
+      "anchor": "p92",
+      "quote": "fetters",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A chain or restraint, especially for the feet."
+    },
+    {
+      "id": "n27",
+      "anchor": "p96",
+      "quote": "bosom",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Chest or heart."
+    },
+    {
+      "id": "n28",
+      "anchor": "p99",
+      "quote": "scoff",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Mock or someone who mocks."
+    },
+    {
+      "id": "n29",
+      "anchor": "p99",
+      "quote": "gibe",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A mocking remark."
+    },
+    {
+      "id": "n30",
+      "anchor": "p108",
+      "quote": "com'st",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Come."
+    },
+    {
+      "id": "n31",
+      "anchor": "p119",
+      "quote": "stay'st",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Stay."
+    },
+    {
+      "id": "n32",
+      "anchor": "p122",
+      "quote": "wilt",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Will, with “thou.”"
+    },
+    {
+      "id": "n33",
+      "anchor": "p123",
+      "quote": "rue",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Regret bitterly."
+    },
+    {
+      "id": "n34",
+      "anchor": "p126",
+      "quote": "canst",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Can, with “thou.”."
+    },
+    {
+      "id": "n35",
+      "anchor": "p128",
+      "quote": "couldst",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Could, with “thou.”."
+    },
+    {
+      "id": "n36",
+      "anchor": "p129",
+      "quote": "bosom",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Chest or heart."
+    },
+    {
+      "id": "n37",
+      "anchor": "p132",
+      "quote": "Didst",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Did, with “thou.”."
+    },
+    {
+      "id": "n38",
+      "anchor": "p132",
+      "quote": "wouldst",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Would, with “thou.”."
+    },
+    {
+      "id": "n39",
+      "anchor": "p132",
+      "quote": "stifle",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Suppress or suffocate."
+    },
+    {
+      "id": "n40",
+      "anchor": "p137",
+      "quote": "hast",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Have, with “thou.”"
+    },
+    {
+      "id": "n41",
+      "anchor": "p139",
+      "quote": "bereft",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Deprived of something or someone."
+    },
+    {
+      "id": "n42",
+      "anchor": "p143",
+      "quote": "o'er",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Over."
+    },
+    {
+      "id": "n43",
+      "anchor": "p145",
+      "quote": "entreat",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Ask earnestly or an urgent plea."
+    },
+    {
+      "id": "n44",
+      "anchor": "p154",
+      "quote": "shrinkest",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Shrink."
+    },
+    {
+      "id": "n45",
+      "anchor": "p155",
+      "quote": "dost",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Do, with “thou.”"
+    },
+    {
+      "id": "n46",
+      "anchor": "p156",
+      "quote": "art",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Are, with “thou.”"
+    },
+    {
+      "id": "n47",
+      "anchor": "p158",
+      "quote": "wane",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Grow smaller or weaker, as the moon does after it is full."
+    },
+    {
+      "id": "n48",
+      "anchor": "p160",
+      "quote": "slain",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Killed or kill."
+    },
+    {
+      "id": "n49",
+      "anchor": "p165",
+      "quote": "Thine",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Your or yours, addressing one person."
+    },
+    {
+      "id": "n50",
+      "anchor": "p167",
+      "quote": "doth",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Does."
+    },
+    {
+      "id": "n51",
+      "anchor": "p168",
+      "quote": "Meseems",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "It seems to me."
+    },
+    {
+      "id": "n52",
+      "anchor": "p170",
+      "quote": "implore",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Beg earnestly."
+    },
+    {
+      "id": "n53",
+      "anchor": "p173",
+      "quote": "speak'st",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Speak."
+    },
+    {
+      "id": "n54",
+      "anchor": "p177",
+      "quote": "To-morrow",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Tomorrow."
+    },
+    {
+      "id": "n55",
+      "anchor": "p190",
+      "quote": "wherefore",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Why or for what reason."
+    },
+    {
+      "id": "n56",
+      "anchor": "p191",
+      "quote": "lookest",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Look."
+    },
+    {
+      "id": "n57",
+      "anchor": "p193",
+      "quote": "feel'st",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Feel."
+    },
+    {
+      "id": "n58",
+      "anchor": "p196",
+      "quote": "yonder",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Over there."
+    },
+    {
+      "id": "n59",
+      "anchor": "p204",
+      "quote": "Thou'rt",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "You are."
     },
     {
       "id": "n04",
@@ -40,6 +570,186 @@
       "confidence": "certain",
       "spoiler": false,
       "note": "The intimate name Heinrich in German. It belongs to the speech of the garden and returns in the prison."
+    },
+    {
+      "id": "n60",
+      "anchor": "p209",
+      "quote": "Beset",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Surrounded or troubled on all sides."
+    },
+    {
+      "id": "n61",
+      "anchor": "p213",
+      "quote": "whate'er",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Whatever."
+    },
+    {
+      "id": "n03",
+      "anchor": "p218",
+      "quote": "Thy child",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A shift into the present tense of a remembered emergency. Margaret addresses Faust as though he could still intervene at the water."
+    },
+    {
+      "id": "n62",
+      "anchor": "p222",
+      "quote": "brook",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A small stream, or to tolerate."
+    },
+    {
+      "id": "n63",
+      "anchor": "p238",
+      "quote": "fro",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Back, as in “to and fro.”."
+    },
+    {
+      "id": "n64",
+      "anchor": "p245",
+      "quote": "remonstrance",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "An earnest protest or objection."
+    },
+    {
+      "id": "n65",
+      "anchor": "p246",
+      "quote": "perforce",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Of necessity, by force of circumstances."
+    },
+    {
+      "id": "n66",
+      "anchor": "p248",
+      "quote": "Unhand",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Let go of someone."
+    },
+    {
+      "id": "n67",
+      "anchor": "p248",
+      "quote": "forbear",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Refrain from doing something or exercise restraint."
+    },
+    {
+      "id": "n68",
+      "anchor": "p255",
+      "quote": "Ay",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Yes or indeed."
+    },
+    {
+      "id": "n69",
+      "anchor": "p256",
+      "quote": "draweth",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Draws."
+    },
+    {
+      "id": "n70",
+      "anchor": "p256",
+      "quote": "nigh",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Near or almost."
+    },
+    {
+      "id": "n71",
+      "anchor": "p259",
+      "quote": "garland",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A wreath of leaves or flowers."
+    },
+    {
+      "id": "n72",
+      "anchor": "p267",
+      "quote": "Hark",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Listen!"
+    },
+    {
+      "id": "n73",
+      "anchor": "p272",
+      "quote": "quiver",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A container for arrows, or to tremble."
+    },
+    {
+      "id": "n74",
+      "anchor": "p290",
+      "quote": "shalt",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Shall, with “thou.”"
+    },
+    {
+      "id": "n75",
+      "anchor": "p293",
+      "quote": "unto",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "To or towards."
+    },
+    {
+      "id": "n76",
+      "anchor": "p300",
+      "quote": "Ye",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "You, originally plural."
     },
     {
       "id": "n05",

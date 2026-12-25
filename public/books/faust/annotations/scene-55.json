@@ -2,6 +2,86 @@
   "chapter": "scene-55.json",
   "annotations": [
     {
+      "id": "n09",
+      "anchor": "p1",
+      "quote": "LEMUR",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "In Roman belief, a restless spirit of the dead. Lemures is the Latin plural."
+    },
+    {
+      "id": "n10",
+      "anchor": "p4",
+      "quote": "vilely",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "In a contemptible manner."
+    },
+    {
+      "id": "n11",
+      "anchor": "p5",
+      "quote": "LEMURES",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "In Roman belief, a restless spirit of the dead. Lemures is the Latin plural."
+    },
+    {
+      "id": "n12",
+      "anchor": "p6",
+      "quote": "thee",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "You, as the object of a verb or preposition."
+    },
+    {
+      "id": "n13",
+      "anchor": "p6",
+      "quote": "hempen",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Made of hemp fibre."
+    },
+    {
+      "id": "n14",
+      "anchor": "p7",
+      "quote": "'Tis",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "It is."
+    },
+    {
+      "id": "n15",
+      "anchor": "p8",
+      "quote": "LEMUR",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "In Roman belief, a restless spirit of the dead. Lemures is the Latin plural."
+    },
+    {
+      "id": "n16",
+      "anchor": "p12",
+      "quote": "LEMURES",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "In Roman belief, a restless spirit of the dead. Lemures is the Latin plural."
+    },
+    {
       "id": "n01",
       "anchor": "p18",
       "quote": "blood-writ bond",
@@ -10,6 +90,146 @@
       "confidence": "certain",
       "spoiler": false,
       "note": "The document signed in the study. Mephistopheles has kept it and expects to present it as proof of ownership."
+    },
+    {
+      "id": "n17",
+      "anchor": "p25",
+      "quote": "plight",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A difficult situation or predicament."
+    },
+    {
+      "id": "n18",
+      "anchor": "p33",
+      "quote": "loathsome",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Repulsive."
+    },
+    {
+      "id": "n19",
+      "anchor": "p38",
+      "quote": "stout",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Strong or sturdy, sometimes thickset."
+    },
+    {
+      "id": "n20",
+      "anchor": "p41",
+      "quote": "'twas",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "It was."
+    },
+    {
+      "id": "n21",
+      "anchor": "p42",
+      "quote": "conjuration",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A magical invocation or spell."
+    },
+    {
+      "id": "n22",
+      "anchor": "p43",
+      "quote": "Hither",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "To this place."
+    },
+    {
+      "id": "n23",
+      "anchor": "p43",
+      "quote": "e'er",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Ever."
+    },
+    {
+      "id": "n24",
+      "anchor": "p47",
+      "quote": "manifold",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Many and varied."
+    },
+    {
+      "id": "n25",
+      "anchor": "p52",
+      "quote": "abyss",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A chasm of seemingly bottomless depth."
+    },
+    {
+      "id": "x98",
+      "anchor": "p57",
+      "quote": "'scape",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Escape."
+    },
+    {
+      "id": "n07",
+      "anchor": "p58",
+      "quote": "Hyena",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The animal’s crushing jaws supply an image for the hellmouth, traditionally pictured as the open jaws of a monster."
+    },
+    {
+      "id": "n26",
+      "anchor": "p62",
+      "quote": "Nought",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Nothing."
+    },
+    {
+      "id": "n27",
+      "anchor": "p64",
+      "quote": "stout",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Strong or sturdy, sometimes thickset."
+    },
+    {
+      "id": "n28",
+      "anchor": "p66",
+      "quote": "brimstone",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Sulphur, associated with the fire of Hell."
     },
     {
       "id": "n02",
@@ -22,6 +242,126 @@
       "note": "Greek for soul, also a word for a butterfly. In ancient art Psyche can be shown as a girl with butterfly wings. The devil expects something he can catch."
     },
     {
+      "id": "n29",
+      "anchor": "p70",
+      "quote": "loathsome",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Repulsive."
+    },
+    {
+      "id": "n30",
+      "anchor": "p73",
+      "quote": "nether",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Lower or farther down."
+    },
+    {
+      "id": "n31",
+      "anchor": "p74",
+      "quote": "Ye",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "You, originally plural."
+    },
+    {
+      "id": "n32",
+      "anchor": "p78",
+      "quote": "'Twill",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "It will."
+    },
+    {
+      "id": "n33",
+      "anchor": "p78",
+      "quote": "thence",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "From that place or time."
+    },
+    {
+      "id": "n34",
+      "anchor": "p83",
+      "quote": "flighty",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Fickle or easily distracted."
+    },
+    {
+      "id": "n35",
+      "anchor": "p88",
+      "quote": "Kin",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Acquaintances and relatives respectively."
+    },
+    {
+      "id": "n36",
+      "anchor": "p88",
+      "quote": "blest",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Blessed."
+    },
+    {
+      "id": "n37",
+      "anchor": "p97",
+      "quote": "Benign",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Kind, gracious or benevolent."
+    },
+    {
+      "id": "n38",
+      "anchor": "p99",
+      "quote": "discordant",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Conflict or lack of harmony."
+    },
+    {
+      "id": "n39",
+      "anchor": "p101",
+      "quote": "mawkish",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Excessively sentimental or sickly sweet."
+    },
+    {
+      "id": "n40",
+      "anchor": "p110",
+      "quote": "guise",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Appearance or manner."
+    },
+    {
       "id": "n03",
       "anchor": "p114",
       "quote": "roses",
@@ -32,6 +372,526 @@
       "note": "The angels scatter flowers associated with love. What feels like a fragrance to one group of spirits burns the other like fire."
     },
     {
+      "id": "n41",
+      "anchor": "p116",
+      "quote": "Balm",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A soothing substance or a mild, fragrant quality."
+    },
+    {
+      "id": "n42",
+      "anchor": "p117",
+      "quote": "fro",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Back, as in “to and fro.”."
+    },
+    {
+      "id": "n43",
+      "anchor": "p123",
+      "quote": "Verdure",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Green with vegetation or green foliage."
+    },
+    {
+      "id": "n44",
+      "anchor": "p127",
+      "quote": "wont",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Accustomed or habitual."
+    },
+    {
+      "id": "n45",
+      "anchor": "p130",
+      "quote": "forsooth",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Indeed or in truth."
+    },
+    {
+      "id": "n46",
+      "anchor": "p131",
+      "quote": "fiends",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A demon or evil spirit."
+    },
+    {
+      "id": "n47",
+      "anchor": "p131",
+      "quote": "o'erlay",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Spread over or covered."
+    },
+    {
+      "id": "n48",
+      "anchor": "p134",
+      "quote": "blench",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Flinch or draw back."
+    },
+    {
+      "id": "n49",
+      "anchor": "p144",
+      "quote": "blest",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Blessed."
+    },
+    {
+      "id": "n50",
+      "anchor": "p145",
+      "quote": "gladsome",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Joyful."
+    },
+    {
+      "id": "n51",
+      "anchor": "p154",
+      "quote": "ill-bestead",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "In a difficult or unfortunate situation."
+    },
+    {
+      "id": "n52",
+      "anchor": "p156",
+      "quote": "paunchy",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A large belly or having one."
+    },
+    {
+      "id": "n08",
+      "anchor": "p161",
+      "quote": "Jack o' Lanterns",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Will-o’-the-wisps, wandering lights traditionally said to mislead travellers. Mephistopheles tries to dismiss the shining figures in front of him as mere lights."
+    },
+    {
+      "id": "n53",
+      "anchor": "p161",
+      "quote": "Pugh",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "An exclamation of disgust."
+    },
+    {
+      "id": "n54",
+      "anchor": "p162",
+      "quote": "loathsome",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Repulsive."
+    },
+    {
+      "id": "n55",
+      "anchor": "p164",
+      "quote": "brimstone",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Sulphur, associated with the fire of Hell."
+    },
+    {
+      "id": "n56",
+      "anchor": "p167",
+      "quote": "abjure",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Renounce solemnly."
+    },
+    {
+      "id": "n57",
+      "anchor": "p179",
+      "quote": "spurn",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Reject contemptuously."
+    },
+    {
+      "id": "n58",
+      "anchor": "p182",
+      "quote": "strife",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Conflict or bitter disagreement."
+    },
+    {
+      "id": "n59",
+      "anchor": "p187",
+      "quote": "o'er",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Over."
+    },
+    {
+      "id": "n60",
+      "anchor": "p188",
+      "quote": "henceforward",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "From now on."
+    },
+    {
+      "id": "n05",
+      "anchor": "p192",
+      "quote": "Lucifer",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Latin for light-bearer, originally the morning star. Christian tradition uses the name for the fallen angel who becomes Satan."
+    },
+    {
+      "id": "n61",
+      "anchor": "p192",
+      "quote": "begot",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Bring into existence or father a child."
+    },
+    {
+      "id": "n62",
+      "anchor": "p193",
+      "quote": "fain",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Gladly or willingly."
+    },
+    {
+      "id": "n63",
+      "anchor": "p194",
+      "quote": "Methinks",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "It seems to me."
+    },
+    {
+      "id": "n64",
+      "anchor": "p197",
+      "quote": "concupiscence",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Strong desire, especially sexual lust."
+    },
+    {
+      "id": "n65",
+      "anchor": "p199",
+      "quote": "vouchsafe",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Grant as a favour."
+    },
+    {
+      "id": "n66",
+      "anchor": "p201",
+      "quote": "Behold",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Look at or see."
+    },
+    {
+      "id": "n67",
+      "anchor": "p202",
+      "quote": "thou",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "You, addressing one person."
+    },
+    {
+      "id": "n68",
+      "anchor": "p202",
+      "quote": "canst",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Can, with “thou.”."
+    },
+    {
+      "id": "n69",
+      "anchor": "p205",
+      "quote": "proscenium",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The front of the stage, near the audience."
+    },
+    {
+      "id": "n70",
+      "anchor": "p207",
+      "quote": "wizardrie",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Magic or sorcery."
+    },
+    {
+      "id": "n71",
+      "anchor": "p208",
+      "quote": "astray",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Off the right path."
+    },
+    {
+      "id": "n72",
+      "anchor": "p213",
+      "quote": "fro",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Back, as in “to and fro.”."
+    },
+    {
+      "id": "n73",
+      "anchor": "p216",
+      "quote": "fain",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Gladly or willingly."
+    },
+    {
+      "id": "n74",
+      "anchor": "p223",
+      "quote": "seemly",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Proper or fitting."
+    },
+    {
+      "id": "n75",
+      "anchor": "p226",
+      "quote": "toothsome",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Delicious or appealing."
+    },
+    {
+      "id": "n76",
+      "anchor": "p228",
+      "quote": "quicken",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Give life to or make more active."
+    },
+    {
+      "id": "n77",
+      "anchor": "p230",
+      "quote": "stricken",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Struck or afflicted."
+    },
+    {
+      "id": "n78",
+      "anchor": "p231",
+      "quote": "balm",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A soothing substance or a mild, fragrant quality."
+    },
+    {
+      "id": "n79",
+      "anchor": "p232",
+      "quote": "thrall",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A slave or a state of bondage."
+    },
+    {
+      "id": "n80",
+      "anchor": "p233",
+      "quote": "wrest",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Take by force or twist out of shape."
+    },
+    {
+      "id": "n81",
+      "anchor": "p234",
+      "quote": "Thenceforth",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "From that time onward."
+    },
+    {
+      "id": "n82",
+      "anchor": "p235",
+      "quote": "blest",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Blessed."
+    },
+    {
+      "id": "n06",
+      "anchor": "p238",
+      "quote": "Job",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "In Job 2 the adversary afflicts Job with boils from head to foot. The devil now compares his own state to the sufferer he once tested."
+    },
+    {
+      "id": "n83",
+      "anchor": "p243",
+      "quote": "lickerish",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Greedy for pleasure, especially food or sex."
+    },
+    {
+      "id": "n84",
+      "anchor": "p243",
+      "quote": "fret",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Worry, irritate or wear away."
+    },
+    {
+      "id": "n85",
+      "anchor": "p248",
+      "quote": "brood",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A group of offspring or to think anxiously."
+    },
+    {
+      "id": "n86",
+      "anchor": "p250",
+      "quote": "blest",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Blessed."
+    },
+    {
+      "id": "n87",
+      "anchor": "p251",
+      "quote": "unison",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Together, especially sounding the same note."
+    },
+    {
+      "id": "n88",
+      "anchor": "p259",
+      "quote": "milksop",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "An insulting term for a person thought weak or timid."
+    },
+    {
+      "id": "n89",
+      "anchor": "p260",
+      "quote": "booty",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Goods taken by force."
+    },
+    {
       "id": "n04",
       "anchor": "p263",
       "quote": "Out of my very fingers",
@@ -40,6 +900,96 @@
       "confidence": "certain",
       "spoiler": false,
       "note": "Mephistopheles speaks as someone who has lost a physical object. The stage directions call what the angels carry the immortal part of Faust."
+    },
+    {
+      "id": "n90",
+      "anchor": "p267",
+      "quote": "vindicate",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Clear of blame or demonstrate the rightness of something."
+    },
+    {
+      "id": "n91",
+      "anchor": "p269",
+      "quote": "direful",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Terrible or causing dread."
+    },
+    {
+      "id": "n92",
+      "anchor": "p269",
+      "quote": "plight",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A difficult situation or predicament."
+    },
+    {
+      "id": "n93",
+      "anchor": "p271",
+      "quote": "Outlay",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Money spent."
+    },
+    {
+      "id": "n94",
+      "anchor": "p271",
+      "quote": "withal",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Also, besides or at the same time."
+    },
+    {
+      "id": "n95",
+      "anchor": "p272",
+      "quote": "vulgar",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Coarse or ordinary. The speaker is trying to distinguish different kinds of desire."
+    },
+    {
+      "id": "n96",
+      "anchor": "p272",
+      "quote": "amorous",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Moved by love or sexual desire."
+    },
+    {
+      "id": "n97",
+      "anchor": "p273",
+      "quote": "enthral",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Captivate or enslave."
+    },
+    {
+      "id": "n98",
+      "anchor": "p275",
+      "quote": "benumb",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Make numb or dull the senses."
     }
   ],
   "commentary": {},
