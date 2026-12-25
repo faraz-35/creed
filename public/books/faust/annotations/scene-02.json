@@ -1,0 +1,86 @@
+{
+  "chapter": "scene-02.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "anchor": "p11",
+      "quote": "booth",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A temporary playhouse such as a travelling company might put up at a fair. The manager measures success first by whether it stays dry and fills with paying customers."
+    },
+    {
+      "id": "n02",
+      "anchor": "p2",
+      "quote": "Merryman",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The comic player. Between the manager’s box office and the poet’s wish for lasting fame, his concern is what an actor can do with a living audience tonight."
+    },
+    {
+      "id": "n03",
+      "anchor": "p21",
+      "quote": "sooth",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Truth. “For sooth” means “in truth” or “indeed.”"
+    },
+    {
+      "id": "n04",
+      "anchor": "p28",
+      "quote": "ticket",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The struggle at the ticket window resembles a scramble for bread. The rhyme lets theatrical appetite verge on physical hunger."
+    },
+    {
+      "id": "n05",
+      "anchor": "p141",
+      "quote": "behest",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "An order or urgent request. The poet resents taking instructions about what to create."
+    },
+    {
+      "id": "n06",
+      "anchor": "p278",
+      "quote": "From heaven",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The manager issues a practical order about scenery. The next scene takes him at his word by opening in heaven."
+    },
+    {
+      "id": "n07",
+      "anchor": "p278",
+      "quote": "post",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "To travel at great speed, once by changing horses at successive post stations."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Lyceum Edition · English text on Wikisource",
+      "url": "https://en.wikisource.org/wiki/The_Works_of_J._W._von_Goethe/Volume_7/Faust,_Part_I/Prelude_at_the_Theatre"
+    },
+    {
+      "label": "Goethe · German text",
+      "url": "https://www.gutenberg.org/ebooks/2229"
+    }
+  ]
+}

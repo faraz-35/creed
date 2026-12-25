@@ -1,0 +1,87 @@
+{
+  "chapter": "scene-05.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "anchor": "p2",
+      "quote": "MECHANICS",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Manual tradesmen or artisans. The crowd leaving the city gate mixes different occupations and social ranks."
+    },
+    {
+      "id": "n02",
+      "anchor": "p180",
+      "quote": "LINDEN",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The lime tree, traditionally a gathering place for village dancing and festivities in German-speaking lands."
+    },
+    {
+      "id": "n03",
+      "anchor": "p237",
+      "quote": "plague",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The villagers remember Faust and his father as healers who braved an epidemic. Faust remembers the same visits from the side of those administering an uncertain remedy."
+    },
+    {
+      "id": "n04",
+      "anchor": "p287",
+      "quote": "Lion Red",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Alchemical recipes gave substances animal and human names. A marriage in a heated bath describes a chemical operation in the language of a wedding."
+    },
+    {
+      "id": "n05",
+      "anchor": "p288",
+      "quote": "Lily",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The white partner of the red lion. The wedding chambers are vessels through which the mixture passes."
+    },
+    {
+      "id": "n06",
+      "anchor": "p361",
+      "quote": "Two souls",
+      "placement": "page",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "One attachment draws Faust into bodily pleasure and the familiar world. The other pulls him towards a life beyond it. He feels both at full strength.\n\nThe German verb for what the first soul does suggests clinging. Its organs are like hands gripping the world. The second soul makes a violent movement upwards towards a place it recognizes as home.\n\nThe two movements have just been visible in the walk itself. Faust enjoys the company of his neighbours and then longs to follow the setting sun beyond their reach.",
+      "title": "The body in the landscape"
+    },
+    {
+      "id": "n07",
+      "anchor": "p407",
+      "quote": "spiral circles",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Faust sees a narrowing magical circuit where Wagner sees the ordinary movements of a dog picking up a scent."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Lyceum Edition · English text on Wikisource",
+      "url": "https://en.wikisource.org/wiki/The_Works_of_J._W._von_Goethe/Volume_7/Faust,_Part_I/Act_I,_Scene_II"
+    },
+    {
+      "label": "Goethe · German text",
+      "url": "https://www.gutenberg.org/ebooks/2229"
+    }
+  ]
+}

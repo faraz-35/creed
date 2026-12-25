@@ -1,0 +1,97 @@
+{
+  "chapter": "scene-03.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "anchor": "p3",
+      "quote": "RAPHAEL",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Raphael, Gabriel and Michael are archangels. Their separate accounts of the ordered heavens make a three-part song before the devil starts talking about one troublesome creature, humanity."
+    },
+    {
+      "id": "n02",
+      "anchor": "p5",
+      "quote": "brother spheres",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The ancient music of the spheres imagines the motions of the heavenly bodies as a harmony governed by numerical proportions, like the intervals of a musical scale."
+    },
+    {
+      "id": "n03",
+      "anchor": "p46",
+      "quote": "small god",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Mephistopheles means the human being. The grandeur of a creature endowed with reason shrinks rapidly in his account of how people use it."
+    },
+    {
+      "id": "n04",
+      "anchor": "p53",
+      "quote": "ell-long",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "An ell was a measure of cloth based on the length of an arm. Picture the fantastically long legs of the grasshopper."
+    },
+    {
+      "id": "n05",
+      "anchor": "p71",
+      "quote": "My servant",
+      "placement": "page",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The opening of the biblical Book of Job also has God draw an adversary’s attention to “my servant Job.” Here the exemplary man is introduced through his dissatisfaction.\n\nIn Job 1–2 the adversary questions what Job’s devotion is worth while his life is prosperous. God gives the adversary limited permission to put it to the test. Job never hears this exchange.\n\nFaust too is absent while his case is being discussed. Here the question concerns direction. Can the devil steer a man who is already restless wherever he pleases?",
+      "title": "A wager in heaven"
+    },
+    {
+      "id": "n06",
+      "anchor": "p99",
+      "quote": "prone to stray",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The Lord expects a searching person to make mistakes. Mephistopheles must do more than catch Faust making one."
+    },
+    {
+      "id": "n07",
+      "anchor": "p120",
+      "quote": "Dust shall he eat",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "In Genesis 3:14 God condemns the serpent to crawl and eat dust. Mephistopheles calls that tempter a relative."
+    },
+    {
+      "id": "n08",
+      "anchor": "p130",
+      "quote": "unconditional repose",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Complete rest would put an end to human effort. The devil has a place in the Lord’s arrangement because he can always be counted on to stir people up."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Lyceum Edition · English text on Wikisource",
+      "url": "https://en.wikisource.org/wiki/The_Works_of_J._W._von_Goethe/Volume_7/Faust,_Part_I/Prologue_in_Heaven"
+    },
+    {
+      "label": "Goethe · German text",
+      "url": "https://www.gutenberg.org/ebooks/2229"
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "chapter": "scene-20.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "anchor": "p1",
+      "quote": "pitchers",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A shared well is both a water supply and a place for news to circulate. An absent neighbour’s private life becomes public here."
+    },
+    {
+      "id": "n02",
+      "anchor": "p40",
+      "quote": "sinner's smock",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A conspicuous garment worn for public penance. The congregation could identify the person being punished."
+    },
+    {
+      "id": "n03",
+      "anchor": "p52",
+      "quote": "chopped straw",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A public insult at a young woman’s door. A domestic threshold becomes the place where neighbours advertise what they know about her."
+    },
+    {
+      "id": "n04",
+      "anchor": "p64",
+      "quote": "I, too",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The conversation changes the position from which Margaret hears the gossip. She now recognizes herself in the person being judged."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Lyceum Edition · English text on Wikisource",
+      "url": "https://en.wikisource.org/wiki/The_Works_of_J._W._von_Goethe/Volume_7/Faust,_Part_I/Act_IV,_Scene_I"
+    },
+    {
+      "label": "Goethe · German text",
+      "url": "https://www.gutenberg.org/ebooks/2229"
+    }
+  ]
+}

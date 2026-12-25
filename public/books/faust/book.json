@@ -1,0 +1,11 @@
+{
+  "id": "faust",
+  "title": "Faust",
+  "author": "Johann Wolfgang von Goethe",
+  "translator": "Sir Theodore Martin",
+  "edition_label": "A tragedy · Part I (1808) and Part II (1832)",
+  "source": "Lyceum Edition · Volumes VII and VIII · Wikisource",
+  "source_path": "source/scenes.json",
+  "rights": "Public-domain play and translation in the US. Transcription from English Wikisource, attributed by scene. Original reading notes CC BY 4.0.",
+  "pipeline": {"commentary_optional": true, "strict_anchors": true}
+}

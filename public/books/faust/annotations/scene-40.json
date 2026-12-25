@@ -1,0 +1,76 @@
+{
+  "chapter": "scene-40.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "anchor": "p1",
+      "quote": "PENEIOS",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The river running through the valley of Tempe in Thessaly, also the god of that river. The landscape has a speaking part."
+    },
+    {
+      "id": "n02",
+      "anchor": "p54",
+      "quote": "Swans",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Faust recognizes the scene that Homunculus saw while looking into his dream. The birds belong to the story of Leda and Zeus."
+    },
+    {
+      "id": "n03",
+      "anchor": "p91",
+      "quote": "Chiron",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A centaur, half man and half horse, famous as a healer and tutor of heroes. Faust can question a witness who actually carried the people of legend."
+    },
+    {
+      "id": "n04",
+      "anchor": "p109",
+      "quote": "Argonauts",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The crew who sailed with Jason in the Argo to fetch the Golden Fleece. Chiron remembers individuals where Faust knows a roll of famous names."
+    },
+    {
+      "id": "n05",
+      "anchor": "p152",
+      "quote": "Orpheus",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The musician who went into the world of the dead to recover his wife Eurydice. His journey offers a precedent for Faust’s search."
+    },
+    {
+      "id": "n06",
+      "anchor": "p253",
+      "quote": "Manto",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A prophetess associated in Greek myth with the seer Tiresias. Here her home stands at a passage into the underworld."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Lyceum Edition · English text on Wikisource",
+      "url": "https://en.wikisource.org/wiki/The_Works_of_J._W._von_Goethe/Volume_7/Faust,_Part_II/Act_II,_Scene_V"
+    },
+    {
+      "label": "Goethe · German text",
+      "url": "https://www.gutenberg.org/ebooks/2230"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "chapter": "scene-50.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "anchor": "p29",
+      "quote": "Human victims",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Baucis heard cries at night and saw the finished works in the morning. Her account of the human cost is a suspicion voiced by a witness with a limited view."
+    },
+    {
+      "id": "n02",
+      "anchor": "p32",
+      "quote": "canal",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The channel brings ships inland across ground that used to be underwater. The sea has been driven back and given a new route in."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Lyceum Edition · English text on Wikisource",
+      "url": "https://en.wikisource.org/wiki/The_Works_of_J._W._von_Goethe/Volume_8/Faust,_Part_II/Act_V,_Scene_II"
+    },
+    {
+      "label": "Goethe · German text",
+      "url": "https://www.gutenberg.org/ebooks/2230"
+    }
+  ]
+}

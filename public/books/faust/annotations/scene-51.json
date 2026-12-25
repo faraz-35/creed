@@ -1,0 +1,66 @@
+{
+  "chapter": "scene-51.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "anchor": "p3",
+      "quote": "LYNCEUS",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The far-seeing watchman from Helen’s castle now looks out over Faust’s estate. His post above the action survives the change of centuries."
+    },
+    {
+      "id": "n02",
+      "anchor": "p3",
+      "quote": "WARDER",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A guard or lookout stationed on a tower."
+    },
+    {
+      "id": "n03",
+      "anchor": "p15",
+      "quote": "Accursèd bell",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The bell that once guided a stranger to safety tells Faust that one small stretch of ground still belongs to someone else."
+    },
+    {
+      "id": "n04",
+      "anchor": "p56",
+      "quote": "piracy",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Mephistopheles describes a trading voyage in which the ships that set out returned with other people’s ships as well as their cargo."
+    },
+    {
+      "id": "n05",
+      "anchor": "p21",
+      "quote": "limes",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Linden trees, valued for shade and the fragrance of their flowers. The trees, the scent and the bell together mark the old couple’s home."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Lyceum Edition · English text on Wikisource",
+      "url": "https://en.wikisource.org/wiki/The_Works_of_J._W._von_Goethe/Volume_8/Faust,_Part_II/Act_V,_Scene_III"
+    },
+    {
+      "label": "Goethe · German text",
+      "url": "https://www.gutenberg.org/ebooks/2230"
+    }
+  ]
+}

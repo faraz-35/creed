@@ -1,0 +1,56 @@
+{
+  "chapter": "scene-10.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "anchor": "p1",
+      "quote": "Margaret",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The translator’s usual name for Margarete. Gretchen is the familiar German diminutive of that same name."
+    },
+    {
+      "id": "n02",
+      "anchor": "p3",
+      "quote": "pretty lady",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Faust addresses a young stranger as though she belonged to a higher social rank. Her quick reply declines both his compliment and his arm."
+    },
+    {
+      "id": "n03",
+      "anchor": "p4",
+      "quote": "escort",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "To accompany someone on the way home. Faust presents his approach as a courtesy."
+    },
+    {
+      "id": "n04",
+      "anchor": "p28",
+      "quote": "confessor",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A priest who hears a confession. The devil has been listening too, which is how he knows how little material he has to work with."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Lyceum Edition · English text on Wikisource",
+      "url": "https://en.wikisource.org/wiki/The_Works_of_J._W._von_Goethe/Volume_7/Faust,_Part_I/Act_II,_Scene_IV"
+    },
+    {
+      "label": "Goethe · German text",
+      "url": "https://www.gutenberg.org/ebooks/2229"
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "chapter": "scene-26.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "anchor": "p3",
+      "quote": "immured",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Walled in or confined in a prison."
+    },
+    {
+      "id": "n02",
+      "anchor": "p3",
+      "quote": "malefactor",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A person accused or convicted of wrongdoing."
+    },
+    {
+      "id": "n03",
+      "anchor": "p5",
+      "quote": "She is not the first",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Mephistopheles offers frequency as a reason to feel less. Faust hears the much more terrible implication that this has happened to others."
+    },
+    {
+      "id": "n04",
+      "anchor": "p17",
+      "quote": "Who caused her ruin",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The devil separates the power to open a prison from responsibility for the actions that brought someone there. The scene has dropped the verse forms of the preceding revel."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Lyceum Edition · English text on Wikisource",
+      "url": "https://en.wikisource.org/wiki/The_Works_of_J._W._von_Goethe/Volume_7/Faust,_Part_I/Act_V,_Scene_I"
+    },
+    {
+      "label": "Goethe · German text",
+      "url": "https://www.gutenberg.org/ebooks/2229"
+    }
+  ]
+}

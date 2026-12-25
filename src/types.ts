@@ -47,6 +47,9 @@ export interface Catalog {
 }
 
 export interface Paragraph {
+  kind?: "line" | "stage" | "aside" | "speaker" | "prose";
+  indent?: number;
+  gap?: boolean;
   id: string;
   html: string;
   epigraph?: boolean;

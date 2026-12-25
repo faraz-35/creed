@@ -1,0 +1,87 @@
+{
+  "chapter": "scene-23.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "anchor": "p2",
+      "quote": "Evil Spirit",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The audience hears an accusation just behind Margaret while the rest of the congregation hears the service. The two voices begin to answer one another."
+    },
+    {
+      "id": "n02",
+      "anchor": "p19",
+      "quote": "quickening",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The first movements of a child felt during pregnancy. The accusation draws attention to something the congregation cannot see."
+    },
+    {
+      "id": "n03",
+      "anchor": "p28",
+      "quote": "Dies iræ",
+      "placement": "page",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "“Day of wrath, that day.” The medieval Latin sequence sung in the Mass for the dead describes the Last Judgment.\n\nThe Latin verses move through three distances. First the whole world burns. Then a judge sits down and hidden things come to light. Finally a single voice asks what words it can possibly offer in its own defence.\n\nThe choir sings those words in public. The Evil Spirit supplies Margaret with private details to go with them. The script keeps the voices separate even when the accusations seem to run together.",
+      "title": "The voices in the cathedral"
+    },
+    {
+      "id": "n04",
+      "anchor": "p29",
+      "quote": "Solvet sæclum in favilla",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "“It will dissolve the world into ashes.” The vast public catastrophe of the hymn sounds like a private sentence to Margaret."
+    },
+    {
+      "id": "n05",
+      "anchor": "p47",
+      "quote": "Judex ergo cum sedebit",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "“When therefore the Judge takes his seat.” The next lines promise that everything hidden will appear and nothing will go unpunished."
+    },
+    {
+      "id": "n06",
+      "anchor": "p62",
+      "quote": "Quid sum miser tunc dicturus",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "“What shall I, wretched one, say then?” The choir changes from describing judgment to speaking in the first person."
+    },
+    {
+      "id": "n07",
+      "anchor": "p73",
+      "quote": "smelling-bottle",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A small bottle of pungent smelling salts carried to revive a fainting person."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Lyceum Edition · English text on Wikisource",
+      "url": "https://en.wikisource.org/wiki/The_Works_of_J._W._von_Goethe/Volume_7/Faust,_Part_I/Act_IV,_Scene_IV"
+    },
+    {
+      "label": "Goethe · German text",
+      "url": "https://www.gutenberg.org/ebooks/2229"
+    }
+  ]
+}

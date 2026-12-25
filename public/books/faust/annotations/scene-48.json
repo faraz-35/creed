@@ -1,0 +1,66 @@
+{
+  "chapter": "scene-48.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "anchor": "p55",
+      "quote": "HALBERDIERS",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Guards carrying halberds, long shafts fitted with an axe blade, a point and a hook."
+    },
+    {
+      "id": "n02",
+      "anchor": "p128",
+      "quote": "Arch-Marshal",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The highest ceremonial offices of the Holy Roman Empire were linked to princes who elected the ruler. The speeches turn practical duties at the sovereign’s table into hereditary honours."
+    },
+    {
+      "id": "n03",
+      "anchor": "p212",
+      "quote": "tithe",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A levy of a tenth, traditionally paid to the Church from the produce of the land."
+    },
+    {
+      "id": "n04",
+      "anchor": "p194",
+      "quote": "Lord High Chancellor",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The archbishop who asks for guarantees on behalf of the Church is also the official responsible for putting imperial decisions into legal form."
+    },
+    {
+      "id": "n05",
+      "anchor": "p321",
+      "quote": "seashore",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The grant gives Faust a claim to land he still has to create. The archbishop is already negotiating for a share of its future yield."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Lyceum Edition · English text on Wikisource",
+      "url": "https://en.wikisource.org/wiki/The_Works_of_J._W._von_Goethe/Volume_8/Faust,_Part_II/Act_IV,_Scene_III"
+    },
+    {
+      "label": "Goethe · German text",
+      "url": "https://www.gutenberg.org/ebooks/2230"
+    }
+  ]
+}

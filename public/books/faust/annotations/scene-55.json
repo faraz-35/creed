@@ -1,0 +1,56 @@
+{
+  "chapter": "scene-55.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "anchor": "p18",
+      "quote": "blood-writ bond",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The document signed in the study. Mephistopheles has kept it and expects to present it as proof of ownership."
+    },
+    {
+      "id": "n02",
+      "anchor": "p69",
+      "quote": "Psyche",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Greek for soul, also a word for a butterfly. In ancient art Psyche can be shown as a girl with butterfly wings. The devil expects something he can catch."
+    },
+    {
+      "id": "n03",
+      "anchor": "p114",
+      "quote": "roses",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The angels scatter flowers associated with love. What feels like a fragrance to one group of spirits burns the other like fire."
+    },
+    {
+      "id": "n04",
+      "anchor": "p263",
+      "quote": "Out of my very fingers",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Mephistopheles speaks as someone who has lost a physical object. The stage directions call what the angels carry the immortal part of Faust."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Lyceum Edition · English text on Wikisource",
+      "url": "https://en.wikisource.org/wiki/The_Works_of_J._W._von_Goethe/Volume_8/Faust,_Part_II/Act_V,_Scene_IV"
+    },
+    {
+      "label": "Goethe · German text",
+      "url": "https://www.gutenberg.org/ebooks/2230"
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "chapter": "scene-34.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "anchor": "p25",
+      "quote": "freckles",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The court has seen enough magic to start treating the devil as a specialist in private cosmetic troubles."
+    },
+    {
+      "id": "n02",
+      "anchor": "p47",
+      "quote": "foot heals foot",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A comic version of the old principle that like cures like. The patient must put her own foot to work under the table."
+    },
+    {
+      "id": "n03",
+      "anchor": "p55",
+      "quote": "swain",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A young man courting a woman, especially in the language of pastoral love poetry."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Lyceum Edition · English text on Wikisource",
+      "url": "https://en.wikisource.org/wiki/The_Works_of_J._W._von_Goethe/Volume_7/Faust,_Part_II/Act_I,_Scene_VI"
+    },
+    {
+      "label": "Goethe · German text",
+      "url": "https://www.gutenberg.org/ebooks/2230"
+    }
+  ]
+}

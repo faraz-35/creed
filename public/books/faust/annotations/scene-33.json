@@ -1,0 +1,71 @@
+{
+  "chapter": "scene-33.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "anchor": "p15",
+      "quote": "Paris",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The Trojan prince who carried Helen away from Sparta. The Emperor wants to see the famous pair together as a spectacle."
+    },
+    {
+      "id": "n02",
+      "anchor": "p61",
+      "quote": "Mothers",
+      "placement": "page",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The name belongs to mysterious female powers among the forms of things that once lived or might live. Mephistopheles can give instructions for the journey but has no easy access himself.\n\nIn his conversation with Eckermann on 10 January 1830, Goethe recalled finding the Mothers in Plutarch. In the Life of Marcellus, the Sicilian town of Engyium has a sanctuary of goddesses called the Mothers. The ancient account gives very little of the strange world described here.\n\nMephistopheles explains the journey by taking away the things a traveller would usually rely on, including the ground underfoot. Faust will have to recognize his destination by what the key does.",
+      "title": "A place without directions"
+    },
+    {
+      "id": "n03",
+      "anchor": "p59",
+      "quote": "space is not",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Ordinary directions fail here. To descend and to rise could describe the same journey when there is no fixed point from which to measure distance."
+    },
+    {
+      "id": "n04",
+      "anchor": "p122",
+      "quote": "key",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The key responds to the presence of the Mothers. It serves as both a guide and a tool for bringing something back."
+    },
+    {
+      "id": "n05",
+      "anchor": "p160",
+      "quote": "tripod",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A three-legged stand for a vessel. In Greek religious practice a tripod is especially associated with the oracle of Apollo at Delphi."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Lyceum Edition · English text on Wikisource",
+      "url": "https://en.wikisource.org/wiki/The_Works_of_J._W._von_Goethe/Volume_7/Faust,_Part_II/Act_I,_Scene_V"
+    },
+    {
+      "label": "Goethe · German text",
+      "url": "https://www.gutenberg.org/ebooks/2230"
+    },
+    {
+      "label": "Eckermann · Conversation with Goethe, 10 January 1830",
+      "url": "https://dev.faustedition.net/testimony/graef_1776"
+    }
+  ]
+}

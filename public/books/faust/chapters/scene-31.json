@@ -1,0 +1,5636 @@
+{
+  "file": "scene-31.json",
+  "n": 31,
+  "roman": "",
+  "title": "Spacious Hall, Adjoining Rooms Prepared for a Masquerade",
+  "order": 31,
+  "part": 2,
+  "book_title": "Act I",
+  "book_roman": "",
+  "source": "https://en.wikisource.org/wiki/The_Works_of_J._W._von_Goethe/Volume_7/Faust,_Part_II/Act_I,_Scene_III",
+  "paragraphs": [
+    {
+      "id": "p1",
+      "kind": "speaker",
+      "html": "HERALD"
+    },
+    {
+      "id": "p2",
+      "kind": "line",
+      "html": "Expect not here old German fancies,"
+    },
+    {
+      "id": "p3",
+      "kind": "line",
+      "html": "Devils' and fools' and dead man's dances;"
+    },
+    {
+      "id": "p4",
+      "kind": "line",
+      "html": "A fête awaits you gay and bright."
+    },
+    {
+      "id": "p5",
+      "kind": "line",
+      "html": "Our master, when he went to Rome,"
+    },
+    {
+      "id": "p6",
+      "kind": "line",
+      "html": "Has for his profit, your delight,"
+    },
+    {
+      "id": "p7",
+      "kind": "line",
+      "html": "Crossed the high Alps, and thence brought home"
+    },
+    {
+      "id": "p8",
+      "kind": "line",
+      "html": "To his fair realm a royal right."
+    },
+    {
+      "id": "p9",
+      "kind": "line",
+      "html": "There at the holy feet bowed down,"
+    },
+    {
+      "id": "p10",
+      "kind": "line",
+      "html": "That right he first devoutly sought,"
+    },
+    {
+      "id": "p11",
+      "kind": "line",
+      "html": "And, while he went to fetch away his crown,"
+    },
+    {
+      "id": "p12",
+      "kind": "line",
+      "html": "Away for us the fool's cap with him brought!"
+    },
+    {
+      "id": "p13",
+      "kind": "line",
+      "html": "Now we are all new-born; and every man"
+    },
+    {
+      "id": "p14",
+      "kind": "line",
+      "html": "To whom the world has been his school,"
+    },
+    {
+      "id": "p15",
+      "kind": "line",
+      "html": "O'er head and ears the cap will snugly pull,—"
+    },
+    {
+      "id": "p16",
+      "kind": "line",
+      "html": "The air it gives him of a crack-brained fool,"
+    },
+    {
+      "id": "p17",
+      "kind": "line",
+      "html": "And under it he plays sage, as best he can."
+    },
+    {
+      "id": "p18",
+      "kind": "line",
+      "html": "Already they break up, I see,"
+    },
+    {
+      "id": "p19",
+      "kind": "line",
+      "html": "Some into pairs, some into groups;"
+    },
+    {
+      "id": "p20",
+      "kind": "line",
+      "html": "And in and out unceasingly"
+    },
+    {
+      "id": "p21",
+      "kind": "line",
+      "html": "The throng of choral singers troops."
+    },
+    {
+      "id": "p22",
+      "kind": "line",
+      "html": "Well! With its fooleries untold,"
+    },
+    {
+      "id": "p23",
+      "kind": "line",
+      "html": "The world is, as it was of old,"
+    },
+    {
+      "id": "p24",
+      "kind": "line",
+      "html": "A big fool, not to be controlled!"
+    },
+    {
+      "id": "p25",
+      "kind": "speaker",
+      "html": "FLOWER GIRLS"
+    },
+    {
+      "id": "p26",
+      "kind": "aside",
+      "html": "(sing, accompanied by mandolins)."
+    },
+    {
+      "id": "p27",
+      "kind": "line",
+      "html": "Maids of Florence, by the splendour",
+      "indent": 3
+    },
+    {
+      "id": "p28",
+      "kind": "line",
+      "html": "Of your Court drawn here are we,",
+      "indent": 4
+    },
+    {
+      "id": "p29",
+      "kind": "line",
+      "html": "And our tribute thus we render,",
+      "indent": 3
+    },
+    {
+      "id": "p30",
+      "kind": "line",
+      "html": "Decked in all our bravery.",
+      "indent": 4
+    },
+    {
+      "id": "p31",
+      "kind": "line",
+      "html": "Woven into our nut-brown tresses",
+      "indent": 3,
+      "gap": true
+    },
+    {
+      "id": "p32",
+      "kind": "line",
+      "html": "Bright flowers manifold we bear,",
+      "indent": 4
+    },
+    {
+      "id": "p33",
+      "kind": "line",
+      "html": "Silken streamers, silken jesses",
+      "indent": 3
+    },
+    {
+      "id": "p34",
+      "kind": "line",
+      "html": "Join to prank it gaily there.",
+      "indent": 4
+    },
+    {
+      "id": "p35",
+      "kind": "line",
+      "html": "For we hold it meritorious,",
+      "indent": 3,
+      "gap": true
+    },
+    {
+      "id": "p36",
+      "kind": "line",
+      "html": "And a thing to make us dear,",
+      "indent": 4
+    },
+    {
+      "id": "p37",
+      "kind": "line",
+      "html": "That our flowers, by art made glorious,",
+      "indent": 3
+    },
+    {
+      "id": "p38",
+      "kind": "line",
+      "html": "Bloom and blow through all the year.",
+      "indent": 4
+    },
+    {
+      "id": "p39",
+      "kind": "line",
+      "html": "Sprays of every hue commingle,",
+      "indent": 3,
+      "gap": true
+    },
+    {
+      "id": "p40",
+      "kind": "line",
+      "html": "In symmetric order placed;",
+      "indent": 4
+    },
+    {
+      "id": "p41",
+      "kind": "line",
+      "html": "You may slight them, taken single,",
+      "indent": 3
+    },
+    {
+      "id": "p42",
+      "kind": "line",
+      "html": "But the mass contents your taste.",
+      "indent": 4
+    },
+    {
+      "id": "p43",
+      "kind": "line",
+      "html": "Comely are we to the eye, as",
+      "indent": 3,
+      "gap": true
+    },
+    {
+      "id": "p44",
+      "kind": "line",
+      "html": "Girls should be so gay and smart,",
+      "indent": 4
+    },
+    {
+      "id": "p45",
+      "kind": "line",
+      "html": "For the woman's native bias",
+      "indent": 3
+    },
+    {
+      "id": "p46",
+      "kind": "line",
+      "html": "Closely is allied with art.",
+      "indent": 4
+    },
+    {
+      "id": "p47",
+      "kind": "speaker",
+      "html": "HERALD"
+    },
+    {
+      "id": "p48",
+      "kind": "line",
+      "html": "Show your baskets richly freighted,",
+      "indent": 3
+    },
+    {
+      "id": "p49",
+      "kind": "line",
+      "html": "Those that on your heads are pressed,",
+      "indent": 4
+    },
+    {
+      "id": "p50",
+      "kind": "line",
+      "html": "Those with which your arms are weighted;",
+      "indent": 3
+    },
+    {
+      "id": "p51",
+      "kind": "line",
+      "html": "Let each choose what likes him best.",
+      "indent": 4
+    },
+    {
+      "id": "p52",
+      "kind": "line",
+      "html": "Quick! Till all with leaf and alley",
+      "indent": 3
+    },
+    {
+      "id": "p53",
+      "kind": "line",
+      "html": "Semblance of a garden bears.",
+      "indent": 4
+    },
+    {
+      "id": "p54",
+      "kind": "line",
+      "html": "Who but fain with such would dally,",
+      "indent": 3
+    },
+    {
+      "id": "p55",
+      "kind": "line",
+      "html": "Dealers lovely as their wares?",
+      "indent": 4
+    },
+    {
+      "id": "p56",
+      "kind": "speaker",
+      "html": "GARDEN GIRLS"
+    },
+    {
+      "id": "p57",
+      "kind": "line",
+      "html": "Choose, then, each at fancy gleaning—",
+      "indent": 3
+    },
+    {
+      "id": "p58",
+      "kind": "line",
+      "html": "Freely choose, and huckster not!",
+      "indent": 4
+    },
+    {
+      "id": "p59",
+      "kind": "line",
+      "html": "Tell in few words, full of meaning,",
+      "indent": 3
+    },
+    {
+      "id": "p60",
+      "kind": "line",
+      "html": "Every one what he hath got.",
+      "indent": 4
+    },
+    {
+      "id": "p61",
+      "kind": "speaker",
+      "html": "OLIVE-BRANCH"
+    },
+    {
+      "id": "p62",
+      "kind": "aside",
+      "html": "(with fruit upon it)."
+    },
+    {
+      "id": "p63",
+      "kind": "line",
+      "html": "Flowery blooms I envy none,",
+      "indent": 3
+    },
+    {
+      "id": "p64",
+      "kind": "line",
+      "html": "Strife of every kind I shun;",
+      "indent": 3
+    },
+    {
+      "id": "p65",
+      "kind": "line",
+      "html": "It doth with my nature jar.",
+      "indent": 4
+    },
+    {
+      "id": "p66",
+      "kind": "line",
+      "html": "Yet earth holds no gem more fair,",
+      "indent": 3
+    },
+    {
+      "id": "p67",
+      "kind": "line",
+      "html": "Pledge and token everywhere",
+      "indent": 3
+    },
+    {
+      "id": "p68",
+      "kind": "line",
+      "html": "Of peace, and what its blessings are.",
+      "indent": 4
+    },
+    {
+      "id": "p69",
+      "kind": "line",
+      "html": "To-night, I hope, 'twill be my place",
+      "indent": 3
+    },
+    {
+      "id": "p70",
+      "kind": "line",
+      "html": "Some fair and worthy head to grace!",
+      "indent": 3
+    },
+    {
+      "id": "p71",
+      "kind": "speaker",
+      "html": "WHEAT-WREATH"
+    },
+    {
+      "id": "p72",
+      "kind": "aside",
+      "html": "(golden)."
+    },
+    {
+      "id": "p73",
+      "kind": "line",
+      "html": "Nought more winning-sweet attireth",
+      "indent": 3
+    },
+    {
+      "id": "p74",
+      "kind": "line",
+      "html": "Than the gifts by Ceres sent;",
+      "indent": 4
+    },
+    {
+      "id": "p75",
+      "kind": "line",
+      "html": "What man most for use desireth,",
+      "indent": 3
+    },
+    {
+      "id": "p76",
+      "kind": "line",
+      "html": "Be your fairest ornament!",
+      "indent": 4
+    },
+    {
+      "id": "p77",
+      "kind": "speaker",
+      "html": "FANCY WREATH"
+    },
+    {
+      "id": "p78",
+      "kind": "line",
+      "html": "Motley flowers, resembling mallows,",
+      "indent": 3
+    },
+    {
+      "id": "p79",
+      "kind": "line",
+      "html": "Strangely peep from mosses green;",
+      "indent": 4
+    },
+    {
+      "id": "p80",
+      "kind": "line",
+      "html": "These are things that fashion hallows,",
+      "indent": 3
+    },
+    {
+      "id": "p81",
+      "kind": "line",
+      "html": "Though in nature never seen.",
+      "indent": 4
+    },
+    {
+      "id": "p82",
+      "kind": "speaker",
+      "html": "FANCY NOSEGAY"
+    },
+    {
+      "id": "p83",
+      "kind": "line",
+      "html": "What my name is, to declare",
+      "indent": 3
+    },
+    {
+      "id": "p84",
+      "kind": "line",
+      "html": "Theophrastus would not dare;",
+      "indent": 3
+    },
+    {
+      "id": "p85",
+      "kind": "line",
+      "html": "Yet I have my hope I shall",
+      "indent": 3
+    },
+    {
+      "id": "p86",
+      "kind": "line",
+      "html": "Please a many, if not all.",
+      "indent": 3
+    },
+    {
+      "id": "p87",
+      "kind": "line",
+      "html": "She that in her hair will wind me,",
+      "indent": 3
+    },
+    {
+      "id": "p88",
+      "kind": "line",
+      "html": "She that on her breast will bind me,",
+      "indent": 3
+    },
+    {
+      "id": "p89",
+      "kind": "line",
+      "html": "Shall, if with a will she do it,",
+      "indent": 3
+    },
+    {
+      "id": "p90",
+      "kind": "line",
+      "html": "Find she has no cause to rue it.",
+      "indent": 3
+    },
+    {
+      "id": "p91",
+      "kind": "speaker",
+      "html": "CHALLENGE"
+    },
+    {
+      "id": "p92",
+      "kind": "line",
+      "html": "Gaudy fancies, let them flower",
+      "indent": 3
+    },
+    {
+      "id": "p93",
+      "kind": "line",
+      "html": "For the fashion of the hour,",
+      "indent": 3
+    },
+    {
+      "id": "p94",
+      "kind": "line",
+      "html": "Form in guises wondrous moulded,",
+      "indent": 3
+    },
+    {
+      "id": "p95",
+      "kind": "line",
+      "html": "Such as nature ne'er unfolded!",
+      "indent": 3
+    },
+    {
+      "id": "p96",
+      "kind": "line",
+      "html": "Golden bells and sprays of green",
+      "indent": 3
+    },
+    {
+      "id": "p97",
+      "kind": "line",
+      "html": "Peer out flowing locks between.",
+      "indent": 3
+    },
+    {
+      "id": "p98",
+      "kind": "line",
+      "html": "But we—",
+      "indent": 3
+    },
+    {
+      "id": "p99",
+      "kind": "speaker",
+      "html": "ROSEBUDS"
+    },
+    {
+      "id": "p100",
+      "kind": "line",
+      "html": "Shrink from sight.",
+      "indent": 6
+    },
+    {
+      "id": "p101",
+      "kind": "line",
+      "html": "Happy who on us doth light!",
+      "indent": 3
+    },
+    {
+      "id": "p102",
+      "kind": "line",
+      "html": "When the winds of summer blow,",
+      "indent": 3
+    },
+    {
+      "id": "p103",
+      "kind": "line",
+      "html": "Roses kindle then and glow;",
+      "indent": 3
+    },
+    {
+      "id": "p104",
+      "kind": "line",
+      "html": "Who such happiness would miss?",
+      "indent": 3
+    },
+    {
+      "id": "p105",
+      "kind": "line",
+      "html": "Promise, then, fulfilment, this",
+      "indent": 3
+    },
+    {
+      "id": "p106",
+      "kind": "line",
+      "html": "Is in Flora's realm the rule!",
+      "indent": 3
+    },
+    {
+      "id": "p107",
+      "kind": "line",
+      "html": "Eye, and sense, and heart fed full!",
+      "indent": 3
+    },
+    {
+      "id": "p108",
+      "kind": "stage",
+      "html": "The Garden Girls arrange their wares tastefully under green alleys."
+    },
+    {
+      "id": "p109",
+      "kind": "speaker",
+      "html": "GARDENER"
+    },
+    {
+      "id": "p110",
+      "kind": "aside",
+      "html": "(song accompanied by theorbos)."
+    },
+    {
+      "id": "p111",
+      "kind": "line",
+      "html": "Flowery blooms, where you have placed them,",
+      "indent": 3
+    },
+    {
+      "id": "p112",
+      "kind": "line",
+      "html": "Charmingly your head adorn,",
+      "indent": 4
+    },
+    {
+      "id": "p113",
+      "kind": "line",
+      "html": "So our fruits you will not scorn;",
+      "indent": 4
+    },
+    {
+      "id": "p114",
+      "kind": "line",
+      "html": "They'll delight you, if you taste them.",
+      "indent": 3
+    },
+    {
+      "id": "p115",
+      "kind": "line",
+      "html": "Magnum bonums, cherries, peaches,",
+      "indent": 3,
+      "gap": true
+    },
+    {
+      "id": "p116",
+      "kind": "line",
+      "html": "Dusky are of hue; but buy!",
+      "indent": 4
+    },
+    {
+      "id": "p117",
+      "kind": "line",
+      "html": "Worst of judges is the eye;",
+      "indent": 4
+    },
+    {
+      "id": "p118",
+      "kind": "line",
+      "html": "Trust what tongue or palate teaches.",
+      "indent": 3
+    },
+    {
+      "id": "p119",
+      "kind": "line",
+      "html": "Let all come where, gladdening eyes",
+      "indent": 3,
+      "gap": true
+    },
+    {
+      "id": "p120",
+      "kind": "line",
+      "html": "And taste, the choicest fruits invite them;",
+      "indent": 4
+    },
+    {
+      "id": "p121",
+      "kind": "line",
+      "html": "Men on roses poetise,",
+      "indent": 3
+    },
+    {
+      "id": "p122",
+      "kind": "line",
+      "html": "Apples, they perforce must bite them.",
+      "indent": 4
+    },
+    {
+      "id": "p123",
+      "kind": "line",
+      "html": "To your bounteous bloom of youth",
+      "indent": 3,
+      "gap": true
+    },
+    {
+      "id": "p124",
+      "kind": "line",
+      "html": "Grant us leave, then, to ally us,",
+      "indent": 4
+    },
+    {
+      "id": "p125",
+      "kind": "line",
+      "html": "And our ripest wares, in sooth,",
+      "indent": 3
+    },
+    {
+      "id": "p126",
+      "kind": "line",
+      "html": "Shall on you be lavished by us.",
+      "indent": 4
+    },
+    {
+      "id": "p127",
+      "kind": "line",
+      "html": "In alleys gay that wind about,",
+      "indent": 3,
+      "gap": true
+    },
+    {
+      "id": "p128",
+      "kind": "line",
+      "html": "In the shade of pleachèd bowers,",
+      "indent": 4
+    },
+    {
+      "id": "p129",
+      "kind": "line",
+      "html": "You'll find all you want laid out,",
+      "indent": 3
+    },
+    {
+      "id": "p130",
+      "kind": "line",
+      "html": "Blossoms, foliage, fruit, and flowers.",
+      "indent": 4
+    },
+    {
+      "id": "p131",
+      "kind": "stage",
+      "html": "Singing alternately, accompanied by guitars and theorbos, the two Choirs proceed to arrange their wares in rows one above the other, and to offer them for sale."
+    },
+    {
+      "id": "p132",
+      "kind": "stage",
+      "html": "Mother and Daughter."
+    },
+    {
+      "id": "p133",
+      "kind": "speaker",
+      "html": "MOTHER"
+    },
+    {
+      "id": "p134",
+      "kind": "line",
+      "html": "O lass, when you first came to the light,",
+      "indent": 3
+    },
+    {
+      "id": "p135",
+      "kind": "line",
+      "html": "A bonny wee hood I made ye;",
+      "indent": 4
+    },
+    {
+      "id": "p136",
+      "kind": "line",
+      "html": "Your limbs were so lissome, your face so bright,",
+      "indent": 3
+    },
+    {
+      "id": "p137",
+      "kind": "line",
+      "html": "You were quite a dainty lady.",
+      "indent": 4
+    },
+    {
+      "id": "p138",
+      "kind": "line",
+      "html": "What a bride you'll make! to myself I said,",
+      "indent": 3
+    },
+    {
+      "id": "p139",
+      "kind": "line",
+      "html": "With figure and face so sunny,",
+      "indent": 4
+    },
+    {
+      "id": "p140",
+      "kind": "line",
+      "html": "And already I pictured you wooed and wed",
+      "indent": 3
+    },
+    {
+      "id": "p141",
+      "kind": "line",
+      "html": "By a suitor with heaps of money.",
+      "indent": 4
+    },
+    {
+      "id": "p142",
+      "kind": "line",
+      "html": "But years they have come, and have passed again,",
+      "indent": 3,
+      "gap": true
+    },
+    {
+      "id": "p143",
+      "kind": "line",
+      "html": "And, alas! you are left on my hands still;",
+      "indent": 4
+    },
+    {
+      "id": "p144",
+      "kind": "line",
+      "html": "For somehow or other the marrying men",
+      "indent": 3
+    },
+    {
+      "id": "p145",
+      "kind": "line",
+      "html": "Sweep by you, and none of them stand still.",
+      "indent": 4
+    },
+    {
+      "id": "p146",
+      "kind": "line",
+      "html": "No fault of yours! For with one you dance,",
+      "indent": 3
+    },
+    {
+      "id": "p147",
+      "kind": "line",
+      "html": "And flirt it and foot it sprightly;",
+      "indent": 4
+    },
+    {
+      "id": "p148",
+      "kind": "line",
+      "html": "On another you smile with a coy kind glance,",
+      "indent": 3
+    },
+    {
+      "id": "p149",
+      "kind": "line",
+      "html": "And cling to his elbow tightly.",
+      "indent": 4
+    },
+    {
+      "id": "p150",
+      "kind": "line",
+      "html": "Picnic or party, 'twas all the same,",
+      "indent": 3,
+      "gap": true
+    },
+    {
+      "id": "p151",
+      "kind": "line",
+      "html": "However we might devise them;",
+      "indent": 4
+    },
+    {
+      "id": "p152",
+      "kind": "line",
+      "html": "Forfeits, Third Man, no kind of game",
+      "indent": 3
+    },
+    {
+      "id": "p153",
+      "kind": "line",
+      "html": "Could into an offer surprise them.",
+      "indent": 4
+    },
+    {
+      "id": "p154",
+      "kind": "line",
+      "html": "But all the fools are let loose to-day,",
+      "indent": 3
+    },
+    {
+      "id": "p155",
+      "kind": "line",
+      "html": "And they're brimming with silly rapture;",
+      "indent": 4
+    },
+    {
+      "id": "p156",
+      "kind": "line",
+      "html": "So, dearest, your charms without stint display,",
+      "indent": 3
+    },
+    {
+      "id": "p157",
+      "kind": "line",
+      "html": "And one of them you may capture!",
+      "indent": 3
+    },
+    {
+      "id": "p158",
+      "kind": "stage",
+      "html": "Girl playfellows, young and beautiful, join the groups, and break out into a loud chatter of mutual confidences. Fishermen and bird- catchers with nets, fishing-rods, limed twigs, and other implements of their craft, enter and mingle with the girls. Mutual attempts to attract attention, to catch, to escape, and to hold fast, give occasion for pleasant interchange of talk and banter."
+    },
+    {
+      "id": "p159",
+      "kind": "speaker",
+      "html": "WOODCUTTERS"
+    },
+    {
+      "id": "p160",
+      "kind": "aside",
+      "html": "(enter, boisterous and ungainly)."
+    },
+    {
+      "id": "p161",
+      "kind": "line",
+      "html": "Room! room! give place!",
+      "indent": 3
+    },
+    {
+      "id": "p162",
+      "kind": "line",
+      "html": "We must have space!",
+      "indent": 3
+    },
+    {
+      "id": "p163",
+      "kind": "line",
+      "html": "Trees we fell;",
+      "indent": 3
+    },
+    {
+      "id": "p164",
+      "kind": "line",
+      "html": "Down as we tear them,",
+      "indent": 3
+    },
+    {
+      "id": "p165",
+      "kind": "line",
+      "html": "They crash in the dust!",
+      "indent": 3
+    },
+    {
+      "id": "p166",
+      "kind": "line",
+      "html": "Off as we bear them,",
+      "indent": 3
+    },
+    {
+      "id": "p167",
+      "kind": "line",
+      "html": "Come push and thrust.",
+      "indent": 3
+    },
+    {
+      "id": "p168",
+      "kind": "line",
+      "html": "This to our praise,",
+      "indent": 3
+    },
+    {
+      "id": "p169",
+      "kind": "line",
+      "html": "Look, that ye tell!",
+      "indent": 3
+    },
+    {
+      "id": "p170",
+      "kind": "line",
+      "html": "Were no rough men",
+      "indent": 3
+    },
+    {
+      "id": "p171",
+      "kind": "line",
+      "html": "To work the land,",
+      "indent": 3
+    },
+    {
+      "id": "p172",
+      "kind": "line",
+      "html": "Where, tell me, then,",
+      "indent": 3
+    },
+    {
+      "id": "p173",
+      "kind": "line",
+      "html": "Would your fine folks stand?",
+      "indent": 3
+    },
+    {
+      "id": "p174",
+      "kind": "line",
+      "html": "This truth, forget it not,",
+      "indent": 3
+    },
+    {
+      "id": "p175",
+      "kind": "line",
+      "html": "Stretched at your ease,",
+      "indent": 3
+    },
+    {
+      "id": "p176",
+      "kind": "line",
+      "html": "For, if we sweated not,",
+      "indent": 3
+    },
+    {
+      "id": "p177",
+      "kind": "line",
+      "html": "You all would freeze!",
+      "indent": 3
+    },
+    {
+      "id": "p178",
+      "kind": "speaker",
+      "html": "PUNCHINELLOS"
+    },
+    {
+      "id": "p179",
+      "kind": "aside",
+      "html": "(awkward, almost silly)."
+    },
+    {
+      "id": "p180",
+      "kind": "line",
+      "html": "Fools are ye, hacks,",
+      "indent": 3
+    },
+    {
+      "id": "p181",
+      "kind": "line",
+      "html": "Born with bent backs!",
+      "indent": 3
+    },
+    {
+      "id": "p182",
+      "kind": "line",
+      "html": "We the wise, who",
+      "indent": 3
+    },
+    {
+      "id": "p183",
+      "kind": "line",
+      "html": "Burden ne'er knew!",
+      "indent": 3
+    },
+    {
+      "id": "p184",
+      "kind": "line",
+      "html": "For, look ye, our caps,",
+      "indent": 3
+    },
+    {
+      "id": "p185",
+      "kind": "line",
+      "html": "Our jackets and flaps,",
+      "indent": 3
+    },
+    {
+      "id": "p186",
+      "kind": "line",
+      "html": "We carry them lightly,",
+      "indent": 3
+    },
+    {
+      "id": "p187",
+      "kind": "line",
+      "html": "Gaily and sprightly—",
+      "indent": 3
+    },
+    {
+      "id": "p188",
+      "kind": "line",
+      "html": "We, ever idle,",
+      "indent": 3
+    },
+    {
+      "id": "p189",
+      "kind": "line",
+      "html": "Saunter and sidle,",
+      "indent": 3
+    },
+    {
+      "id": "p190",
+      "kind": "line",
+      "html": "Slippers on feet,",
+      "indent": 3
+    },
+    {
+      "id": "p191",
+      "kind": "line",
+      "html": "Through market and street,",
+      "indent": 3
+    },
+    {
+      "id": "p192",
+      "kind": "line",
+      "html": "There to stand gaping,",
+      "indent": 3
+    },
+    {
+      "id": "p193",
+      "kind": "line",
+      "html": "Crowing and japing;",
+      "indent": 3
+    },
+    {
+      "id": "p194",
+      "kind": "line",
+      "html": "Under the hubbub loud,",
+      "indent": 3
+    },
+    {
+      "id": "p195",
+      "kind": "line",
+      "html": "Through the thick thronging crowd,",
+      "indent": 3
+    },
+    {
+      "id": "p196",
+      "kind": "line",
+      "html": "Eel-like we slip off,",
+      "indent": 3
+    },
+    {
+      "id": "p197",
+      "kind": "line",
+      "html": "In a mass trip off,",
+      "indent": 3
+    },
+    {
+      "id": "p198",
+      "kind": "line",
+      "html": "A rumpus to raise.",
+      "indent": 3
+    },
+    {
+      "id": "p199",
+      "kind": "line",
+      "html": "Whether you praise,",
+      "indent": 3
+    },
+    {
+      "id": "p200",
+      "kind": "line",
+      "html": "Or whether you blame,",
+      "indent": 3
+    },
+    {
+      "id": "p201",
+      "kind": "line",
+      "html": "'Tis to us all the same!",
+      "indent": 3
+    },
+    {
+      "id": "p202",
+      "kind": "speaker",
+      "html": "PARASITES"
+    },
+    {
+      "id": "p203",
+      "kind": "aside",
+      "html": "(with a wheedling air)."
+    },
+    {
+      "id": "p204",
+      "kind": "line",
+      "html": "Ye porters, stout of thew,",
+      "indent": 3
+    },
+    {
+      "id": "p205",
+      "kind": "line",
+      "html": "And their own brothers, you",
+      "indent": 3
+    },
+    {
+      "id": "p206",
+      "kind": "line",
+      "html": "Charcoal that burn,",
+      "indent": 3
+    },
+    {
+      "id": "p207",
+      "kind": "line",
+      "html": "Are the men for our turn.",
+      "indent": 3
+    },
+    {
+      "id": "p208",
+      "kind": "line",
+      "html": "For bowing and scraping,",
+      "indent": 3
+    },
+    {
+      "id": "p209",
+      "kind": "line",
+      "html": "Assenting and smiling,",
+      "indent": 3
+    },
+    {
+      "id": "p210",
+      "kind": "line",
+      "html": "Fine phrases shaping,",
+      "indent": 3
+    },
+    {
+      "id": "p211",
+      "kind": "line",
+      "html": "Obscure and beguiling,",
+      "indent": 3
+    },
+    {
+      "id": "p212",
+      "kind": "line",
+      "html": "Framed to blow hot",
+      "indent": 3
+    },
+    {
+      "id": "p213",
+      "kind": "line",
+      "html": "Or cold, or what not,",
+      "indent": 3
+    },
+    {
+      "id": "p214",
+      "kind": "line",
+      "html": "Just the moment to please;",
+      "indent": 3
+    },
+    {
+      "id": "p215",
+      "kind": "line",
+      "html": "What profit all these?",
+      "indent": 3
+    },
+    {
+      "id": "p216",
+      "kind": "line",
+      "html": "Fire might be given",
+      "indent": 3
+    },
+    {
+      "id": "p217",
+      "kind": "line",
+      "html": "Straight out of heaven,",
+      "indent": 3
+    },
+    {
+      "id": "p218",
+      "kind": "line",
+      "html": "In volume enormous;",
+      "indent": 3
+    },
+    {
+      "id": "p219",
+      "kind": "line",
+      "html": "But how would it warm us,",
+      "indent": 3
+    },
+    {
+      "id": "p220",
+      "kind": "line",
+      "html": "Had we no billet,",
+      "indent": 3
+    },
+    {
+      "id": "p221",
+      "kind": "line",
+      "html": "No coal-heaps to throw",
+      "indent": 3
+    },
+    {
+      "id": "p222",
+      "kind": "line",
+      "html": "On our fireplace, and fill it",
+      "indent": 3
+    },
+    {
+      "id": "p223",
+      "kind": "line",
+      "html": "With gladdening glow?",
+      "indent": 3
+    },
+    {
+      "id": "p224",
+      "kind": "line",
+      "html": "Then the steaming and roasting,",
+      "indent": 3
+    },
+    {
+      "id": "p225",
+      "kind": "line",
+      "html": "The stewing and toasting!",
+      "indent": 3
+    },
+    {
+      "id": "p226",
+      "kind": "line",
+      "html": "The real gourmet,",
+      "indent": 3
+    },
+    {
+      "id": "p227",
+      "kind": "line",
+      "html": "The licker of dishes,",
+      "indent": 3
+    },
+    {
+      "id": "p228",
+      "kind": "line",
+      "html": "Scents the roast by the way,",
+      "indent": 3
+    },
+    {
+      "id": "p229",
+      "kind": "line",
+      "html": "And surmises the fishes.",
+      "indent": 3
+    },
+    {
+      "id": "p230",
+      "kind": "line",
+      "html": "This incites him to ply",
+      "indent": 3
+    },
+    {
+      "id": "p231",
+      "kind": "line",
+      "html": "A robust knife and fork",
+      "indent": 3
+    },
+    {
+      "id": "p232",
+      "kind": "line",
+      "html": "When his host says, Come, try!",
+      "indent": 3
+    },
+    {
+      "id": "p233",
+      "kind": "line",
+      "html": "And he tackles to work.",
+      "indent": 3
+    },
+    {
+      "id": "p234",
+      "kind": "speaker",
+      "html": "DRUNKEN MAN"
+    },
+    {
+      "id": "p235",
+      "kind": "aside",
+      "html": "(in a stupor)."
+    },
+    {
+      "id": "p236",
+      "kind": "line",
+      "html": "Oh, this day shall be happy beyond all measure,"
+    },
+    {
+      "id": "p237",
+      "kind": "line",
+      "html": "I feel so jolly and free!",
+      "indent": 1
+    },
+    {
+      "id": "p238",
+      "kind": "line",
+      "html": "Songs to delight you, and holiday leisure,"
+    },
+    {
+      "id": "p239",
+      "kind": "line",
+      "html": "I have brought you along with me.",
+      "indent": 1
+    },
+    {
+      "id": "p240",
+      "kind": "line",
+      "html": "And that's why I drink! Drink, drink!"
+    },
+    {
+      "id": "p241",
+      "kind": "line",
+      "html": "Join glass to glass, boys! Clink, clink!"
+    },
+    {
+      "id": "p242",
+      "kind": "line",
+      "html": "You behind there, come out to the light!"
+    },
+    {
+      "id": "p243",
+      "kind": "line",
+      "html": "Strike your glass upon mine! All right!"
+    },
+    {
+      "id": "p244",
+      "kind": "line",
+      "html": "My wife she jeered at this coat of motley,",
+      "gap": true
+    },
+    {
+      "id": "p245",
+      "kind": "line",
+      "html": "And railed as though she my ears would pull;",
+      "indent": 1
+    },
+    {
+      "id": "p246",
+      "kind": "line",
+      "html": "She fleered and sneered, till I felt it hotly,"
+    },
+    {
+      "id": "p247",
+      "kind": "line",
+      "html": "And called me a mumming, masking fool.",
+      "indent": 1
+    },
+    {
+      "id": "p248",
+      "kind": "line",
+      "html": "But I drink for all that! Drink, drink!"
+    },
+    {
+      "id": "p249",
+      "kind": "line",
+      "html": "Let every glass ring! Clink, clink!"
+    },
+    {
+      "id": "p250",
+      "kind": "line",
+      "html": "Ye masking mummers, come, all unite!"
+    },
+    {
+      "id": "p251",
+      "kind": "line",
+      "html": "When the glasses go clink, all's right!"
+    },
+    {
+      "id": "p252",
+      "kind": "line",
+      "html": "Never say I'm cracked! for my boast is,",
+      "gap": true
+    },
+    {
+      "id": "p253",
+      "kind": "line",
+      "html": "I know, when I want, where to get my fill!",
+      "indent": 1
+    },
+    {
+      "id": "p254",
+      "kind": "line",
+      "html": "If my host won't trust me, why, there's the hostess;"
+    },
+    {
+      "id": "p255",
+      "kind": "line",
+      "html": "And if she won't do it, the maiden will.",
+      "indent": 1
+    },
+    {
+      "id": "p256",
+      "kind": "line",
+      "html": "So I drink at all times! Drink, drink!"
+    },
+    {
+      "id": "p257",
+      "kind": "line",
+      "html": "You fellows there, up! Clink, clink!"
+    },
+    {
+      "id": "p258",
+      "kind": "line",
+      "html": "Join glass to glass! Keep it up all night!"
+    },
+    {
+      "id": "p259",
+      "kind": "line",
+      "html": "Things now, I've a notion, are perfectly right!"
+    },
+    {
+      "id": "p260",
+      "kind": "line",
+      "html": "Leave things as they are! The joys they've made me,",
+      "gap": true
+    },
+    {
+      "id": "p261",
+      "kind": "line",
+      "html": "What better could mortal wish to his hand?",
+      "indent": 1
+    },
+    {
+      "id": "p262",
+      "kind": "line",
+      "html": "All right! let me lie here where I have laid me,"
+    },
+    {
+      "id": "p263",
+      "kind": "line",
+      "html": "For now on my legs I can no more stand!",
+      "indent": 1
+    },
+    {
+      "id": "p264",
+      "kind": "speaker",
+      "html": "CHORUS"
+    },
+    {
+      "id": "p265",
+      "kind": "line",
+      "html": "Every good fellow, drink! drink!"
+    },
+    {
+      "id": "p266",
+      "kind": "line",
+      "html": "Drain down your glasses, clink, clink!"
+    },
+    {
+      "id": "p267",
+      "kind": "line",
+      "html": "To bench and to board stick while you are able;"
+    },
+    {
+      "id": "p268",
+      "kind": "line",
+      "html": "He's done for, that fellow there under the table!"
+    },
+    {
+      "id": "p269",
+      "kind": "stage",
+      "html": "The Herald announces poets of various kinds, Poets of Nature, Court and Ritter Singers, bards sentimental and gushing. In the throng of competitors no one will allow the other to obtain a hearing. One of them throws out a few words as he slips past."
+    },
+    {
+      "id": "p270",
+      "kind": "speaker",
+      "html": "SATIRIST"
+    },
+    {
+      "id": "p271",
+      "kind": "line",
+      "html": "Know ye what were the sweetest thing"
+    },
+    {
+      "id": "p272",
+      "kind": "line",
+      "html": "For me, a poet among poets here?",
+      "indent": 1
+    },
+    {
+      "id": "p273",
+      "kind": "line",
+      "html": "This! Were I free to say and sing"
+    },
+    {
+      "id": "p274",
+      "kind": "line",
+      "html": "What none of them all would wish tohear.",
+      "indent": 1
+    },
+    {
+      "id": "p275",
+      "kind": "stage",
+      "html": "The Night and Churchyard Poets send apologies, because they are just at that moment engaged in an interesting conversation with a Vampyre that has made its appearance recently, out of which a new kind of poetry may perhaps be developed. The Herald has to accept their excuses, and in the meantime summons the Greek Mythology, which, even in modern masquerading costume, loses neither character nor charm."
+    },
+    {
+      "id": "p276",
+      "kind": "stage",
+      "html": "The Graces."
+    },
+    {
+      "id": "p277",
+      "kind": "speaker",
+      "html": "AGLAIA"
+    },
+    {
+      "id": "p278",
+      "kind": "line",
+      "html": "Into life we carry grace!",
+      "indent": 5
+    },
+    {
+      "id": "p279",
+      "kind": "line",
+      "html": "In your givings give it place.",
+      "indent": 5
+    },
+    {
+      "id": "p280",
+      "kind": "speaker",
+      "html": "HEGEMONE"
+    },
+    {
+      "id": "p281",
+      "kind": "line",
+      "html": "In receiving grace retain!",
+      "indent": 5
+    },
+    {
+      "id": "p282",
+      "kind": "line",
+      "html": "Sweet it is a wish to gain.",
+      "indent": 5
+    },
+    {
+      "id": "p283",
+      "kind": "speaker",
+      "html": "EUPHROSYNE"
+    },
+    {
+      "id": "p284",
+      "kind": "line",
+      "html": "And in days of thoughtful mood,",
+      "indent": 5
+    },
+    {
+      "id": "p285",
+      "kind": "line",
+      "html": "Let grace sweeten gratitude.",
+      "indent": 5
+    },
+    {
+      "id": "p286",
+      "kind": "stage",
+      "html": "The Parcæ."
+    },
+    {
+      "id": "p287",
+      "kind": "speaker",
+      "html": "ATROPOS"
+    },
+    {
+      "id": "p288",
+      "kind": "line",
+      "html": "Me, the eldest, have they wooed on,",
+      "indent": 3
+    },
+    {
+      "id": "p289",
+      "kind": "line",
+      "html": "Here among you all to spin;",
+      "indent": 4
+    },
+    {
+      "id": "p290",
+      "kind": "line",
+      "html": "Much to think of, much to brood on,",
+      "indent": 3
+    },
+    {
+      "id": "p291",
+      "kind": "line",
+      "html": "Lies life's fragile thread within.",
+      "indent": 4
+    },
+    {
+      "id": "p292",
+      "kind": "line",
+      "html": "That it may be pliant, tender,",
+      "indent": 3,
+      "gap": true
+    },
+    {
+      "id": "p293",
+      "kind": "line",
+      "html": "Flax the finest still I choose;",
+      "indent": 4
+    },
+    {
+      "id": "p294",
+      "kind": "line",
+      "html": "Smooth to make it, even, and slender,",
+      "indent": 3
+    },
+    {
+      "id": "p295",
+      "kind": "line",
+      "html": "I shall deftest fingers use.",
+      "indent": 4
+    },
+    {
+      "id": "p296",
+      "kind": "line",
+      "html": "Should the dance's joyous eddies",
+      "indent": 3,
+      "gap": true
+    },
+    {
+      "id": "p297",
+      "kind": "line",
+      "html": "Pulses all too quick awake,",
+      "indent": 4
+    },
+    {
+      "id": "p298",
+      "kind": "line",
+      "html": "Think how very frail this thread is,",
+      "indent": 3
+    },
+    {
+      "id": "p299",
+      "kind": "line",
+      "html": "And be wary! It may break.",
+      "indent": 4
+    },
+    {
+      "id": "p300",
+      "kind": "speaker",
+      "html": "CLOTHO"
+    },
+    {
+      "id": "p301",
+      "kind": "line",
+      "html": "Know, of late years they confided",
+      "indent": 3
+    },
+    {
+      "id": "p302",
+      "kind": "line",
+      "html": "Unto me the shears of dread;",
+      "indent": 4
+    },
+    {
+      "id": "p303",
+      "kind": "line",
+      "html": "For the way our elder plied it",
+      "indent": 3
+    },
+    {
+      "id": "p304",
+      "kind": "line",
+      "html": "Had its power discredited.",
+      "indent": 4
+    },
+    {
+      "id": "p305",
+      "kind": "line",
+      "html": "Spinnings worthless quite, she bore them",
+      "indent": 3,
+      "gap": true
+    },
+    {
+      "id": "p306",
+      "kind": "line",
+      "html": "Through long years of life and bloom;",
+      "indent": 4
+    },
+    {
+      "id": "p307",
+      "kind": "line",
+      "html": "Threads of promise rare, she shore them,",
+      "indent": 3
+    },
+    {
+      "id": "p308",
+      "kind": "line",
+      "html": "Hurried to a timeless tomb!",
+      "indent": 4
+    },
+    {
+      "id": "p309",
+      "kind": "line",
+      "html": "I myself made many a blunder",
+      "indent": 3,
+      "gap": true
+    },
+    {
+      "id": "p310",
+      "kind": "line",
+      "html": "In my young and headstrong years;",
+      "indent": 4
+    },
+    {
+      "id": "p311",
+      "kind": "line",
+      "html": "Now to keep my rashness under,",
+      "indent": 3
+    },
+    {
+      "id": "p312",
+      "kind": "line",
+      "html": "In its sheath I keep the shears.",
+      "indent": 4
+    },
+    {
+      "id": "p313",
+      "kind": "line",
+      "html": "Gladly then my hands I fetter;",
+      "indent": 3,
+      "gap": true
+    },
+    {
+      "id": "p314",
+      "kind": "line",
+      "html": "Kindly I your sports survey;",
+      "indent": 4
+    },
+    {
+      "id": "p315",
+      "kind": "line",
+      "html": "In these hours of ease, what better",
+      "indent": 3
+    },
+    {
+      "id": "p316",
+      "kind": "line",
+      "html": "Than give mirth its fullest play?",
+      "indent": 4
+    },
+    {
+      "id": "p317",
+      "kind": "speaker",
+      "html": "LACHESIS"
+    },
+    {
+      "id": "p318",
+      "kind": "line",
+      "html": "To me, whose judgment wavers never,",
+      "indent": 3
+    },
+    {
+      "id": "p319",
+      "kind": "line",
+      "html": "Was the task of order given;",
+      "indent": 4
+    },
+    {
+      "id": "p320",
+      "kind": "line",
+      "html": "So my spindle, circling ever,",
+      "indent": 3
+    },
+    {
+      "id": "p321",
+      "kind": "line",
+      "html": "Never has been over-driven.",
+      "indent": 4
+    },
+    {
+      "id": "p322",
+      "kind": "line",
+      "html": "Threads around and round it playing,",
+      "indent": 3,
+      "gap": true
+    },
+    {
+      "id": "p323",
+      "kind": "line",
+      "html": "I to each its path assign,",
+      "indent": 4
+    },
+    {
+      "id": "p324",
+      "kind": "line",
+      "html": "None I suffer to go straying,",
+      "indent": 3
+    },
+    {
+      "id": "p325",
+      "kind": "line",
+      "html": "All into the ball I twine.",
+      "indent": 4
+    },
+    {
+      "id": "p326",
+      "kind": "line",
+      "html": "Could I pause, myself forgetting,",
+      "indent": 3,
+      "gap": true
+    },
+    {
+      "id": "p327",
+      "kind": "line",
+      "html": "For the world my heart would ache;",
+      "indent": 4
+    },
+    {
+      "id": "p328",
+      "kind": "line",
+      "html": "Days and years sink to their setting,",
+      "indent": 3
+    },
+    {
+      "id": "p329",
+      "kind": "line",
+      "html": "She that weaves the skein will take.",
+      "indent": 4
+    },
+    {
+      "id": "p330",
+      "kind": "speaker",
+      "html": "HERALD"
+    },
+    {
+      "id": "p331",
+      "kind": "line",
+      "html": "These that are coming now you will not know,"
+    },
+    {
+      "id": "p332",
+      "kind": "line",
+      "html": "How versed soe'er in ancient lore ye be;",
+      "indent": 1
+    },
+    {
+      "id": "p333",
+      "kind": "line",
+      "html": "Gazing on these, who work such worlds of woe,"
+    },
+    {
+      "id": "p334",
+      "kind": "line",
+      "html": "Guests you would think them, men were glad to see.",
+      "indent": 1
+    },
+    {
+      "id": "p335",
+      "kind": "line",
+      "html": "The Furies they; none will believe us; kind,",
+      "gap": true
+    },
+    {
+      "id": "p336",
+      "kind": "line",
+      "html": "Of comely presence, fair withal, and young:",
+      "indent": 1
+    },
+    {
+      "id": "p337",
+      "kind": "line",
+      "html": "But fall into their hands, and you will find"
+    },
+    {
+      "id": "p338",
+      "kind": "line",
+      "html": "How serpent-cruelly these doves have stung!",
+      "indent": 1
+    },
+    {
+      "id": "p339",
+      "kind": "line",
+      "html": "Crafty they are, 'tis true; but nowadays,",
+      "gap": true
+    },
+    {
+      "id": "p340",
+      "kind": "line",
+      "html": "When every fool for failings craves renown,",
+      "indent": 1
+    },
+    {
+      "id": "p341",
+      "kind": "line",
+      "html": "Even they, not coveting, as angels, praise,"
+    },
+    {
+      "id": "p342",
+      "kind": "line",
+      "html": "Own they're the plagues of country and of town.",
+      "indent": 1
+    },
+    {
+      "id": "p343",
+      "kind": "speaker",
+      "html": "ALECTO"
+    },
+    {
+      "id": "p344",
+      "kind": "line",
+      "html": "What boots such talk? You'll trust us all the same:"
+    },
+    {
+      "id": "p345",
+      "kind": "line",
+      "html": "For we are pretty, young, sweet coaxing dears;",
+      "indent": 1
+    },
+    {
+      "id": "p346",
+      "kind": "line",
+      "html": "If you've a swain has set your heart aflame,"
+    },
+    {
+      "id": "p347",
+      "kind": "line",
+      "html": "We'll go on pouring flattery in her ears.",
+      "indent": 1
+    },
+    {
+      "id": "p348",
+      "kind": "line",
+      "html": "Till we dare tell him, eye to eye, his fair",
+      "gap": true
+    },
+    {
+      "id": "p349",
+      "kind": "line",
+      "html": "Has smiles for other men as well as him,—",
+      "indent": 1
+    },
+    {
+      "id": "p350",
+      "kind": "line",
+      "html": "That, if he's pledged his troth, he'd best beware,"
+    },
+    {
+      "id": "p351",
+      "kind": "line",
+      "html": "For she's a fool, crook-backed, and halt of limb.",
+      "indent": 1
+    },
+    {
+      "id": "p352",
+      "kind": "line",
+      "html": "And we can make the lady wretched too;",
+      "gap": true
+    },
+    {
+      "id": "p353",
+      "kind": "line",
+      "html": "Some weeks ago her friend said slighting things",
+      "indent": 1
+    },
+    {
+      "id": "p354",
+      "kind": "line",
+      "html": "Of her to some one else. They may, 'tis true,"
+    },
+    {
+      "id": "p355",
+      "kind": "line",
+      "html": "Be reconciled; still we have left our stings.",
+      "indent": 1
+    },
+    {
+      "id": "p356",
+      "kind": "speaker",
+      "html": "MEGÆRA"
+    },
+    {
+      "id": "p357",
+      "kind": "line",
+      "html": "That's but a joke! I wait till they are wed,"
+    },
+    {
+      "id": "p358",
+      "kind": "line",
+      "html": "Then set to work, and poison—such my powers—",
+      "indent": 1
+    },
+    {
+      "id": "p359",
+      "kind": "line",
+      "html": "Bliss, when it seems more surely perfected;"
+    },
+    {
+      "id": "p360",
+      "kind": "line",
+      "html": "Men, they are changeful as the changing hours.",
+      "indent": 1
+    },
+    {
+      "id": "p361",
+      "kind": "line",
+      "html": "Let what he yearned for once be won, all's o'er,",
+      "gap": true
+    },
+    {
+      "id": "p362",
+      "kind": "line",
+      "html": "His rapture cools, the prize its charm has lost;",
+      "indent": 1
+    },
+    {
+      "id": "p363",
+      "kind": "line",
+      "html": "For something else he madly yearns still more,"
+    },
+    {
+      "id": "p364",
+      "kind": "line",
+      "html": "Flies from the sun, and seeks to warm the frost.",
+      "indent": 1
+    },
+    {
+      "id": "p365",
+      "kind": "line",
+      "html": "Asmodi here I bring, my henchman true;",
+      "gap": true
+    },
+    {
+      "id": "p366",
+      "kind": "line",
+      "html": "Well does he work my will in such affairs,",
+      "indent": 1
+    },
+    {
+      "id": "p367",
+      "kind": "line",
+      "html": "Mischief broadcast at the right time to strew,"
+    },
+    {
+      "id": "p368",
+      "kind": "line",
+      "html": "And so destroy the human race in pairs.",
+      "indent": 1
+    },
+    {
+      "id": "p369",
+      "kind": "speaker",
+      "html": "TISIPHONE"
+    },
+    {
+      "id": "p370",
+      "kind": "line",
+      "html": "Poison, dagger, not backbiting,",
+      "indent": 3
+    },
+    {
+      "id": "p371",
+      "kind": "line",
+      "html": "Mix I, whet I, for the traitor;",
+      "indent": 3
+    },
+    {
+      "id": "p372",
+      "kind": "line",
+      "html": "Lov'st thou others, sooner, later,",
+      "indent": 3
+    },
+    {
+      "id": "p373",
+      "kind": "line",
+      "html": "Shalt thou feel destruction smiting.",
+      "indent": 3
+    },
+    {
+      "id": "p374",
+      "kind": "line",
+      "html": "Turn to gall and wormwood must",
+      "indent": 3,
+      "gap": true
+    },
+    {
+      "id": "p375",
+      "kind": "line",
+      "html": "What in sweetness was abounding;",
+      "indent": 3
+    },
+    {
+      "id": "p376",
+      "kind": "line",
+      "html": "Here no bargaining, no compounding!",
+      "indent": 3
+    },
+    {
+      "id": "p377",
+      "kind": "line",
+      "html": "Suffer as ye wrought! 'Tis just!",
+      "indent": 3
+    },
+    {
+      "id": "p378",
+      "kind": "line",
+      "html": "Let none say, \"Forgive, forgive!\"",
+      "indent": 3,
+      "gap": true
+    },
+    {
+      "id": "p379",
+      "kind": "line",
+      "html": "To the rocks my plaint I bring.",
+      "indent": 3
+    },
+    {
+      "id": "p380",
+      "kind": "line",
+      "html": "Hark! \"Revenge!\" the echoes ring;",
+      "indent": 3
+    },
+    {
+      "id": "p381",
+      "kind": "line",
+      "html": "Who betrays, he shall not live!",
+      "indent": 3
+    },
+    {
+      "id": "p382",
+      "kind": "speaker",
+      "html": "HERALD"
+    },
+    {
+      "id": "p383",
+      "kind": "line",
+      "html": "Please, step a little back, you there behind;"
+    },
+    {
+      "id": "p384",
+      "kind": "line",
+      "html": "For what comes next is of no common kind."
+    },
+    {
+      "id": "p385",
+      "kind": "line",
+      "html": "Onward a mountain works its way, you see,"
+    },
+    {
+      "id": "p386",
+      "kind": "line",
+      "html": "Swathed on its flanks in gorgeous tapestry."
+    },
+    {
+      "id": "p387",
+      "kind": "line",
+      "html": "Long tusks, a snake-like snout, its head are on;"
+    },
+    {
+      "id": "p388",
+      "kind": "line",
+      "html": "A mystery! But I'll show the key anon."
+    },
+    {
+      "id": "p389",
+      "kind": "line",
+      "html": "Gracefully on its neck a fair girl rides,"
+    },
+    {
+      "id": "p390",
+      "kind": "line",
+      "html": "And with a slender staff its movement guides;"
+    },
+    {
+      "id": "p391",
+      "kind": "line",
+      "html": "Another stands above, of stately height,"
+    },
+    {
+      "id": "p392",
+      "kind": "line",
+      "html": "Begirt with radiance dazzling to the sight."
+    },
+    {
+      "id": "p393",
+      "kind": "line",
+      "html": "Two noble dames walk, chained, on either side,"
+    },
+    {
+      "id": "p394",
+      "kind": "line",
+      "html": "One blithe and bright, one sad and sober-eyed;"
+    },
+    {
+      "id": "p395",
+      "kind": "line",
+      "html": "One yearns to be, one feels that she is, free."
+    },
+    {
+      "id": "p396",
+      "kind": "line",
+      "html": "Let each of these declare, who, what is she."
+    },
+    {
+      "id": "p397",
+      "kind": "speaker",
+      "html": "FEAR"
+    },
+    {
+      "id": "p398",
+      "kind": "line",
+      "html": "Through this revel wild the light"
+    },
+    {
+      "id": "p399",
+      "kind": "line",
+      "html": "Of lamps and torches flares around;",
+      "indent": 1
+    },
+    {
+      "id": "p400",
+      "kind": "line",
+      "html": "Traitor faces throng my sight,"
+    },
+    {
+      "id": "p401",
+      "kind": "line",
+      "html": "And I, alas! in chains am bound.",
+      "indent": 1
+    },
+    {
+      "id": "p402",
+      "kind": "line",
+      "html": "Hence, ye laughers, brainless, loud,",
+      "gap": true
+    },
+    {
+      "id": "p403",
+      "kind": "line",
+      "html": "From your grins I shrink in fear;",
+      "indent": 1
+    },
+    {
+      "id": "p404",
+      "kind": "line",
+      "html": "All that mean me mischief crowd"
+    },
+    {
+      "id": "p405",
+      "kind": "line",
+      "html": "Close to-night around me here.",
+      "indent": 1
+    },
+    {
+      "id": "p406",
+      "kind": "line",
+      "html": "Here a friend has grown a foe;",
+      "gap": true
+    },
+    {
+      "id": "p407",
+      "kind": "line",
+      "html": "Read him through his mask I may:",
+      "indent": 1
+    },
+    {
+      "id": "p408",
+      "kind": "line",
+      "html": "There is one would kill me; lo!"
+    },
+    {
+      "id": "p409",
+      "kind": "line",
+      "html": "Now, found out, he slinks away!",
+      "indent": 1
+    },
+    {
+      "id": "p410",
+      "kind": "line",
+      "html": "Ah, how gladly would I fly",
+      "gap": true
+    },
+    {
+      "id": "p411",
+      "kind": "line",
+      "html": "Through the wide world anywhere!",
+      "indent": 1
+    },
+    {
+      "id": "p412",
+      "kind": "line",
+      "html": "But destruction dogs me—I"
+    },
+    {
+      "id": "p413",
+      "kind": "line",
+      "html": "Hang 'twixt darkness and despair.",
+      "indent": 1
+    },
+    {
+      "id": "p414",
+      "kind": "speaker",
+      "html": "HOPE"
+    },
+    {
+      "id": "p415",
+      "kind": "line",
+      "html": "Hail, beloved sisters, hail!",
+      "indent": 3
+    },
+    {
+      "id": "p416",
+      "kind": "line",
+      "html": "If these mumming sports prevail",
+      "indent": 3
+    },
+    {
+      "id": "p417",
+      "kind": "line",
+      "html": "Here to-night, as yester-e'en,",
+      "indent": 3
+    },
+    {
+      "id": "p418",
+      "kind": "line",
+      "html": "Yet to-morrow, well I ween,",
+      "indent": 3
+    },
+    {
+      "id": "p419",
+      "kind": "line",
+      "html": "You will doff your masking gear.",
+      "indent": 3
+    },
+    {
+      "id": "p420",
+      "kind": "line",
+      "html": "If we find no special pleasure",
+      "indent": 3
+    },
+    {
+      "id": "p421",
+      "kind": "line",
+      "html": "In the torches' flare, we shall",
+      "indent": 3
+    },
+    {
+      "id": "p422",
+      "kind": "line",
+      "html": "Anon in days of sunny leisure,",
+      "indent": 3
+    },
+    {
+      "id": "p423",
+      "kind": "line",
+      "html": "And with none to thwart us near,",
+      "indent": 3
+    },
+    {
+      "id": "p424",
+      "kind": "line",
+      "html": "Now with others, now alone,",
+      "indent": 3
+    },
+    {
+      "id": "p425",
+      "kind": "line",
+      "html": "Roam at will, by waters clear,",
+      "indent": 3
+    },
+    {
+      "id": "p426",
+      "kind": "line",
+      "html": "Meads with bright flowers overgrown.",
+      "indent": 3
+    },
+    {
+      "id": "p427",
+      "kind": "line",
+      "html": "Living lives exempt from care,",
+      "indent": 3
+    },
+    {
+      "id": "p428",
+      "kind": "line",
+      "html": "With nor want nor idlesse there.",
+      "indent": 3
+    },
+    {
+      "id": "p429",
+      "kind": "line",
+      "html": "Welcome guests where'er we go,",
+      "indent": 3
+    },
+    {
+      "id": "p430",
+      "kind": "line",
+      "html": "In we pass with easy mind;",
+      "indent": 3
+    },
+    {
+      "id": "p431",
+      "kind": "line",
+      "html": "For the best of cheer, we know,",
+      "indent": 3
+    },
+    {
+      "id": "p432",
+      "kind": "line",
+      "html": "Somewhere we are sure to find.",
+      "indent": 3
+    },
+    {
+      "id": "p433",
+      "kind": "speaker",
+      "html": "PRUDENCE"
+    },
+    {
+      "id": "p434",
+      "kind": "line",
+      "html": "Two of men's worst foes are these;"
+    },
+    {
+      "id": "p435",
+      "kind": "line",
+      "html": "In chains I hold them—Hope and Fear—",
+      "indent": 1
+    },
+    {
+      "id": "p436",
+      "kind": "line",
+      "html": "From the crowd they else would seize."
+    },
+    {
+      "id": "p437",
+      "kind": "line",
+      "html": "You are saved. A pathway clear!",
+      "indent": 1
+    },
+    {
+      "id": "p438",
+      "kind": "line",
+      "html": "I this live Colossus lead;",
+      "gap": true
+    },
+    {
+      "id": "p439",
+      "kind": "line",
+      "html": "Though a tower is on his back,",
+      "indent": 1
+    },
+    {
+      "id": "p440",
+      "kind": "line",
+      "html": "Unfatigued, with steady speed,"
+    },
+    {
+      "id": "p441",
+      "kind": "line",
+      "html": "See, he climbs the steepest track!",
+      "indent": 1
+    },
+    {
+      "id": "p442",
+      "kind": "line",
+      "html": "But upon its summit, lo!",
+      "gap": true
+    },
+    {
+      "id": "p443",
+      "kind": "line",
+      "html": "A goddess, with wings swift and wide",
+      "indent": 1
+    },
+    {
+      "id": "p444",
+      "kind": "line",
+      "html": "Waving lightly to and fro,"
+    },
+    {
+      "id": "p445",
+      "kind": "line",
+      "html": "As she turns to every side!",
+      "indent": 1
+    },
+    {
+      "id": "p446",
+      "kind": "line",
+      "html": "Light plays round her, pure and glorious,",
+      "gap": true
+    },
+    {
+      "id": "p447",
+      "kind": "line",
+      "html": "Sheds afar a wondrous sheen;",
+      "indent": 1
+    },
+    {
+      "id": "p448",
+      "kind": "line",
+      "html": "Victory is her name—victorious"
+    },
+    {
+      "id": "p449",
+      "kind": "line",
+      "html": "Goddess of great deeds, and queen!",
+      "indent": 1
+    },
+    {
+      "id": "p450",
+      "kind": "speaker",
+      "html": "ZOILO-THERSITES"
+    },
+    {
+      "id": "p451",
+      "kind": "line",
+      "html": "Ugh! ugh! I come, though no one call:"
+    },
+    {
+      "id": "p452",
+      "kind": "line",
+      "html": "Fools that you are, I chide you all;"
+    },
+    {
+      "id": "p453",
+      "kind": "line",
+      "html": "But what I chiefly will not spare"
+    },
+    {
+      "id": "p454",
+      "kind": "line",
+      "html": "Is Madam Victory up there!"
+    },
+    {
+      "id": "p455",
+      "kind": "line",
+      "html": "With her white wings, she fancies, she"
+    },
+    {
+      "id": "p456",
+      "kind": "line",
+      "html": "An eagle at the least must be,"
+    },
+    {
+      "id": "p457",
+      "kind": "line",
+      "html": "And that, where'er she looks or stirs,"
+    },
+    {
+      "id": "p458",
+      "kind": "line",
+      "html": "Country and people both are hers."
+    },
+    {
+      "id": "p459",
+      "kind": "line",
+      "html": "But let some field of fame be won,"
+    },
+    {
+      "id": "p460",
+      "kind": "line",
+      "html": "And straight my fighting gear I don."
+    },
+    {
+      "id": "p461",
+      "kind": "line",
+      "html": "When high turns low, and low turns high,"
+    },
+    {
+      "id": "p462",
+      "kind": "line",
+      "html": "The crookèd straight, the straight awry—"
+    },
+    {
+      "id": "p463",
+      "kind": "line",
+      "html": "Then, only then, I feel aglow;"
+    },
+    {
+      "id": "p464",
+      "kind": "line",
+      "html": "All through the globe I'd have things so."
+    },
+    {
+      "id": "p465",
+      "kind": "speaker",
+      "html": "HERALD"
+    },
+    {
+      "id": "p466",
+      "kind": "line",
+      "html": "Then, thou vile cur, the swashing blow"
+    },
+    {
+      "id": "p467",
+      "kind": "line",
+      "html": "Of my good staff on thee I lay!"
+    },
+    {
+      "id": "p468",
+      "kind": "line",
+      "html": "Now crawl and wriggle as you may!"
+    },
+    {
+      "id": "p469",
+      "kind": "line",
+      "html": "How quickly has the dwarfish elf"
+    },
+    {
+      "id": "p470",
+      "kind": "line",
+      "html": "Up in a bundle rolled himself!"
+    },
+    {
+      "id": "p471",
+      "kind": "line",
+      "html": "The ball becomes an egg!—oh wonder!—"
+    },
+    {
+      "id": "p472",
+      "kind": "line",
+      "html": "Puffs itself out, and bursts asunder!"
+    },
+    {
+      "id": "p473",
+      "kind": "line",
+      "html": "Out comes a strange twin-growth quite pat,"
+    },
+    {
+      "id": "p474",
+      "kind": "line",
+      "html": "An adder one, and one a bat."
+    },
+    {
+      "id": "p475",
+      "kind": "line",
+      "html": "One crawls off in the dust; his brother"
+    },
+    {
+      "id": "p476",
+      "kind": "line",
+      "html": "Up to the roof flies like a bird:"
+    },
+    {
+      "id": "p477",
+      "kind": "line",
+      "html": "Outside they'll shortly join each other,"
+    },
+    {
+      "id": "p478",
+      "kind": "line",
+      "html": "There I've no wish to make a third."
+    },
+    {
+      "id": "p479",
+      "kind": "speaker",
+      "html": "MURMURS"
+    },
+    {
+      "id": "p480",
+      "kind": "line",
+      "html": "Come on! They're dancing there behind."
+    },
+    {
+      "id": "p481",
+      "kind": "line",
+      "html": "No! To be off I have a mind."
+    },
+    {
+      "id": "p482",
+      "kind": "line",
+      "html": "Do you not feel, how all about"
+    },
+    {
+      "id": "p483",
+      "kind": "line",
+      "html": "Us flits the ghost and goblin rout?"
+    },
+    {
+      "id": "p484",
+      "kind": "line",
+      "html": "Now they go swish above my hair—"
+    },
+    {
+      "id": "p485",
+      "kind": "line",
+      "html": "About my feet I feel them there!"
+    },
+    {
+      "id": "p486",
+      "kind": "line",
+      "html": "None have been hurt in flesh or bone,"
+    },
+    {
+      "id": "p487",
+      "kind": "line",
+      "html": "But all are into panic thrown."
+    },
+    {
+      "id": "p488",
+      "kind": "line",
+      "html": "The sport is wholly spoiled; but this"
+    },
+    {
+      "id": "p489",
+      "kind": "line",
+      "html": "Was what these monsters wished, I wis."
+    },
+    {
+      "id": "p490",
+      "kind": "speaker",
+      "html": "HERALD"
+    },
+    {
+      "id": "p491",
+      "kind": "line",
+      "html": "Since unto me the Herald's task"
+    },
+    {
+      "id": "p492",
+      "kind": "line",
+      "html": "Has been entrusted for our mask,"
+    },
+    {
+      "id": "p493",
+      "kind": "line",
+      "html": "I watch the door with anxious care,"
+    },
+    {
+      "id": "p494",
+      "kind": "line",
+      "html": "Lest aught amiss should unaware"
+    },
+    {
+      "id": "p495",
+      "kind": "line",
+      "html": "Into our festive circle steal."
+    },
+    {
+      "id": "p496",
+      "kind": "line",
+      "html": "No terror for myself I feel,"
+    },
+    {
+      "id": "p497",
+      "kind": "line",
+      "html": "But much I fear, the airy crew"
+    },
+    {
+      "id": "p498",
+      "kind": "line",
+      "html": "Of ghosts may slip the windows through;"
+    },
+    {
+      "id": "p499",
+      "kind": "line",
+      "html": "Nor could I, if with you they mix,"
+    },
+    {
+      "id": "p500",
+      "kind": "line",
+      "html": "Protect you from their wizard tricks."
+    },
+    {
+      "id": "p501",
+      "kind": "line",
+      "html": "The dwarf looked ominous to begin,"
+    },
+    {
+      "id": "p502",
+      "kind": "line",
+      "html": "And now a swarm comes pouring in."
+    },
+    {
+      "id": "p503",
+      "kind": "line",
+      "html": "What every figure means, am I"
+    },
+    {
+      "id": "p504",
+      "kind": "line",
+      "html": "In duty bound to signify;"
+    },
+    {
+      "id": "p505",
+      "kind": "line",
+      "html": "But how may I expound to you"
+    },
+    {
+      "id": "p506",
+      "kind": "line",
+      "html": "What is to me a mystery too?"
+    },
+    {
+      "id": "p507",
+      "kind": "line",
+      "html": "To clear things up, assist me all!"
+    },
+    {
+      "id": "p508",
+      "kind": "line",
+      "html": "What's this, winds yonder through the hall?"
+    },
+    {
+      "id": "p509",
+      "kind": "line",
+      "html": "A gorgeous chariot sweeps along,"
+    },
+    {
+      "id": "p510",
+      "kind": "line",
+      "html": "Drawn by a team of four-in-hand;"
+    },
+    {
+      "id": "p511",
+      "kind": "line",
+      "html": "And yet it does not part the throng—"
+    },
+    {
+      "id": "p512",
+      "kind": "line",
+      "html": "I see no crowd about it stand."
+    },
+    {
+      "id": "p513",
+      "kind": "line",
+      "html": "Far off with many-coloured beams"
+    },
+    {
+      "id": "p514",
+      "kind": "line",
+      "html": "It shines, while flitting round it gleams"
+    },
+    {
+      "id": "p515",
+      "kind": "line",
+      "html": "The light of many a starry zone,"
+    },
+    {
+      "id": "p516",
+      "kind": "line",
+      "html": "As from a magic lantern thrown."
+    },
+    {
+      "id": "p517",
+      "kind": "line",
+      "html": "On, on, it snorts with giant force!"
+    },
+    {
+      "id": "p518",
+      "kind": "line",
+      "html": "Room there! I shudder!"
+    },
+    {
+      "id": "p519",
+      "kind": "speaker",
+      "html": "BOY-CHARIOTEER"
+    },
+    {
+      "id": "p520",
+      "kind": "line",
+      "html": "Stay your course!",
+      "indent": 6
+    },
+    {
+      "id": "p521",
+      "kind": "line",
+      "html": "Ye coursers, fold your wings! Obey"
+    },
+    {
+      "id": "p522",
+      "kind": "line",
+      "html": "The bridle's well-accustomed sway."
+    },
+    {
+      "id": "p523",
+      "kind": "line",
+      "html": "Rein in yourselves, whilst you I rein;"
+    },
+    {
+      "id": "p524",
+      "kind": "line",
+      "html": "When I incite, dash on amain."
+    },
+    {
+      "id": "p525",
+      "kind": "line",
+      "html": "Unto these halls due honour show."
+    },
+    {
+      "id": "p526",
+      "kind": "line",
+      "html": "Look how the people, row on row,"
+    },
+    {
+      "id": "p527",
+      "kind": "line",
+      "html": "Keep gathering round with wondering eyes!"
+    },
+    {
+      "id": "p528",
+      "kind": "line",
+      "html": "Speak, herald, speak, in proper wise,"
+    },
+    {
+      "id": "p529",
+      "kind": "line",
+      "html": "Before we go, our name to tell,"
+    },
+    {
+      "id": "p530",
+      "kind": "line",
+      "html": "And who and what we are as well;"
+    },
+    {
+      "id": "p531",
+      "kind": "line",
+      "html": "For we are allegories—so"
+    },
+    {
+      "id": "p532",
+      "kind": "line",
+      "html": "Us you are clearly bound to know!"
+    },
+    {
+      "id": "p533",
+      "kind": "speaker",
+      "html": "HERALD"
+    },
+    {
+      "id": "p534",
+      "kind": "line",
+      "html": "Name you I cannot. Easier far"
+    },
+    {
+      "id": "p535",
+      "kind": "line",
+      "html": "It were to paint you as you are."
+    },
+    {
+      "id": "p536",
+      "kind": "speaker",
+      "html": "BOY-CHARIOTEER"
+    },
+    {
+      "id": "p537",
+      "kind": "line",
+      "html": "Essay it then."
+    },
+    {
+      "id": "p538",
+      "kind": "speaker",
+      "html": "HERALD"
+    },
+    {
+      "id": "p539",
+      "kind": "line",
+      "html": "That you are fair",
+      "indent": 6
+    },
+    {
+      "id": "p540",
+      "kind": "line",
+      "html": "And young withal, one must declare;"
+    },
+    {
+      "id": "p541",
+      "kind": "line",
+      "html": "A boy half-grown; yet women fain"
+    },
+    {
+      "id": "p542",
+      "kind": "line",
+      "html": "Would see you fully grown. 'Tis plain,"
+    },
+    {
+      "id": "p543",
+      "kind": "line",
+      "html": "You'll prove in time a pretty rake,"
+    },
+    {
+      "id": "p544",
+      "kind": "line",
+      "html": "And with the sex rare havoc make."
+    },
+    {
+      "id": "p545",
+      "kind": "speaker",
+      "html": "BOY-CHARIOTEER"
+    },
+    {
+      "id": "p546",
+      "kind": "line",
+      "html": "Not badly said. Proceed! And see"
+    },
+    {
+      "id": "p547",
+      "kind": "line",
+      "html": "If of the riddle you can find the key."
+    },
+    {
+      "id": "p548",
+      "kind": "speaker",
+      "html": "HERALD"
+    },
+    {
+      "id": "p549",
+      "kind": "line",
+      "html": "Dark flashing eyes, locks black as night, and there"
+    },
+    {
+      "id": "p550",
+      "kind": "line",
+      "html": "A jewelled circlet 'mid the blackness glowing;"
+    },
+    {
+      "id": "p551",
+      "kind": "line",
+      "html": "A robe that falls in graceful folds you wear,"
+    },
+    {
+      "id": "p552",
+      "kind": "line",
+      "html": "Down from the shoulders to the buskins flowing."
+    },
+    {
+      "id": "p553",
+      "kind": "line",
+      "html": "With purple hem, and fringe of tissue rare,"
+    },
+    {
+      "id": "p554",
+      "kind": "line",
+      "html": "Rail at you for a girl one fairly might;"
+    },
+    {
+      "id": "p555",
+      "kind": "line",
+      "html": "Yet even now, for weal or woe, you'd be"
+    },
+    {
+      "id": "p556",
+      "kind": "line",
+      "html": "For girls themselves an object of delight;"
+    },
+    {
+      "id": "p557",
+      "kind": "line",
+      "html": "They'd give you lessons in love's A B C."
+    },
+    {
+      "id": "p558",
+      "kind": "speaker",
+      "html": "BOY-CHARIOTEER"
+    },
+    {
+      "id": "p559",
+      "kind": "line",
+      "html": "And he, this stately form, that gleams"
+    },
+    {
+      "id": "p560",
+      "kind": "line",
+      "html": "Enthroned this car of mine within?"
+    },
+    {
+      "id": "p561",
+      "kind": "speaker",
+      "html": "HERALD"
+    },
+    {
+      "id": "p562",
+      "kind": "line",
+      "html": "A very king, rich, mild, he seems,"
+    },
+    {
+      "id": "p563",
+      "kind": "line",
+      "html": "Whose grace it were rare luck to win."
+    },
+    {
+      "id": "p564",
+      "kind": "line",
+      "html": "Nought's left for him to wish for here;"
+    },
+    {
+      "id": "p565",
+      "kind": "line",
+      "html": "Quick to descry where aught is wanting,"
+    },
+    {
+      "id": "p566",
+      "kind": "line",
+      "html": "Wealth, state, to him are far less dear"
+    },
+    {
+      "id": "p567",
+      "kind": "line",
+      "html": "Than the pure joy of giving, granting."
+    },
+    {
+      "id": "p568",
+      "kind": "speaker",
+      "html": "BOY-CHARIOTEER"
+    },
+    {
+      "id": "p569",
+      "kind": "line",
+      "html": "To stop with this will not avail;"
+    },
+    {
+      "id": "p570",
+      "kind": "line",
+      "html": "You must describe in more detail."
+    },
+    {
+      "id": "p571",
+      "kind": "speaker",
+      "html": "HERALD"
+    },
+    {
+      "id": "p572",
+      "kind": "line",
+      "html": "What's worthiest words never drew."
+    },
+    {
+      "id": "p573",
+      "kind": "line",
+      "html": "But the broad healthy visage, fine"
+    },
+    {
+      "id": "p574",
+      "kind": "line",
+      "html": "Full mouth, the cheeks of ruddy hue,"
+    },
+    {
+      "id": "p575",
+      "kind": "line",
+      "html": "That 'neath the jewelled turban shine,"
+    },
+    {
+      "id": "p576",
+      "kind": "line",
+      "html": "His flowing vestments' rich array,—"
+    },
+    {
+      "id": "p577",
+      "kind": "line",
+      "html": "What of his bearing shall I say?"
+    },
+    {
+      "id": "p578",
+      "kind": "line",
+      "html": "In him one used to rule I see."
+    },
+    {
+      "id": "p579",
+      "kind": "speaker",
+      "html": "BOY-CHARIOTEER"
+    },
+    {
+      "id": "p580",
+      "kind": "line",
+      "html": "Plutus, the God of Wealth, is he."
+    },
+    {
+      "id": "p581",
+      "kind": "line",
+      "html": "He comes himself in regal state;"
+    },
+    {
+      "id": "p582",
+      "kind": "line",
+      "html": "The Emperor's need of him is great."
+    },
+    {
+      "id": "p583",
+      "kind": "speaker",
+      "html": "HERALD"
+    },
+    {
+      "id": "p584",
+      "kind": "line",
+      "html": "Now of yourself the What and How proclaim!"
+    },
+    {
+      "id": "p585",
+      "kind": "speaker",
+      "html": "BOY-CHARIOTEER"
+    },
+    {
+      "id": "p586",
+      "kind": "line",
+      "html": "I am Profusion, Poesy my name!"
+    },
+    {
+      "id": "p587",
+      "kind": "line",
+      "html": "The poet I, who works to noblest ends"
+    },
+    {
+      "id": "p588",
+      "kind": "line",
+      "html": "When his best wealth he most profusely spends."
+    },
+    {
+      "id": "p589",
+      "kind": "line",
+      "html": "Rich beyond measure, too, I am; and dare"
+    },
+    {
+      "id": "p590",
+      "kind": "line",
+      "html": "Myself in this with Plutus to compare."
+    },
+    {
+      "id": "p591",
+      "kind": "line",
+      "html": "To dance and revel I give charm and soul,"
+    },
+    {
+      "id": "p592",
+      "kind": "line",
+      "html": "And what he lacks, dispense without control."
+    },
+    {
+      "id": "p593",
+      "kind": "speaker",
+      "html": "HERALD"
+    },
+    {
+      "id": "p594",
+      "kind": "line",
+      "html": "This vaunt becomes you well; but we"
+    },
+    {
+      "id": "p595",
+      "kind": "line",
+      "html": "Some of these arts of yours would see."
+    },
+    {
+      "id": "p596",
+      "kind": "speaker",
+      "html": "BOY-CHARIOTEER"
+    },
+    {
+      "id": "p597",
+      "kind": "line",
+      "html": "I snap my fingers! There! And lo!"
+    },
+    {
+      "id": "p598",
+      "kind": "line",
+      "html": "Around the car what gleam and glow!"
+    },
+    {
+      "id": "p599",
+      "kind": "line",
+      "html": "Out leaps a string of pearls!"
+    },
+    {
+      "id": "p600",
+      "kind": "stage",
+      "html": "Goes on snapping his fingers."
+    },
+    {
+      "id": "p601",
+      "kind": "line",
+      "html": "And here",
+      "indent": 6
+    },
+    {
+      "id": "p602",
+      "kind": "line",
+      "html": "Are golden clasps for throat and ear!"
+    },
+    {
+      "id": "p603",
+      "kind": "line",
+      "html": "Combs, too, and heaps of diadems,"
+    },
+    {
+      "id": "p604",
+      "kind": "line",
+      "html": "And rings ablaze with rarest gems!"
+    },
+    {
+      "id": "p605",
+      "kind": "line",
+      "html": "Small flames, too, here and there I scatter;"
+    },
+    {
+      "id": "p606",
+      "kind": "line",
+      "html": "Kindle or not, is no great matter."
+    },
+    {
+      "id": "p607",
+      "kind": "speaker",
+      "html": "HERALD"
+    },
+    {
+      "id": "p608",
+      "kind": "line",
+      "html": "How these good people snatch and rush!"
+    },
+    {
+      "id": "p609",
+      "kind": "line",
+      "html": "The giver's self they almost crush."
+    },
+    {
+      "id": "p610",
+      "kind": "line",
+      "html": "'Tis like a dream, the way gems fly"
+    },
+    {
+      "id": "p611",
+      "kind": "line",
+      "html": "Off from his fingers, far and night."
+    },
+    {
+      "id": "p612",
+      "kind": "line",
+      "html": "But lo! another juggling sleight!"
+    },
+    {
+      "id": "p613",
+      "kind": "line",
+      "html": "A sorry prophet gets the wight"
+    },
+    {
+      "id": "p614",
+      "kind": "line",
+      "html": "From what so eagerly he clutched;"
+    },
+    {
+      "id": "p615",
+      "kind": "line",
+      "html": "The gift slips off as soon as touched!"
+    },
+    {
+      "id": "p616",
+      "kind": "line",
+      "html": "The pearls unstring themselves, and all"
+    },
+    {
+      "id": "p617",
+      "kind": "line",
+      "html": "About his hand cockchafers crawl,"
+    },
+    {
+      "id": "p618",
+      "kind": "line",
+      "html": "He shakes them off, poor fool, and straight"
+    },
+    {
+      "id": "p619",
+      "kind": "line",
+      "html": "They buzz and flutter round his pate."
+    },
+    {
+      "id": "p620",
+      "kind": "line",
+      "html": "What others thought a solid prize"
+    },
+    {
+      "id": "p621",
+      "kind": "line",
+      "html": "Turns into flighty butterflies."
+    },
+    {
+      "id": "p622",
+      "kind": "line",
+      "html": "For all his promises so fine,"
+    },
+    {
+      "id": "p623",
+      "kind": "line",
+      "html": "The knave gives only golden shine!"
+    },
+    {
+      "id": "p624",
+      "kind": "speaker",
+      "html": "BOY CHARIOTEER"
+    },
+    {
+      "id": "p625",
+      "kind": "line",
+      "html": "Masks, I observe, you indicate full well,"
+    },
+    {
+      "id": "p626",
+      "kind": "line",
+      "html": "But to proclaim what lives within the shell"
+    },
+    {
+      "id": "p627",
+      "kind": "line",
+      "html": "Is no part of a herald's courtly task;"
+    },
+    {
+      "id": "p628",
+      "kind": "line",
+      "html": "That doth a keener insight ask."
+    },
+    {
+      "id": "p629",
+      "kind": "line",
+      "html": "But wrangle I abhor; my lord, and kind,"
+    },
+    {
+      "id": "p630",
+      "kind": "line",
+      "html": "To thee I turn my speech and questioning."
+    },
+    {
+      "id": "p631",
+      "kind": "stage",
+      "html": "Turning to Plutus."
+    },
+    {
+      "id": "p632",
+      "kind": "line",
+      "html": "Didst not to me, their course to guide,"
+    },
+    {
+      "id": "p633",
+      "kind": "line",
+      "html": "This fourfold fiery team confide?"
+    },
+    {
+      "id": "p634",
+      "kind": "line",
+      "html": "Drive I not well, thou standing o'er me?"
+    },
+    {
+      "id": "p635",
+      "kind": "line",
+      "html": "Do I not reach the goals thou set'st before me?"
+    },
+    {
+      "id": "p636",
+      "kind": "line",
+      "html": "Have I not know, with daring sweep,"
+    },
+    {
+      "id": "p637",
+      "kind": "line",
+      "html": "The palm for thee to win and keep?"
+    },
+    {
+      "id": "p638",
+      "kind": "line",
+      "html": "Often for thee as I have fought,"
+    },
+    {
+      "id": "p639",
+      "kind": "line",
+      "html": "When have I ever failed? And now,"
+    },
+    {
+      "id": "p640",
+      "kind": "line",
+      "html": "If the proud laurel decks thy brow,"
+    },
+    {
+      "id": "p641",
+      "kind": "line",
+      "html": "Have not my brain and hand the chaplet wrought?"
+    },
+    {
+      "id": "p642",
+      "kind": "speaker",
+      "html": "PLUTUS"
+    },
+    {
+      "id": "p643",
+      "kind": "line",
+      "html": "If need there be that I my tribute pay,"
+    },
+    {
+      "id": "p644",
+      "kind": "line",
+      "html": "Soul of my soul art thou!\" I gladly say."
+    },
+    {
+      "id": "p645",
+      "kind": "line",
+      "html": "Thy acts are echoes of my mind and heart;"
+    },
+    {
+      "id": "p646",
+      "kind": "line",
+      "html": "Far, far, more wealthy than myself thou art."
+    },
+    {
+      "id": "p647",
+      "kind": "line",
+      "html": "As guerdon for thy services, I rate"
+    },
+    {
+      "id": "p648",
+      "kind": "line",
+      "html": "The bays more high than all my crowns of state."
+    },
+    {
+      "id": "p649",
+      "kind": "line",
+      "html": "Then hear me all aloud declare my mind,"
+    },
+    {
+      "id": "p650",
+      "kind": "line",
+      "html": "\"My darling son, in thee great joy I find!\""
+    },
+    {
+      "id": "p651",
+      "kind": "speaker",
+      "html": "BOY CHARIOTEER"
+    },
+    {
+      "id": "p652",
+      "kind": "aside",
+      "html": "(to the crowd)."
+    },
+    {
+      "id": "p653",
+      "kind": "line",
+      "html": "The greatest gifts my hand shakes out;"
+    },
+    {
+      "id": "p654",
+      "kind": "line",
+      "html": "See! I have sent them all about."
+    },
+    {
+      "id": "p655",
+      "kind": "line",
+      "html": "On this, and now on yonder head"
+    },
+    {
+      "id": "p656",
+      "kind": "line",
+      "html": "A flamelet glows, which I have shed;"
+    },
+    {
+      "id": "p657",
+      "kind": "line",
+      "html": "From one it to another leaps,"
+    },
+    {
+      "id": "p658",
+      "kind": "line",
+      "html": "Slips off from this, by that it keeps;"
+    },
+    {
+      "id": "p659",
+      "kind": "line",
+      "html": "Now here and there it shoots on high,"
+    },
+    {
+      "id": "p660",
+      "kind": "line",
+      "html": "And flames with short-lived brilliancy,"
+    },
+    {
+      "id": "p661",
+      "kind": "line",
+      "html": "But, with the most, burns sad and low,"
+    },
+    {
+      "id": "p662",
+      "kind": "line",
+      "html": "And then goes out before they know."
+    },
+    {
+      "id": "p663",
+      "kind": "speaker",
+      "html": "CHATTER OF WOMEN"
+    },
+    {
+      "id": "p664",
+      "kind": "line",
+      "html": "The man, up yonder on hist feet,",
+      "indent": 3
+    },
+    {
+      "id": "p665",
+      "kind": "line",
+      "html": "Beyond all question is a cheat.",
+      "indent": 3
+    },
+    {
+      "id": "p666",
+      "kind": "line",
+      "html": "Crouching behind is Hanswurst, so",
+      "indent": 3
+    },
+    {
+      "id": "p667",
+      "kind": "line",
+      "html": "By thirst and hunger wasted low,",
+      "indent": 3
+    },
+    {
+      "id": "p668",
+      "kind": "line",
+      "html": "As never Hanswurst was before.",
+      "indent": 3
+    },
+    {
+      "id": "p669",
+      "kind": "line",
+      "html": "Pinch him, he will not feel it sore.",
+      "indent": 3
+    },
+    {
+      "id": "p670",
+      "kind": "speaker",
+      "html": "THE STARVELING"
+    },
+    {
+      "id": "p671",
+      "kind": "line",
+      "html": "Avaunt, ye odious womenkind!"
+    },
+    {
+      "id": "p672",
+      "kind": "line",
+      "html": "I know I'm never to your mind."
+    },
+    {
+      "id": "p673",
+      "kind": "line",
+      "html": "Whilst dames their households overhauled,"
+    },
+    {
+      "id": "p674",
+      "kind": "line",
+      "html": "Then I was Avaritia called:"
+    },
+    {
+      "id": "p675",
+      "kind": "line",
+      "html": "Then flourished in our homes content,"
+    },
+    {
+      "id": "p676",
+      "kind": "line",
+      "html": "For much came in, out nothing went!"
+    },
+    {
+      "id": "p677",
+      "kind": "line",
+      "html": "My care was all for chest and bin!"
+    },
+    {
+      "id": "p678",
+      "kind": "line",
+      "html": "Folks tell us now, this was a sin!"
+    },
+    {
+      "id": "p679",
+      "kind": "line",
+      "html": "But as the wife in these last days"
+    },
+    {
+      "id": "p680",
+      "kind": "line",
+      "html": "Has quite given up those saving ways,"
+    },
+    {
+      "id": "p681",
+      "kind": "line",
+      "html": "And, as all evil payers are,"
+    },
+    {
+      "id": "p682",
+      "kind": "line",
+      "html": "Has more desires than cash by far,"
+    },
+    {
+      "id": "p683",
+      "kind": "line",
+      "html": "Her husband has a deal to bear;"
+    },
+    {
+      "id": "p684",
+      "kind": "line",
+      "html": "Debts crowd upon him everywhere."
+    },
+    {
+      "id": "p685",
+      "kind": "line",
+      "html": "All that she earns by spinning goes"
+    },
+    {
+      "id": "p686",
+      "kind": "line",
+      "html": "In treating swains, or in fine clothes;"
+    },
+    {
+      "id": "p687",
+      "kind": "line",
+      "html": "Richly she feeds, drinks largely too,"
+    },
+    {
+      "id": "p688",
+      "kind": "line",
+      "html": "With paramours, a baleful crew."
+    },
+    {
+      "id": "p689",
+      "kind": "line",
+      "html": "So on gold's charms I fondlier feed;"
+    },
+    {
+      "id": "p690",
+      "kind": "line",
+      "html": "And now, turned masculine, I am Greed."
+    },
+    {
+      "id": "p691",
+      "kind": "speaker",
+      "html": "LEADER OF THE WOMEN"
+    },
+    {
+      "id": "p692",
+      "kind": "line",
+      "html": "Dragon with dragon may pinch and spare;"
+    },
+    {
+      "id": "p693",
+      "kind": "line",
+      "html": "This is all lying, juggling stuff!"
+    },
+    {
+      "id": "p694",
+      "kind": "line",
+      "html": "He comes to rouse the men, and they're"
+    },
+    {
+      "id": "p695",
+      "kind": "line",
+      "html": "Already troublesome enough."
+    },
+    {
+      "id": "p696",
+      "kind": "speaker",
+      "html": "WOMEN"
+    },
+    {
+      "id": "p697",
+      "kind": "aside",
+      "html": "(en masse)."
+    },
+    {
+      "id": "p698",
+      "kind": "line",
+      "html": "The scarecrow! Box his ears! What, dare"
+    },
+    {
+      "id": "p699",
+      "kind": "line",
+      "html": "To threaten us! As if he could"
+    },
+    {
+      "id": "p700",
+      "kind": "line",
+      "html": "Grown women with his rubbish scare!"
+    },
+    {
+      "id": "p701",
+      "kind": "line",
+      "html": "The dragons are but paste and wood:"
+    },
+    {
+      "id": "p702",
+      "kind": "line",
+      "html": "Come, let's go at him, squeeze and tear!"
+    },
+    {
+      "id": "p703",
+      "kind": "speaker",
+      "html": "HERALD"
+    },
+    {
+      "id": "p704",
+      "kind": "line",
+      "html": "Now, by my staff! keep order there!"
+    },
+    {
+      "id": "p705",
+      "kind": "line",
+      "html": "Yet for my help there scarce is need;"
+    },
+    {
+      "id": "p706",
+      "kind": "line",
+      "html": "See how the monsters grim unfurl—"
+    },
+    {
+      "id": "p707",
+      "kind": "line",
+      "html": "As swift the flying crowds recede—"
+    },
+    {
+      "id": "p708",
+      "kind": "line",
+      "html": "Great wings, that round them wave and swirl!"
+    },
+    {
+      "id": "p709",
+      "kind": "line",
+      "html": "The dragons snort, and gnash in ire"
+    },
+    {
+      "id": "p710",
+      "kind": "line",
+      "html": "Their scaly jaws, outbelching fire:"
+    },
+    {
+      "id": "p711",
+      "kind": "line",
+      "html": "The crowd has fled, the place is clear."
+    },
+    {
+      "id": "p712",
+      "kind": "stage",
+      "html": "Plutus descends from the chariot."
+    },
+    {
+      "id": "p713",
+      "kind": "line",
+      "html": "How kingly all his movements are!"
+    },
+    {
+      "id": "p714",
+      "kind": "line",
+      "html": "The dragons at his nod draw near;"
+    },
+    {
+      "id": "p715",
+      "kind": "line",
+      "html": "They lift the coffer from the car,"
+    },
+    {
+      "id": "p716",
+      "kind": "line",
+      "html": "And Gold and Greed on it appear."
+    },
+    {
+      "id": "p717",
+      "kind": "line",
+      "html": "There at his feet it stands; but how"
+    },
+    {
+      "id": "p718",
+      "kind": "line",
+      "html": "The thing was done, I marvel now."
+    },
+    {
+      "id": "p719",
+      "kind": "speaker",
+      "html": "PLUTUS"
+    },
+    {
+      "id": "p720",
+      "kind": "aside",
+      "html": "(to the CHARIOTEER)."
+    },
+    {
+      "id": "p721",
+      "kind": "line",
+      "html": "Now from the charge, that all too heavy lay"
+    },
+    {
+      "id": "p722",
+      "kind": "line",
+      "html": "On thee, thou'rt free: to thine own sphere away!"
+    },
+    {
+      "id": "p723",
+      "kind": "line",
+      "html": "Here it is not; wild, tawdry, full of din"
+    },
+    {
+      "id": "p724",
+      "kind": "line",
+      "html": "Is the fantastic world here hems us in."
+    },
+    {
+      "id": "p725",
+      "kind": "line",
+      "html": "Only where thou through clear untroubled air"
+    },
+    {
+      "id": "p726",
+      "kind": "line",
+      "html": "Look'st with untroubled eye—there, only there,"
+    },
+    {
+      "id": "p727",
+      "kind": "line",
+      "html": "Where nought delights thee but the good, the fair,"
+    },
+    {
+      "id": "p728",
+      "kind": "line",
+      "html": "Art thou thyself, canst move with soul elate."
+    },
+    {
+      "id": "p729",
+      "kind": "line",
+      "html": "To solitude then go! There thine own world create!"
+    },
+    {
+      "id": "p730",
+      "kind": "speaker",
+      "html": "BOY CHARIOTEER"
+    },
+    {
+      "id": "p731",
+      "kind": "line",
+      "html": "So as an envoy still myself I prize,"
+    },
+    {
+      "id": "p732",
+      "kind": "line",
+      "html": "Charged with a noble mission from above;"
+    },
+    {
+      "id": "p733",
+      "kind": "line",
+      "html": "So thee, as bound to me by nearest ties"
+    },
+    {
+      "id": "p734",
+      "kind": "line",
+      "html": "Of kindred and of sympathy, I love."
+    },
+    {
+      "id": "p735",
+      "kind": "line",
+      "html": "Where thou art, there is plenty; and where I,"
+    },
+    {
+      "id": "p736",
+      "kind": "line",
+      "html": "All feel their souls enriched, their pulse beat high."
+    },
+    {
+      "id": "p737",
+      "kind": "line",
+      "html": "Ofttime from side to side men's thoughts incline;"
+    },
+    {
+      "id": "p738",
+      "kind": "line",
+      "html": "Shall they to thee or me themselves resign?"
+    },
+    {
+      "id": "p739",
+      "kind": "line",
+      "html": "Thy votaries may in idlesse rest, 'tis true,"
+    },
+    {
+      "id": "p740",
+      "kind": "line",
+      "html": "But mine have always endless work to do."
+    },
+    {
+      "id": "p741",
+      "kind": "line",
+      "html": "Nor may I work in secret and in shade;"
+    },
+    {
+      "id": "p742",
+      "kind": "line",
+      "html": "Let me but breathe, at once I am betrayed."
+    },
+    {
+      "id": "p743",
+      "kind": "line",
+      "html": "Farewell! Thou grantest what is bliss to me;"
+    },
+    {
+      "id": "p744",
+      "kind": "line",
+      "html": "But back again I at a word will be."
+    },
+    {
+      "id": "p745",
+      "kind": "stage",
+      "html": "Exit as he came."
+    },
+    {
+      "id": "p746",
+      "kind": "speaker",
+      "html": "PLUTUS"
+    },
+    {
+      "id": "p747",
+      "kind": "line",
+      "html": "Now it is time to set the treasures free."
+    },
+    {
+      "id": "p748",
+      "kind": "line",
+      "html": "With the Herald's rod I strike the bolts, and lo!"
+    },
+    {
+      "id": "p749",
+      "kind": "line",
+      "html": "The chest flies open! In steel caldrons, see,"
+    },
+    {
+      "id": "p750",
+      "kind": "line",
+      "html": "Red golden blood heaves, bubbling, to and fro!"
+    },
+    {
+      "id": "p751",
+      "kind": "line",
+      "html": "Hard by are ornaments, ring, chain, and crown;"
+    },
+    {
+      "id": "p752",
+      "kind": "line",
+      "html": "It swells as 'twould engulf and melt them down."
+    },
+    {
+      "id": "p753",
+      "kind": "speaker",
+      "html": "ALTERNATING EXCLAMATIONS OF THE CROWD"
+    },
+    {
+      "id": "p754",
+      "kind": "line",
+      "html": "See here! see there! How treasures brim!"
+    },
+    {
+      "id": "p755",
+      "kind": "line",
+      "html": "The chest is full up to the rim!"
+    },
+    {
+      "id": "p756",
+      "kind": "line",
+      "html": "Vessels of gold melt down, and whole"
+    },
+    {
+      "id": "p757",
+      "kind": "line",
+      "html": "Rouleaux of gold by dozens roll."
+    },
+    {
+      "id": "p758",
+      "kind": "line",
+      "html": "Ducats leap out, new-minted, bright—"
+    },
+    {
+      "id": "p759",
+      "kind": "line",
+      "html": "Oh, how my heart leaps at the sight!"
+    },
+    {
+      "id": "p760",
+      "kind": "line",
+      "html": "All it desired I see, and more;"
+    },
+    {
+      "id": "p761",
+      "kind": "line",
+      "html": "There they go sprawling on the floor!"
+    },
+    {
+      "id": "p762",
+      "kind": "line",
+      "html": "They're offered you. Quick! On them swoop!"
+    },
+    {
+      "id": "p763",
+      "kind": "line",
+      "html": "If you'd be rich, you've but to stoop."
+    },
+    {
+      "id": "p764",
+      "kind": "line",
+      "html": "We, quick as lightning, shall the great"
+    },
+    {
+      "id": "p765",
+      "kind": "line",
+      "html": "Chest to ourselves appropriate."
+    },
+    {
+      "id": "p766",
+      "kind": "speaker",
+      "html": "HERALD"
+    },
+    {
+      "id": "p767",
+      "kind": "line",
+      "html": "What would ye, fools? Are you possessed?"
+    },
+    {
+      "id": "p768",
+      "kind": "line",
+      "html": "'Tis but a masquerading jest:"
+    },
+    {
+      "id": "p769",
+      "kind": "line",
+      "html": "To-night we looked for nothing more."
+    },
+    {
+      "id": "p770",
+      "kind": "line",
+      "html": "Think you we'd give you gold galore?"
+    },
+    {
+      "id": "p771",
+      "kind": "line",
+      "html": "Why, truly, on occasions such"
+    },
+    {
+      "id": "p772",
+      "kind": "line",
+      "html": "Counters for you are quite too much."
+    },
+    {
+      "id": "p773",
+      "kind": "line",
+      "html": "Blockheads! with you a quaint device"
+    },
+    {
+      "id": "p774",
+      "kind": "line",
+      "html": "Grows fact substantial in a trice."
+    },
+    {
+      "id": "p775",
+      "kind": "line",
+      "html": "What's fact to you,—you, always fain"
+    },
+    {
+      "id": "p776",
+      "kind": "line",
+      "html": "To flounder in delusions vain?"
+    },
+    {
+      "id": "p777",
+      "kind": "line",
+      "html": "O Plutus, send this rabble rout,"
+    },
+    {
+      "id": "p778",
+      "kind": "line",
+      "html": "I pray thee, to the right about!"
+    },
+    {
+      "id": "p779",
+      "kind": "speaker",
+      "html": "PLUTUS"
+    },
+    {
+      "id": "p780",
+      "kind": "line",
+      "html": "Handy for that your staff would be,"
+    },
+    {
+      "id": "p781",
+      "kind": "line",
+      "html": "For some few moments lend it me."
+    },
+    {
+      "id": "p782",
+      "kind": "line",
+      "html": "I dip it in the red heat; there!"
+    },
+    {
+      "id": "p783",
+      "kind": "line",
+      "html": "And now, ye maskers, have a care!"
+    },
+    {
+      "id": "p784",
+      "kind": "line",
+      "html": "What sparkling, sputtering, in the pot!"
+    },
+    {
+      "id": "p785",
+      "kind": "line",
+      "html": "The staff's already fiery hot."
+    },
+    {
+      "id": "p786",
+      "kind": "line",
+      "html": "Whoever comes too near shall be"
+    },
+    {
+      "id": "p787",
+      "kind": "line",
+      "html": "Scorched by it quite remorselessly."
+    },
+    {
+      "id": "p788",
+      "kind": "line",
+      "html": "Look out! Now is my round begun!"
+    },
+    {
+      "id": "p789",
+      "kind": "speaker",
+      "html": "CRIES AND TUMULT"
+    },
+    {
+      "id": "p790",
+      "kind": "line",
+      "html": "Oh, woe! oh, woe! we're all undone!"
+    },
+    {
+      "id": "p791",
+      "kind": "line",
+      "html": "Let him escape, escape who may."
+    },
+    {
+      "id": "p792",
+      "kind": "line",
+      "html": "You there behind, back, back, I say!"
+    },
+    {
+      "id": "p793",
+      "kind": "line",
+      "html": "Hot sparks fly out into my face."
+    },
+    {
+      "id": "p794",
+      "kind": "line",
+      "html": "On me the red-hot staff falls heavy:"
+    },
+    {
+      "id": "p795",
+      "kind": "line",
+      "html": "We're all and each in piteous case!"
+    },
+    {
+      "id": "p796",
+      "kind": "line",
+      "html": "Back, back, ye masquerading bevy!"
+    },
+    {
+      "id": "p797",
+      "kind": "line",
+      "html": "Back, back! 'Tis madness to come night!"
+    },
+    {
+      "id": "p798",
+      "kind": "line",
+      "html": "Oh, had I wings, away I'd fly!"
+    },
+    {
+      "id": "p799",
+      "kind": "speaker",
+      "html": "PLUTUS"
+    },
+    {
+      "id": "p800",
+      "kind": "line",
+      "html": "Back hath the surging throng been thrust;"
+    },
+    {
+      "id": "p801",
+      "kind": "line",
+      "html": "And no one has been hurt, I trust."
+    },
+    {
+      "id": "p802",
+      "kind": "line",
+      "html": "In sheer dismay"
+    },
+    {
+      "id": "p803",
+      "kind": "line",
+      "html": "The crowd give way:"
+    },
+    {
+      "id": "p804",
+      "kind": "line",
+      "html": "Still, as a guarantee for order, we"
+    },
+    {
+      "id": "p805",
+      "kind": "line",
+      "html": "Will draw a circle none can see."
+    },
+    {
+      "id": "p806",
+      "kind": "speaker",
+      "html": "HERALD"
+    },
+    {
+      "id": "p807",
+      "kind": "line",
+      "html": "'Twas nobly done! A power so sage"
+    },
+    {
+      "id": "p808",
+      "kind": "line",
+      "html": "As thine must my best thanks engage."
+    },
+    {
+      "id": "p809",
+      "kind": "speaker",
+      "html": "PLUTUS"
+    },
+    {
+      "id": "p810",
+      "kind": "line",
+      "html": "Still, friend, be patient. There will be"
+    },
+    {
+      "id": "p811",
+      "kind": "line",
+      "html": "Tumult in plenty presently."
+    },
+    {
+      "id": "p812",
+      "kind": "speaker",
+      "html": "GREED"
+    },
+    {
+      "id": "p813",
+      "kind": "line",
+      "html": "A man may round him here with pleasure glance,"
+    },
+    {
+      "id": "p814",
+      "kind": "line",
+      "html": "If meetings of this kind his fancy suit,"
+    },
+    {
+      "id": "p815",
+      "kind": "line",
+      "html": "For women always are well in advance,"
+    },
+    {
+      "id": "p816",
+      "kind": "line",
+      "html": "When there be shows or junketings on foot."
+    },
+    {
+      "id": "p817",
+      "kind": "line",
+      "html": "I'm not yet quite used up, not quite pumped dry,"
+    },
+    {
+      "id": "p818",
+      "kind": "line",
+      "html": "I like a pretty woman with the best;"
+    },
+    {
+      "id": "p819",
+      "kind": "line",
+      "html": "And, as to-night it costs me nothing, I"
+    },
+    {
+      "id": "p820",
+      "kind": "line",
+      "html": "Will go a-wooing with especial zest."
+    },
+    {
+      "id": "p821",
+      "kind": "line",
+      "html": "Yes as, in such a crowd as we have here,"
+    },
+    {
+      "id": "p822",
+      "kind": "line",
+      "html": "All that one says may fail to reach the ear,"
+    },
+    {
+      "id": "p823",
+      "kind": "line",
+      "html": "I'll try, and, as I hope too, with success,"
+    },
+    {
+      "id": "p824",
+      "kind": "line",
+      "html": "In pantomime my meaning to express."
+    },
+    {
+      "id": "p825",
+      "kind": "line",
+      "html": "Hand, foot, and gesture will not do alone,"
+    },
+    {
+      "id": "p826",
+      "kind": "line",
+      "html": "So I must try some cantrip of my own."
+    },
+    {
+      "id": "p827",
+      "kind": "line",
+      "html": "I'll treat the gold as though 'twere moistened clay,"
+    },
+    {
+      "id": "p828",
+      "kind": "line",
+      "html": "For we may turn this metal any way."
+    },
+    {
+      "id": "p829",
+      "kind": "speaker",
+      "html": "HERALD"
+    },
+    {
+      "id": "p830",
+      "kind": "line",
+      "html": "The meagre fool, where is he at?"
+    },
+    {
+      "id": "p831",
+      "kind": "line",
+      "html": "Humour in a scarecrow like that!"
+    },
+    {
+      "id": "p832",
+      "kind": "line",
+      "html": "The gold, he kneads it into dought;"
+    },
+    {
+      "id": "p833",
+      "kind": "line",
+      "html": "Soft 'neath his fingers it doth grow,"
+    },
+    {
+      "id": "p834",
+      "kind": "line",
+      "html": "But, squeeze and turn it how he will,"
+    },
+    {
+      "id": "p835",
+      "kind": "line",
+      "html": "The mass remains quite shapeless still."
+    },
+    {
+      "id": "p836",
+      "kind": "line",
+      "html": "He to the woman turns, but they"
+    },
+    {
+      "id": "p837",
+      "kind": "line",
+      "html": "All scream, and try to get away,"
+    },
+    {
+      "id": "p838",
+      "kind": "line",
+      "html": "And show he'll ne'er be in their books."
+    },
+    {
+      "id": "p839",
+      "kind": "line",
+      "html": "There's mischief in the rascal's looks."
+    },
+    {
+      "id": "p840",
+      "kind": "line",
+      "html": "I fear his lickerish tooth he'll sate,"
+    },
+    {
+      "id": "p841",
+      "kind": "line",
+      "html": "Though he decorum violate."
+    },
+    {
+      "id": "p842",
+      "kind": "line",
+      "html": "Not to speak out were sore offence;"
+    },
+    {
+      "id": "p843",
+      "kind": "line",
+      "html": "Give me my staff to drive him hence!"
+    },
+    {
+      "id": "p844",
+      "kind": "speaker",
+      "html": "PLUTUS"
+    },
+    {
+      "id": "p845",
+      "kind": "line",
+      "html": "He dreams not of what coming dangers loom."
+    },
+    {
+      "id": "p846",
+      "kind": "line",
+      "html": "Let him pursue his pranks a little longer;"
+    },
+    {
+      "id": "p847",
+      "kind": "line",
+      "html": "For hid mad capers there will be no room;"
+    },
+    {
+      "id": "p848",
+      "kind": "line",
+      "html": "Though law be strong, necessity is stronger."
+    },
+    {
+      "id": "p849",
+      "kind": "stage",
+      "html": "Enter Fauns, Satyrs, Nymphs, etc., in attendance upon Pan, and heralding his approach."
+    },
+    {
+      "id": "p850",
+      "kind": "speaker",
+      "html": "TUMULT AND SONG"
+    },
+    {
+      "id": "p851",
+      "kind": "line",
+      "html": "From mountain-height and forest-dell"
+    },
+    {
+      "id": "p852",
+      "kind": "line",
+      "html": "The savage crew with shout and yell"
+    },
+    {
+      "id": "p853",
+      "kind": "line",
+      "html": "Sweep on, and stay them no one can;"
+    },
+    {
+      "id": "p854",
+      "kind": "line",
+      "html": "They celebrate their mighty Pan."
+    },
+    {
+      "id": "p855",
+      "kind": "line",
+      "html": "They know what none else know, and fling"
+    },
+    {
+      "id": "p856",
+      "kind": "line",
+      "html": "Themselves into the vacant ring."
+    },
+    {
+      "id": "p857",
+      "kind": "speaker",
+      "html": "PLUTUS"
+    },
+    {
+      "id": "p858",
+      "kind": "line",
+      "html": "You and your mighty Pan, I know you well,"
+    },
+    {
+      "id": "p859",
+      "kind": "line",
+      "html": "How bold the step you've taken here can tell:"
+    },
+    {
+      "id": "p860",
+      "kind": "line",
+      "html": "Full well I know what's known to none beside,"
+    },
+    {
+      "id": "p861",
+      "kind": "line",
+      "html": "So throw our narrow bounds here open wide."
+    },
+    {
+      "id": "p862",
+      "kind": "line",
+      "html": "Good luck attend you, even to overflowing!"
+    },
+    {
+      "id": "p863",
+      "kind": "line",
+      "html": "Great marvels may anon befall."
+    },
+    {
+      "id": "p864",
+      "kind": "line",
+      "html": "They know not whither they are going;"
+    },
+    {
+      "id": "p865",
+      "kind": "line",
+      "html": "They have not looked ahead at all."
+    },
+    {
+      "id": "p866",
+      "kind": "speaker",
+      "html": "WILD SONG"
+    },
+    {
+      "id": "p867",
+      "kind": "line",
+      "html": "Ye butterflies, with gewgaws decked,"
+    },
+    {
+      "id": "p868",
+      "kind": "line",
+      "html": "A rough and rugged hand expect."
+    },
+    {
+      "id": "p869",
+      "kind": "line",
+      "html": "With leaps and bounds they come apace,"
+    },
+    {
+      "id": "p870",
+      "kind": "line",
+      "html": "A stalwart and a sturdy race."
+    },
+    {
+      "id": "p871",
+      "kind": "speaker",
+      "html": "FAUNS"
+    },
+    {
+      "id": "p872",
+      "kind": "line",
+      "html": "We are Fauns, and we"
+    },
+    {
+      "id": "p873",
+      "kind": "line",
+      "html": "Dance merrily;"
+    },
+    {
+      "id": "p874",
+      "kind": "line",
+      "html": "Oak-wreaths we wear"
+    },
+    {
+      "id": "p875",
+      "kind": "line",
+      "html": "In our crispèd hair,"
+    },
+    {
+      "id": "p876",
+      "kind": "line",
+      "html": "And out from our curly head an ear,"
+    },
+    {
+      "id": "p877",
+      "kind": "line",
+      "html": "Sharpened to finest point, doth peer;"
+    },
+    {
+      "id": "p878",
+      "kind": "line",
+      "html": "Our noses are stumpy, our faces flat,"
+    },
+    {
+      "id": "p879",
+      "kind": "line",
+      "html": "But we lose not woman's good will for that;"
+    },
+    {
+      "id": "p880",
+      "kind": "line",
+      "html": "The fairest she, if a Faun advance"
+    },
+    {
+      "id": "p881",
+      "kind": "line",
+      "html": "His paw, will scarcely refuse to dance."
+    },
+    {
+      "id": "p882",
+      "kind": "speaker",
+      "html": "SATYR"
+    },
+    {
+      "id": "p883",
+      "kind": "line",
+      "html": "The Satyr next comes bounding in,"
+    },
+    {
+      "id": "p884",
+      "kind": "line",
+      "html": "With hoof of goat and wizened shin—"
+    },
+    {
+      "id": "p885",
+      "kind": "line",
+      "html": "Both sinewy, of course, and thin!"
+    },
+    {
+      "id": "p886",
+      "kind": "line",
+      "html": "To gaze around from mountain-heights,"
+    },
+    {
+      "id": "p887",
+      "kind": "line",
+      "html": "Like the wild chamois, him delights."
+    },
+    {
+      "id": "p888",
+      "kind": "line",
+      "html": "There in the free air bounding wild,"
+    },
+    {
+      "id": "p889",
+      "kind": "line",
+      "html": "He views with scorn man, woman, child,"
+    },
+    {
+      "id": "p890",
+      "kind": "line",
+      "html": "Who, 'mid the low vales' smoke and steam,"
+    },
+    {
+      "id": "p891",
+      "kind": "line",
+      "html": "Deem fondly they are living too;"
+    },
+    {
+      "id": "p892",
+      "kind": "line",
+      "html": "Whilst he, unlettered and supreme,"
+    },
+    {
+      "id": "p893",
+      "kind": "line",
+      "html": "Reigns sole that upper region through."
+    },
+    {
+      "id": "p894",
+      "kind": "speaker",
+      "html": "GNOMES"
+    },
+    {
+      "id": "p895",
+      "kind": "line",
+      "html": "A pigmy troop comes tripping now,"
+    },
+    {
+      "id": "p896",
+      "kind": "line",
+      "html": "Not two by two, but anyhow;"
+    },
+    {
+      "id": "p897",
+      "kind": "line",
+      "html": "In mossy garb, with lamplets lit,"
+    },
+    {
+      "id": "p898",
+      "kind": "line",
+      "html": "Swiftly they each through other flit,"
+    },
+    {
+      "id": "p899",
+      "kind": "line",
+      "html": "Each working for himself, and so"
+    },
+    {
+      "id": "p900",
+      "kind": "line",
+      "html": "They swarm like fireflies to and fro—"
+    },
+    {
+      "id": "p901",
+      "kind": "line",
+      "html": "Now here, now there, and all intent"
+    },
+    {
+      "id": "p902",
+      "kind": "line",
+      "html": "Upon the task whereto they're bent."
+    },
+    {
+      "id": "p903",
+      "kind": "line",
+      "html": "To the \"Good People\" near related,"
+    },
+    {
+      "id": "p904",
+      "kind": "line",
+      "html": "As rock-chirurgoeons celebrated,"
+    },
+    {
+      "id": "p905",
+      "kind": "line",
+      "html": "We cap the lofty hills, we drain"
+    },
+    {
+      "id": "p906",
+      "kind": "line",
+      "html": "The ore from every teeming vein;"
+    },
+    {
+      "id": "p907",
+      "kind": "line",
+      "html": "\"Good luck!\" as greeting cheers us, while"
+    },
+    {
+      "id": "p908",
+      "kind": "line",
+      "html": "The metals up in heaps we pile."
+    },
+    {
+      "id": "p909",
+      "kind": "line",
+      "html": "Tis all meant for a worthy end."
+    },
+    {
+      "id": "p910",
+      "kind": "line",
+      "html": "All truly good men we befriend;"
+    },
+    {
+      "id": "p911",
+      "kind": "line",
+      "html": "Yet gold we to the light reveal,"
+    },
+    {
+      "id": "p912",
+      "kind": "line",
+      "html": "That men may pimp with it and steal,"
+    },
+    {
+      "id": "p913",
+      "kind": "line",
+      "html": "And steel to tyrants proud be lent,"
+    },
+    {
+      "id": "p914",
+      "kind": "line",
+      "html": "Who are on wholesale murder bent."
+    },
+    {
+      "id": "p915",
+      "kind": "line",
+      "html": "These three commandments who shall slight,"
+    },
+    {
+      "id": "p916",
+      "kind": "line",
+      "html": "Of all the rest makes very light."
+    },
+    {
+      "id": "p917",
+      "kind": "line",
+      "html": "But this is not our fault; so you"
+    },
+    {
+      "id": "p918",
+      "kind": "line",
+      "html": "Should have, like us, forbearance too."
+    },
+    {
+      "id": "p919",
+      "kind": "speaker",
+      "html": "GIANTS"
+    },
+    {
+      "id": "p920",
+      "kind": "line",
+      "html": "The Wild Men we are called, and strange"
+    },
+    {
+      "id": "p921",
+      "kind": "line",
+      "html": "To none who know the Harzberg range;"
+    },
+    {
+      "id": "p922",
+      "kind": "line",
+      "html": "Of giant bulk, unclad, and strong"
+    },
+    {
+      "id": "p923",
+      "kind": "line",
+      "html": "As men of yore, we tramp along,"
+    },
+    {
+      "id": "p924",
+      "kind": "line",
+      "html": "A pine-tree stem in our right hand,"
+    },
+    {
+      "id": "p925",
+      "kind": "line",
+      "html": "Around our loins a padded band."
+    },
+    {
+      "id": "p926",
+      "kind": "line",
+      "html": "With leaf and bough for apron barred;"
+    },
+    {
+      "id": "p927",
+      "kind": "line",
+      "html": "The Pope has no such body-guard."
+    },
+    {
+      "id": "p928",
+      "kind": "speaker",
+      "html": "CHORUS OF NYMPHS"
+    },
+    {
+      "id": "p929",
+      "kind": "stage",
+      "html": "(They surround the great Pan.)"
+    },
+    {
+      "id": "p930",
+      "kind": "line",
+      "html": "He too comes here!",
+      "indent": 3
+    },
+    {
+      "id": "p931",
+      "kind": "line",
+      "html": "All unto man",
+      "indent": 3
+    },
+    {
+      "id": "p932",
+      "kind": "line",
+      "html": "In this earth's sphere",
+      "indent": 3
+    },
+    {
+      "id": "p933",
+      "kind": "line",
+      "html": "Is imaged clear",
+      "indent": 3
+    },
+    {
+      "id": "p934",
+      "kind": "line",
+      "html": "In mighty Pan.",
+      "indent": 3
+    },
+    {
+      "id": "p935",
+      "kind": "line",
+      "html": "Ye merriest of heart, advance,"
+    },
+    {
+      "id": "p936",
+      "kind": "line",
+      "html": "And round him wheel in joyous dance;"
+    },
+    {
+      "id": "p937",
+      "kind": "line",
+      "html": "For, being grave, but also good,"
+    },
+    {
+      "id": "p938",
+      "kind": "line",
+      "html": "He'd have men be of cheerful mood."
+    },
+    {
+      "id": "p939",
+      "kind": "line",
+      "html": "Even 'neath the azure-vaulted sky"
+    },
+    {
+      "id": "p940",
+      "kind": "line",
+      "html": "He watches with unsleeping eye:"
+    },
+    {
+      "id": "p941",
+      "kind": "line",
+      "html": "But brooks for him low murmurs keep,"
+    },
+    {
+      "id": "p942",
+      "kind": "line",
+      "html": "And soft winds cradle him to sleep,"
+    },
+    {
+      "id": "p943",
+      "kind": "line",
+      "html": "And, when at noon he 'gins to drowse,"
+    },
+    {
+      "id": "p944",
+      "kind": "line",
+      "html": "Stirs not a leaf upon the boughs;"
+    },
+    {
+      "id": "p945",
+      "kind": "line",
+      "html": "Plants, breathing health from fairest blooms,"
+    },
+    {
+      "id": "p946",
+      "kind": "line",
+      "html": "On the hushed air exhale perfumes;"
+    },
+    {
+      "id": "p947",
+      "kind": "line",
+      "html": "The Nymph disports no more, but, where"
+    },
+    {
+      "id": "p948",
+      "kind": "line",
+      "html": "She stood, drops off in slumber there."
+    },
+    {
+      "id": "p949",
+      "kind": "line",
+      "html": "But if, by sudden anger stirred,"
+    },
+    {
+      "id": "p950",
+      "kind": "line",
+      "html": "His voice, his mighty voice, is heard"
+    },
+    {
+      "id": "p951",
+      "kind": "line",
+      "html": "Like thunder, or wild ocean's swell,"
+    },
+    {
+      "id": "p952",
+      "kind": "line",
+      "html": "Which way to fly no man can tell;"
+    },
+    {
+      "id": "p953",
+      "kind": "line",
+      "html": "Brave hosts are scattered in dismay"
+    },
+    {
+      "id": "p954",
+      "kind": "line",
+      "html": "And heroes quail in mid mêlée."
+    },
+    {
+      "id": "p955",
+      "kind": "line",
+      "html": "Then honour give where honour's due;"
+    },
+    {
+      "id": "p956",
+      "kind": "line",
+      "html": "Hail him who led us here to you!"
+    },
+    {
+      "id": "p957",
+      "kind": "speaker",
+      "html": "DEPUTATION OF GNOMES"
+    },
+    {
+      "id": "p958",
+      "kind": "aside",
+      "html": "(to the great Pan)."
+    },
+    {
+      "id": "p959",
+      "kind": "line",
+      "html": "Where rich ore lies, and, brightly shining,"
+    },
+    {
+      "id": "p960",
+      "kind": "line",
+      "html": "Through rocky fissures thread-like steals,",
+      "indent": 1
+    },
+    {
+      "id": "p961",
+      "kind": "line",
+      "html": "The rod alone, by its divining,"
+    },
+    {
+      "id": "p962",
+      "kind": "line",
+      "html": "The labyrinthine maze reveals.",
+      "indent": 1
+    },
+    {
+      "id": "p963",
+      "kind": "line",
+      "html": "In troglodytic fashion now",
+      "gap": true
+    },
+    {
+      "id": "p964",
+      "kind": "line",
+      "html": "Our home in sunless caves we make,",
+      "indent": 1
+    },
+    {
+      "id": "p965",
+      "kind": "line",
+      "html": "And in the sunshine pure dost thou"
+    },
+    {
+      "id": "p966",
+      "kind": "line",
+      "html": "Deal treasures forth for us to take.",
+      "indent": 1
+    },
+    {
+      "id": "p967",
+      "kind": "line",
+      "html": "Hard by to us has been revealed",
+      "gap": true
+    },
+    {
+      "id": "p968",
+      "kind": "line",
+      "html": "A vein of wondrous breadth and scope,",
+      "indent": 1
+    },
+    {
+      "id": "p969",
+      "kind": "line",
+      "html": "Which promises with ease to yield"
+    },
+    {
+      "id": "p970",
+      "kind": "line",
+      "html": "What to attain we scarce might hope.",
+      "indent": 1
+    },
+    {
+      "id": "p971",
+      "kind": "line",
+      "html": "To make it sure thou hast the power—",
+      "gap": true
+    },
+    {
+      "id": "p972",
+      "kind": "line",
+      "html": "Then subject it to thy commands;",
+      "indent": 1
+    },
+    {
+      "id": "p973",
+      "kind": "line",
+      "html": "To all mankind a priceless dower"
+    },
+    {
+      "id": "p974",
+      "kind": "line",
+      "html": "Grows every treasure in thy hands.",
+      "indent": 1
+    },
+    {
+      "id": "p975",
+      "kind": "speaker",
+      "html": "PLUTUS"
+    },
+    {
+      "id": "p976",
+      "kind": "aside",
+      "html": "(to the HERALD)."
+    },
+    {
+      "id": "p977",
+      "kind": "line",
+      "html": "All base misgivings we must cast away,"
+    },
+    {
+      "id": "p978",
+      "kind": "line",
+      "html": "And with composure meet come what come may."
+    },
+    {
+      "id": "p979",
+      "kind": "line",
+      "html": "Erst thou hast shown a firm courageous soul."
+    },
+    {
+      "id": "p980",
+      "kind": "line",
+      "html": "But something terrible will soon fall out,"
+    },
+    {
+      "id": "p981",
+      "kind": "line",
+      "html": "That present time and after-time will doubt;"
+    },
+    {
+      "id": "p982",
+      "kind": "line",
+      "html": "So write it duly in thy protocol."
+    },
+    {
+      "id": "p983",
+      "kind": "speaker",
+      "html": "HERALD"
+    },
+    {
+      "id": "p984",
+      "kind": "stage",
+      "html": "(Grasping the staff which Plutus holds in his hands.)"
+    },
+    {
+      "id": "p985",
+      "kind": "line",
+      "html": "The dwarfs lead great Pan soft and slow"
+    },
+    {
+      "id": "p986",
+      "kind": "line",
+      "html": "To where the fount of fire doth glow;"
+    },
+    {
+      "id": "p987",
+      "kind": "line",
+      "html": "It seethes up from the abyss below,"
+    },
+    {
+      "id": "p988",
+      "kind": "line",
+      "html": "Then down to depths unseen sinks back,"
+    },
+    {
+      "id": "p989",
+      "kind": "line",
+      "html": "And grim the wide mouth stands and black."
+    },
+    {
+      "id": "p990",
+      "kind": "line",
+      "html": "Again fierce flames flash out on high—"
+    },
+    {
+      "id": "p991",
+      "kind": "line",
+      "html": "The great Pan stands complacent by,"
+    },
+    {
+      "id": "p992",
+      "kind": "line",
+      "html": "Joying to see such wondrous sight—"
+    },
+    {
+      "id": "p993",
+      "kind": "line",
+      "html": "And pearl-foam sparkles left and right."
+    },
+    {
+      "id": "p994",
+      "kind": "line",
+      "html": "How can he trust himself so near?"
+    },
+    {
+      "id": "p995",
+      "kind": "line",
+      "html": "He stoops, into the chasm to peer—"
+    },
+    {
+      "id": "p996",
+      "kind": "line",
+      "html": "And now his beard falls in: and he,"
+    },
+    {
+      "id": "p997",
+      "kind": "line",
+      "html": "With chin so smooth, who may he be?"
+    },
+    {
+      "id": "p998",
+      "kind": "line",
+      "html": "His hand conceals his face from view."
+    },
+    {
+      "id": "p999",
+      "kind": "line",
+      "html": "Now doth a great mishap ensue."
+    },
+    {
+      "id": "p1000",
+      "kind": "line",
+      "html": "The beard takes fire, flies back again,"
+    },
+    {
+      "id": "p1001",
+      "kind": "line",
+      "html": "And wreath, head, breast, all blaze up too;"
+    },
+    {
+      "id": "p1002",
+      "kind": "line",
+      "html": "So joy is turned to fear and pain!"
+    },
+    {
+      "id": "p1003",
+      "kind": "line",
+      "html": "The crowd rush to his aid, but none"
+    },
+    {
+      "id": "p1004",
+      "kind": "line",
+      "html": "Escapes the spreading flames, not one;"
+    },
+    {
+      "id": "p1005",
+      "kind": "line",
+      "html": "And, as they flash and dart about,"
+    },
+    {
+      "id": "p1006",
+      "kind": "line",
+      "html": "Fresh fire on every hand breaks out;"
+    },
+    {
+      "id": "p1007",
+      "kind": "line",
+      "html": "While, netted in the burning maze,"
+    },
+    {
+      "id": "p1008",
+      "kind": "line",
+      "html": "A troop of maskers is ablaze."
+    },
+    {
+      "id": "p1009",
+      "kind": "line",
+      "html": "But hark! a cry, that scatters fear"
+    },
+    {
+      "id": "p1010",
+      "kind": "line",
+      "html": "From mouth to mouth, from ear to ear!"
+    },
+    {
+      "id": "p1011",
+      "kind": "line",
+      "html": "O night, with endless sorrow fraught,"
+    },
+    {
+      "id": "p1012",
+      "kind": "line",
+      "html": "On us what anguish hast thou brought!"
+    },
+    {
+      "id": "p1013",
+      "kind": "line",
+      "html": "To-morrow's dawn will tidings bring,"
+    },
+    {
+      "id": "p1014",
+      "kind": "line",
+      "html": "That every heart with grief shall wring."
+    },
+    {
+      "id": "p1015",
+      "kind": "line",
+      "html": "Still from all sides I hear the cry,"
+    },
+    {
+      "id": "p1016",
+      "kind": "line",
+      "html": "\"The Emperor is in agony!\""
+    },
+    {
+      "id": "p1017",
+      "kind": "line",
+      "html": "Too true, alas! the news unmeet!"
+    },
+    {
+      "id": "p1018",
+      "kind": "line",
+      "html": "The Emperor's burning, and his suite."
+    },
+    {
+      "id": "p1019",
+      "kind": "line",
+      "html": "Accursed be they beguiled him, wound"
+    },
+    {
+      "id": "p1020",
+      "kind": "line",
+      "html": "With leaves and resinous branches round,"
+    },
+    {
+      "id": "p1021",
+      "kind": "line",
+      "html": "In roistering guise to brawl it here,"
+    },
+    {
+      "id": "p1022",
+      "kind": "line",
+      "html": "And spread disaster far and near!"
+    },
+    {
+      "id": "p1023",
+      "kind": "line",
+      "html": "O youth, youth, wilt thou never draw"
+    },
+    {
+      "id": "p1024",
+      "kind": "line",
+      "html": "Around thy joys a prudent line?"
+    },
+    {
+      "id": "p1025",
+      "kind": "line",
+      "html": "O greatness, wilt thou ne'er with law"
+    },
+    {
+      "id": "p1026",
+      "kind": "line",
+      "html": "And reason boundless power combine?"
+    },
+    {
+      "id": "p1027",
+      "kind": "line",
+      "html": "Now to the wood the flames have spread,"
+    },
+    {
+      "id": "p1028",
+      "kind": "line",
+      "html": "Their forkèd tongues shoot high o'erhead,"
+    },
+    {
+      "id": "p1029",
+      "kind": "line",
+      "html": "And round the wooden rafters play;"
+    },
+    {
+      "id": "p1030",
+      "kind": "line",
+      "html": "Nought can the conflagration stay!"
+    },
+    {
+      "id": "p1031",
+      "kind": "line",
+      "html": "Brimmed is the measure of our grief;"
+    },
+    {
+      "id": "p1032",
+      "kind": "line",
+      "html": "I know not who may bring relief."
+    },
+    {
+      "id": "p1033",
+      "kind": "line",
+      "html": "Imperial splendour, rich and bright,"
+    },
+    {
+      "id": "p1034",
+      "kind": "line",
+      "html": "Sinks down to ashes in a night."
+    },
+    {
+      "id": "p1035",
+      "kind": "speaker",
+      "html": "PLUTUS"
+    },
+    {
+      "id": "p1036",
+      "kind": "line",
+      "html": "Enough of terror and dismay!"
+    },
+    {
+      "id": "p1037",
+      "kind": "line",
+      "html": "Now let help come into play."
+    },
+    {
+      "id": "p1038",
+      "kind": "line",
+      "html": "Strike, staff of power, until the ground"
+    },
+    {
+      "id": "p1039",
+      "kind": "line",
+      "html": "Quake and reverberate the sound!"
+    },
+    {
+      "id": "p1040",
+      "kind": "line",
+      "html": "Thou wide and mantling air, fill full"
+    },
+    {
+      "id": "p1041",
+      "kind": "line",
+      "html": "Thyself with breezes blowing cool!"
+    },
+    {
+      "id": "p1042",
+      "kind": "line",
+      "html": "Teeming streaks of vapourous mist,"
+    },
+    {
+      "id": "p1043",
+      "kind": "line",
+      "html": "Come, and round us coil and twist;"
+    },
+    {
+      "id": "p1044",
+      "kind": "line",
+      "html": "Close the fiery ferment over!"
+    },
+    {
+      "id": "p1045",
+      "kind": "line",
+      "html": "Cloudlets, drizzling, dropping, drenching,"
+    },
+    {
+      "id": "p1046",
+      "kind": "line",
+      "html": "Dew-distilling, gently hover,"
+    },
+    {
+      "id": "p1047",
+      "kind": "line",
+      "html": "Everywhere the danger quenching,"
+    },
+    {
+      "id": "p1048",
+      "kind": "line",
+      "html": "Turning by your soothing might"
+    },
+    {
+      "id": "p1049",
+      "kind": "line",
+      "html": "Flames now laden with affright"
+    },
+    {
+      "id": "p1050",
+      "kind": "line",
+      "html": "Into harmless rosy light!"
+    },
+    {
+      "id": "p1051",
+      "kind": "line",
+      "html": "When spirits threaten us with ill,"
+    },
+    {
+      "id": "p1052",
+      "kind": "line",
+      "html": "'Tis time to use our magic skill."
+    }
+  ]
+}

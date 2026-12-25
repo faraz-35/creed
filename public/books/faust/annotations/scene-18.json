@@ -1,0 +1,46 @@
+{
+  "chapter": "scene-18.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "anchor": "p2",
+      "quote": "spinning-wheel",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "At a treadle wheel the foot sustains a repeated movement while the hands draw out thread. The returning lines of Margaret’s song give her thought a similar rhythm."
+    },
+    {
+      "id": "n02",
+      "anchor": "p3",
+      "quote": "My peace is gone",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Each return of the opening words takes the song back to its starting point, however far Margaret’s imagination has carried her."
+    },
+    {
+      "id": "n03",
+      "anchor": "p40",
+      "quote": "fain",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Gladly, with eager desire."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Lyceum Edition · English text on Wikisource",
+      "url": "https://en.wikisource.org/wiki/The_Works_of_J._W._von_Goethe/Volume_7/Faust,_Part_I/Act_III,_Scene_VIII"
+    },
+    {
+      "label": "Goethe · German text",
+      "url": "https://www.gutenberg.org/ebooks/2229"
+    }
+  ]
+}

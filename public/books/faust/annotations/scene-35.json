@@ -1,0 +1,56 @@
+{
+  "chapter": "scene-35.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "anchor": "p78",
+      "quote": "golden key",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The object that guided Faust in solitude now operates in full view of a court audience. Its first effect is theatrical smoke."
+    },
+    {
+      "id": "n02",
+      "anchor": "p232",
+      "quote": "Troy's graybeards",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "In Book III of the Iliad the old men at the Scaean gates see Helen and understand why men would fight so long for her. They still wish she would go home."
+    },
+    {
+      "id": "n03",
+      "anchor": "p247",
+      "quote": "The Rape of Helena",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "In titles of mythological subjects “rape” can mean seizure or carrying away, from Latin rapere. The announced subject is Paris taking Helen from Sparta."
+    },
+    {
+      "id": "n04",
+      "anchor": "p250",
+      "quote": "do I not hold it",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Faust reaches for the instrument that made the vision possible. He wants to intervene in the event he was asked to put on show."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Lyceum Edition · English text on Wikisource",
+      "url": "https://en.wikisource.org/wiki/The_Works_of_J._W._von_Goethe/Volume_7/Faust,_Part_II/Act_I,_Scene_VII"
+    },
+    {
+      "label": "Goethe · German text",
+      "url": "https://www.gutenberg.org/ebooks/2230"
+    }
+  ]
+}

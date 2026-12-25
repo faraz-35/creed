@@ -1,0 +1,66 @@
+{
+  "chapter": "scene-22.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "anchor": "p2",
+      "quote": "VALENTINE",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Margaret’s brother, a soldier. His opening boast makes his sister’s reputation part of his standing among other men."
+    },
+    {
+      "id": "n02",
+      "anchor": "p74",
+      "quote": "lute",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A plucked string instrument associated with love songs. The singer borrows the form of a serenade to deliver a public insult."
+    },
+    {
+      "id": "n03",
+      "anchor": "p98",
+      "quote": "for the nonce",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "For the occasion or for the time being."
+    },
+    {
+      "id": "n04",
+      "anchor": "p106",
+      "quote": "parrying",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Turning aside an opponent’s blade. The two men divide the labour of the duel between supernatural defence and a human sword."
+    },
+    {
+      "id": "n05",
+      "anchor": "p202",
+      "quote": "bawd",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "An insulting name for someone who arranges sexual encounters for others."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Lyceum Edition · English text on Wikisource",
+      "url": "https://en.wikisource.org/wiki/The_Works_of_J._W._von_Goethe/Volume_7/Faust,_Part_I/Act_IV,_Scene_III"
+    },
+    {
+      "label": "Goethe · German text",
+      "url": "https://www.gutenberg.org/ebooks/2229"
+    }
+  ]
+}

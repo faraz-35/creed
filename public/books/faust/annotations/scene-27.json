@@ -1,0 +1,46 @@
+{
+  "chapter": "scene-27.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "anchor": "p3",
+      "quote": "Ravenstone",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The Rabenstein was a raised place of execution. Ravens gathered where bodies were exposed. The riders recognize the site even in the dark."
+    },
+    {
+      "id": "n02",
+      "anchor": "p11",
+      "quote": "libation",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Liquid poured out as a ritual offering. Faust sees the gesture from horseback without being able to identify its purpose."
+    },
+    {
+      "id": "n03",
+      "anchor": "p13",
+      "quote": "Push on",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The short repeated command keeps the riders moving. The scene lasts only as long as a glimpse of the site allows."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Lyceum Edition · English text on Wikisource",
+      "url": "https://en.wikisource.org/wiki/The_Works_of_J._W._von_Goethe/Volume_7/Faust,_Part_I/Act_V,_Scene_II"
+    },
+    {
+      "label": "Goethe · German text",
+      "url": "https://www.gutenberg.org/ebooks/2229"
+    }
+  ]
+}

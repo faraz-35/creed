@@ -1,0 +1,86 @@
+{
+  "chapter": "scene-08.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "anchor": "p145",
+      "quote": "Leipzig",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A university and trading city in Saxony. Auerbach’s Cellar is a real tavern there, connected with stories of Faust riding a wine barrel out of the cellar."
+    },
+    {
+      "id": "n02",
+      "anchor": "p1",
+      "quote": "Boon Companions",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Friends who enjoy drinking and making merry together."
+    },
+    {
+      "id": "n03",
+      "anchor": "p87",
+      "quote": "rat",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Brander’s song turns the movements of a poisoned animal into a cruel parody of a lover’s suffering."
+    },
+    {
+      "id": "n04",
+      "anchor": "p145",
+      "quote": "Paris in small",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The drinker claims his university town has all the sophistication of the French capital in miniature."
+    },
+    {
+      "id": "n05",
+      "anchor": "p213",
+      "quote": "flea",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The king’s favourite can bite everyone with impunity. Court patronage makes the smallest creature in the room the one nobody dares to touch."
+    },
+    {
+      "id": "n06",
+      "anchor": "p314",
+      "quote": "stoppers",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The drinkers stop holes in an ordinary table as though they were tapping separate casks. The trick makes each guest’s choice of wine appear on demand."
+    },
+    {
+      "id": "n07",
+      "anchor": "p375",
+      "quote": "topers",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Habitual heavy drinkers."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Lyceum Edition · English text on Wikisource",
+      "url": "https://en.wikisource.org/wiki/The_Works_of_J._W._von_Goethe/Volume_7/Faust,_Part_I/Act_II,_Scene_II"
+    },
+    {
+      "label": "Goethe · German text",
+      "url": "https://www.gutenberg.org/ebooks/2229"
+    }
+  ]
+}

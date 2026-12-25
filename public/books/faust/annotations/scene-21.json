@@ -1,0 +1,56 @@
+{
+  "chapter": "scene-21.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "anchor": "p1",
+      "quote": "niche",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A recess in a wall for an image. The Zwinger was the enclosed strip between defensive walls of a fortified town."
+    },
+    {
+      "id": "n02",
+      "anchor": "p1",
+      "quote": "Mater Dolorosa",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Latin for “Mother of Sorrows,” the Virgin Mary grieving for her crucified son. Margaret brings flowers to an image of a mother who knows suffering."
+    },
+    {
+      "id": "n03",
+      "anchor": "p9",
+      "quote": "sword",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "In Luke 2:35 Simeon tells Mary a sword will pierce her own soul. Images of the sorrowing Virgin often make that wound visible."
+    },
+    {
+      "id": "n04",
+      "anchor": "p6",
+      "quote": "benign",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Gentle and compassionate. Margaret asks for a merciful look."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Lyceum Edition · English text on Wikisource",
+      "url": "https://en.wikisource.org/wiki/The_Works_of_J._W._von_Goethe/Volume_7/Faust,_Part_I/Act_IV,_Scene_II"
+    },
+    {
+      "label": "Goethe · German text",
+      "url": "https://www.gutenberg.org/ebooks/2229"
+    }
+  ]
+}

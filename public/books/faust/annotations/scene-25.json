@@ -1,0 +1,86 @@
+{
+  "chapter": "scene-25.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "anchor": "p1",
+      "quote": "Oberon and Titania",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The fairy king and queen quarrel and reconcile in Shakespeare’s A Midsummer Night’s Dream. Goethe stages a celebration of their fiftieth wedding anniversary."
+    },
+    {
+      "id": "n02",
+      "anchor": "p1",
+      "quote": "Intermezzo",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A short entertainment inserted into a larger work. The change of form allows a succession of tiny satirical portraits to take the stage."
+    },
+    {
+      "id": "n03",
+      "anchor": "p4",
+      "quote": "Mieding",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Johann Martin Mieding was a stage craftsman in Weimar whom Goethe commemorated in verse. His “children” are people of the theatre."
+    },
+    {
+      "id": "n04",
+      "anchor": "p17",
+      "quote": "PUCK",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The mischievous spirit who confuses the lovers in Shakespeare’s A Midsummer Night’s Dream."
+    },
+    {
+      "id": "n05",
+      "anchor": "p22",
+      "quote": "ARIEL",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The airy spirit who performs Prospero’s commands in Shakespeare’s The Tempest. Here two different Shakespearean worlds share a stage."
+    },
+    {
+      "id": "n06",
+      "anchor": "p154",
+      "quote": "Orpheus",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A legendary musician whose playing could draw even trees and rocks after him."
+    },
+    {
+      "id": "n07",
+      "anchor": "p156",
+      "quote": "DOGMATIST",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A philosopher who starts from doctrines taken as secure. The little parade also makes room for the idealist and the sceptic."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Lyceum Edition · English text on Wikisource",
+      "url": "https://en.wikisource.org/wiki/The_Works_of_J._W._von_Goethe/Volume_7/Faust,_Part_I/Walpurgis_Night's_Dream"
+    },
+    {
+      "label": "Goethe · German text",
+      "url": "https://www.gutenberg.org/ebooks/2229"
+    }
+  ]
+}

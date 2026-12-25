@@ -1,0 +1,66 @@
+{
+  "chapter": "scene-37.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "anchor": "p2",
+      "quote": "WAGNER",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Faust’s former assistant now directs his own experiment. The scholar once content to learn from books has set out to manufacture a living being."
+    },
+    {
+      "id": "n02",
+      "anchor": "p9",
+      "quote": "phial",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A small glass vessel. Its transparent wall lets the creature see out while holding together the conditions it needs to exist."
+    },
+    {
+      "id": "n03",
+      "anchor": "p87",
+      "quote": "HOMUNCULUS",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Latin for “little human.” Alchemical writings associated with Paracelsus describe the production of a miniature human in a vessel."
+    },
+    {
+      "id": "n04",
+      "anchor": "p148",
+      "quote": "swan",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Zeus approached Leda in the shape of a swan. The scene Homunculus reads in Faust’s dream goes back to the conception of Helen."
+    },
+    {
+      "id": "n05",
+      "anchor": "p268",
+      "quote": "Ad spectatores",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Latin stage direction meaning “to the spectators.” The actor addresses the audience directly."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Lyceum Edition · English text on Wikisource",
+      "url": "https://en.wikisource.org/wiki/The_Works_of_J._W._von_Goethe/Volume_7/Faust,_Part_II/Act_II,_Scene_II"
+    },
+    {
+      "label": "Goethe · German text",
+      "url": "https://www.gutenberg.org/ebooks/2230"
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "chapter": "scene-39.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "anchor": "p16",
+      "quote": "GRIFFIN",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A creature with an eagle’s head and wings and a lion’s body. Ancient accounts put griffins on guard over gold in the far north."
+    },
+    {
+      "id": "n02",
+      "anchor": "p32",
+      "quote": "ANTS",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Herodotus tells of enormous ants that throw up gold-bearing sand as they burrow. The little workers have a claim on the treasure too."
+    },
+    {
+      "id": "n03",
+      "anchor": "p40",
+      "quote": "ARIMASPIAN",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The Arimaspians were a legendary one-eyed people said to steal gold from the griffins."
+    },
+    {
+      "id": "n04",
+      "anchor": "p48",
+      "quote": "SPHINX",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A creature with a woman’s head and a lion’s body. The Sphinx of Thebes killed travellers who could not answer her riddle."
+    },
+    {
+      "id": "n05",
+      "anchor": "p109",
+      "quote": "Sirens",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "In the Odyssey the Sirens lure sailors with the promise of knowledge in song. The audience here can hear the invitation and the warnings together."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Lyceum Edition · English text on Wikisource",
+      "url": "https://en.wikisource.org/wiki/The_Works_of_J._W._von_Goethe/Volume_7/Faust,_Part_II/Act_II,_Scene_IV"
+    },
+    {
+      "label": "Goethe · German text",
+      "url": "https://www.gutenberg.org/ebooks/2230"
+    }
+  ]
+}

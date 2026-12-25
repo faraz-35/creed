@@ -1,0 +1,922 @@
+{
+  "file": "scene-53.json",
+  "n": 53,
+  "roman": "",
+  "title": "The Four Gray Women",
+  "order": 53,
+  "part": 2,
+  "book_title": "Act V",
+  "book_roman": "",
+  "source": "https://en.wikisource.org/wiki/The_Works_of_J._W._von_Goethe/Volume_8/Faust,_Part_II/Act_V,_Scene_III",
+  "paragraphs": [
+    {
+      "id": "p1",
+      "kind": "stage",
+      "html": "Enter Four Gray Women."
+    },
+    {
+      "id": "p2",
+      "kind": "speaker",
+      "html": "FIRST"
+    },
+    {
+      "id": "p3",
+      "kind": "line",
+      "html": "My name, it is Want."
+    },
+    {
+      "id": "p4",
+      "kind": "speaker",
+      "html": "SECOND"
+    },
+    {
+      "id": "p5",
+      "kind": "line",
+      "html": "And mine, it is Blame.",
+      "indent": 6
+    },
+    {
+      "id": "p6",
+      "kind": "speaker",
+      "html": "THIRD"
+    },
+    {
+      "id": "p7",
+      "kind": "line",
+      "html": "Mine, Care!"
+    },
+    {
+      "id": "p8",
+      "kind": "speaker",
+      "html": "FOURTH"
+    },
+    {
+      "id": "p9",
+      "kind": "line",
+      "html": "Necessity, that is my name.",
+      "indent": 6
+    },
+    {
+      "id": "p10",
+      "kind": "speaker",
+      "html": "THREE"
+    },
+    {
+      "id": "p11",
+      "kind": "aside",
+      "html": "(speaking together)."
+    },
+    {
+      "id": "p12",
+      "kind": "line",
+      "html": "The door it is bolted, we cannot go in;"
+    },
+    {
+      "id": "p13",
+      "kind": "line",
+      "html": "A rich man dwells there, and we may not within."
+    },
+    {
+      "id": "p14",
+      "kind": "speaker",
+      "html": "WANT"
+    },
+    {
+      "id": "p15",
+      "kind": "line",
+      "html": "I fade to a shade there."
+    },
+    {
+      "id": "p16",
+      "kind": "speaker",
+      "html": "BLAME"
+    },
+    {
+      "id": "p17",
+      "kind": "line",
+      "html": "There I cease to be.",
+      "indent": 6
+    },
+    {
+      "id": "p18",
+      "kind": "speaker",
+      "html": "NECESSITY"
+    },
+    {
+      "id": "p19",
+      "kind": "line",
+      "html": "There the eye is too dainty to look upon me."
+    },
+    {
+      "id": "p20",
+      "kind": "speaker",
+      "html": "CARE"
+    },
+    {
+      "id": "p21",
+      "kind": "line",
+      "html": "Ye sisters, ye neither can enter, nor dare;"
+    },
+    {
+      "id": "p22",
+      "kind": "line",
+      "html": "But the keyhole's a portal sufficient for Care."
+    },
+    {
+      "id": "p23",
+      "kind": "stage",
+      "html": "Care disappears."
+    },
+    {
+      "id": "p24",
+      "kind": "speaker",
+      "html": "WANT"
+    },
+    {
+      "id": "p25",
+      "kind": "line",
+      "html": "Gray sisters, away! Here no more may we bide."
+    },
+    {
+      "id": "p26",
+      "kind": "speaker",
+      "html": "BLAME"
+    },
+    {
+      "id": "p27",
+      "kind": "line",
+      "html": "Where you go, there I go, and stick by your side."
+    },
+    {
+      "id": "p28",
+      "kind": "speaker",
+      "html": "NECESSITY"
+    },
+    {
+      "id": "p29",
+      "kind": "line",
+      "html": "On your heels I will follow, Necessity saith."
+    },
+    {
+      "id": "p30",
+      "kind": "speaker",
+      "html": "THE THREE"
+    },
+    {
+      "id": "p31",
+      "kind": "line",
+      "html": "The clouds they roll up, disappears star on star."
+    },
+    {
+      "id": "p32",
+      "kind": "line",
+      "html": "Behind there, behind! From afar, from afar!"
+    },
+    {
+      "id": "p33",
+      "kind": "line",
+      "html": "He is coming, our brother is coming—Death!"
+    },
+    {
+      "id": "p34",
+      "kind": "speaker",
+      "html": "FAUST"
+    },
+    {
+      "id": "p35",
+      "kind": "aside",
+      "html": "(within the palace)."
+    },
+    {
+      "id": "p36",
+      "kind": "line",
+      "html": "I saw four come, and only three go hence."
+    },
+    {
+      "id": "p37",
+      "kind": "line",
+      "html": "Some words I heard, but could not catch the sense."
+    },
+    {
+      "id": "p38",
+      "kind": "line",
+      "html": "Necessity, said one, with muttered breath,"
+    },
+    {
+      "id": "p39",
+      "kind": "line",
+      "html": "And then there came a rhyme ill-omened—Death:"
+    },
+    {
+      "id": "p40",
+      "kind": "line",
+      "html": "A dull dead sound, of ghostly note, methought."
+    },
+    {
+      "id": "p41",
+      "kind": "line",
+      "html": "Not yet have I my way to freedom fought!"
+    },
+    {
+      "id": "p42",
+      "kind": "line",
+      "html": "Could I sweep magic from my path, forego"
+    },
+    {
+      "id": "p43",
+      "kind": "line",
+      "html": "The spells of sorcery one and all, and grow"
+    },
+    {
+      "id": "p44",
+      "kind": "line",
+      "html": "A man unwarped by creed or care or wile,"
+    },
+    {
+      "id": "p45",
+      "kind": "line",
+      "html": "Then, then, to be a man were worth the while!"
+    },
+    {
+      "id": "p46",
+      "kind": "line",
+      "html": "Such was I once, ere I my studies fed"
+    },
+    {
+      "id": "p47",
+      "kind": "line",
+      "html": "With the dark lore of arts inhibited—"
+    },
+    {
+      "id": "p48",
+      "kind": "line",
+      "html": "Ere my chagrin in impious frenzy burst,"
+    },
+    {
+      "id": "p49",
+      "kind": "line",
+      "html": "And mine own self and all the world I curst."
+    },
+    {
+      "id": "p50",
+      "kind": "line",
+      "html": "So now the very air do phantasms fill,"
+    },
+    {
+      "id": "p51",
+      "kind": "line",
+      "html": "That how to 'scape them passes mortal skill."
+    },
+    {
+      "id": "p52",
+      "kind": "line",
+      "html": "Yea, if for us one day hath cheering gleams,"
+    },
+    {
+      "id": "p53",
+      "kind": "line",
+      "html": "Night wilders us with spirit-haunted dreams."
+    },
+    {
+      "id": "p54",
+      "kind": "line",
+      "html": "The fresh green fields have made our pulses dance;"
+    },
+    {
+      "id": "p55",
+      "kind": "line",
+      "html": "Then croaks a bird: what does it croak?—Mischance!"
+    },
+    {
+      "id": "p56",
+      "kind": "line",
+      "html": "Clasped soon and late in Superstition's arms,"
+    },
+    {
+      "id": "p57",
+      "kind": "line",
+      "html": "It will be heard, it haunts us, it alarms:"
+    },
+    {
+      "id": "p58",
+      "kind": "line",
+      "html": "And so we stand alone, scared, trembling, dumb."
+    },
+    {
+      "id": "p59",
+      "kind": "line",
+      "html": "I heard the door creak; in has no one come."
+    },
+    {
+      "id": "p60",
+      "kind": "stage",
+      "html": "Shaken with apprehension."
+    },
+    {
+      "id": "p61",
+      "kind": "line",
+      "html": "Is some one here?"
+    },
+    {
+      "id": "p62",
+      "kind": "speaker",
+      "html": "CARE"
+    },
+    {
+      "id": "p63",
+      "kind": "line",
+      "html": "So asked, I say, There is!",
+      "indent": 6
+    },
+    {
+      "id": "p64",
+      "kind": "speaker",
+      "html": "FAUST"
+    },
+    {
+      "id": "p65",
+      "kind": "line",
+      "html": "Who, then, art thou?"
+    },
+    {
+      "id": "p66",
+      "kind": "speaker",
+      "html": "CARE"
+    },
+    {
+      "id": "p67",
+      "kind": "line",
+      "html": "Enough that here I be!",
+      "indent": 6
+    },
+    {
+      "id": "p68",
+      "kind": "speaker",
+      "html": "FAUST"
+    },
+    {
+      "id": "p69",
+      "kind": "line",
+      "html": "Go, get thee hence!"
+    },
+    {
+      "id": "p70",
+      "kind": "speaker",
+      "html": "CARE"
+    },
+    {
+      "id": "p71",
+      "kind": "line",
+      "html": "My proper place is this.",
+      "indent": 6
+    },
+    {
+      "id": "p72",
+      "kind": "speaker",
+      "html": "FAUST"
+    },
+    {
+      "id": "p73",
+      "kind": "aside",
+      "html": "(at first incensed, then softening down)."
+    },
+    {
+      "id": "p74",
+      "kind": "line",
+      "html": "Take heed, Faust. Use no spell of wizardrie!"
+    },
+    {
+      "id": "p75",
+      "kind": "speaker",
+      "html": "CARE"
+    },
+    {
+      "id": "p76",
+      "kind": "line",
+      "html": "Though the ear may hear me not,",
+      "indent": 3
+    },
+    {
+      "id": "p77",
+      "kind": "line",
+      "html": "Fear is in the heart begot.",
+      "indent": 3
+    },
+    {
+      "id": "p78",
+      "kind": "line",
+      "html": "In for ever changing guise",
+      "indent": 3
+    },
+    {
+      "id": "p79",
+      "kind": "line",
+      "html": "Cruel power I exercise;",
+      "indent": 3
+    },
+    {
+      "id": "p80",
+      "kind": "line",
+      "html": "On the ocean, on the shore,",
+      "indent": 3
+    },
+    {
+      "id": "p81",
+      "kind": "line",
+      "html": "Sad companion evermore;",
+      "indent": 3
+    },
+    {
+      "id": "p82",
+      "kind": "line",
+      "html": "Always found, and sought for never,",
+      "indent": 3
+    },
+    {
+      "id": "p83",
+      "kind": "line",
+      "html": "Cursed, cajoled, and flattered ever!",
+      "indent": 3
+    },
+    {
+      "id": "p84",
+      "kind": "line",
+      "html": "Care hast thou, then, never known?",
+      "indent": 3
+    },
+    {
+      "id": "p85",
+      "kind": "speaker",
+      "html": "FAUST"
+    },
+    {
+      "id": "p86",
+      "kind": "line",
+      "html": "I've galloped merely through the world, I own."
+    },
+    {
+      "id": "p87",
+      "kind": "line",
+      "html": "Each pleasure by the hair I'd seize,"
+    },
+    {
+      "id": "p88",
+      "kind": "line",
+      "html": "Cast off whatever failed to please,"
+    },
+    {
+      "id": "p89",
+      "kind": "line",
+      "html": "What 'scaped me let unheeded go."
+    },
+    {
+      "id": "p90",
+      "kind": "line",
+      "html": "First craving, then achieving, then"
+    },
+    {
+      "id": "p91",
+      "kind": "line",
+      "html": "Longing for something new again;"
+    },
+    {
+      "id": "p92",
+      "kind": "line",
+      "html": "And stoutly on through life went storming so,"
+    },
+    {
+      "id": "p93",
+      "kind": "line",
+      "html": "Grandly at first, and foremost in the race,"
+    },
+    {
+      "id": "p94",
+      "kind": "line",
+      "html": "But sagely now, and at a sober pace."
+    },
+    {
+      "id": "p95",
+      "kind": "line",
+      "html": "Of man and earth I know enough; what lies"
+    },
+    {
+      "id": "p96",
+      "kind": "line",
+      "html": "Beyond is barricaded 'gainst our eyes."
+    },
+    {
+      "id": "p97",
+      "kind": "line",
+      "html": "Fool, who with blinking gaze out yonder peers,"
+    },
+    {
+      "id": "p98",
+      "kind": "line",
+      "html": "And dreams of kindred souls in upper spheres!"
+    },
+    {
+      "id": "p99",
+      "kind": "line",
+      "html": "Let him stand firm, and look around him here."
+    },
+    {
+      "id": "p100",
+      "kind": "line",
+      "html": "Not dumb this world to him that bears a brain:"
+    },
+    {
+      "id": "p101",
+      "kind": "line",
+      "html": "Why through eternity should he career?"
+    },
+    {
+      "id": "p102",
+      "kind": "line",
+      "html": "What things he knows will in his grasp remain."
+    },
+    {
+      "id": "p103",
+      "kind": "line",
+      "html": "So let him roam on through his earthly day;"
+    },
+    {
+      "id": "p104",
+      "kind": "line",
+      "html": "Though spirits gibber, calmly hold his way;"
+    },
+    {
+      "id": "p105",
+      "kind": "line",
+      "html": "And longing still, and still unsatisfied,"
+    },
+    {
+      "id": "p106",
+      "kind": "line",
+      "html": "Accept his fate, let joy or grief betide."
+    },
+    {
+      "id": "p107",
+      "kind": "speaker",
+      "html": "CARE"
+    },
+    {
+      "id": "p108",
+      "kind": "line",
+      "html": "Him I in my gripe have got",
+      "indent": 3
+    },
+    {
+      "id": "p109",
+      "kind": "line",
+      "html": "All the world availeth not.",
+      "indent": 3
+    },
+    {
+      "id": "p110",
+      "kind": "line",
+      "html": "Gloom upon him ever lies.",
+      "indent": 3
+    },
+    {
+      "id": "p111",
+      "kind": "line",
+      "html": "Suns set not for him, nor rise.",
+      "indent": 3
+    },
+    {
+      "id": "p112",
+      "kind": "line",
+      "html": "Sound in outward sense, and hale,",
+      "indent": 3
+    },
+    {
+      "id": "p113",
+      "kind": "line",
+      "html": "Darknesses within prevail.",
+      "indent": 3
+    },
+    {
+      "id": "p114",
+      "kind": "line",
+      "html": "Riches fineless may be his,",
+      "indent": 3
+    },
+    {
+      "id": "p115",
+      "kind": "line",
+      "html": "Yet he ne'er their master is.",
+      "indent": 3
+    },
+    {
+      "id": "p116",
+      "kind": "line",
+      "html": "Whim to him are good and ill;",
+      "indent": 3
+    },
+    {
+      "id": "p117",
+      "kind": "line",
+      "html": "He 'mid plenty hungers still.",
+      "indent": 3
+    },
+    {
+      "id": "p118",
+      "kind": "line",
+      "html": "Be it joy or be it sorrow,",
+      "indent": 3
+    },
+    {
+      "id": "p119",
+      "kind": "line",
+      "html": "Off he puts it till to-morrow,",
+      "indent": 3
+    },
+    {
+      "id": "p120",
+      "kind": "line",
+      "html": "All intent on what's to be,",
+      "indent": 3
+    },
+    {
+      "id": "p121",
+      "kind": "line",
+      "html": "Evermore unready he.",
+      "indent": 3
+    },
+    {
+      "id": "p122",
+      "kind": "speaker",
+      "html": "FAUST"
+    },
+    {
+      "id": "p123",
+      "kind": "line",
+      "html": "Have done! This is for thee no place.",
+      "indent": 3
+    },
+    {
+      "id": "p124",
+      "kind": "line",
+      "html": "Nor me to listen to such trash befits.",
+      "indent": 3
+    },
+    {
+      "id": "p125",
+      "kind": "line",
+      "html": "Away! That litany so vile, so base,",
+      "indent": 3
+    },
+    {
+      "id": "p126",
+      "kind": "line",
+      "html": "Might rob the very sagest of his wits.",
+      "indent": 3
+    },
+    {
+      "id": "p127",
+      "kind": "speaker",
+      "html": "CARE"
+    },
+    {
+      "id": "p128",
+      "kind": "line",
+      "html": "Shall he go? Or shall he come?",
+      "indent": 3
+    },
+    {
+      "id": "p129",
+      "kind": "line",
+      "html": "Doubt doth his resolve benumb;",
+      "indent": 3
+    },
+    {
+      "id": "p130",
+      "kind": "line",
+      "html": "On a beaten road, and straight,",
+      "indent": 3
+    },
+    {
+      "id": "p131",
+      "kind": "line",
+      "html": "He will pause and hesitate;",
+      "indent": 3
+    },
+    {
+      "id": "p132",
+      "kind": "line",
+      "html": "Lose himself more deeply, view",
+      "indent": 3
+    },
+    {
+      "id": "p133",
+      "kind": "line",
+      "html": "All things more and more askew.",
+      "indent": 3
+    },
+    {
+      "id": "p134",
+      "kind": "line",
+      "html": "Burden to himself and others,",
+      "indent": 3
+    },
+    {
+      "id": "p135",
+      "kind": "line",
+      "html": "Breath he breathes, yet breathing smothers,",
+      "indent": 3
+    },
+    {
+      "id": "p136",
+      "kind": "line",
+      "html": "Lifeless, though of living kind,",
+      "indent": 3
+    },
+    {
+      "id": "p137",
+      "kind": "line",
+      "html": "Not despairing, not resigned.",
+      "indent": 3
+    },
+    {
+      "id": "p138",
+      "kind": "line",
+      "html": "Such an all-adrift career,—",
+      "indent": 3
+    },
+    {
+      "id": "p139",
+      "kind": "line",
+      "html": "Sad dejection, helpless fear,",
+      "indent": 3
+    },
+    {
+      "id": "p140",
+      "kind": "line",
+      "html": "Now exulting, now depressed,",
+      "indent": 3
+    },
+    {
+      "id": "p141",
+      "kind": "line",
+      "html": "Poor enjoyment, broken rest,—",
+      "indent": 3
+    },
+    {
+      "id": "p142",
+      "kind": "line",
+      "html": "Chains him to the spot that bears him,",
+      "indent": 3
+    },
+    {
+      "id": "p143",
+      "kind": "line",
+      "html": "And in time for hell prepares him.",
+      "indent": 3
+    },
+    {
+      "id": "p144",
+      "kind": "speaker",
+      "html": "FAUST"
+    },
+    {
+      "id": "p145",
+      "kind": "line",
+      "html": "O phantoms evil-starred! 'Tis thus you hurt"
+    },
+    {
+      "id": "p146",
+      "kind": "line",
+      "html": "Man, whensoe'er ye hold him in your fangs;"
+    },
+    {
+      "id": "p147",
+      "kind": "line",
+      "html": "Even days that might be happy ye pervert"
+    },
+    {
+      "id": "p148",
+      "kind": "line",
+      "html": "Into a tangle of avoidless pangs."
+    },
+    {
+      "id": "p149",
+      "kind": "line",
+      "html": "'Tis hard, I know, from demons to get free;"
+    },
+    {
+      "id": "p150",
+      "kind": "line",
+      "html": "The strong leash spirits weave few hands may sever;"
+    },
+    {
+      "id": "p151",
+      "kind": "line",
+      "html": "Yet, mighty and insidious though it be,"
+    },
+    {
+      "id": "p152",
+      "kind": "line",
+      "html": "Thy power, O care, I will acknowledge never."
+    },
+    {
+      "id": "p153",
+      "kind": "speaker",
+      "html": "CARE"
+    },
+    {
+      "id": "p154",
+      "kind": "line",
+      "html": "Then feel it now! I leave behind"
+    },
+    {
+      "id": "p155",
+      "kind": "line",
+      "html": "My curse on you, as swift away I wend."
+    },
+    {
+      "id": "p156",
+      "kind": "line",
+      "html": "Through their whole lives the race of man is blind;"
+    },
+    {
+      "id": "p157",
+      "kind": "line",
+      "html": "You, Faust, be blind, now your life nears its end!"
+    },
+    {
+      "id": "p158",
+      "kind": "stage",
+      "html": "She breathes upon him."
+    },
+    {
+      "id": "p159",
+      "kind": "speaker",
+      "html": "FAUST"
+    },
+    {
+      "id": "p160",
+      "kind": "aside",
+      "html": "(blinded)."
+    },
+    {
+      "id": "p161",
+      "kind": "line",
+      "html": "Night seems to close in deeper—deepening still;"
+    },
+    {
+      "id": "p162",
+      "kind": "line",
+      "html": "But all within is radiantly bright;"
+    },
+    {
+      "id": "p163",
+      "kind": "line",
+      "html": "What I have thought I hasten to fulfil;"
+    },
+    {
+      "id": "p164",
+      "kind": "line",
+      "html": "The master's bidding, that alone has might."
+    },
+    {
+      "id": "p165",
+      "kind": "line",
+      "html": "Up, vassals, from your lairs! Give me to scan"
+    },
+    {
+      "id": "p166",
+      "kind": "line",
+      "html": "The glad fulfilment of my daring plan."
+    },
+    {
+      "id": "p167",
+      "kind": "line",
+      "html": "Up! to your tools! Ply shovel, pick, and spade!"
+    },
+    {
+      "id": "p168",
+      "kind": "line",
+      "html": "Straight must the work be done, so long delayed."
+    },
+    {
+      "id": "p169",
+      "kind": "line",
+      "html": "Stern discipline, and toil intense,"
+    },
+    {
+      "id": "p170",
+      "kind": "line",
+      "html": "Shall have the amplest recompense."
+    },
+    {
+      "id": "p171",
+      "kind": "line",
+      "html": "One mind to guide a thousand hands,"
+    },
+    {
+      "id": "p172",
+      "kind": "line",
+      "html": "And perfected the work, my noblest, stands!"
+    }
+  ]
+}

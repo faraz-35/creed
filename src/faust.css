@@ -1,0 +1,108 @@
+/* The play keeps the reader's paper and night palettes. */
+.home[data-book="faust"] .home-title {
+  font-size: clamp(74px, 12vw, 106px);
+  letter-spacing: .035em;
+  font-weight: 460;
+}
+.home[data-book="faust"] .home-author { margin-bottom: 28px; }
+.faust-acts {
+  border-block: 1px solid var(--hairline);
+  padding: 14px 0;
+  margin: 0 auto 28px;
+}
+.faust-acts > div {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: center;
+  gap: 4px 18px;
+}
+.faust-acts h2 {
+  font: 600 11px system-ui, sans-serif;
+  letter-spacing: .14em;
+  text-transform: uppercase;
+  color: var(--accent);
+}
+.faust-acts a { padding: 8px 0; font-size: 16px; }
+.faust-acts a:hover { color: var(--accent); }
+.reader[data-book="faust"] .chapter-head {
+  text-align: center;
+  margin-bottom: 38px;
+}
+.reader[data-book="faust"] .chapter-title { text-wrap: balance; font-weight: 470; }
+.reader[data-book="faust"] .chapter-col { max-width: 62ch; }
+.faust-script { margin-inline: auto; }
+.faust-script p[data-pid] {
+  text-indent: 0;
+  text-align: left;
+  -webkit-hyphens: none;
+  hyphens: none;
+  margin: 0;
+  line-height: 1.54;
+}
+.faust-script p.line {
+  padding-inline-start: 1.35em;
+  text-indent: -1.35em;
+}
+.faust-script p.stanza, .faust-script p.prose { margin-top: .9em; }
+.faust-script p.speaker {
+  margin: 2em 0 .6em;
+  text-align: center;
+  letter-spacing: .13em;
+  color: var(--accent);
+  font: 580 14px/1.55 "Source Serif 4", Georgia, serif;
+  font-variation-settings: "opsz" 20;
+}
+.faust-script p.stage, .faust-script p.aside {
+  font-size: 17px;
+  font-style: italic;
+  color: color-mix(in srgb, var(--text) 45%, var(--text-dim));
+  text-align: center;
+  text-wrap: pretty;
+  max-width: 43ch;
+  margin: 1.1em auto;
+}
+.faust-script p.aside { margin: -.4em auto .75em; }
+.faust-script p.stage + p.stage { margin-top: -.7em; }
+.faust-script p:first-child { margin-top: 0; }
+.faust-script :is(.vw-pop, .ann-pop) {
+  font: 400 14px/1.45 system-ui, sans-serif;
+  letter-spacing: normal;
+  text-indent: 0;
+}
+.faust-ornament {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  width: 112px;
+  margin: 42px auto 0;
+  font-size: 13px;
+  color: var(--accent);
+}
+.faust-ornament::before, .faust-ornament::after {
+  content: "";
+  height: 1px;
+  flex: 1;
+  background: currentColor;
+  opacity: .5;
+}
+@media (max-width: 900px) {
+  .faust-script :is(.ann-pop, .vw-pop) {
+    position: fixed;
+    inset: auto 0 18px;
+    margin: auto;
+    width: min(400px, 90vw);
+    max-width: none;
+    max-height: 42vh;
+    overflow-y: auto;
+    transform: none;
+  }
+}
+@media (max-width: 540px) {
+  .faust-acts h2 { flex-basis: 100%; }
+  .faust-acts > div + div { margin-top: 12px; }
+  .faust-acts > div { column-gap: 13px; }
+  .faust-acts a { font-size: 15px; }
+  .faust-script p.speaker { font-size: 13px; }
+  .faust-script p.stage, .faust-script p.aside { font-size: 16px; }
+}

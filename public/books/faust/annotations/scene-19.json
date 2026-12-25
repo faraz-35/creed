@@ -1,0 +1,67 @@
+{
+  "chapter": "scene-19.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "anchor": "p3",
+      "quote": "Henry",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The English form of Heinrich, Faust’s given name. Margaret speaks to the person she knows in private."
+    },
+    {
+      "id": "n02",
+      "anchor": "p7",
+      "quote": "religion",
+      "placement": "page",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "This is the famous Gretchenfrage, or “Gretchen question.” In German the expression now means a direct question that forces someone to reveal a basic commitment.\n\nGretchen is a familiar form of Margarete. The expression takes its name from this conversation in Martha’s garden. The German opening asks, quite conversationally, how things stand with him where religion is concerned.\n\nMargaret has evidence she can name, including his absence from confession. Henry answers with an account of feelings that could go by many different names. The difficulty for her is knowing what that answer means for a life together.",
+      "title": "What Margaret asks Henry"
+    },
+    {
+      "id": "n03",
+      "anchor": "p25",
+      "quote": "shrift",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Confession to a priest and the absolution that follows. Margaret asks about concrete religious practices."
+    },
+    {
+      "id": "n04",
+      "anchor": "p62",
+      "quote": "sound and smoke",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Faust thinks a name can obscure an experience as smoke obscures light. Margaret wants to know whether the two of them actually share a faith."
+    },
+    {
+      "id": "n05",
+      "anchor": "p139",
+      "quote": "Three drops",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The small, exact dose makes a stranger’s assurance about a sleeping draught sound safe enough to trust."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Lyceum Edition · English text on Wikisource",
+      "url": "https://en.wikisource.org/wiki/The_Works_of_J._W._von_Goethe/Volume_7/Faust,_Part_I/Act_III,_Scene_IX"
+    },
+    {
+      "label": "Goethe · German text",
+      "url": "https://www.gutenberg.org/ebooks/2229"
+    }
+  ]
+}

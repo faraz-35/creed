@@ -1,0 +1,66 @@
+{
+  "chapter": "scene-13.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "anchor": "p4",
+      "quote": "scurvily",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Shabbily or dishonourably. Martha is complaining about how her absent husband has treated her."
+    },
+    {
+      "id": "n02",
+      "anchor": "p103",
+      "quote": "Padua",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A city in northern Italy. Placing a supposed grave far away makes the story convenient and hard for Martha to check."
+    },
+    {
+      "id": "n03",
+      "anchor": "p111",
+      "quote": "masses",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Services offered for the soul of the dead. The number gives Martha a new financial burden along with the news of her supposed widowhood."
+    },
+    {
+      "id": "n04",
+      "anchor": "p11",
+      "quote": "certificate",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Without evidence of her husband’s death Martha cannot safely regard herself as free to marry again."
+    },
+    {
+      "id": "n05",
+      "anchor": "p251",
+      "quote": "One witness",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A second witness would lend the report legal weight. The need for corroboration gives Mephistopheles a reason to bring Faust to Martha’s garden."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Lyceum Edition · English text on Wikisource",
+      "url": "https://en.wikisource.org/wiki/The_Works_of_J._W._von_Goethe/Volume_7/Faust,_Part_I/Act_III,_Scene_III"
+    },
+    {
+      "label": "Goethe · German text",
+      "url": "https://www.gutenberg.org/ebooks/2229"
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "chapter": "scene-11.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "anchor": "p3",
+      "quote": "braiding",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Margaret first appears here in the middle of a private household routine. The room becomes a picture of her life for the men who enter it."
+    },
+    {
+      "id": "n02",
+      "anchor": "p123",
+      "quote": "Thule",
+      "placement": "page",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The farthest inhabited place in ancient accounts of the north. A king in Thule belongs to the remote world of a ballad.\n\nThe song gives the king two ways of disposing of his possessions. His lands and treasure can go to his heirs. The cup carries a particular person’s parting gesture, repeated every time he raises it to his lips.\n\nAt the end of the ballad the king watches the cup sink. The song ends with the simple physical fact that he will never drink again.",
+      "title": "The king’s last drink"
+    },
+    {
+      "id": "n03",
+      "anchor": "p125",
+      "quote": "cup",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The king keeps the cup given by his dying beloved out of the inheritance he distributes. For him the gift cannot pass to another owner with his gold."
+    },
+    {
+      "id": "n04",
+      "anchor": "p170",
+      "quote": "wive",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "To marry or take a wife. The rhyme links the pursuit of wealth to the marriage market."
+    },
+    {
+      "id": "n05",
+      "anchor": "p171",
+      "quote": "gold rules",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The song has just described a treasure beyond price. Margaret now considers what money can do for the prospects of a poor young woman."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Lyceum Edition · English text on Wikisource",
+      "url": "https://en.wikisource.org/wiki/The_Works_of_J._W._von_Goethe/Volume_7/Faust,_Part_I/Act_III,_Scene_I"
+    },
+    {
+      "label": "Goethe · German text",
+      "url": "https://www.gutenberg.org/ebooks/2229"
+    }
+  ]
+}

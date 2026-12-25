@@ -1,0 +1,127 @@
+{
+  "chapter": "scene-04.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "anchor": "p4",
+      "quote": "leech",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "An old word for a physician. The lawyer and physician stand for university studies in law and medicine."
+    },
+    {
+      "id": "n02",
+      "anchor": "p9",
+      "quote": "magister",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Latin for “master,” a university degree that qualified its holder to teach. Faust is weary of the distance between his titles and what he knows."
+    },
+    {
+      "id": "n03",
+      "anchor": "p74",
+      "quote": "Nostradamus",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Michel de Nostredame, a sixteenth-century French physician and astrologer, became famous for verse prophecies. The play imagines him as the author of a book of magical signs."
+    },
+    {
+      "id": "n04",
+      "anchor": "p86",
+      "quote": "Macrocosm",
+      "placement": "page",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The great world, the universe as an ordered whole. Renaissance thinkers paired it with the microcosm, the little world of the human being.\n\nThe correspondence was sometimes drawn as a human figure enclosed in the circles of the heavens. A reader could trace connections between parts of the body and forces at work in the stars.\n\nFor a moment Faust can see every part of nature acting on every other. He is thrilled until he remembers where he stands, outside the picture looking in.",
+      "title": "The world in a sign"
+    },
+    {
+      "id": "n05",
+      "anchor": "p119",
+      "quote": "Earth Spirit",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Faust turns from a diagram of the whole cosmos to a power he hopes is nearer to his own scale. He wants an encounter with the living activity of nature."
+    },
+    {
+      "id": "n06",
+      "anchor": "p183",
+      "quote": "loom",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Time is a loom and the events of life are its moving threads. The woven fabric is what human beings can see of a divine presence."
+    },
+    {
+      "id": "n07",
+      "anchor": "p184",
+      "quote": "vesture",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Clothing or a garment. The Earth Spirit pictures visible nature as the robe worn by God."
+    },
+    {
+      "id": "n08",
+      "anchor": "p204",
+      "quote": "Wagner",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Faust’s scholarly assistant. He hears the encounter through a wall and supplies an explanation from his own world of study and performance."
+    },
+    {
+      "id": "n09",
+      "anchor": "p450",
+      "quote": "goblet",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A large drinking cup. The direction matters because the bells interrupt an action already under way."
+    },
+    {
+      "id": "n10",
+      "anchor": "p300",
+      "quote": "Easter-day",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The Christian festival of the resurrection of Jesus. The night of solitary study is also the night before a communal celebration of renewed life."
+    },
+    {
+      "id": "n11",
+      "anchor": "p503",
+      "quote": "lack the faith",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Faust distinguishes what he believes from what the sound of the service still has the power to make him feel."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Lyceum Edition · English text on Wikisource",
+      "url": "https://en.wikisource.org/wiki/The_Works_of_J._W._von_Goethe/Volume_7/Faust,_Part_I/Act_I,_Scene_I"
+    },
+    {
+      "label": "Goethe · German text",
+      "url": "https://www.gutenberg.org/ebooks/2229"
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "chapter": "scene-36.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "anchor": "p31",
+      "quote": "pelisse",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A long outer garment, often lined with fur. The moths make the passage of time visible when the old academic gown comes down."
+    },
+    {
+      "id": "n02",
+      "anchor": "p64",
+      "quote": "FAMULUS",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Latin for an attendant. In a scholar’s household this was an assistant of the kind Wagner once was to Faust."
+    },
+    {
+      "id": "n03",
+      "anchor": "p153",
+      "quote": "BACCALAUREUS",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A university bachelor. The nervous prospective student who once took advice from Mephistopheles in this room has returned with a degree."
+    },
+    {
+      "id": "n04",
+      "anchor": "p283",
+      "quote": "The world was not",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A boastful version of philosophical idealism. The graduate takes the dependence of experience on a perceiving self to mean that he personally created the universe."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Lyceum Edition · English text on Wikisource",
+      "url": "https://en.wikisource.org/wiki/The_Works_of_J._W._von_Goethe/Volume_7/Faust,_Part_II/Act_II,_Scene_I"
+    },
+    {
+      "label": "Goethe · German text",
+      "url": "https://www.gutenberg.org/ebooks/2230"
+    }
+  ]
+}

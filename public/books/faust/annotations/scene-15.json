@@ -1,0 +1,56 @@
+{
+  "chapter": "scene-15.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "anchor": "p17",
+      "quote": "niggardly",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Reluctant to spend even when money is available."
+    },
+    {
+      "id": "n02",
+      "anchor": "p77",
+      "quote": "little sister",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Margaret has already done much of the work of a mother. Her account of the child explains why her hands and her daily schedule matter to her."
+    },
+    {
+      "id": "n03",
+      "anchor": "p175",
+      "quote": "star-flower",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A flower with petals radiating from a centre. Each petal removed changes the answer to a question about love."
+    },
+    {
+      "id": "n04",
+      "anchor": "p188",
+      "quote": "He loves me",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The game leaves the declaration to chance. Faust can take up the answer Margaret has already spoken without making the first declaration himself."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Lyceum Edition · English text on Wikisource",
+      "url": "https://en.wikisource.org/wiki/The_Works_of_J._W._von_Goethe/Volume_7/Faust,_Part_I/Act_III,_Scene_V"
+    },
+    {
+      "label": "Goethe · German text",
+      "url": "https://www.gutenberg.org/ebooks/2229"
+    }
+  ]
+}

@@ -1,0 +1,481 @@
+{
+  "book": {
+    "title": "Faust",
+    "author": "Johann Wolfgang von Goethe",
+    "translator": "Sir Theodore Martin",
+    "source": "Lyceum Edition · Volumes VII and VIII · Wikisource",
+    "edition_label": "A tragedy · Part I (1808) and Part II (1832)"
+  },
+  "parts": [
+    {
+      "n": 1,
+      "roman": "I",
+      "books": [
+        {
+          "roman": "",
+          "title": "Overture",
+          "chapters": [
+            {
+              "file": "scene-01.json",
+              "n": 1,
+              "roman": "",
+              "title": "Dedication",
+              "order": 1
+            },
+            {
+              "file": "scene-02.json",
+              "n": 2,
+              "roman": "",
+              "title": "Prelude at the Theatre",
+              "order": 2
+            },
+            {
+              "file": "scene-03.json",
+              "n": 3,
+              "roman": "",
+              "title": "Prologue in Heaven",
+              "order": 3
+            }
+          ]
+        },
+        {
+          "roman": "",
+          "title": "Act I",
+          "chapters": [
+            {
+              "file": "scene-04.json",
+              "n": 4,
+              "roman": "",
+              "title": "Night",
+              "order": 4
+            },
+            {
+              "file": "scene-05.json",
+              "n": 5,
+              "roman": "",
+              "title": "Before the Town Gate",
+              "order": 5
+            },
+            {
+              "file": "scene-06.json",
+              "n": 6,
+              "roman": "",
+              "title": "Faust’s Study",
+              "order": 6
+            }
+          ]
+        },
+        {
+          "roman": "",
+          "title": "Act II",
+          "chapters": [
+            {
+              "file": "scene-07.json",
+              "n": 7,
+              "roman": "",
+              "title": "Faust’s Study",
+              "order": 7
+            },
+            {
+              "file": "scene-08.json",
+              "n": 8,
+              "roman": "",
+              "title": "Auerbach’s Cellar at Leipzig",
+              "order": 8
+            },
+            {
+              "file": "scene-09.json",
+              "n": 9,
+              "roman": "",
+              "title": "Witches’ Kitchen",
+              "order": 9
+            },
+            {
+              "file": "scene-10.json",
+              "n": 10,
+              "roman": "",
+              "title": "Street",
+              "order": 10
+            }
+          ]
+        },
+        {
+          "roman": "",
+          "title": "Act III",
+          "chapters": [
+            {
+              "file": "scene-11.json",
+              "n": 11,
+              "roman": "",
+              "title": "Evening",
+              "order": 11
+            },
+            {
+              "file": "scene-12.json",
+              "n": 12,
+              "roman": "",
+              "title": "Public Promenade",
+              "order": 12
+            },
+            {
+              "file": "scene-13.json",
+              "n": 13,
+              "roman": "",
+              "title": "The Neighbours’ House",
+              "order": 13
+            },
+            {
+              "file": "scene-14.json",
+              "n": 14,
+              "roman": "",
+              "title": "Street",
+              "order": 14
+            },
+            {
+              "file": "scene-15.json",
+              "n": 15,
+              "roman": "",
+              "title": "Garden",
+              "order": 15
+            },
+            {
+              "file": "scene-16.json",
+              "n": 16,
+              "roman": "",
+              "title": "A Summer-house",
+              "order": 16
+            },
+            {
+              "file": "scene-17.json",
+              "n": 17,
+              "roman": "",
+              "title": "Forest and Cavern",
+              "order": 17
+            },
+            {
+              "file": "scene-18.json",
+              "n": 18,
+              "roman": "",
+              "title": "Margaret’s Room",
+              "order": 18
+            },
+            {
+              "file": "scene-19.json",
+              "n": 19,
+              "roman": "",
+              "title": "Martha’s Garden",
+              "order": 19
+            }
+          ]
+        },
+        {
+          "roman": "",
+          "title": "Act IV",
+          "chapters": [
+            {
+              "file": "scene-20.json",
+              "n": 20,
+              "roman": "",
+              "title": "At the Well",
+              "order": 20
+            },
+            {
+              "file": "scene-21.json",
+              "n": 21,
+              "roman": "",
+              "title": "Zwinger",
+              "order": 21
+            },
+            {
+              "file": "scene-22.json",
+              "n": 22,
+              "roman": "",
+              "title": "Night",
+              "order": 22
+            },
+            {
+              "file": "scene-23.json",
+              "n": 23,
+              "roman": "",
+              "title": "Cathedral",
+              "order": 23
+            },
+            {
+              "file": "scene-24.json",
+              "n": 24,
+              "roman": "",
+              "title": "Walpurgis Night",
+              "order": 24
+            },
+            {
+              "file": "scene-25.json",
+              "n": 25,
+              "roman": "",
+              "title": "Walpurgis Night’s Dream",
+              "order": 25
+            }
+          ]
+        },
+        {
+          "roman": "",
+          "title": "Act V",
+          "chapters": [
+            {
+              "file": "scene-26.json",
+              "n": 26,
+              "roman": "",
+              "title": "A Gloomy Day. Open Country",
+              "order": 26
+            },
+            {
+              "file": "scene-27.json",
+              "n": 27,
+              "roman": "",
+              "title": "Night. Open Country",
+              "order": 27
+            },
+            {
+              "file": "scene-28.json",
+              "n": 28,
+              "roman": "",
+              "title": "A Dungeon",
+              "order": 28
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "roman": "II",
+      "books": [
+        {
+          "roman": "",
+          "title": "Act I",
+          "chapters": [
+            {
+              "file": "scene-29.json",
+              "n": 29,
+              "roman": "",
+              "title": "A Beautiful Landscape",
+              "order": 29
+            },
+            {
+              "file": "scene-30.json",
+              "n": 30,
+              "roman": "",
+              "title": "Imperial Palace. Throne-room",
+              "order": 30
+            },
+            {
+              "file": "scene-31.json",
+              "n": 31,
+              "roman": "",
+              "title": "Spacious Hall, Adjoining Rooms Prepared for a Masquerade",
+              "order": 31
+            },
+            {
+              "file": "scene-32.json",
+              "n": 32,
+              "roman": "",
+              "title": "Pleasure-garden. Morning Sun",
+              "order": 32
+            },
+            {
+              "file": "scene-33.json",
+              "n": 33,
+              "roman": "",
+              "title": "A Dark Gallery",
+              "order": 33
+            },
+            {
+              "file": "scene-34.json",
+              "n": 34,
+              "roman": "",
+              "title": "A Hall Brilliantly Illuminated",
+              "order": 34
+            },
+            {
+              "file": "scene-35.json",
+              "n": 35,
+              "roman": "",
+              "title": "Baronial Hall Dimly Illuminated",
+              "order": 35
+            }
+          ]
+        },
+        {
+          "roman": "",
+          "title": "Act II",
+          "chapters": [
+            {
+              "file": "scene-36.json",
+              "n": 36,
+              "roman": "",
+              "title": "A High-Vaulted, Narrow Gothic Chamber",
+              "order": 36
+            },
+            {
+              "file": "scene-37.json",
+              "n": 37,
+              "roman": "",
+              "title": "Laboratory, after the Fashion of the Middle Ages",
+              "order": 37
+            },
+            {
+              "file": "scene-38.json",
+              "n": 38,
+              "roman": "",
+              "title": "Classical Walpurgis Night · Pharsalian Fields",
+              "order": 38
+            },
+            {
+              "file": "scene-39.json",
+              "n": 39,
+              "roman": "",
+              "title": "On the Upper Peneios",
+              "order": 39
+            },
+            {
+              "file": "scene-40.json",
+              "n": 40,
+              "roman": "",
+              "title": "On the Lower Peneios",
+              "order": 40
+            },
+            {
+              "file": "scene-41.json",
+              "n": 41,
+              "roman": "",
+              "title": "On the Upper Peneios as before",
+              "order": 41
+            },
+            {
+              "file": "scene-42.json",
+              "n": 42,
+              "roman": "",
+              "title": "Rocky Bays of the Ægean Sea",
+              "order": 42
+            }
+          ]
+        },
+        {
+          "roman": "",
+          "title": "Act III",
+          "chapters": [
+            {
+              "file": "scene-43.json",
+              "n": 43,
+              "roman": "",
+              "title": "The Palace of Menelaus at Sparta",
+              "order": 43
+            },
+            {
+              "file": "scene-44.json",
+              "n": 44,
+              "roman": "",
+              "title": "The Castle Courtyard",
+              "order": 44
+            },
+            {
+              "file": "scene-45.json",
+              "n": 45,
+              "roman": "",
+              "title": "Arcadia",
+              "order": 45
+            }
+          ]
+        },
+        {
+          "roman": "",
+          "title": "Act IV",
+          "chapters": [
+            {
+              "file": "scene-46.json",
+              "n": 46,
+              "roman": "",
+              "title": "A High Mountain Region",
+              "order": 46
+            },
+            {
+              "file": "scene-47.json",
+              "n": 47,
+              "roman": "",
+              "title": "On the Spur of the Mountain",
+              "order": 47
+            },
+            {
+              "file": "scene-48.json",
+              "n": 48,
+              "roman": "",
+              "title": "The Rival Emperor’s Tent",
+              "order": 48
+            }
+          ]
+        },
+        {
+          "roman": "",
+          "title": "Act V",
+          "chapters": [
+            {
+              "file": "scene-49.json",
+              "n": 49,
+              "roman": "",
+              "title": "Open country",
+              "order": 49
+            },
+            {
+              "file": "scene-50.json",
+              "n": 50,
+              "roman": "",
+              "title": "In the Little Garden",
+              "order": 50
+            },
+            {
+              "file": "scene-51.json",
+              "n": 51,
+              "roman": "",
+              "title": "Palace",
+              "order": 51
+            },
+            {
+              "file": "scene-52.json",
+              "n": 52,
+              "roman": "",
+              "title": "Deep Night",
+              "order": 52
+            },
+            {
+              "file": "scene-53.json",
+              "n": 53,
+              "roman": "",
+              "title": "The Four Gray Women",
+              "order": 53
+            },
+            {
+              "file": "scene-54.json",
+              "n": 54,
+              "roman": "",
+              "title": "Great Forecourt of the Palace",
+              "order": 54
+            },
+            {
+              "file": "scene-55.json",
+              "n": 55,
+              "roman": "",
+              "title": "Burial",
+              "order": 55
+            },
+            {
+              "file": "scene-56.json",
+              "n": 56,
+              "roman": "",
+              "title": "Mountain Defiles, Forest, Rock, Wilderness",
+              "order": 56
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

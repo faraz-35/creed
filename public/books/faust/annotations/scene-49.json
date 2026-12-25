@@ -1,0 +1,57 @@
+{
+  "chapter": "scene-49.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "anchor": "p1",
+      "quote": "WANDERER",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The stranger returns to thank the people who saved him from a wreck. He remembers the house by its position in relation to the sea."
+    },
+    {
+      "id": "n02",
+      "anchor": "p18",
+      "quote": "BAUCIS",
+      "placement": "page",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "In Book VIII of Ovid’s Metamorphoses the elderly Baucis and Philemon welcome two strangers into their poor cottage. The visitors turn out to be Jupiter and Mercury.\n\nOvid’s travellers have already tried a thousand doors. The old couple offer what they have, right down to propping up a wobbly table with a potsherd. When a flood covers the neighbourhood, the hospitable cottage survives as a temple.\n\nGoethe’s visitor is a mortal who remembers a rescue. Here too the house stands above a landscape transformed by water, though this time land has taken the place of sea.",
+      "title": "The house that opened its doors"
+    },
+    {
+      "id": "n03",
+      "anchor": "p35",
+      "quote": "bell",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The sound once told a shipwrecked man where to find help. It marks the place by ear even after the coastline has changed."
+    },
+    {
+      "id": "n04",
+      "anchor": "p33",
+      "quote": "main",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The open sea. The wanderer remembers Philemon going into the water to recover his belongings."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Lyceum Edition · English text on Wikisource",
+      "url": "https://en.wikisource.org/wiki/The_Works_of_J._W._von_Goethe/Volume_8/Faust,_Part_II/Act_V,_Scene_I"
+    },
+    {
+      "label": "Goethe · German text",
+      "url": "https://www.gutenberg.org/ebooks/2230"
+    }
+  ]
+}

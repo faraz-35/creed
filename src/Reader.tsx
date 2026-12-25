@@ -8,6 +8,7 @@ import type {
 import { typeLabel, VOICE_LABEL } from "./types";
 import { loadProgress, saveProgress } from "./App";
 import Narration from "./Narration";
+import { FaustText } from "./Faust";
 
 const CONFIDENCE_GLYPH: Record<string, string> = {
   certain: "●",
@@ -309,7 +310,9 @@ export default function Reader({
           <header className="chapter-head">
             {doc.book_title !== doc.title && (
               <div className="book-label">
-                {multiPart && `Part ${doc.part} · `}
+                {multiPart && (book === "faust"
+                  ? `Part ${doc.part === 1 ? "I" : "II"} · `
+                  : `Part ${doc.part} · `)}
                 {doc.book_roman && doc.book_roman + ". "}
                 {doc.book_title}
               </div>
@@ -347,7 +350,7 @@ export default function Reader({
             <Narration file={file} paragraphs={doc.paragraphs} reader={bodyRef} clean={clean} />
           )}
           <div className={"chapter-body" + (clean ? " clean" : "") + (verse ? " verse" : "")}>
-            {body.map((p, i) => {
+            {book === "faust" ? <FaustText paragraphs={body} /> : body.map((p, i) => {
               const notes = byAnchor.get(p.id) ?? [];
               const before = notes.filter((a) => a.placement === "before");
               const after = notes.filter((a) => a.placement === "after");

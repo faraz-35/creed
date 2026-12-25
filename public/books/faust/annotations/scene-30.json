@@ -1,0 +1,76 @@
+{
+  "chapter": "scene-30.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "anchor": "p1",
+      "quote": "Privy Council",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The small group entitled to advise the ruler in private. Each officer speaks for a different part of the state."
+    },
+    {
+      "id": "n02",
+      "anchor": "p9",
+      "quote": "fool",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The court jester has permission to make jokes at the expense of people who could punish anyone else for speaking so plainly."
+    },
+    {
+      "id": "n03",
+      "anchor": "p122",
+      "quote": "TREASURER",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The official responsible for the sovereign’s finances. His immediate difficulty is finding cash to pay what the court already owes."
+    },
+    {
+      "id": "n04",
+      "anchor": "p197",
+      "quote": "Gold",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Mephistopheles counts treasure that might lie under the ground among the Emperor’s available assets. The claim depends on the ruler owning what is buried in his territory."
+    },
+    {
+      "id": "n05",
+      "anchor": "p311",
+      "quote": "fiddler",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Martin’s note records a German joke that a stumble marks the grave of a musician. Mephistopheles gives the same bodily sensation a more profitable explanation."
+    },
+    {
+      "id": "n06",
+      "anchor": "p4",
+      "quote": "Astrologer",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A court astrologer interpreted the positions of heavenly bodies as signs of earthly events. Watch who supplies this expert with his information."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Lyceum Edition · English text on Wikisource",
+      "url": "https://en.wikisource.org/wiki/The_Works_of_J._W._von_Goethe/Volume_7/Faust,_Part_II/Act_I,_Scene_II"
+    },
+    {
+      "label": "Goethe · German text",
+      "url": "https://www.gutenberg.org/ebooks/2230"
+    }
+  ]
+}

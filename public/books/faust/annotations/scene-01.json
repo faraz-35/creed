@@ -1,0 +1,66 @@
+{
+  "chapter": "scene-01.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "anchor": "p1",
+      "quote": "dim forms",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The poet addresses the figures of a play he began in his youth. They return with the faces of the people who first heard him read it."
+    },
+    {
+      "id": "n02",
+      "anchor": "p27",
+      "quote": "Æolian harp",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "An instrument whose strings vibrate in the wind, named for Aeolus, keeper of the winds. The poet hears his song beginning again as if a breath from elsewhere had set it moving."
+    },
+    {
+      "id": "n03",
+      "anchor": "p21",
+      "quote": "numbers",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Verses. The older sense comes from counting the beats of a metrical line."
+    },
+    {
+      "id": "n04",
+      "anchor": "p23",
+      "quote": "of yore",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "In former times. The poet remembers a circle of listeners now scattered or dead."
+    },
+    {
+      "id": "n05",
+      "anchor": "p32",
+      "quote": "vanished",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The last two lines exchange the places of near and far. Remembering brings the lost company closer than the people actually present."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Lyceum Edition · English text on Wikisource",
+      "url": "https://en.wikisource.org/wiki/The_Works_of_J._W._von_Goethe/Volume_7/Faust,_Part_I/Dedication"
+    },
+    {
+      "label": "Goethe · German text",
+      "url": "https://www.gutenberg.org/ebooks/2229"
+    }
+  ]
+}

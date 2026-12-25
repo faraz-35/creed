@@ -1,3 +1,4 @@
+import { FaustActs } from "./Faust";
 import type { ChapterMeta, Manifest } from "./types";
 import { loadProgress } from "./App";
 
@@ -21,7 +22,7 @@ export default function Home({
   const unit = hasSections ? "section" : "chapter";
 
   return (
-    <div className="home">
+    <div className="home" data-book={book}>
       <div className="home-inner">
         {b.edition_label && <div className="overline">{b.edition_label}</div>}
         <h1 className="home-title">{b.title}</h1>
@@ -51,13 +52,14 @@ export default function Home({
               Begin reading
             </a>
           )}
-          {hasSections && groups.slice(1).map((group) => (
+          {book !== "faust" && hasSections && groups.slice(1).map((group) => (
             <a key={group.title} className="btn" href={`#/b/${book}/c/${group.chapters[0].file}`}>
               {group.roman || group.title}
             </a>
           ))}
         </div>
 
+        {book === "faust" && <FaustActs parts={manifest.parts} />}
         <div className="home-meta">
           {flat.length} {unit}s · {b.translator} · {b.source}
           <br />

@@ -1,0 +1,56 @@
+{
+  "chapter": "scene-46.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "anchor": "p2",
+      "quote": "cloud",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Faust has arrived on a piece of cloud. In the changing shapes he sees first the grandeur of a classical woman, then the much earlier image of a girl he loved."
+    },
+    {
+      "id": "n02",
+      "anchor": "p32",
+      "quote": "seven-league boot",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Fairy-tale footwear that covers seven leagues in a stride. The two boots have become so independent that they enter separately."
+    },
+    {
+      "id": "n03",
+      "anchor": "p191",
+      "quote": "level shore",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Faust sees the repeated advance and retreat of the tide as wasted effort. He proposes to make a lasting gain of land with embankments."
+    },
+    {
+      "id": "n04",
+      "anchor": "p353",
+      "quote": "BULLY",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The three companions’ names give a sequence of actions. Bully overpowers, Grab-Quick takes possession and Holdfast keeps what has been taken."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Lyceum Edition · English text on Wikisource",
+      "url": "https://en.wikisource.org/wiki/The_Works_of_J._W._von_Goethe/Volume_8/Faust,_Part_II/Act_IV,_Scene_I"
+    },
+    {
+      "label": "Goethe · German text",
+      "url": "https://www.gutenberg.org/ebooks/2230"
+    }
+  ]
+}

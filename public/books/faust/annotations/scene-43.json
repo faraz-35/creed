@@ -1,0 +1,77 @@
+{
+  "chapter": "scene-43.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "anchor": "p3",
+      "quote": "HELENA",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The Latin form of Helen. The scene gives her the entrance speech of a Greek tragic heroine, arriving at a palace whose doors conceal what awaits her."
+    },
+    {
+      "id": "n02",
+      "anchor": "p10",
+      "quote": "Menelaus",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "King of Sparta and Helen’s husband. His expedition with the other Greek kings to bring her back from Troy lasted ten years."
+    },
+    {
+      "id": "n03",
+      "anchor": "p2",
+      "quote": "Panthalis",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Leader of the chorus of captive Trojan women. They have crossed the sea with Helen from the city destroyed in the war."
+    },
+    {
+      "id": "n04",
+      "anchor": "p353",
+      "quote": "Choretides",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Individual women of the chorus. The numbered speakers step out of the group to trade insults one at a time."
+    },
+    {
+      "id": "n05",
+      "anchor": "p228",
+      "quote": "Phorkyas",
+      "placement": "page",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The singular of Phorkyads. At the end of the rocky scene Mephistopheles borrowed the profile of one of the sisters. The face now belongs to the keeper of a Greek household.\n\nThe three sisters shared one eye and one tooth. The bargain with the visitor let him reproduce the family likeness from the side. A theatrical mask is enough to carry that bargain into a different story.\n\nHelen recognizes a servant entrusted with her house. The audience has seen how the servant acquired her face. That difference matters when Phorkyas begins to explain what the king intends.",
+      "title": "A mask from the previous act"
+    },
+    {
+      "id": "n06",
+      "anchor": "p502",
+      "quote": "sacrifice",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Menelaus has specified the preparations for a sacrifice in detail. The omission that matters is the name of the victim."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Lyceum Edition · English text on Wikisource",
+      "url": "https://en.wikisource.org/wiki/The_Works_of_J._W._von_Goethe/Volume_8/Faust,_Part_II/Act_III"
+    },
+    {
+      "label": "Goethe · German text",
+      "url": "https://www.gutenberg.org/ebooks/2230"
+    }
+  ]
+}

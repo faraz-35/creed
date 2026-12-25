@@ -1,0 +1,46 @@
+{
+  "chapter": "scene-12.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "anchor": "p19",
+      "quote": "jewels",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Margaret’s mother has diverted the first gift to the Church. A second gift will need a place where the mother cannot see it."
+    },
+    {
+      "id": "n02",
+      "anchor": "p50",
+      "quote": "Church",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Mephistopheles turns the religious practice of offering valuables to the Church into a joke about an institution with an unusually good appetite."
+    },
+    {
+      "id": "n03",
+      "anchor": "p4",
+      "quote": "fell",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Fierce, cruel or destructive. Mephistopheles is cursing with all the resources of a lover in a rage."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Lyceum Edition · English text on Wikisource",
+      "url": "https://en.wikisource.org/wiki/The_Works_of_J._W._von_Goethe/Volume_7/Faust,_Part_I/Act_III,_Scene_II"
+    },
+    {
+      "label": "Goethe · German text",
+      "url": "https://www.gutenberg.org/ebooks/2229"
+    }
+  ]
+}

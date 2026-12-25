@@ -1,0 +1,46 @@
+{
+  "chapter": "scene-38.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "anchor": "p2",
+      "quote": "ERICHTHO",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The Thessalian witch of Book VI of Lucan’s Civil War, also called Pharsalia. She makes a dead soldier speak about the outcome of a Roman war."
+    },
+    {
+      "id": "n02",
+      "anchor": "p21",
+      "quote": "Cæsar",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Julius Caesar defeated Pompey at Pharsalus in Thessaly in 48 BCE. The field on which the spirits meet has already seen one struggle for mastery of the Roman world."
+    },
+    {
+      "id": "n03",
+      "anchor": "p89",
+      "quote": "soil",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The ground matters to Faust because it belongs to the world in which Helen lived. He asks where she is almost as soon as he wakes."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Lyceum Edition · English text on Wikisource",
+      "url": "https://en.wikisource.org/wiki/The_Works_of_J._W._von_Goethe/Volume_7/Faust,_Part_II/Act_II,_Scene_III"
+    },
+    {
+      "label": "Goethe · German text",
+      "url": "https://www.gutenberg.org/ebooks/2230"
+    }
+  ]
+}

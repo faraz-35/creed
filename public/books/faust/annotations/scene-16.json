@@ -1,0 +1,46 @@
+{
+  "chapter": "scene-16.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "anchor": "p1",
+      "quote": "crevice",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A narrow opening. The audience can see the pursuit as a game because it has watched Margaret arrange her own hiding place."
+    },
+    {
+      "id": "n02",
+      "anchor": "p13",
+      "quote": "knocks",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The knock breaks the lovers’ brief privacy. The two older companions are still managing the timing of this meeting."
+    },
+    {
+      "id": "n03",
+      "anchor": "p44",
+      "quote": "simple child",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Margaret understands the difference in education between herself and Faust. Her question concerns what he could find in a conversation so unequal."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Lyceum Edition · English text on Wikisource",
+      "url": "https://en.wikisource.org/wiki/The_Works_of_J._W._von_Goethe/Volume_7/Faust,_Part_I/Act_III,_Scene_VI"
+    },
+    {
+      "label": "Goethe · German text",
+      "url": "https://www.gutenberg.org/ebooks/2229"
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "chapter": "scene-09.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "anchor": "p1",
+      "quote": "caldron",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A large metal cooking pot. The witch’s workshop looks disconcertingly like a kitchen."
+    },
+    {
+      "id": "n02",
+      "anchor": "p16",
+      "quote": "natural recipe",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Mephistopheles offers a cheaper way to recover vigour through physical labour and plain living. Faust’s rejection explains why they need a witch."
+    },
+    {
+      "id": "n03",
+      "anchor": "p140",
+      "quote": "mirror",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The glass shows Faust an ideal of beauty before he meets a particular woman. It gives him an image to carry away as well as a drink."
+    },
+    {
+      "id": "n04",
+      "anchor": "p232",
+      "quote": "cloven foot",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A split hoof. In European folklore this often gives the devil away even when he dresses as a gentleman."
+    },
+    {
+      "id": "n05",
+      "anchor": "p322",
+      "quote": "From one make ten",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The witch delivers nonsense arithmetic with the authority of a learned demonstration. The listener is tempted to supply a secret meaning."
+    },
+    {
+      "id": "n06",
+      "anchor": "p321",
+      "quote": "ken",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "To know or understand. The witch is commanding close attention to a rule that cannot be made to add up."
+    },
+    {
+      "id": "n07",
+      "anchor": "p422",
+      "quote": "Helena",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Helen of Troy, the legendary beauty whose departure with Paris led to the Trojan War. The potion will lend her appearance to whoever Faust sees."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Lyceum Edition · English text on Wikisource",
+      "url": "https://en.wikisource.org/wiki/The_Works_of_J._W._von_Goethe/Volume_7/Faust,_Part_I/Act_II,_Scene_III"
+    },
+    {
+      "label": "Goethe · German text",
+      "url": "https://www.gutenberg.org/ebooks/2229"
+    }
+  ]
+}

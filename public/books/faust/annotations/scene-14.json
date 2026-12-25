@@ -1,0 +1,46 @@
+{
+  "chapter": "scene-14.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "anchor": "p26",
+      "quote": "Sancta simplicitas",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Latin for “holy simplicity!” An ironic exclamation at someone’s innocence or naïveté."
+    },
+    {
+      "id": "n02",
+      "anchor": "p33",
+      "quote": "false witness",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Faust objects to swearing to a death he did not see. Mephistopheles asks how much first-hand knowledge supported his confident lectures about the universe."
+    },
+    {
+      "id": "n03",
+      "anchor": "p56",
+      "quote": "eternal truth and love",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A promise of endless love is another statement about something Faust has no means of verifying. The devil makes courtship sound like testimony under oath."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Lyceum Edition · English text on Wikisource",
+      "url": "https://en.wikisource.org/wiki/The_Works_of_J._W._von_Goethe/Volume_7/Faust,_Part_I/Act_III,_Scene_IV"
+    },
+    {
+      "label": "Goethe · German text",
+      "url": "https://www.gutenberg.org/ebooks/2229"
+    }
+  ]
+}

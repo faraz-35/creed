@@ -1,0 +1,1618 @@
+{
+  "file": "scene-28.json",
+  "n": 28,
+  "roman": "",
+  "title": "A Dungeon",
+  "order": 28,
+  "part": 1,
+  "book_title": "Act V",
+  "book_roman": "",
+  "source": "https://en.wikisource.org/wiki/The_Works_of_J._W._von_Goethe/Volume_7/Faust,_Part_I/Act_V,_Scene_III",
+  "paragraphs": [
+    {
+      "id": "p1",
+      "kind": "stage",
+      "html": "Faust with a bundle of keys, before a small iron door."
+    },
+    {
+      "id": "p2",
+      "kind": "speaker",
+      "html": "FAUST"
+    },
+    {
+      "id": "p3",
+      "kind": "line",
+      "html": "I quake with a strange dread. The woe of all"
+    },
+    {
+      "id": "p4",
+      "kind": "line",
+      "html": "Mankind possesses me. This is her cell!"
+    },
+    {
+      "id": "p5",
+      "kind": "line",
+      "html": "Here does she lie behind this cold dank wall,"
+    },
+    {
+      "id": "p6",
+      "kind": "line",
+      "html": "And all her crime was having loved too well."
+    },
+    {
+      "id": "p7",
+      "kind": "line",
+      "html": "Why do I hang back thus? Is't fear"
+    },
+    {
+      "id": "p8",
+      "kind": "line",
+      "html": "To think how I again shall see her?"
+    },
+    {
+      "id": "p9",
+      "kind": "line",
+      "html": "Onward! Each moment's pause brings nearer her death-knell."
+    },
+    {
+      "id": "p10",
+      "kind": "stage",
+      "html": "Opening the lock. A voice is heard within singing."
+    },
+    {
+      "id": "p11",
+      "kind": "line",
+      "html": "My mother, the wanton,",
+      "indent": 5
+    },
+    {
+      "id": "p12",
+      "kind": "line",
+      "html": "She took my life.",
+      "indent": 5
+    },
+    {
+      "id": "p13",
+      "kind": "line",
+      "html": "My father, the rogue,",
+      "indent": 5
+    },
+    {
+      "id": "p14",
+      "kind": "line",
+      "html": "Ate me up with his knife!",
+      "indent": 5
+    },
+    {
+      "id": "p15",
+      "kind": "line",
+      "html": "My wee little sister,",
+      "indent": 5
+    },
+    {
+      "id": "p16",
+      "kind": "line",
+      "html": "She picked up my bones,",
+      "indent": 5
+    },
+    {
+      "id": "p17",
+      "kind": "line",
+      "html": "And laid them to cool",
+      "indent": 5
+    },
+    {
+      "id": "p18",
+      "kind": "line",
+      "html": "All under the stones.",
+      "indent": 5
+    },
+    {
+      "id": "p19",
+      "kind": "line",
+      "html": "Then I turned to a woodbird,",
+      "indent": 5
+    },
+    {
+      "id": "p20",
+      "kind": "line",
+      "html": "So bonnie to see!",
+      "indent": 5
+    },
+    {
+      "id": "p21",
+      "kind": "line",
+      "html": "Fly away, fly away",
+      "indent": 5
+    },
+    {
+      "id": "p22",
+      "kind": "line",
+      "html": "To the woodland with me!",
+      "indent": 5
+    },
+    {
+      "id": "p23",
+      "kind": "speaker",
+      "html": "FAUST"
+    },
+    {
+      "id": "p24",
+      "kind": "aside",
+      "html": "(opens the door)."
+    },
+    {
+      "id": "p25",
+      "kind": "line",
+      "html": "She little dreams that her beloved is near,"
+    },
+    {
+      "id": "p26",
+      "kind": "line",
+      "html": "The rattling chains, the rustling straw can hear."
+    },
+    {
+      "id": "p27",
+      "kind": "stage",
+      "html": "He enters."
+    },
+    {
+      "id": "p28",
+      "kind": "speaker",
+      "html": "MARGARET"
+    },
+    {
+      "id": "p29",
+      "kind": "aside",
+      "html": "(hiding her face on her pallet)."
+    },
+    {
+      "id": "p30",
+      "kind": "line",
+      "html": "They come! Oh, bitter death! Oh, woe is me!"
+    },
+    {
+      "id": "p31",
+      "kind": "speaker",
+      "html": "FAUST"
+    },
+    {
+      "id": "p32",
+      "kind": "aside",
+      "html": "(softly)."
+    },
+    {
+      "id": "p33",
+      "kind": "line",
+      "html": "Hush! hush! I come to set thee free!"
+    },
+    {
+      "id": "p34",
+      "kind": "speaker",
+      "html": "MARGARET"
+    },
+    {
+      "id": "p35",
+      "kind": "aside",
+      "html": "(throwing herself at his feet)"
+    },
+    {
+      "id": "p36",
+      "kind": "line",
+      "html": "If thou be'st human, feel for my distress!"
+    },
+    {
+      "id": "p37",
+      "kind": "speaker",
+      "html": "FAUST"
+    },
+    {
+      "id": "p38",
+      "kind": "line",
+      "html": "Thou'lt wake the sentinels! These cries repress."
+    },
+    {
+      "id": "p39",
+      "kind": "stage",
+      "html": "Takes hold of her fetters to unlock them."
+    },
+    {
+      "id": "p40",
+      "kind": "speaker",
+      "html": "MARGARET"
+    },
+    {
+      "id": "p41",
+      "kind": "aside",
+      "html": "(on her knees)."
+    },
+    {
+      "id": "p42",
+      "kind": "line",
+      "html": "Who, hangman, who has given you right"
+    },
+    {
+      "id": "p43",
+      "kind": "line",
+      "html": "To treat me thus—or who could give?"
+    },
+    {
+      "id": "p44",
+      "kind": "line",
+      "html": "You fetch me, while 'tis yet midnight."
+    },
+    {
+      "id": "p45",
+      "kind": "line",
+      "html": "Oh, pity me, and let me live!"
+    },
+    {
+      "id": "p46",
+      "kind": "line",
+      "html": "Is daybreak to-morrow not soon enough?"
+    },
+    {
+      "id": "p47",
+      "kind": "stage",
+      "html": "Rises."
+    },
+    {
+      "id": "p48",
+      "kind": "line",
+      "html": "Oh, I am still so young, so young,"
+    },
+    {
+      "id": "p49",
+      "kind": "line",
+      "html": "And yet must die!"
+    },
+    {
+      "id": "p50",
+      "kind": "line",
+      "html": "Fair, too, they told me, once was I,"
+    },
+    {
+      "id": "p51",
+      "kind": "line",
+      "html": "And that was my undoing. He was night,"
+    },
+    {
+      "id": "p52",
+      "kind": "line",
+      "html": "My own dear love, in those sweet hours."
+    },
+    {
+      "id": "p53",
+      "kind": "line",
+      "html": "But now he's far away from me."
+    },
+    {
+      "id": "p54",
+      "kind": "line",
+      "html": "My wreath is torn, and scattered are its flowers."
+    },
+    {
+      "id": "p55",
+      "kind": "line",
+      "html": "Seize me not with a grasp so rough!"
+    },
+    {
+      "id": "p56",
+      "kind": "line",
+      "html": "Spare me, what have I ever done to thee?"
+    },
+    {
+      "id": "p57",
+      "kind": "line",
+      "html": "Oh, let me not in vain implore!"
+    },
+    {
+      "id": "p58",
+      "kind": "line",
+      "html": "I never saw thee all my days before."
+    },
+    {
+      "id": "p59",
+      "kind": "speaker",
+      "html": "FAUST"
+    },
+    {
+      "id": "p60",
+      "kind": "line",
+      "html": "Can I survive this miserable hour?"
+    },
+    {
+      "id": "p61",
+      "kind": "speaker",
+      "html": "MARGARET"
+    },
+    {
+      "id": "p62",
+      "kind": "line",
+      "html": "Now I am wholly in your power,"
+    },
+    {
+      "id": "p63",
+      "kind": "line",
+      "html": "To do with me whatever you think best"
+    },
+    {
+      "id": "p64",
+      "kind": "line",
+      "html": "But to the babe first let me give the breast!"
+    },
+    {
+      "id": "p65",
+      "kind": "line",
+      "html": "All through the night I coaxed and stilled it:"
+    },
+    {
+      "id": "p66",
+      "kind": "line",
+      "html": "They took it from me to vex my brain,"
+    },
+    {
+      "id": "p67",
+      "kind": "line",
+      "html": "And now they say, I would have killed it,"
+    },
+    {
+      "id": "p68",
+      "kind": "line",
+      "html": "And never shall I be blithe again."
+    },
+    {
+      "id": "p69",
+      "kind": "line",
+      "html": "The people, they sing songs about me,"
+    },
+    {
+      "id": "p70",
+      "kind": "line",
+      "html": "To sting me, and flout me."
+    },
+    {
+      "id": "p71",
+      "kind": "line",
+      "html": "Ah! they mean me unkindly by it;"
+    },
+    {
+      "id": "p72",
+      "kind": "line",
+      "html": "An old tale ends so. Who bade them apply it?"
+    },
+    {
+      "id": "p73",
+      "kind": "speaker",
+      "html": "FAUST"
+    },
+    {
+      "id": "p74",
+      "kind": "aside",
+      "html": "(flings himself on the ground)."
+    },
+    {
+      "id": "p75",
+      "kind": "line",
+      "html": "Thy lover here lies prostrate at thy feet,"
+    },
+    {
+      "id": "p76",
+      "kind": "line",
+      "html": "To rend these miserable bonds, my sweet!"
+    },
+    {
+      "id": "p77",
+      "kind": "speaker",
+      "html": "MARGARET"
+    },
+    {
+      "id": "p78",
+      "kind": "aside",
+      "html": "(throws herself by his side)."
+    },
+    {
+      "id": "p79",
+      "kind": "line",
+      "html": "Oh, let us kneel to call upon the saints!"
+    },
+    {
+      "id": "p80",
+      "kind": "line",
+      "html": "Look! Look! Under the stair!"
+    },
+    {
+      "id": "p81",
+      "kind": "line",
+      "html": "Under the door there,"
+    },
+    {
+      "id": "p82",
+      "kind": "line",
+      "html": "The fires of hell,"
+    },
+    {
+      "id": "p83",
+      "kind": "line",
+      "html": "They seethe, and they roar there!"
+    },
+    {
+      "id": "p84",
+      "kind": "line",
+      "html": "The fiend within,"
+    },
+    {
+      "id": "p85",
+      "kind": "line",
+      "html": "Furious and fell,"
+    },
+    {
+      "id": "p86",
+      "kind": "line",
+      "html": "Is making a din!"
+    },
+    {
+      "id": "p87",
+      "kind": "speaker",
+      "html": "FAUST"
+    },
+    {
+      "id": "p88",
+      "kind": "line",
+      "html": "Margaret! Margaret!"
+    },
+    {
+      "id": "p89",
+      "kind": "speaker",
+      "html": "MARGARET"
+    },
+    {
+      "id": "p90",
+      "kind": "aside",
+      "html": "(listening)."
+    },
+    {
+      "id": "p91",
+      "kind": "line",
+      "html": "That was my loved one's voice!"
+    },
+    {
+      "id": "p92",
+      "kind": "stage",
+      "html": "She springs up—her fetters fall off."
+    },
+    {
+      "id": "p93",
+      "kind": "line",
+      "html": "Where is he? Where? I heard him call."
+    },
+    {
+      "id": "p94",
+      "kind": "line",
+      "html": "I'm free! I'm free! Let no one try"
+    },
+    {
+      "id": "p95",
+      "kind": "line",
+      "html": "To stay me! On his neck I'll fall,"
+    },
+    {
+      "id": "p96",
+      "kind": "line",
+      "html": "Upon his bosom lie!"
+    },
+    {
+      "id": "p97",
+      "kind": "line",
+      "html": "He called on Margaret! stood there at the door"
+    },
+    {
+      "id": "p98",
+      "kind": "line",
+      "html": "Through all hell's howling and its roar,"
+    },
+    {
+      "id": "p99",
+      "kind": "line",
+      "html": "Through devilish scoff, and gibe, and groan,",
+      "gap": true
+    },
+    {
+      "id": "p100",
+      "kind": "line",
+      "html": "I recognised the sweet, the loving tone!"
+    },
+    {
+      "id": "p101",
+      "kind": "speaker",
+      "html": "FAUST"
+    },
+    {
+      "id": "p102",
+      "kind": "line",
+      "html": "'Tis I!"
+    },
+    {
+      "id": "p103",
+      "kind": "speaker",
+      "html": "MARGARET"
+    },
+    {
+      "id": "p104",
+      "kind": "line",
+      "html": "Thou, thou! Oh, say it once again!",
+      "indent": 3
+    },
+    {
+      "id": "p105",
+      "kind": "stage",
+      "html": "Clasping him."
+    },
+    {
+      "id": "p106",
+      "kind": "line",
+      "html": "'Tis he, 'tis he! Where now are all my pains?"
+    },
+    {
+      "id": "p107",
+      "kind": "line",
+      "html": "The anguish of the dungeon? Of the chains?"
+    },
+    {
+      "id": "p108",
+      "kind": "line",
+      "html": "'Tis thou! Thou com'st to rescue me! Oh, then,"
+    },
+    {
+      "id": "p109",
+      "kind": "line",
+      "html": "Then I am saved. Oh, now again"
+    },
+    {
+      "id": "p110",
+      "kind": "line",
+      "html": "Along the street I wander free,"
+    },
+    {
+      "id": "p111",
+      "kind": "line",
+      "html": "Where first I met with thee;"
+    },
+    {
+      "id": "p112",
+      "kind": "line",
+      "html": "Am in the cheerful garden, by the gate,"
+    },
+    {
+      "id": "p113",
+      "kind": "line",
+      "html": "Where for thee I and Martha wait."
+    },
+    {
+      "id": "p114",
+      "kind": "speaker",
+      "html": "FAUST"
+    },
+    {
+      "id": "p115",
+      "kind": "aside",
+      "html": "(trying to force her away)."
+    },
+    {
+      "id": "p116",
+      "kind": "line",
+      "html": "Come with me! Come!"
+    },
+    {
+      "id": "p117",
+      "kind": "speaker",
+      "html": "MARGARET"
+    },
+    {
+      "id": "p118",
+      "kind": "line",
+      "html": "Oh, stay!",
+      "indent": 6
+    },
+    {
+      "id": "p119",
+      "kind": "line",
+      "html": "I like so much to stay, love, where thou stay'st."
+    },
+    {
+      "id": "p120",
+      "kind": "speaker",
+      "html": "FAUST"
+    },
+    {
+      "id": "p121",
+      "kind": "line",
+      "html": "Quick, quick, away!"
+    },
+    {
+      "id": "p122",
+      "kind": "line",
+      "html": "Oh, if thou wilt not haste,"
+    },
+    {
+      "id": "p123",
+      "kind": "line",
+      "html": "We shall rue dearly the delay!"
+    },
+    {
+      "id": "p124",
+      "kind": "speaker",
+      "html": "MARGARET"
+    },
+    {
+      "id": "p125",
+      "kind": "line",
+      "html": "How's this?"
+    },
+    {
+      "id": "p126",
+      "kind": "line",
+      "html": "Thou canst no longer kiss?"
+    },
+    {
+      "id": "p127",
+      "kind": "line",
+      "html": "Parted from me so short a time, and yet"
+    },
+    {
+      "id": "p128",
+      "kind": "line",
+      "html": "Thou couldst the way to kiss forget?"
+    },
+    {
+      "id": "p129",
+      "kind": "line",
+      "html": "Why do I grow so sad upon thy bosom now,"
+    },
+    {
+      "id": "p130",
+      "kind": "line",
+      "html": "When from thy words, thy looks, in other days"
+    },
+    {
+      "id": "p131",
+      "kind": "line",
+      "html": "A whole heaven flooded me, and thou"
+    },
+    {
+      "id": "p132",
+      "kind": "line",
+      "html": "Didst kiss, as thou wouldst stifle me, always?"
+    },
+    {
+      "id": "p133",
+      "kind": "line",
+      "html": "Kiss me, or I'll kiss thee!"
+    },
+    {
+      "id": "p134",
+      "kind": "stage",
+      "html": "Embraces him."
+    },
+    {
+      "id": "p135",
+      "kind": "line",
+      "html": "Oh, woe is me!"
+    },
+    {
+      "id": "p136",
+      "kind": "line",
+      "html": "Thy lips are cold, they chill me through."
+    },
+    {
+      "id": "p137",
+      "kind": "line",
+      "html": "How! not one word! Where hast thou left"
+    },
+    {
+      "id": "p138",
+      "kind": "line",
+      "html": "Thy love? Oh, who"
+    },
+    {
+      "id": "p139",
+      "kind": "line",
+      "html": "Has thy poor Margaret of that bereft?"
+    },
+    {
+      "id": "p140",
+      "kind": "stage",
+      "html": "Turns away from him."
+    },
+    {
+      "id": "p141",
+      "kind": "speaker",
+      "html": "FAUST"
+    },
+    {
+      "id": "p142",
+      "kind": "line",
+      "html": "Come, follow me! Take courage, oh, my sweet!"
+    },
+    {
+      "id": "p143",
+      "kind": "line",
+      "html": "I'll clasp thee to my heart, when this is o'er,"
+    },
+    {
+      "id": "p144",
+      "kind": "line",
+      "html": "A thousand times more fondly than before,"
+    },
+    {
+      "id": "p145",
+      "kind": "line",
+      "html": "So thou'lt but follow me. Hence, I entreat!"
+    },
+    {
+      "id": "p146",
+      "kind": "speaker",
+      "html": "MARGARET"
+    },
+    {
+      "id": "p147",
+      "kind": "aside",
+      "html": "(turning to him)."
+    },
+    {
+      "id": "p148",
+      "kind": "line",
+      "html": "And is it thou, then, thou? And is this true?"
+    },
+    {
+      "id": "p149",
+      "kind": "speaker",
+      "html": "FAUST"
+    },
+    {
+      "id": "p150",
+      "kind": "line",
+      "html": "Oh, yes! Come! Come!"
+    },
+    {
+      "id": "p151",
+      "kind": "speaker",
+      "html": "MARGARET"
+    },
+    {
+      "id": "p152",
+      "kind": "line",
+      "html": "My chains thou wilt undo,",
+      "indent": 6
+    },
+    {
+      "id": "p153",
+      "kind": "line",
+      "html": "Take me again into thy breast!—So, so!"
+    },
+    {
+      "id": "p154",
+      "kind": "line",
+      "html": "How comes it that thou shrinkest not from me?"
+    },
+    {
+      "id": "p155",
+      "kind": "line",
+      "html": "Oh, my sweet love, dost thou, then, know"
+    },
+    {
+      "id": "p156",
+      "kind": "line",
+      "html": "Whom thou art setting free?"
+    },
+    {
+      "id": "p157",
+      "kind": "speaker",
+      "html": "FAUST"
+    },
+    {
+      "id": "p158",
+      "kind": "line",
+      "html": "Come! Come! The night's already on the wane!"
+    },
+    {
+      "id": "p159",
+      "kind": "speaker",
+      "html": "MARGARET"
+    },
+    {
+      "id": "p160",
+      "kind": "line",
+      "html": "My mother I have slain,"
+    },
+    {
+      "id": "p161",
+      "kind": "line",
+      "html": "And drowned my child! To thee"
+    },
+    {
+      "id": "p162",
+      "kind": "line",
+      "html": "The little one was given, and me;"
+    },
+    {
+      "id": "p163",
+      "kind": "line",
+      "html": "To thee, love, too! 'Tis thou! Oh, can it be?"
+    },
+    {
+      "id": "p164",
+      "kind": "line",
+      "html": "Give me thy hand! Yes! Yes! these are no dreams,—"
+    },
+    {
+      "id": "p165",
+      "kind": "line",
+      "html": "Thine own dear hand. But, woe is me! 'tis wet!"
+    },
+    {
+      "id": "p166",
+      "kind": "line",
+      "html": "How! dripping, dripping yet?"
+    },
+    {
+      "id": "p167",
+      "kind": "line",
+      "html": "How it doth run!"
+    },
+    {
+      "id": "p168",
+      "kind": "line",
+      "html": "Oh, wipe it off! Meseems,"
+    },
+    {
+      "id": "p169",
+      "kind": "line",
+      "html": "There's blood upon't! Ah, God! what hast thou done?"
+    },
+    {
+      "id": "p170",
+      "kind": "line",
+      "html": "Put up thy sword! Oh, sheathe it, I implore!"
+    },
+    {
+      "id": "p171",
+      "kind": "speaker",
+      "html": "FAUST"
+    },
+    {
+      "id": "p172",
+      "kind": "line",
+      "html": "Let what is past be past! I can no more."
+    },
+    {
+      "id": "p173",
+      "kind": "line",
+      "html": "Each word thou speak'st is death to me."
+    },
+    {
+      "id": "p174",
+      "kind": "speaker",
+      "html": "MARGARET"
+    },
+    {
+      "id": "p175",
+      "kind": "line",
+      "html": "No, I must go, but thou must stay."
+    },
+    {
+      "id": "p176",
+      "kind": "line",
+      "html": "I will describe the graves to thee:"
+    },
+    {
+      "id": "p177",
+      "kind": "line",
+      "html": "To-morrow thou to them must see"
+    },
+    {
+      "id": "p178",
+      "kind": "line",
+      "html": "By break of day."
+    },
+    {
+      "id": "p179",
+      "kind": "line",
+      "html": "For mother the best place provide."
+    },
+    {
+      "id": "p180",
+      "kind": "line",
+      "html": "Then to her lay my brother nearest;"
+    },
+    {
+      "id": "p181",
+      "kind": "line",
+      "html": "Me a little to one side,"
+    },
+    {
+      "id": "p182",
+      "kind": "line",
+      "html": "But not too far off, dearest!"
+    },
+    {
+      "id": "p183",
+      "kind": "line",
+      "html": "And the little one on my breast to the right!"
+    },
+    {
+      "id": "p184",
+      "kind": "line",
+      "html": "No one else shall lie by me."
+    },
+    {
+      "id": "p185",
+      "kind": "line",
+      "html": "Ah, love, to nestle up to thee,"
+    },
+    {
+      "id": "p186",
+      "kind": "line",
+      "html": "It was a sweet, a dear delight!"
+    },
+    {
+      "id": "p187",
+      "kind": "line",
+      "html": "But that I never again shall know."
+    },
+    {
+      "id": "p188",
+      "kind": "line",
+      "html": "I have a feeling as if I must"
+    },
+    {
+      "id": "p189",
+      "kind": "line",
+      "html": "Hang, cling to thee, and thou didst thrust"
+    },
+    {
+      "id": "p190",
+      "kind": "line",
+      "html": "Me back—back—back! Yet, wherefore so?"
+    },
+    {
+      "id": "p191",
+      "kind": "line",
+      "html": "Thou art, thou lookest, so good, so kind!"
+    },
+    {
+      "id": "p192",
+      "kind": "speaker",
+      "html": "FAUST"
+    },
+    {
+      "id": "p193",
+      "kind": "line",
+      "html": "If such thou feel'st I am, come, come, love!"
+    },
+    {
+      "id": "p194",
+      "kind": "speaker",
+      "html": "MARGARET"
+    },
+    {
+      "id": "p195",
+      "kind": "line",
+      "html": "Where?",
+      "indent": 6
+    },
+    {
+      "id": "p196",
+      "kind": "line",
+      "html": "Out yonder?"
+    },
+    {
+      "id": "p197",
+      "kind": "speaker",
+      "html": "FAUST"
+    },
+    {
+      "id": "p198",
+      "kind": "line",
+      "html": "Out to the open air!",
+      "indent": 6
+    },
+    {
+      "id": "p199",
+      "kind": "speaker",
+      "html": "MARGARET"
+    },
+    {
+      "id": "p200",
+      "kind": "line",
+      "html": "If the grave is there,"
+    },
+    {
+      "id": "p201",
+      "kind": "line",
+      "html": "If death is waiting, come! 'Tis best."
+    },
+    {
+      "id": "p202",
+      "kind": "line",
+      "html": "From here into the bed of everlasting rest,"
+    },
+    {
+      "id": "p203",
+      "kind": "line",
+      "html": "And not a step beyond! Ah, me!"
+    },
+    {
+      "id": "p204",
+      "kind": "line",
+      "html": "Thou'rt going? Henry, if I might with thee!"
+    },
+    {
+      "id": "p205",
+      "kind": "speaker",
+      "html": "FAUST"
+    },
+    {
+      "id": "p206",
+      "kind": "line",
+      "html": "Thou canst! Decide! See, open stands the door!"
+    },
+    {
+      "id": "p207",
+      "kind": "speaker",
+      "html": "MARGARET"
+    },
+    {
+      "id": "p208",
+      "kind": "line",
+      "html": "I dare not go. For me all hope is o'er."
+    },
+    {
+      "id": "p209",
+      "kind": "line",
+      "html": "What boots to fly? Beset with spies am I."
+    },
+    {
+      "id": "p210",
+      "kind": "line",
+      "html": "It is so hard to have to beg your way,"
+    },
+    {
+      "id": "p211",
+      "kind": "line",
+      "html": "And with an evil conscience harder still;"
+    },
+    {
+      "id": "p212",
+      "kind": "line",
+      "html": "It is so hard in a strange land to stray,"
+    },
+    {
+      "id": "p213",
+      "kind": "line",
+      "html": "And they will catch me, do whate'er I will."
+    },
+    {
+      "id": "p214",
+      "kind": "speaker",
+      "html": "FAUST"
+    },
+    {
+      "id": "p215",
+      "kind": "line",
+      "html": "Then I remain with thee!"
+    },
+    {
+      "id": "p216",
+      "kind": "speaker",
+      "html": "MARGARET"
+    },
+    {
+      "id": "p217",
+      "kind": "line",
+      "html": "Fly, fly!",
+      "indent": 5
+    },
+    {
+      "id": "p218",
+      "kind": "line",
+      "html": "Thy child will die!",
+      "indent": 5
+    },
+    {
+      "id": "p219",
+      "kind": "line",
+      "html": "Save it! oh, save it!",
+      "indent": 5
+    },
+    {
+      "id": "p220",
+      "kind": "line",
+      "html": "Away! away!",
+      "indent": 5
+    },
+    {
+      "id": "p221",
+      "kind": "line",
+      "html": "Keep to the path,",
+      "indent": 5
+    },
+    {
+      "id": "p222",
+      "kind": "line",
+      "html": "Up by the brook,",
+      "indent": 5
+    },
+    {
+      "id": "p223",
+      "kind": "line",
+      "html": "And into the wood beyond!",
+      "indent": 5
+    },
+    {
+      "id": "p224",
+      "kind": "line",
+      "html": "Strike to the left",
+      "indent": 5
+    },
+    {
+      "id": "p225",
+      "kind": "line",
+      "html": "By the plank in the pond!",
+      "indent": 5
+    },
+    {
+      "id": "p226",
+      "kind": "line",
+      "html": "Quick! Seize it, seize it!",
+      "indent": 5
+    },
+    {
+      "id": "p227",
+      "kind": "line",
+      "html": "It tries to rise!",
+      "indent": 5
+    },
+    {
+      "id": "p228",
+      "kind": "line",
+      "html": "It is struggling yet,",
+      "indent": 5
+    },
+    {
+      "id": "p229",
+      "kind": "line",
+      "html": "Help! Help!",
+      "indent": 5
+    },
+    {
+      "id": "p230",
+      "kind": "speaker",
+      "html": "FAUST"
+    },
+    {
+      "id": "p231",
+      "kind": "line",
+      "html": "Be calm! be still!"
+    },
+    {
+      "id": "p232",
+      "kind": "line",
+      "html": "Only one step, and thou art free"
+    },
+    {
+      "id": "p233",
+      "kind": "speaker",
+      "html": "MARGARET"
+    },
+    {
+      "id": "p234",
+      "kind": "line",
+      "html": "Oh, were we only past the hill!"
+    },
+    {
+      "id": "p235",
+      "kind": "line",
+      "html": "There sits my mother upon a stone;"
+    },
+    {
+      "id": "p236",
+      "kind": "line",
+      "html": "My temples throb with an icy dread."
+    },
+    {
+      "id": "p237",
+      "kind": "line",
+      "html": "There sits my mother upon a stone,"
+    },
+    {
+      "id": "p238",
+      "kind": "line",
+      "html": "And to and fro she waves her head:"
+    },
+    {
+      "id": "p239",
+      "kind": "line",
+      "html": "Her eyes are set, she makes no mean,"
+    },
+    {
+      "id": "p240",
+      "kind": "line",
+      "html": "Her hand is heavy as lead."
+    },
+    {
+      "id": "p241",
+      "kind": "line",
+      "html": "She slept so long, no more she'll wake;"
+    },
+    {
+      "id": "p242",
+      "kind": "line",
+      "html": "She slept, that we our delight might take"
+    },
+    {
+      "id": "p243",
+      "kind": "line",
+      "html": "That was a happy time!"
+    },
+    {
+      "id": "p244",
+      "kind": "speaker",
+      "html": "FAUST"
+    },
+    {
+      "id": "p245",
+      "kind": "line",
+      "html": "Thou'rt deaf to all remonstrance, prayer,"
+    },
+    {
+      "id": "p246",
+      "kind": "line",
+      "html": "And I perforce must bear thee hence."
+    },
+    {
+      "id": "p247",
+      "kind": "speaker",
+      "html": "MARGARET"
+    },
+    {
+      "id": "p248",
+      "kind": "line",
+      "html": "Unhand me! Cruel one, forbear!"
+    },
+    {
+      "id": "p249",
+      "kind": "line",
+      "html": "I will endure no violence."
+    },
+    {
+      "id": "p250",
+      "kind": "line",
+      "html": "Lay not this murderous grasp on me."
+    },
+    {
+      "id": "p251",
+      "kind": "line",
+      "html": "Time was, I gave up all to pleasure thee!"
+    },
+    {
+      "id": "p252",
+      "kind": "speaker",
+      "html": "FAUST"
+    },
+    {
+      "id": "p253",
+      "kind": "line",
+      "html": "The day is breaking! Darling! Darling!"
+    },
+    {
+      "id": "p254",
+      "kind": "speaker",
+      "html": "MARGARET"
+    },
+    {
+      "id": "p255",
+      "kind": "line",
+      "html": "Ay!",
+      "indent": 6
+    },
+    {
+      "id": "p256",
+      "kind": "line",
+      "html": "The day, indeed! The last day draweth nigh."
+    },
+    {
+      "id": "p257",
+      "kind": "line",
+      "html": "It should have been my wedding-day. Let no one know"
+    },
+    {
+      "id": "p258",
+      "kind": "line",
+      "html": "That thou hast been with Margaret before."
+    },
+    {
+      "id": "p259",
+      "kind": "line",
+      "html": "Woe to my garland, woe!"
+    },
+    {
+      "id": "p260",
+      "kind": "line",
+      "html": "Already all is o'er."
+    },
+    {
+      "id": "p261",
+      "kind": "line",
+      "html": "Love, we shall meet once more,"
+    },
+    {
+      "id": "p262",
+      "kind": "line",
+      "html": "But not in the dance, ah, no!"
+    },
+    {
+      "id": "p263",
+      "kind": "line",
+      "html": "The multitude, they come!"
+    },
+    {
+      "id": "p264",
+      "kind": "line",
+      "html": "So hushed, you cannot hear the hum."
+    },
+    {
+      "id": "p265",
+      "kind": "line",
+      "html": "The lanes, the streets, the square,"
+    },
+    {
+      "id": "p266",
+      "kind": "line",
+      "html": "Scarce hold the thousands there."
+    },
+    {
+      "id": "p267",
+      "kind": "line",
+      "html": "The bell! Hark to its boom!"
+    },
+    {
+      "id": "p268",
+      "kind": "line",
+      "html": "The staff of doom"
+    },
+    {
+      "id": "p269",
+      "kind": "line",
+      "html": "Is broken. How they bind me, blind me!"
+    },
+    {
+      "id": "p270",
+      "kind": "line",
+      "html": "Now to the seat of blood they drag me off;"
+    },
+    {
+      "id": "p271",
+      "kind": "line",
+      "html": "And every neck doth feel"
+    },
+    {
+      "id": "p272",
+      "kind": "line",
+      "html": "The quiver of the steel,"
+    },
+    {
+      "id": "p273",
+      "kind": "line",
+      "html": "That's quivering for mine!"
+    },
+    {
+      "id": "p274",
+      "kind": "line",
+      "html": "Now lies the world all silent as the grave."
+    },
+    {
+      "id": "p275",
+      "kind": "speaker",
+      "html": "FAUST"
+    },
+    {
+      "id": "p276",
+      "kind": "line",
+      "html": "Oh, that I never had been born!"
+    },
+    {
+      "id": "p277",
+      "kind": "speaker",
+      "html": "MEPHISTOPHELES"
+    },
+    {
+      "id": "p278",
+      "kind": "aside",
+      "html": "(appears at the door)."
+    },
+    {
+      "id": "p279",
+      "kind": "line",
+      "html": "Away!",
+      "indent": 6
+    },
+    {
+      "id": "p280",
+      "kind": "line",
+      "html": "Away! Or you are lost for ever!"
+    },
+    {
+      "id": "p281",
+      "kind": "line",
+      "html": "Truce to this waiting and prating, this bootless delay!"
+    },
+    {
+      "id": "p282",
+      "kind": "line",
+      "html": "My horses shiver!"
+    },
+    {
+      "id": "p283",
+      "kind": "line",
+      "html": "The morning is dawning gray!"
+    },
+    {
+      "id": "p284",
+      "kind": "speaker",
+      "html": "MARGARET"
+    },
+    {
+      "id": "p285",
+      "kind": "line",
+      "html": "What's that, sprang from the ground? I know its face!"
+    },
+    {
+      "id": "p286",
+      "kind": "line",
+      "html": "Send him away! 'tis he! 'tis he!"
+    },
+    {
+      "id": "p287",
+      "kind": "line",
+      "html": "What should he do in a holy place?"
+    },
+    {
+      "id": "p288",
+      "kind": "line",
+      "html": "He comes for me."
+    },
+    {
+      "id": "p289",
+      "kind": "speaker",
+      "html": "FAUST"
+    },
+    {
+      "id": "p290",
+      "kind": "line",
+      "html": "Thou shalt—must live!"
+    },
+    {
+      "id": "p291",
+      "kind": "speaker",
+      "html": "MARGARET"
+    },
+    {
+      "id": "p292",
+      "kind": "line",
+      "html": "Judgment of God!"
+    },
+    {
+      "id": "p293",
+      "kind": "line",
+      "html": "Myself unto Thy mercy I resign!"
+    },
+    {
+      "id": "p294",
+      "kind": "speaker",
+      "html": "MEPHISTOPHELES"
+    },
+    {
+      "id": "p295",
+      "kind": "aside",
+      "html": "(to FAUST)."
+    },
+    {
+      "id": "p296",
+      "kind": "line",
+      "html": "Come! Come! How's this? You will not stir?"
+    },
+    {
+      "id": "p297",
+      "kind": "line",
+      "html": "I'll leave you in the lurch with her."
+    },
+    {
+      "id": "p298",
+      "kind": "speaker",
+      "html": "MARGARET"
+    },
+    {
+      "id": "p299",
+      "kind": "line",
+      "html": "Thine am I, Father, thine!"
+    },
+    {
+      "id": "p300",
+      "kind": "line",
+      "html": "Save me! Ye angels! Ministers of light"
+    },
+    {
+      "id": "p301",
+      "kind": "line",
+      "html": "Compass me round with your protecting might!"
+    },
+    {
+      "id": "p302",
+      "kind": "line",
+      "html": "Henry, I shudder as I think of thee."
+    },
+    {
+      "id": "p303",
+      "kind": "speaker",
+      "html": "MEPHISTOPHELES"
+    },
+    {
+      "id": "p304",
+      "kind": "line",
+      "html": "She's judged."
+    },
+    {
+      "id": "p305",
+      "kind": "speaker",
+      "html": "VOICE"
+    },
+    {
+      "id": "p306",
+      "kind": "aside",
+      "html": "(from above)."
+    },
+    {
+      "id": "p307",
+      "kind": "line",
+      "html": "She's saved.",
+      "indent": 6
+    },
+    {
+      "id": "p308",
+      "kind": "speaker",
+      "html": "MEPHISTOPHELES"
+    },
+    {
+      "id": "p309",
+      "kind": "aside",
+      "html": "(to FAUST)."
+    },
+    {
+      "id": "p310",
+      "kind": "line",
+      "html": "Away with me!",
+      "indent": 6
+    },
+    {
+      "id": "p311",
+      "kind": "stage",
+      "html": "Disappears with Faust."
+    },
+    {
+      "id": "p312",
+      "kind": "speaker",
+      "html": "VOICE"
+    },
+    {
+      "id": "p313",
+      "kind": "aside",
+      "html": "(from within, dying away)."
+    },
+    {
+      "id": "p314",
+      "kind": "line",
+      "html": "Henry! Henry!"
+    }
+  ]
+}

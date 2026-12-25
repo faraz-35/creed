@@ -1,0 +1,67 @@
+{
+  "chapter": "scene-28.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "anchor": "p19",
+      "quote": "woodbird",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The prison song belongs to the tale known as The Juniper Tree. A murdered child returns as a singing bird and tells the household what happened."
+    },
+    {
+      "id": "n02",
+      "anchor": "p39",
+      "quote": "fetters",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Chains fastened around the ankles. Freeing the body is the one part of the rescue Faust knows how to carry out."
+    },
+    {
+      "id": "n03",
+      "anchor": "p218",
+      "quote": "Thy child",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A shift into the present tense of a remembered emergency. Margaret addresses Faust as though he could still intervene at the water."
+    },
+    {
+      "id": "n04",
+      "anchor": "p204",
+      "quote": "Henry",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The intimate name Heinrich in German. It belongs to the speech of the garden and returns in the prison."
+    },
+    {
+      "id": "n05",
+      "anchor": "p304",
+      "quote": "She's judged",
+      "placement": "page",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Mephistopheles pronounces a verdict. The script assigns the answering words to a different voice, from above, outside his authority.\n\nThe German lines are “Sie ist gerichtet!” and “Ist gerettet!” Only a few sounds separate the pronouncement of judgment from the announcement of salvation. The second voice can even leave out the pronoun because its subject is already clear.\n\nThe answer from above settles what Mephistopheles claims to know about Margaret. The stage direction leaves her in the prison.",
+      "title": "Two verdicts"
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Lyceum Edition · English text on Wikisource",
+      "url": "https://en.wikisource.org/wiki/The_Works_of_J._W._von_Goethe/Volume_7/Faust,_Part_I/Act_V,_Scene_III"
+    },
+    {
+      "label": "Goethe · German text",
+      "url": "https://www.gutenberg.org/ebooks/2229"
+    }
+  ]
+}

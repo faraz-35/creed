@@ -1,0 +1,77 @@
+{
+  "chapter": "scene-32.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "anchor": "p20",
+      "quote": "Salamanders",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "In Renaissance lore salamanders were the spirits belonging to fire. The Emperor remembers the flames as a kingdom he ruled."
+    },
+    {
+      "id": "n02",
+      "anchor": "p45",
+      "quote": "Peleus",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The mortal who married the sea goddess Thetis. Their son was Achilles."
+    },
+    {
+      "id": "n03",
+      "anchor": "p86",
+      "quote": "scroll",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A rolled document. What the court is about to read aloud has the force of a financial promise."
+    },
+    {
+      "id": "n04",
+      "anchor": "p90",
+      "quote": "thousand crowns",
+      "placement": "page",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The printed sum gives a present value to treasure that nobody has yet dug up. Soldiers and merchants can pass the promise from hand to hand.\n\nThere are three steps to the scheme. The Emperor claims title to buried riches. His signature pledges those riches to the holder of a piece of paper. People then accept the paper in payment because they expect someone else to take it from them.\n\nThe court can report a real change in the city’s trade before anyone has produced a single coin from the ground.",
+      "title": "What backs the Emperor’s notes"
+    },
+    {
+      "id": "n05",
+      "anchor": "p100",
+      "quote": "thyself didst sign",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The Emperor thought he was playing a part at the festival. His signature still carries all the authority of his office."
+    },
+    {
+      "id": "n06",
+      "anchor": "p106",
+      "quote": "multiplied",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A single signature has been reproduced on many notes. The speed of copying makes the money available throughout the capital almost overnight."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Lyceum Edition · English text on Wikisource",
+      "url": "https://en.wikisource.org/wiki/The_Works_of_J._W._von_Goethe/Volume_7/Faust,_Part_II/Act_I,_Scene_IV"
+    },
+    {
+      "label": "Goethe · German text",
+      "url": "https://www.gutenberg.org/ebooks/2230"
+    }
+  ]
+}

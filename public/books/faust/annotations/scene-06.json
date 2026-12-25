@@ -1,0 +1,107 @@
+{
+  "chapter": "scene-06.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "anchor": "p50",
+      "quote": "In the Beginning was the Word",
+      "placement": "page",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "John 1:1 opens with the Greek logos. Its meanings include speech, account and reason. Faust’s changing translations give him a way of deciding what he thinks came first in creation.\n\nMartin gives the successive attempts as Word, Sense, Force and Deed. Sense asks what a word means. Force asks what power could make anything come into being. Deed places an action at the beginning of the world.\n\nIn German the distance from the first version to the last is especially audible. The sentence stays almost fixed while Wort gives way to Sinn, Kraft and finally Tat.",
+      "title": "Four beginnings for John’s Gospel"
+    },
+    {
+      "id": "n02",
+      "anchor": "p68",
+      "quote": "Deed",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Faust tries sense and force on the way from “Word” to “Deed.” His last choice makes action the originating principle of the world."
+    },
+    {
+      "id": "n03",
+      "anchor": "p114",
+      "quote": "Salamander",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "In Renaissance lore the salamander belongs to fire. Faust tests whether the visitor is one of the beings associated with the four elements."
+    },
+    {
+      "id": "n04",
+      "anchor": "p91",
+      "quote": "seal of Solomon",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Jewish, Christian and Islamic legends credit King Solomon with a seal that gave him authority over spirits. Faust tries a sign with that reputation."
+    },
+    {
+      "id": "n05",
+      "anchor": "p182",
+      "quote": "Flygod",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "An old interpretation of Beelzebub as “lord of the flies.” Faust offers the visitor a catalogue of traditional devil names."
+    },
+    {
+      "id": "n06",
+      "anchor": "p190",
+      "quote": "evermore denies",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Mephistopheles describes a standing objection to existence itself. Anything that comes into being has thereby given him something to undo."
+    },
+    {
+      "id": "n07",
+      "anchor": "p269",
+      "quote": "Pentagram",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A five-pointed star drawn in one continuous line. At the threshold it acts as a protective sign, with an unexpected difference between crossing in and crossing out."
+    },
+    {
+      "id": "n08",
+      "anchor": "p278",
+      "quote": "outer angle",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A small gap in the figure let the visitor enter. The same flaw is on the wrong side to let him leave by the route he took."
+    },
+    {
+      "id": "n09",
+      "anchor": "p426",
+      "quote": "tooth of rat",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Magic depends on the physical drawing. A small animal can alter the floor and with it the terms of confinement."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Lyceum Edition · English text on Wikisource",
+      "url": "https://en.wikisource.org/wiki/The_Works_of_J._W._von_Goethe/Volume_7/Faust,_Part_I/Act_I,_Scene_III"
+    },
+    {
+      "label": "Goethe · German text",
+      "url": "https://www.gutenberg.org/ebooks/2229"
+    }
+  ]
+}

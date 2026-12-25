@@ -1,0 +1,46 @@
+{
+  "chapter": "scene-17.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "anchor": "p3",
+      "quote": "Majestic spirit",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The address recalls the Earth Spirit in the opening study scene. Here Faust speaks as a grateful recipient of access to nature."
+    },
+    {
+      "id": "n02",
+      "anchor": "p19",
+      "quote": "sheltering cave",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The place of shelter allows Faust to turn from observing the natural world to examining what is moving within him."
+    },
+    {
+      "id": "n03",
+      "anchor": "p198",
+      "quote": "despairs",
+      "placement": "inline",
+      "type": "idea",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Mephistopheles treats despair as a professional embarrassment for a devil. Even a speech of moral anguish becomes material for his teasing."
+    }
+  ],
+  "commentary": {},
+  "sources": [
+    {
+      "label": "Lyceum Edition · English text on Wikisource",
+      "url": "https://en.wikisource.org/wiki/The_Works_of_J._W._von_Goethe/Volume_7/Faust,_Part_I/Act_III,_Scene_VII"
+    },
+    {
+      "label": "Goethe · German text",
+      "url": "https://www.gutenberg.org/ebooks/2229"
+    }
+  ]
+}
