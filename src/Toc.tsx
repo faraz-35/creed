@@ -1,3 +1,4 @@
+import { hasGuide } from "./Guide";
 import type { Manifest } from "./types";
 
 export default function Toc({
@@ -23,6 +24,11 @@ export default function Toc({
             ✕
           </button>
         </div>
+        {hasGuide(book) && (
+          <a className="toc-row" href={`#/b/${book}/guide`} onClick={onClose}>
+            How to read {manifest.book.title}
+          </a>
+        )}
         {manifest.parts.map((p) => (
           <div key={p.n} className="toc-part">
             {multiPart && (

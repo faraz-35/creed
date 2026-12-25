@@ -1,0 +1,128 @@
+import { useEffect, type ReactNode } from "react";
+import type { ChapterMeta } from "./types";
+import { loadProgress } from "./App";
+import "./guide.css";
+
+type Link = (file: string, label: string) => ReactNode;
+const guides: Record<string, (link: Link) => ReactNode> = {
+  faust: (link) => <>
+    <p>Faust has spent years studying everything a university can teach him. Now he sits alone in his study, convinced that he has missed out on life. What would it take for this man to feel, even for a moment, that he has enough?</p>
+    <h2>Give it a voice</h2>
+    <p>Goethe wrote a play mostly in verse. Imagine a stage. The gold names tell you who speaks, the italics tell you what you can see or hear. In Sir Theodore Martin’s translation, try reading these lines from {link("scene-04", "Night")} aloud.</p>
+    <blockquote>All that philosophy can teach,<br/>The craft of lawyer and of leech,<br/>I’ve mastered, ah! and sweated through<br/>Theology’s dreary deserts, too;</blockquote>
+    <p>“Leech” here means physician. Let your breath carry you from “through” straight into “Theology’s.” Follow the sentence across the line break. You can hear a learned man getting thoroughly sick of the sound of his own qualifications.</p>
+    <h2>Three doors into the play</h2>
+    <p>In the {link("scene-01", "Dedication")}, the poet remembers the people who first heard his work. In the {link("scene-02", "Prelude at the Theatre")}, a manager wants a full house, a poet wants lasting art and a comic actor wants a laugh tonight. All three get their way at different points in the play.</p>
+    <p>In the {link("scene-03", "Prologue in Heaven")}, the Lord and Mephistopheles discuss Faust before we meet him. Remember what each expects of him. Later, in {link("scene-07", "Faust’s study")}, listen for the precise terms Faust proposes on his own behalf. The two conversations are easy to confuse.</p>
+    <h2>Who’s speaking?</h2>
+    <p><strong>Faust</strong> also goes by Heinrich, or Henry in this translation. <strong>Mephistopheles</strong> is the devil. Give him good comic timing. Wherever Faust sees something sublime, his companion can usually find a bodily appetite or an awkward practical detail.</p>
+    <p><strong>Wagner</strong> is Faust’s scholarly assistant. He hears his teacher speaking passionately behind a door and assumes he’s practising a speech. That tells you a great deal about him. The composer Richard Wagner, familiar to readers of Nietzsche, was born in 1813, five years after Part I appeared.</p>
+    <p><strong>Margaret, Margarete and Gretchen</strong> are one person. Margaret is the English form of Margarete, and Gretchen is an affectionate German form. In {link("scene-18", "Margaret’s Room")}, listen to the way her thoughts keep circling back as the spinning wheel turns. This is the song Schubert set to music as <em>Gretchen am Spinnrade</em>.</p>
+    <h2>Two different rhythms</h2>
+    <p>In Part I, read a scene or two at a time. Notice what happens to the language when someone is alone. A character who can barely get a word in during a conversation may have an entire song to herself.</p>
+    <p>{link("scene-29", "Part II")} moves through an imperial court, ancient Greece and landscapes that change before your eyes. Start each scene by picturing the set and finding out what each speaker wants. Look up a mythological name when it blocks the action. The procession of masks is easier to enjoy if you let some of them pass.</p>
+    <h2>Coming from Nietzsche</h2>
+    <p>Follow Faust’s impatience with a comfortable life. It can sound heroic when he speaks about himself. Listen again when someone else has to live with the consequences of his restlessness.</p>
+    <p>For a first sitting, read the three openings and stop after <em>Night</em>. By then you’ve heard what heaven expects of Faust and what Faust thinks of himself.</p>
+  </>,
+  genealogy: (link) => <>
+    <p>Take a word you use without hesitation, like “good.” Who first got to use it about themselves? Who had to accept the name somebody else gave them? This is how Nietzsche gets a history moving inside a familiar word.</p>
+    <h2>Read in stretches</h2>
+    <p>The numbered sections belong to three sustained arguments. Read two or three together. A section often opens by objecting to a claim made a page earlier. If the speaker suddenly sounds unlike Nietzsche, check the quotation marks.</p>
+    <p>Start with the Preface. Its {link("preface-08", "last section")} explains why a short sentence might take a whole essay to read well.</p>
+    <h2>Keep three distinctions handy</h2>
+    <p>In the {link("essay-1-01", "first essay")}, keep “good and bad” separate from “good and evil.” Listen for which half of each pair gets named first. When you reach {link("essay-1-10", "§10")}, Samuel’s “resentment” translates <em>ressentiment</em>, a lingering grievance that begins to create values of its own.</p>
+    <p>In the {link("essay-2-01", "second essay")}, keep a creditor and a debtor in view when the discussion turns to conscience. The German <em>Schuld</em> can mean both debt and guilt. Also keep the origin of a practice separate from the many uses people later find for it.</p>
+    <p>In the {link("essay-3-01", "third essay")}, the same ideal of self-denial passes through the hands of artists, philosophers, priests and scholars. Each has a different use for it. When the argument seems to repeat itself, check whose interests are now at stake.</p>
+    <h2>On a first evening</h2>
+    <p>Read the Preface, then the opening two sections of the first essay. Try to put the rival explanation of “good” into your own words before Nietzsche dismantles it. You’ll be in a much better position to judge the alternative he offers.</p>
+  </>,
+  beyond: (link) => <>
+    <p>Suppose a philosopher spends a lifetime defending truth. Nietzsche wants to know what made truth so desirable to that particular person. The philosopher has just become part of the evidence.</p>
+    <h2>Listen for the turn</h2>
+    <p>Many of these short, numbered pieces start with a position Nietzsche expects you to recognize. Then a question, a joke or a sudden “we” changes who is under examination. Read to the last sentence before deciding what he believes.</p>
+    <p>In {link("section-001", "§1")}, for example, a question about the source of our desire for truth turns into a question about the value of truth itself. Those questions need quite different answers.</p>
+    <h2>Read the first six together</h2>
+    <p>Begin with the {link("preface", "Preface")} and take §§1–6 in one sitting. When you reach {link("section-006", "philosophy as confession")}, turn the suggestion back on the author. What kind of person would enjoy looking for hidden motives in other philosophers?</p>
+    <h2>Change pace in the middle</h2>
+    <p>The nine main parts move from philosophers and religion through morality, scholarship, politics and rank. The very short sayings in {link("section-063", "Apophthegms and Interludes")} reward sampling. Pick one that seems obvious and see whether changing the emphasis makes it sound cruel, comic or self-mocking.</p>
+    <p>Later, when Nietzsche makes sweeping claims about nations or groups of people, separate the observation he offers from the generalization he draws. A memorable sentence can conceal quite a distance between the two.</p>
+  </>,
+  science: (link) => <>
+    <p>“Gay” here carries the older sense of joyful or lighthearted. The German <em>Wissenschaft</em> includes disciplined inquiry across many fields. Can someone pursue a difficult truth and still enjoy the pursuit?</p>
+    <h2>Start with the recovering patient</h2>
+    <p>The {link("preface-1", "Preface to the Second Edition")} looks back on the book through the experience of recovering from illness. Notice how often a philosophical opinion gets described in terms of temperature, appetite, exhaustion or fresh air.</p>
+    <p>Read a handful of the {link("prelude-01", "opening rhymes")} aloud, then move into {link("section-001", "Book I")}. Come back to the poems between longer pieces. A joke in four lines can change how seriously you take a grand declaration on the next page.</p>
+    <h2>Read the audience too</h2>
+    <p>In {link("section-125", "§125, The Madman")}, notice who is already standing in the marketplace. The listeners’ beliefs make the speaker’s choice of audience surprising. Give their laughter and their eventual silence as much attention as his famous words.</p>
+    <h2>Where to pause</h2>
+    <p>Try three to five aphorisms at a time. Leave the short ones beside their neighbours. A good example is the end of Book IV. Read {link("section-341", "The Heaviest Burden")} and {link("section-342", "Incipit Tragœdia")} together. The first asks you to imagine a visitor. The second begins a story you may recognize from <em>Thus Spoke Zarathustra</em>.</p>
+    <p>Book V and the closing songs give the book another ending. Listen for what has changed in the voice that first spoke of recovery.</p>
+  </>,
+  twilight: (link) => <>
+    <p>Imagine tapping a statue to hear whether it’s hollow. In the {link("preface-01", "Preface")}, Nietzsche puts a hammer in the philosopher’s hand and compares it to a tuning fork. Listen for the sound he expects each revered idea to make.</p>
+    <h2>Begin with a few missiles</h2>
+    <p>The {link("maxims-01", "opening maxims")} are jokes, provocations and arguments compressed into a line or two. Read five, pick the one that most annoys you and try to name its target. Some of the longer chapters return to these targets with more evidence.</p>
+    <h2>Follow one diagnosis</h2>
+    <p>Read {link("socrates-01", "The Problem of Socrates")} in one sitting. First follow what Socrates is said to believe about reason and happiness. Then notice where Nietzsche starts asking what sort of life would make such a belief necessary. A diagnosis of the speaker leaves room to ask whether the speaker’s argument is sound.</p>
+    <h2>Six very short scenes</h2>
+    <p>Keep all six sections of {link("fable-01", "How the “True World” Ultimately Became a Fable")} together. Watch the verbs. At first the wise person can reach the true world. Later it is promised, then it becomes unknowable. Each change quietly alters the authority this other world can claim over daily life.</p>
+    <p>When the names come thick and fast in {link("skirmishes-01", "Skirmishes")}, use the notes to identify the person and return to the sentence. The particular quality Nietzsche admires or mocks is usually enough to follow the encounter.</p>
+  </>,
+  zarathustra: (link) => <>
+    <p>A man has spent ten years alone on a mountain. One morning he speaks to the sun and decides to go down to the people. He has plenty to say. Finding someone who can hear it is another matter.</p>
+    <h2>Read the Prologue as a story</h2>
+    <p>Give the ten short sections from {link("prologue-01", "The Sun and the Cave")} to {link("prologue-10", "The Eagle and the Serpent")} a single sitting. Pay attention to why the crowd has gathered in the marketplace. They came to see a rope-dancer. Zarathustra starts talking about a rope.</p>
+    <p>Keep three voices separate in your ear. A narrator describes what happens, Zarathustra interprets it, and his listeners sometimes hear something else entirely. Give the crowd’s reply the last word for a moment before you move on.</p>
+    <h2>Let the pictures work</h2>
+    <p>In {link("discourse-01", "The Three Metamorphoses")}, picture a camel kneeling for a load, a lion facing a dragon and a child playing. What can each do that the previous creature couldn’t? Keep those actions in mind when the language grows abstract.</p>
+    <h2>A word about this translation</h2>
+    <p>Thomas Common uses “Superman” for <em>Übermensch</em>. In {link("prologue-03", "the marketplace speech")}, listen for the idea of going beyond what human beings are now. Common’s “thou,” “ye” and repeated “thus” also give the speeches the cadence of scripture. Try saying a paragraph aloud, especially when the speaker sounds solemn enough to be funny.</p>
+    <p>After the Prologue, one discourse at a time is plenty. Across the four parts, watch what happens to the teacher when he has to live with his own teaching.</p>
+  </>,
+  karamazov: (link) => <>
+    <p>Think of the opening as a local storyteller pulling up a chair to explain a family scandal. He knows the town, has strong opinions about the people in it and occasionally has to admit that he’s relying on gossip.</p>
+    <h2>One family, several names</h2>
+    <p><strong>Fyodor Pavlovitch Karamazov</strong> is the father. His sons share the patronymic <em>Fyodorovitch</em>, meaning “son of Fyodor.” In this translation, a first name followed by Fyodorovitch usually means someone is addressing one of the brothers formally.</p>
+    <p><strong>Dmitri, or Mitya,</strong> is the eldest, from the first marriage. Keep an eye on what he thinks his father owes him and what his father thinks he has already paid.</p>
+    <p><strong>Ivan</strong> and <strong>Alexey, or Alyosha,</strong> are the sons of the second marriage. Ivan has a reputation for intellectual independence. Alyosha, the youngest, is drawn to the monastery and the elder Zossima. When a name changes in the middle of a conversation, listen for a change in intimacy or temper.</p>
+    <h2>Get everyone into the same room</h2>
+    <p>The first five chapters give you the {link("01-01-01", "family history")}. By the end, it’s enough to remember who brought up each boy and why the brothers have come together. The steward and the distant relatives can wait.</p>
+    <p>At the {link("01-02-01", "monastery gathering")}, follow the embarrassment around the room. Who tries to calm the father down? Who gives him the audience he wants? A character’s reaction to a bad joke can tell you as much as a page of biography.</p>
+    <h2>When a conversation becomes an essay</h2>
+    <p>Keep the listener in the picture. In {link("02-05-01", "Pro and Contra")}, Ivan is speaking to his younger brother. Even at the height of an argument about suffering or faith, there’s a personal question underneath it. What will Alyosha think of Ivan once he has heard him out?</p>
+  </>,
+};
+
+export function hasGuide(book: string) {
+  return Object.prototype.hasOwnProperty.call(guides, book);
+}
+
+export function Guide({ book, title, flat }: {
+  book: string;
+  title: string;
+  flat: ChapterMeta[];
+}) {
+  const home = `#/b/${book}`;
+  const saved = loadProgress(book);
+  const resume = flat.find(c => c.file === saved?.file);
+  const link: Link = (file, label) => <a href={`${home}/c/${file}.json`}>{label}</a>;
+
+  useEffect(() => {
+    window.scrollTo(0, 0);
+    document.title = `How to read ${title} — creed`;
+    return () => { document.title = `${title} — creed`; };
+  }, [title]);
+
+  return (
+    <main className="reading-guide">
+      <h1><span className="overline">How to read</span> {title}</h1>
+      <article>{guides[book](link)}</article>
+      <footer>
+        {resume && <a className="btn primary" href={`${home}/c/${resume.file}`}>Continue — {resume.title}</a>}
+        <a className={resume ? "btn" : "btn primary"} href={`${home}/c/${flat[0].file}`}>Begin reading</a>
+        <a className="btn" href={home}>Back to book</a>
+      </footer>
+    </main>
+  );
+}

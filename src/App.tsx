@@ -1,3 +1,4 @@
+import { Guide, hasGuide } from "./Guide";
 import { useEffect, useMemo, useState } from "react";
 import type { Catalog, ChapterMeta, Manifest } from "./types";
 import Library from "./Library";
@@ -61,9 +62,10 @@ export default function App() {
       .catch((e) => setErr(String(e)));
   }, []);
 
-  // route: #/  #/b/<id>  #/b/<id>/c/<file>
-  const bookMatch = route.match(/^#\/b\/([\w-]+)(?:\/c\/(.+))?$/);
+  // route: #/  #/b/<id>  #/b/<id>/guide  #/b/<id>/c/<file>
+  const bookMatch = route.match(/^#\/b\/([\w-]+)(?:\/guide|\/c\/(.+))?$/);
   const bookId = bookMatch ? bookMatch[1] : null;
+  const guideOpen = route === `#/b/${bookId}/guide`;
   const currentFile = bookMatch?.[2]
     ? `${bookMatch[2].replace(/\.json$/, "")}.json`
     : null;
@@ -182,6 +184,8 @@ export default function App() {
           multiPart={multiPart}
           foreignLabel={manifest.book.foreign_label}
         />
+      ) : bookId && manifest && guideOpen && hasGuide(bookId) ? (
+        <Guide book={bookId} flat={flat} title={manifest.book.title} />
       ) : bookId && manifest ? (
         <Home
           book={bookId}

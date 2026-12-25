@@ -1,0 +1,50 @@
+.reading-guide {
+  max-width: 650px;
+  padding: 106px 24px 72px;
+  margin-inline: auto;
+  font-size: clamp(18px, 2vw, 20px);
+  line-height: 1.6;
+  overflow-wrap: anywhere;
+}
+
+.reading-guide h1 {
+  text-align: center;
+  text-wrap: balance;
+  font-size: clamp(36px, 6vw, 54px);
+  line-height: 1.08;
+  font-weight: 480;
+  margin-bottom: 40px;
+}
+
+.reading-guide .overline { display: block; margin-bottom: 18px; }
+.reading-guide h2 {
+  margin: 1.55em 0 .5em;
+  font-weight: 540;
+  font-size: 1.32em;
+  line-height: 1.2;
+  text-wrap: balance;
+}
+.reading-guide p { margin-bottom: .95em; }
+.reading-guide strong { font-weight: 620; }
+.reading-guide blockquote {
+  padding-left: 1em;
+  margin: 1.4em 0;
+  font-style: italic;
+  border-left: 2px solid var(--accent);
+}
+.reading-guide article a {
+  color: var(--accent);
+  text-decoration: underline;
+  text-underline-offset: .18em;
+  text-decoration-thickness: 1px;
+}
+.reading-guide footer {
+  border-top: 1px solid var(--hairline);
+  margin-top: 36px;
+  padding-top: 28px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  text-align: center;
+  gap: 12px;
+}

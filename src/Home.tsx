@@ -1,3 +1,4 @@
+import { hasGuide } from "./Guide";
 import { FaustActs } from "./Faust";
 import type { ChapterMeta, Manifest } from "./types";
 import { loadProgress } from "./App";
@@ -51,6 +52,9 @@ export default function Home({
             >
               Begin reading
             </a>
+          )}
+          {hasGuide(book) && (
+            <a className="btn" href={`#/b/${book}/guide`}>How to read</a>
           )}
           {book !== "faust" && hasSections && groups.slice(1).map((group) => (
             <a key={group.title} className="btn" href={`#/b/${book}/c/${group.chapters[0].file}`}>
