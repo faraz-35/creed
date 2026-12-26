@@ -1,0 +1,141 @@
+{
+  "book": {
+    "title": "Crito",
+    "author": "Plato",
+    "translator": "Benjamin Jowett",
+    "source": "Project Gutenberg eBook #1657",
+    "edition_label": "Socrates in prison · Athens, 399 BCE",
+    "foreign_label": "Greek"
+  },
+  "parts": [
+    {
+      "n": 1,
+      "roman": "I",
+      "books": [
+        {
+          "roman": "",
+          "title": "A visit before dawn",
+          "chapters": [
+            {
+              "file": "section-01.json",
+              "n": 1,
+              "roman": "1",
+              "title": "The sleeping prisoner",
+              "order": 1
+            },
+            {
+              "file": "section-02.json",
+              "n": 2,
+              "roman": "2",
+              "title": "The ship from Delos",
+              "order": 2
+            },
+            {
+              "file": "section-03.json",
+              "n": 3,
+              "roman": "3",
+              "title": "A friend’s reputation",
+              "order": 3
+            },
+            {
+              "file": "section-04.json",
+              "n": 4,
+              "roman": "4",
+              "title": "The plan of escape",
+              "order": 4
+            }
+          ]
+        },
+        {
+          "roman": "",
+          "title": "What makes an action right?",
+          "chapters": [
+            {
+              "file": "section-05.json",
+              "n": 5,
+              "roman": "5",
+              "title": "Whose opinion matters?",
+              "order": 5
+            },
+            {
+              "file": "section-06.json",
+              "n": 6,
+              "roman": "6",
+              "title": "The athlete and the trainer",
+              "order": 6
+            },
+            {
+              "file": "section-07.json",
+              "n": 7,
+              "roman": "7",
+              "title": "Life and the good life",
+              "order": 7
+            },
+            {
+              "file": "section-08.json",
+              "n": 8,
+              "roman": "8",
+              "title": "Can a wrong justify another wrong?",
+              "order": 8
+            },
+            {
+              "file": "section-09.json",
+              "n": 9,
+              "roman": "9",
+              "title": "The question of escape",
+              "order": 9
+            }
+          ]
+        },
+        {
+          "roman": "",
+          "title": "The laws of Athens",
+          "chapters": [
+            {
+              "file": "section-10.json",
+              "n": 10,
+              "roman": "10",
+              "title": "If the laws could speak",
+              "order": 10
+            },
+            {
+              "file": "section-11.json",
+              "n": 11,
+              "roman": "11",
+              "title": "The city as a parent",
+              "order": 11
+            },
+            {
+              "file": "section-12.json",
+              "n": 12,
+              "roman": "12",
+              "title": "The agreement to stay",
+              "order": 12
+            },
+            {
+              "file": "section-13.json",
+              "n": 13,
+              "roman": "13",
+              "title": "Socrates and his city",
+              "order": 13
+            },
+            {
+              "file": "section-14.json",
+              "n": 14,
+              "roman": "14",
+              "title": "The cost of exile",
+              "order": 14
+            },
+            {
+              "file": "section-15.json",
+              "n": 15,
+              "roman": "15",
+              "title": "The voice of the laws",
+              "order": 15
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

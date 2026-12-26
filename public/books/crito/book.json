@@ -1,0 +1,15 @@
+{
+  "id": "crito",
+  "title": "Crito",
+  "author": "Plato",
+  "translator": "Benjamin Jowett",
+  "source": "Project Gutenberg eBook #1657",
+  "edition_label": "Socrates in prison · Athens, 399 BCE",
+  "foreign_label": "Greek",
+  "source_path": "source/pg1657.txt",
+  "rights": "Public domain in the US. Annotations are CC BY 4.0.",
+  "pipeline": {
+    "commentary_optional": true,
+    "strict_anchors": true
+  }
+}

@@ -1,0 +1,403 @@
+{
+  "book": {
+    "title": "Phaedo",
+    "author": "Plato",
+    "translator": "Benjamin Jowett",
+    "source": "Project Gutenberg eBook #1658",
+    "edition_label": "The last day of Socrates · Athens, 399 BCE",
+    "foreign_label": "Greek"
+  },
+  "parts": [
+    {
+      "n": 1,
+      "roman": "I",
+      "books": [
+        {
+          "roman": "",
+          "title": "The conversation in Phlius",
+          "chapters": [
+            {
+              "file": "section-01.json",
+              "n": 1,
+              "roman": "1",
+              "title": "The ship from Delos",
+              "order": 1
+            },
+            {
+              "file": "section-02.json",
+              "n": 2,
+              "roman": "2",
+              "title": "Who was present?",
+              "order": 2
+            }
+          ]
+        },
+        {
+          "roman": "",
+          "title": "The prison in Athens",
+          "chapters": [
+            {
+              "file": "section-03.json",
+              "n": 3,
+              "roman": "3",
+              "title": "The final morning",
+              "order": 3
+            },
+            {
+              "file": "section-04.json",
+              "n": 4,
+              "roman": "4",
+              "title": "A dream about music",
+              "order": 4
+            },
+            {
+              "file": "section-05.json",
+              "n": 5,
+              "roman": "5",
+              "title": "The gods as guardians",
+              "order": 5
+            },
+            {
+              "file": "section-06.json",
+              "n": 6,
+              "roman": "6",
+              "title": "Socrates’s second defence",
+              "order": 6
+            },
+            {
+              "file": "section-07.json",
+              "n": 7,
+              "roman": "7",
+              "title": "What is death?",
+              "order": 7
+            },
+            {
+              "file": "section-08.json",
+              "n": 8,
+              "roman": "8",
+              "title": "The senses and the search for truth",
+              "order": 8
+            },
+            {
+              "file": "section-09.json",
+              "n": 9,
+              "roman": "9",
+              "title": "Purification and the practice of dying",
+              "order": 9
+            },
+            {
+              "file": "section-10.json",
+              "n": 10,
+              "roman": "10",
+              "title": "Courage, temperance and wisdom",
+              "order": 10
+            }
+          ]
+        },
+        {
+          "roman": "",
+          "title": "Arguments for the soul’s survival",
+          "chapters": [
+            {
+              "file": "section-11.json",
+              "n": 11,
+              "roman": "11",
+              "title": "The fear that the soul disperses",
+              "order": 11
+            },
+            {
+              "file": "section-12.json",
+              "n": 12,
+              "roman": "12",
+              "title": "The cycle of opposites",
+              "order": 12
+            },
+            {
+              "file": "section-13.json",
+              "n": 13,
+              "roman": "13",
+              "title": "Learning as recollection",
+              "order": 13
+            },
+            {
+              "file": "section-14.json",
+              "n": 14,
+              "roman": "14",
+              "title": "Equality itself",
+              "order": 14
+            },
+            {
+              "file": "section-15.json",
+              "n": 15,
+              "roman": "15",
+              "title": "Knowledge before birth",
+              "order": 15
+            },
+            {
+              "file": "section-16.json",
+              "n": 16,
+              "roman": "16",
+              "title": "What remains to be proved?",
+              "order": 16
+            },
+            {
+              "file": "section-17.json",
+              "n": 17,
+              "roman": "17",
+              "title": "What can fall apart?",
+              "order": 17
+            },
+            {
+              "file": "section-18.json",
+              "n": 18,
+              "roman": "18",
+              "title": "The soul and the unchanging",
+              "order": 18
+            },
+            {
+              "file": "section-19.json",
+              "n": 19,
+              "roman": "19",
+              "title": "The fate of a purified soul",
+              "order": 19
+            },
+            {
+              "file": "section-20.json",
+              "n": 20,
+              "roman": "20",
+              "title": "The habits of a lifetime",
+              "order": 20
+            },
+            {
+              "file": "section-21.json",
+              "n": 21,
+              "roman": "21",
+              "title": "The prison of the senses",
+              "order": 21
+            }
+          ]
+        },
+        {
+          "roman": "",
+          "title": "Two objections",
+          "chapters": [
+            {
+              "file": "section-22.json",
+              "n": 22,
+              "roman": "22",
+              "title": "The swans of Apollo",
+              "order": 22
+            },
+            {
+              "file": "section-23.json",
+              "n": 23,
+              "roman": "23",
+              "title": "Simmias and the harmony of a lyre",
+              "order": 23
+            },
+            {
+              "file": "section-24.json",
+              "n": 24,
+              "roman": "24",
+              "title": "Cebes and the weaver’s last coat",
+              "order": 24
+            },
+            {
+              "file": "section-25.json",
+              "n": 25,
+              "roman": "25",
+              "title": "The danger of distrusting arguments",
+              "order": 25
+            },
+            {
+              "file": "section-26.json",
+              "n": 26,
+              "roman": "26",
+              "title": "A fresh start",
+              "order": 26
+            },
+            {
+              "file": "section-27.json",
+              "n": 27,
+              "roman": "27",
+              "title": "Can a harmony exist before its instrument?",
+              "order": 27
+            },
+            {
+              "file": "section-28.json",
+              "n": 28,
+              "roman": "28",
+              "title": "The degrees of harmony",
+              "order": 28
+            },
+            {
+              "file": "section-29.json",
+              "n": 29,
+              "roman": "29",
+              "title": "Can the soul command the body?",
+              "order": 29
+            }
+          ]
+        },
+        {
+          "roman": "",
+          "title": "The final argument",
+          "chapters": [
+            {
+              "file": "section-30.json",
+              "n": 30,
+              "roman": "30",
+              "title": "The challenge of Cebes",
+              "order": 30
+            },
+            {
+              "file": "section-31.json",
+              "n": 31,
+              "roman": "31",
+              "title": "Socrates’s early investigations",
+              "order": 31
+            },
+            {
+              "file": "section-32.json",
+              "n": 32,
+              "roman": "32",
+              "title": "Mind and the hope of an explanation",
+              "order": 32
+            },
+            {
+              "file": "section-33.json",
+              "n": 33,
+              "roman": "33",
+              "title": "Reasoning from a hypothesis",
+              "order": 33
+            },
+            {
+              "file": "section-34.json",
+              "n": 34,
+              "roman": "34",
+              "title": "The example of Simmias’s height",
+              "order": 34
+            },
+            {
+              "file": "section-35.json",
+              "n": 35,
+              "roman": "35",
+              "title": "Things and their opposites",
+              "order": 35
+            },
+            {
+              "file": "section-36.json",
+              "n": 36,
+              "roman": "36",
+              "title": "What makes three odd?",
+              "order": 36
+            },
+            {
+              "file": "section-37.json",
+              "n": 37,
+              "roman": "37",
+              "title": "What brings life to a body?",
+              "order": 37
+            },
+            {
+              "file": "section-38.json",
+              "n": 38,
+              "roman": "38",
+              "title": "Is the immortal imperishable?",
+              "order": 38
+            },
+            {
+              "file": "section-39.json",
+              "n": 39,
+              "roman": "39",
+              "title": "The limits of certainty",
+              "order": 39
+            }
+          ]
+        },
+        {
+          "roman": "",
+          "title": "The journey of the soul",
+          "chapters": [
+            {
+              "file": "section-40.json",
+              "n": 40,
+              "roman": "40",
+              "title": "The guide of the dead",
+              "order": 40
+            },
+            {
+              "file": "section-41.json",
+              "n": 41,
+              "roman": "41",
+              "title": "The shape of the earth",
+              "order": 41
+            },
+            {
+              "file": "section-42.json",
+              "n": 42,
+              "roman": "42",
+              "title": "The upper earth",
+              "order": 42
+            },
+            {
+              "file": "section-43.json",
+              "n": 43,
+              "roman": "43",
+              "title": "The great chasm",
+              "order": 43
+            },
+            {
+              "file": "section-44.json",
+              "n": 44,
+              "roman": "44",
+              "title": "Four rivers",
+              "order": 44
+            },
+            {
+              "file": "section-45.json",
+              "n": 45,
+              "roman": "45",
+              "title": "Judgment and forgiveness",
+              "order": 45
+            },
+            {
+              "file": "section-46.json",
+              "n": 46,
+              "roman": "46",
+              "title": "The risk worth taking",
+              "order": 46
+            }
+          ]
+        },
+        {
+          "roman": "",
+          "title": "The last hours",
+          "chapters": [
+            {
+              "file": "section-47.json",
+              "n": 47,
+              "roman": "47",
+              "title": "Crito’s question about burial",
+              "order": 47
+            },
+            {
+              "file": "section-48.json",
+              "n": 48,
+              "roman": "48",
+              "title": "The farewell",
+              "order": 48
+            },
+            {
+              "file": "section-49.json",
+              "n": 49,
+              "roman": "49",
+              "title": "The cup and the final request",
+              "order": 49
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

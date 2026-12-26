@@ -1,0 +1,86 @@
+{
+  "chapter": "section-01.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "quote": "Crito",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "context",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A wealthy Athenian and longtime friend of Socrates. At the trial he was one of four friends who offered to guarantee the fine Socrates proposed in place of death."
+    },
+    {
+      "id": "n02",
+      "quote": "keeper of the prison",
+      "anchor": "p5",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The jailer who controls access to the prisoners."
+    },
+    {
+      "id": "n03",
+      "quote": "Socrates",
+      "anchor": "p6",
+      "placement": "inline",
+      "type": "context",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The Athenian philosopher has been sentenced to death in 399 BCE. The conversation takes place in prison while the city waits for a sacred ship to return."
+    },
+    {
+      "id": "n04",
+      "quote": "slumbers",
+      "anchor": "p10",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Sleep."
+    },
+    {
+      "id": "n05",
+      "quote": "disposition",
+      "anchor": "p10",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A person’s usual temperament or outlook."
+    },
+    {
+      "id": "n06",
+      "quote": "tranquil",
+      "anchor": "p10",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Peaceful and undisturbed."
+    },
+    {
+      "id": "n07",
+      "quote": "calamity",
+      "anchor": "p10",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A disastrous or deeply painful event."
+    },
+    {
+      "id": "n08",
+      "quote": "repining",
+      "anchor": "p11",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Complaining or grieving over one’s circumstances."
+    }
+  ],
+  "commentary": {}
+}

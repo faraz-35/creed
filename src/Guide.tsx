@@ -5,6 +5,29 @@ import "./guide.css";
 
 type Link = (file: string, label: string) => ReactNode;
 const guides: Record<string, (link: Link) => ReactNode> = {
+  crito: (link) => <>
+    <p>It is still dark when Crito arrives at the prison. His friend Socrates has been sentenced to death, and Crito has found a way to get him out. In <a href="#/b/apology/c/section-16.json">Apology</a>, Socrates rejected exile as a sentence. Here he gets a private chance to leave Athens.</p>
+    <h2>The clock is running</h2>
+    <p>Watch for {link("section-02", "the ship from Delos")}. Its return will end the religious festival that has delayed the execution. Crito thinks they have only one night left. Socrates reads the timing differently through a dream about Achilles.</p>
+    <h2>What does a friend owe a friend?</h2>
+    <p>Read {link("section-04", "Crito’s plan")} slowly. He worries about money, reputation, the children and what courage demands. Socrates asks him to set those questions aside until they can decide whether escaping would be just.</p>
+    <p>In {link("section-06", "the example of the athlete")}, follow the move from a trainer’s knowledge of the body to a question about the health of a person’s character. Then notice what Crito agrees to about {link("section-08", "returning injury for injury")}.</p>
+    <h2>When the laws speak</h2>
+    <p>At {link("section-10", "the turning point")}, Socrates imagines the laws of Athens questioning him. He supplies their words himself. Listen for three different claims on him, as a child of the city, as someone educated by it and as a citizen who chose to stay.</p>
+    <p>The last page leaves Crito almost silent. In <a href="#/b/phaedo/c/section-03.json">Phaedo</a> he is back at the prison with the other friends on the day the sentence is carried out.</p>
+  </>,
+  phaedo: (link) => <>
+    <p>The conversation starts in Phlius, far from Athens. Echecrates asks Phaedo what happened on the day Socrates died. Phaedo was there. Plato, he tells us, was ill. Most of the book is Phaedo’s account of what the friends said and did in the prison.</p>
+    <p>If you have read <a href="#/b/crito/c/section-02.json">Crito</a>, you already know why the friends were waiting for a ship. Here you hear the story of Theseus and the religious custom that gave Socrates those extra days.</p>
+    <h2>Keep two questions apart</h2>
+    <p>At {link("section-07", "the definition of death")}, Socrates asks what it means for soul and body to separate. At {link("section-11", "Cebes’s objection")}, the question changes. What reason is there to believe the soul continues to exist once it has separated?</p>
+    <p>The first arguments move through {link("section-12", "opposites")}, {link("section-13", "recollection")} and {link("section-17", "what can fall apart")}. When Jowett writes of an “idea” or an “absolute,” think of a Form such as equality itself, the standard against which we judge two sticks that look equal.</p>
+    <h2>Two objections, two different pictures</h2>
+    <p>Simmias imagines {link("section-23", "a lyre and its tuning")}. Cebes imagines {link("section-24", "a weaver and his coats")}. In the first picture the soul could disappear before the body. In the second it could outlast many bodies and still perish. The friends’ reaction matters enough that Echecrates interrupts the story.</p>
+    <p>For the {link("section-37", "last argument")}, follow the examples of fire, heat, three and oddness. Then look closely at the extra step from {link("section-38", "deathless to indestructible")}. Simmias still has doubts when the discussion ends.</p>
+    <h2>From argument to story</h2>
+    <p>The account of the earth and its rivers is a picture of where souls might go. In {link("section-46", "the risk worth taking")}, Socrates tells the friends how much confidence he places in the details. The conversation then returns to the practical question Crito has been waiting to ask.</p>
+  </>,
   apology: (link) => <>
     <p>In 399 BCE, Socrates stood before a jury of Athenian citizens accused of corrupting the young and religious wrongdoing. The Greek word <em>apologia</em> means a speech in defence. Listen to how Socrates addresses people who have the power to put him to death.</p>
     <p>Plato names himself among those present. Read this as his account of the trial, with the speeches shaped for a reader. This edition uses Benjamin Jowett’s translation and adds section headings and speaker names to help you follow the exchanges.</p>

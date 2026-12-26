@@ -19,6 +19,15 @@
       "unit": "sections"
     },
     {
+      "id": "crito",
+      "title": "Crito",
+      "author": "Plato",
+      "translator": "Benjamin Jowett",
+      "chapters": 15,
+      "annotated": 15,
+      "unit": "sections"
+    },
+    {
       "id": "dante",
       "title": "The Divine Comedy",
       "author": "Dante Alighieri",
@@ -52,6 +61,15 @@
       "translator": "Constance Garnett (1912)",
       "chapters": 96,
       "annotated": 13
+    },
+    {
+      "id": "phaedo",
+      "title": "Phaedo",
+      "author": "Plato",
+      "translator": "Benjamin Jowett",
+      "chapters": 49,
+      "annotated": 49,
+      "unit": "sections"
     },
     {
       "id": "science",

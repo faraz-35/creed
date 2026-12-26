@@ -1,0 +1,56 @@
+{
+  "file": "section-01.json",
+  "n": 1,
+  "roman": "1",
+  "title": "The ship from Delos",
+  "order": 1,
+  "part": 1,
+  "book_roman": "",
+  "book_title": "The conversation in Phlius",
+  "paragraphs": [
+    {
+      "id": "heading",
+      "html": "The ship from Delos"
+    },
+    {
+      "id": "p1",
+      "html": "Were you yourself, Phaedo, in the prison with Socrates on the day when he drank the poison?",
+      "speaker": "Echecrates"
+    },
+    {
+      "id": "p2",
+      "html": "Yes, Echecrates, I was.",
+      "speaker": "Phaedo"
+    },
+    {
+      "id": "p3",
+      "html": "I should so like to hear about his death. What did he say in his last hours? We were informed that he died by taking poison, but no one knew anything more; for no Phliasian ever goes to Athens now, and it is a long time since any stranger from Athens has found his way hither; so that we had no clear account.",
+      "speaker": "Echecrates"
+    },
+    {
+      "id": "p4",
+      "html": "Did you not hear of the proceedings at the trial?",
+      "speaker": "Phaedo"
+    },
+    {
+      "id": "p5",
+      "html": "Yes; some one told us about the trial, and we could not understand why, having been condemned, he should have been put to death, not at the time, but long afterwards. What was the reason of this?",
+      "speaker": "Echecrates"
+    },
+    {
+      "id": "p6",
+      "html": "An accident, Echecrates: the stern of the ship which the Athenians send to Delos happened to have been crowned on the day before he was tried.",
+      "speaker": "Phaedo"
+    },
+    {
+      "id": "p7",
+      "html": "What is this ship?",
+      "speaker": "Echecrates"
+    },
+    {
+      "id": "p8",
+      "html": "It is the ship in which, according to Athenian tradition, Theseus went to Crete when he took with him the fourteen youths, and was the saviour of them and of himself. And they were said to have vowed to Apollo at the time, that if they were saved they would send a yearly mission to Delos. Now this custom still continues, and the whole period of the voyage to and from Delos, beginning when the priest of Apollo crowns the stern of the ship, is a holy season, during which the city is not allowed to be polluted by public executions; and when the vessel is detained by contrary winds, the time spent in going and returning is very considerable. As I was saying, the ship was crowned on the day before the trial, and this was the reason why Socrates lay in prison and was not put to death until long after he was condemned.",
+      "speaker": "Phaedo"
+    }
+  ]
+}

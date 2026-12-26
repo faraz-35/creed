@@ -1,0 +1,36 @@
+{
+  "chapter": "section-03.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "quote": "entreat",
+      "anchor": "p27",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Beg or plead earnestly."
+    },
+    {
+      "id": "n02",
+      "quote": "the many",
+      "anchor": "p27",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The general public or majority of people."
+    },
+    {
+      "id": "n03",
+      "quote": "opinion of the many",
+      "anchor": "p28",
+      "placement": "inline",
+      "type": "context",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The judgment of the public. Crito fears that people will think he valued money more than his friend’s life."
+    }
+  ],
+  "commentary": {}
+}
