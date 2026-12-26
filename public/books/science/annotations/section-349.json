@@ -50,6 +50,56 @@
       "confidence": "certain",
       "spoiler": false,
       "note": "An amount left over after needs have been met."
+    },
+    {
+      "id": "x001",
+      "quote": "dogma",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A teaching accepted on the authority of a religious or philosophical system."
+    },
+    {
+      "id": "x002",
+      "quote": "doctrine",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "An established teaching or belief."
+    },
+    {
+      "id": "x003",
+      "quote": "paltry",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Insignificant, meagre or contemptible."
+    },
+    {
+      "id": "x004",
+      "quote": "predominance",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The state of being most powerful or influential."
+    },
+    {
+      "id": "x005",
+      "quote": "conformity",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Agreement with prevailing rules or expectations."
     }
   ],
   "commentary": {},

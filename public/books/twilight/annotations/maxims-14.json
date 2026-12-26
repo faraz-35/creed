@@ -20,6 +20,36 @@
       "confidence": "certain",
       "spoiler": false,
       "note": "Zeros. Placed after a digit, they multiply its value by ten or a hundred. The joke reduces followers to people who add nothing of their own."
+    },
+    {
+      "id": "x001",
+      "quote": "Art thou",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Are you?"
+    },
+    {
+      "id": "x002",
+      "quote": "Thou",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "You, addressing one person."
+    },
+    {
+      "id": "x003",
+      "quote": "seekest",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Seek."
     }
   ],
   "commentary": {},

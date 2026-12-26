@@ -51,6 +51,36 @@
       "confidence": "certain",
       "spoiler": false,
       "note": "The person demanding proof appears ridiculous in a setting where rank determines who may command. Socrates’ success is the puzzle."
+    },
+    {
+      "id": "x001",
+      "quote": "Socrates",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The Athenian philosopher who tested his fellow citizens’ claims to knowledge through questioning. A jury condemned him to death in 399 BCE."
+    },
+    {
+      "id": "x002",
+      "quote": "dialectical",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Relating to the testing of claims through argument and the exposure of contradictions."
+    },
+    {
+      "id": "x003",
+      "quote": "dialectician",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A thinker who tests claims through questions and contradictions."
     }
   ],
   "commentary": {},

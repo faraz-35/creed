@@ -121,6 +121,46 @@
       "confidence": "likely",
       "spoiler": false,
       "label": "A hypothesis to examine"
+    },
+    {
+      "id": "x001",
+      "quote": "potentiality",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The capacity to become something."
+    },
+    {
+      "id": "x002",
+      "quote": "nay",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "No, or a correction of what has just been said."
+    },
+    {
+      "id": "x003",
+      "quote": "temptation",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "An urge to do something attractive but potentially harmful."
+    },
+    {
+      "id": "x004",
+      "quote": "narcotic",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A substance that dulls sensation or induces sleep."
     }
   ],
   "commentary": {

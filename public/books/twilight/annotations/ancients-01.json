@@ -81,6 +81,66 @@
       "confidence": "certain",
       "spoiler": false,
       "note": "Trivial or foolish talk."
+    },
+    {
+      "id": "x001",
+      "quote": "yea",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Yes or indeed."
+    },
+    {
+      "id": "x002",
+      "quote": "Nay",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "No, or a correction of what has just been said."
+    },
+    {
+      "id": "x003",
+      "quote": "acquaintance",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Someone known slightly, or familiarity with a subject."
+    },
+    {
+      "id": "x004",
+      "quote": "substance",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "In philosophy, what exists in its own right and bears changing properties."
+    },
+    {
+      "id": "x005",
+      "quote": "roguish",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Playfully mischievous."
+    },
+    {
+      "id": "x006",
+      "quote": "aspire",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Aim at something higher or more demanding."
     }
   ],
   "commentary": {},

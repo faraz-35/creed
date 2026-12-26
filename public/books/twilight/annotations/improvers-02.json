@@ -71,6 +71,36 @@
       "confidence": "certain",
       "spoiler": false,
       "note": "A printing error for understood."
+    },
+    {
+      "id": "x001",
+      "quote": "provisionally",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Temporary or held subject to later revision."
+    },
+    {
+      "id": "x002",
+      "quote": "caricature",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A portrait that exaggerates distinguishing features for comic or critical effect."
+    },
+    {
+      "id": "x003",
+      "quote": "physiological",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Relating to how a living body functions."
     }
   ],
   "commentary": {},

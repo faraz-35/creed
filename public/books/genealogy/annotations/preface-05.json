@@ -99,6 +99,116 @@
       "confidence": "likely",
       "spoiler": false,
       "label": "Test the claim"
+    },
+    {
+      "id": "x001",
+      "quote": "inherent",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Belonging to the nature of something."
+    },
+    {
+      "id": "x002",
+      "quote": "contradiction",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "An assertion incompatible with another assertion, or a conflict within a single position."
+    },
+    {
+      "id": "x003",
+      "quote": "polemic",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "An attack on a position or a style of argument directed against an opponent."
+    },
+    {
+      "id": "x004",
+      "quote": "deified",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Treat someone or something as divine."
+    },
+    {
+      "id": "x005",
+      "quote": "scepticism",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "An attitude of doubt and questioning towards claims to knowledge."
+    },
+    {
+      "id": "x006",
+      "quote": "sublime",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Exalted or awe-inspiring."
+    },
+    {
+      "id": "x007",
+      "quote": "temptation",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "An urge to do something attractive but potentially harmful."
+    },
+    {
+      "id": "x008",
+      "quote": "melancholy",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Sadness or thoughtful gloom."
+    },
+    {
+      "id": "x009",
+      "quote": "sinister",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "On the left side, or ominous."
+    },
+    {
+      "id": "x010",
+      "quote": "phenomenon",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Something as it appears or is experienced. Phenomena is the plural."
+    },
+    {
+      "id": "x011",
+      "quote": "contempt",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A feeling that someone or something is beneath consideration."
     }
   ],
   "commentary": {

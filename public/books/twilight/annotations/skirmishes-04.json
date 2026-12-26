@@ -51,6 +51,26 @@
       "confidence": "certain",
       "spoiler": false,
       "note": "Indirect or roundabout."
+    },
+    {
+      "id": "x001",
+      "quote": "loathing",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Intense dislike."
+    },
+    {
+      "id": "x002",
+      "quote": "Jesuits",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Members of the Society of Jesus, founded by Ignatius of Loyola and companions in the sixteenth century. They became influential in education and the Catholic reform movement."
     }
   ],
   "commentary": {},

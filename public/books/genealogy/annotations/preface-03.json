@@ -121,6 +121,86 @@
       "confidence": "likely",
       "spoiler": false,
       "label": "Two questions"
+    },
+    {
+      "id": "x001",
+      "quote": "peculiar",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Distinctive or belonging especially to someone."
+    },
+    {
+      "id": "x002",
+      "quote": "epoch",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A distinct period in history."
+    },
+    {
+      "id": "x003",
+      "quote": "betimes",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Early or in good time."
+    },
+    {
+      "id": "x004",
+      "quote": "Kantian",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Relating to Kant’s philosophy, especially his account of the mind’s contribution to experience and the authority of moral duty."
+    },
+    {
+      "id": "x005",
+      "quote": "innate",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Present from birth or built into a being’s nature."
+    },
+    {
+      "id": "x006",
+      "quote": "degeneration",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Decline from a supposed former condition."
+    },
+    {
+      "id": "x007",
+      "quote": "conversely",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Looking at the relation in the reverse direction."
+    },
+    {
+      "id": "x008",
+      "quote": "conjectures",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A judgment based on incomplete evidence."
     }
   ],
   "commentary": {

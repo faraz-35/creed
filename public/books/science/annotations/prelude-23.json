@@ -10,6 +10,26 @@
       "confidence": "certain",
       "spoiler": false,
       "note": "Another person’s reading can reveal something the author obscures by trying to explain himself."
+    },
+    {
+      "id": "x001",
+      "quote": "expound",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Explain in detail."
+    },
+    {
+      "id": "x002",
+      "quote": "aright",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Correctly or in the proper way."
     }
   ],
   "commentary": {},

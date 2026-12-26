@@ -121,6 +121,56 @@
       "confidence": "certain",
       "spoiler": false,
       "note": "Direct exchange of goods or services without money."
+    },
+    {
+      "id": "x001",
+      "quote": "melancholy",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Sadness or thoughtful gloom."
+    },
+    {
+      "id": "x002",
+      "quote": "bad conscience",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The experience of turning aggressive impulses back on oneself when external expression is obstructed."
+    },
+    {
+      "id": "x003",
+      "quote": "inference",
+      "anchor": "p2",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A conclusion drawn from evidence or premises."
+    },
+    {
+      "id": "x004",
+      "quote": "Whence",
+      "anchor": "p2",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "From where."
+    },
+    {
+      "id": "x005",
+      "quote": "equivalency",
+      "anchor": "p2",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Equality in value, force or meaning."
     }
   ],
   "commentary": {},

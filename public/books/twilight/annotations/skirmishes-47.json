@@ -60,6 +60,106 @@
       "confidence": "certain",
       "spoiler": false,
       "note": "Outward bearing, manners or behavior."
+    },
+    {
+      "id": "x001",
+      "quote": "accident",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A property that can change while the thing itself remains the same. Also an unexpected event."
+    },
+    {
+      "id": "x002",
+      "quote": "indolence",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A reluctance to exert oneself."
+    },
+    {
+      "id": "x003",
+      "quote": "nil",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Nothing or zero."
+    },
+    {
+      "id": "x004",
+      "quote": "superstition",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A belief that attributes effects to supernatural powers or signs without adequate grounds."
+    },
+    {
+      "id": "x005",
+      "quote": "physiology",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The study of how living bodies function. Nietzsche uses it to investigate the bodily conditions behind ideas and values."
+    },
+    {
+      "id": "x006",
+      "quote": "needful",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Necessary."
+    },
+    {
+      "id": "x007",
+      "quote": "Christianity",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The religion centred on Jesus of Nazareth. Nietzsche often uses the name for a set of moral valuations he traces through the history of the churches."
+    },
+    {
+      "id": "x008",
+      "quote": "contempt",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A feeling that someone or something is beneath consideration."
+    },
+    {
+      "id": "x009",
+      "quote": "mishap",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "An accident or piece of bad luck."
+    },
+    {
+      "id": "x010",
+      "quote": "befallen",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Happened to someone."
     }
   ],
   "commentary": {},

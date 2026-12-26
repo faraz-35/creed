@@ -10,6 +10,36 @@
       "confidence": "certain",
       "spoiler": false,
       "note": "A fragrant resin burned in worship. Praise offered to a divine benefactor is recast as flattery that makes the air difficult to breathe."
+    },
+    {
+      "id": "x001",
+      "quote": "Buddha",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The title means awakened one. Siddhartha Gautama taught a path to liberation from suffering through insight into its causes."
+    },
+    {
+      "id": "x002",
+      "quote": "thy",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Your, addressing one person."
+    },
+    {
+      "id": "x003",
+      "quote": "benefactor",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A person who gives help or benefits to others."
     }
   ],
   "commentary": {},

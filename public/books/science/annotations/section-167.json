@@ -10,6 +10,36 @@
       "confidence": "certain",
       "spoiler": false,
       "note": "Shakespeare’s Hamlet famously finds no delight in humanity. The comparison to swallowing oysters turns disgust with people into a question of appetite."
+    },
+    {
+      "id": "x001",
+      "quote": "Misanthropy",
+      "anchor": "heading",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Dislike or distrust of humanity."
+    },
+    {
+      "id": "x002",
+      "quote": "Philanthropy",
+      "anchor": "heading",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Concern for human welfare expressed in generous action."
+    },
+    {
+      "id": "x003",
+      "quote": "bade",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Ordered, invited or told."
     }
   ],
   "commentary": {},

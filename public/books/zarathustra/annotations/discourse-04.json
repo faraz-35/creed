@@ -50,6 +50,366 @@
       "confidence": "certain",
       "spoiler": false,
       "note": "Even the wish to escape the body expresses a desire of the body itself."
+    },
+    {
+      "id": "x001",
+      "quote": "anew",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Again or afresh."
+    },
+    {
+      "id": "x002",
+      "quote": "bid",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Tell, command or invite. Bade is the past tense."
+    },
+    {
+      "id": "x003",
+      "quote": "saith",
+      "anchor": "p2",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Says."
+    },
+    {
+      "id": "x004",
+      "quote": "callest",
+      "anchor": "p5",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Call."
+    },
+    {
+      "id": "x005",
+      "quote": "sayest",
+      "anchor": "p6",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Say."
+    },
+    {
+      "id": "x006",
+      "quote": "sagacity",
+      "anchor": "p6",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Good judgment or practical wisdom."
+    },
+    {
+      "id": "x007",
+      "quote": "doeth",
+      "anchor": "p6",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Does."
+    },
+    {
+      "id": "x008",
+      "quote": "feeleth",
+      "anchor": "p7",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Feels."
+    },
+    {
+      "id": "x009",
+      "quote": "discerneth",
+      "anchor": "p7",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Discerns."
+    },
+    {
+      "id": "x010",
+      "quote": "fain",
+      "anchor": "p7",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Gladly or willingly."
+    },
+    {
+      "id": "x011",
+      "quote": "seeketh",
+      "anchor": "p8",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Seeks."
+    },
+    {
+      "id": "x012",
+      "quote": "hearkeneth",
+      "anchor": "p8",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Listens attentively."
+    },
+    {
+      "id": "x013",
+      "quote": "compareth",
+      "anchor": "p9",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Compares."
+    },
+    {
+      "id": "x014",
+      "quote": "mastereth",
+      "anchor": "p9",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Masters."
+    },
+    {
+      "id": "x015",
+      "quote": "conquereth",
+      "anchor": "p9",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Conquers."
+    },
+    {
+      "id": "x016",
+      "quote": "destroyeth",
+      "anchor": "p9",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Destroys."
+    },
+    {
+      "id": "x017",
+      "quote": "ruleth",
+      "anchor": "p9",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Rules."
+    },
+    {
+      "id": "x018",
+      "quote": "sage",
+      "anchor": "p10",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A wise person or philosopher."
+    },
+    {
+      "id": "x019",
+      "quote": "dwelleth",
+      "anchor": "p10",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Dwells."
+    },
+    {
+      "id": "x020",
+      "quote": "knoweth",
+      "anchor": "p11",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Knows."
+    },
+    {
+      "id": "x021",
+      "quote": "requireth",
+      "anchor": "p11",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Requires."
+    },
+    {
+      "id": "x022",
+      "quote": "laugheth",
+      "anchor": "p12",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Laughs."
+    },
+    {
+      "id": "x023",
+      "quote": "suffereth",
+      "anchor": "p13",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Suffers."
+    },
+    {
+      "id": "x024",
+      "quote": "thinketh",
+      "anchor": "p13",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Thinks."
+    },
+    {
+      "id": "x025",
+      "quote": "thereto",
+      "anchor": "p13",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "To that."
+    },
+    {
+      "id": "x026",
+      "quote": "rejoiceth",
+      "anchor": "p14",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Rejoices."
+    },
+    {
+      "id": "x027",
+      "quote": "woe",
+      "anchor": "p16",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Great sorrow or misery."
+    },
+    {
+      "id": "x028",
+      "quote": "wanteth",
+      "anchor": "p17",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Wants."
+    },
+    {
+      "id": "x029",
+      "quote": "turneth",
+      "anchor": "p17",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Turns."
+    },
+    {
+      "id": "x030",
+      "quote": "desireth",
+      "anchor": "p18",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Desires."
+    },
+    {
+      "id": "x031",
+      "quote": "fervour",
+      "anchor": "p18",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Intense passion or enthusiasm."
+    },
+    {
+      "id": "x032",
+      "quote": "wisheth",
+      "anchor": "p19",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Wishes."
+    },
+    {
+      "id": "x033",
+      "quote": "sidelong",
+      "anchor": "p21",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Sideways."
+    },
+    {
+      "id": "x034",
+      "quote": "contempt",
+      "anchor": "p21",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A feeling that someone or something is beneath consideration."
+    },
+    {
+      "id": "x035",
+      "quote": "Superman",
+      "anchor": "p22",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Thomas Common’s rendering of Übermensch, a figure who goes beyond the present human form of life through self-overcoming."
+    },
+    {
+      "id": "x036",
+      "quote": "spake",
+      "anchor": "p23",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Spoke."
     }
   ],
   "commentary": {},

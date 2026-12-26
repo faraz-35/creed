@@ -60,6 +60,36 @@
       "confidence": "certain",
       "spoiler": false,
       "note": "Repeatedly selecting the same class of explanations. The final examples suggest how a person’s occupation or concerns can narrow the range of causes they consider."
+    },
+    {
+      "id": "x001",
+      "quote": "overmuch",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Too much or excessively."
+    },
+    {
+      "id": "x002",
+      "quote": "causality",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The relation of cause and effect."
+    },
+    {
+      "id": "x003",
+      "quote": "dissipate",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Scatter or waste. Dissipation can also mean excessive indulgence in pleasure."
     }
   ],
   "commentary": {},

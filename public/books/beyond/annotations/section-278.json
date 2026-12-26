@@ -10,6 +10,96 @@
       "confidence": "certain",
       "spoiler": false,
       "note": "The host offers comfort and asks for disclosure. The wanderer wants another means of remaining concealed."
+    },
+    {
+      "id": "x001",
+      "quote": "art thou",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Are you?"
+    },
+    {
+      "id": "x002",
+      "quote": "thee",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "You, as the object of a verb or preposition."
+    },
+    {
+      "id": "x003",
+      "quote": "thy",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Your, addressing one person."
+    },
+    {
+      "id": "x004",
+      "quote": "unfathomable",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Too deep to measure or understand."
+    },
+    {
+      "id": "x005",
+      "quote": "bosom",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Chest or heart."
+    },
+    {
+      "id": "x006",
+      "quote": "loathing",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Intense dislike."
+    },
+    {
+      "id": "x007",
+      "quote": "hast",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Have, with “thou.”"
+    },
+    {
+      "id": "x008",
+      "quote": "thou art",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "You are."
+    },
+    {
+      "id": "x009",
+      "quote": "sayest",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Say."
     }
   ],
   "commentary": {},

@@ -10,6 +10,36 @@
       "confidence": "certain",
       "spoiler": false,
       "note": "A heading under which things are classified. The disgrace once attached to trade can migrate to the sale of intellectual work."
+    },
+    {
+      "id": "x001",
+      "quote": "commonplace",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "An ordinary or familiar remark or idea."
+    },
+    {
+      "id": "x002",
+      "quote": "necessity",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "What cannot be otherwise, or a pressing need."
+    },
+    {
+      "id": "x003",
+      "quote": "vulgar",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Common or ordinary, sometimes coarse or lacking refinement."
     }
   ],
   "commentary": {},

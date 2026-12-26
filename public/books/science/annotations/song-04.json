@@ -10,6 +10,96 @@
       "confidence": "certain",
       "spoiler": false,
       "note": "Beppa calculates the duration of her devotion by the expected duration of her beauty."
+    },
+    {
+      "id": "x001",
+      "quote": "piety",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Devotion to religious practice."
+    },
+    {
+      "id": "x002",
+      "quote": "yon",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "That one over there."
+    },
+    {
+      "id": "x003",
+      "quote": "fain",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Gladly or willingly."
+    },
+    {
+      "id": "x004",
+      "quote": "e'en",
+      "anchor": "p2",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Even."
+    },
+    {
+      "id": "x005",
+      "quote": "revel",
+      "anchor": "p2",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Festive enjoyment, especially noisy drinking and dancing."
+    },
+    {
+      "id": "x006",
+      "quote": "lisp",
+      "anchor": "p3",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Pronounce certain sounds with the tongue against the front teeth."
+    },
+    {
+      "id": "x007",
+      "quote": "bid",
+      "anchor": "p3",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Tell, command or invite. Bade is the past tense."
+    },
+    {
+      "id": "x008",
+      "quote": "guerdon",
+      "anchor": "p4",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A reward or recompense."
+    },
+    {
+      "id": "x009",
+      "quote": "Satan",
+      "anchor": "p5",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The adversary or accuser in biblical tradition, later identified with the devil."
     }
   ],
   "commentary": {},

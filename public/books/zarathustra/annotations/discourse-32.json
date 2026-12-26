@@ -40,6 +40,336 @@
       "confidence": "certain",
       "spoiler": false,
       "note": "Life and Wisdom are personified as rivals. The speaker’s love of Wisdom depends on her resemblance to Life."
+    },
+    {
+      "id": "x001",
+      "quote": "lo",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Look! Behold!"
+    },
+    {
+      "id": "x002",
+      "quote": "mien",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A person’s appearance or manner."
+    },
+    {
+      "id": "x003",
+      "quote": "spake",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Spoke."
+    },
+    {
+      "id": "x004",
+      "quote": "lieth",
+      "anchor": "p5",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Lies."
+    },
+    {
+      "id": "x005",
+      "quote": "Verily",
+      "anchor": "p6",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Truly or indeed."
+    },
+    {
+      "id": "x006",
+      "quote": "sluggard",
+      "anchor": "p6",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A lazy or inactive person."
+    },
+    {
+      "id": "x007",
+      "quote": "Upbraid",
+      "anchor": "p7",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Scold or reproach."
+    },
+    {
+      "id": "x008",
+      "quote": "chasten",
+      "anchor": "p7",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Discipline or make less proud."
+    },
+    {
+      "id": "x009",
+      "quote": "pulledst",
+      "anchor": "p12",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Pulled."
+    },
+    {
+      "id": "x010",
+      "quote": "didst",
+      "anchor": "p12",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Did."
+    },
+    {
+      "id": "x011",
+      "quote": "saidst",
+      "anchor": "p13",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Said, with “thou.”"
+    },
+    {
+      "id": "x012",
+      "quote": "fathom",
+      "anchor": "p13",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A measure of depth equal to six feet, or to understand."
+    },
+    {
+      "id": "x013",
+      "quote": "endow",
+      "anchor": "p16",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Provide with a gift, quality or source of income."
+    },
+    {
+      "id": "x014",
+      "quote": "speaketh",
+      "anchor": "p17",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Speaks."
+    },
+    {
+      "id": "x015",
+      "quote": "willest",
+      "anchor": "p18",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Want or choose."
+    },
+    {
+      "id": "x016",
+      "quote": "cravest",
+      "anchor": "p18",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Crave."
+    },
+    {
+      "id": "x017",
+      "quote": "lovest",
+      "anchor": "p18",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Love."
+    },
+    {
+      "id": "x018",
+      "quote": "dost",
+      "anchor": "p18",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Do."
+    },
+    {
+      "id": "x019",
+      "quote": "telleth",
+      "anchor": "p19",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Tells."
+    },
+    {
+      "id": "x020",
+      "quote": "remindeth",
+      "anchor": "p21",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Reminds."
+    },
+    {
+      "id": "x021",
+      "quote": "thirsteth",
+      "anchor": "p24",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Thirsts."
+    },
+    {
+      "id": "x022",
+      "quote": "looketh",
+      "anchor": "p24",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Looks."
+    },
+    {
+      "id": "x023",
+      "quote": "graspeth",
+      "anchor": "p24",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Grasps."
+    },
+    {
+      "id": "x024",
+      "quote": "wayward",
+      "anchor": "p26",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Unpredictable or unwilling to be guided."
+    },
+    {
+      "id": "x025",
+      "quote": "thou wert",
+      "anchor": "p29",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "You were."
+    },
+    {
+      "id": "x026",
+      "quote": "hast",
+      "anchor": "p30",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Have, with “thou.”"
+    },
+    {
+      "id": "x027",
+      "quote": "cometh",
+      "anchor": "p32",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Comes."
+    },
+    {
+      "id": "x028",
+      "quote": "gazeth",
+      "anchor": "p33",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Gazes."
+    },
+    {
+      "id": "x029",
+      "quote": "livest",
+      "anchor": "p33",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Live."
+    },
+    {
+      "id": "x030",
+      "quote": "Wherefore",
+      "anchor": "p34",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Why or for what reason."
+    },
+    {
+      "id": "x031",
+      "quote": "Whereby",
+      "anchor": "p34",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "By which means."
+    },
+    {
+      "id": "x032",
+      "quote": "Whither",
+      "anchor": "p34",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "To what place or destination."
+    },
+    {
+      "id": "x033",
+      "quote": "interrogateth",
+      "anchor": "p35",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Questions."
     }
   ],
   "commentary": {},

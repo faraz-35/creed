@@ -70,6 +70,36 @@
       "confidence": "certain",
       "spoiler": false,
       "note": "The actual process producing the sensation. Recalling a familiar explanation can prevent further investigation."
+    },
+    {
+      "id": "x001",
+      "quote": "wont",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Accustomed or customary."
+    },
+    {
+      "id": "x002",
+      "quote": "ascribe",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Attribute something to a source or cause."
+    },
+    {
+      "id": "x003",
+      "quote": "causality",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The relation of cause and effect."
     }
   ],
   "commentary": {},

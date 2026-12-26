@@ -30,6 +30,106 @@
       "confidence": "certain",
       "spoiler": false,
       "note": "With deliberate restraint, especially in eating or drinking."
+    },
+    {
+      "id": "x001",
+      "quote": "ennui",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Boredom or weariness with life."
+    },
+    {
+      "id": "x002",
+      "quote": "henceforth",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "From now on."
+    },
+    {
+      "id": "x003",
+      "quote": "Jesus",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Jesus of Nazareth, the figure at the centre of Christianity. Nietzsche distinguishes the life he attributes to Jesus from later church doctrines."
+    },
+    {
+      "id": "x004",
+      "quote": "subterranean",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Underground."
+    },
+    {
+      "id": "x005",
+      "quote": "Buddha",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The title means awakened one. Siddhartha Gautama taught a path to liberation from suffering through insight into its causes."
+    },
+    {
+      "id": "x006",
+      "quote": "dispersed",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Scattered or spread out."
+    },
+    {
+      "id": "x007",
+      "quote": "indolence",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A reluctance to exert oneself."
+    },
+    {
+      "id": "x008",
+      "quote": "vis inertiæ",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "translation",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Latin for “force of inertia,” the tendency of a body to persist in its state of motion or rest."
+    },
+    {
+      "id": "x009",
+      "quote": "infallibility",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Inability to make a mistake or be wrong."
+    },
+    {
+      "id": "x010",
+      "quote": "akin",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Related or similar."
     }
   ],
   "commentary": {},

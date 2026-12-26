@@ -50,6 +50,436 @@
       "confidence": "certain",
       "spoiler": false,
       "note": "His intellectual scruples require him to acknowledge how much he leaves unknown."
+    },
+    {
+      "id": "x001",
+      "quote": "happeneth",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Happens."
+    },
+    {
+      "id": "x002",
+      "quote": "meditateth",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Meditates."
+    },
+    {
+      "id": "x003",
+      "quote": "trod",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Stepped or walked on."
+    },
+    {
+      "id": "x004",
+      "quote": "trodden",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Stepped or walked on."
+    },
+    {
+      "id": "x005",
+      "quote": "composure",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Calmness and self-control."
+    },
+    {
+      "id": "x006",
+      "quote": "dreameth",
+      "anchor": "p3",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Dreams."
+    },
+    {
+      "id": "x007",
+      "quote": "runneth",
+      "anchor": "p3",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Runs."
+    },
+    {
+      "id": "x008",
+      "quote": "lieth",
+      "anchor": "p3",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Lies."
+    },
+    {
+      "id": "x009",
+      "quote": "treadest",
+      "anchor": "p6",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Tread."
+    },
+    {
+      "id": "x010",
+      "quote": "nigh",
+      "anchor": "p6",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Near or almost."
+    },
+    {
+      "id": "x011",
+      "quote": "Lo",
+      "anchor": "p7",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Look! Behold!"
+    },
+    {
+      "id": "x012",
+      "quote": "lain",
+      "anchor": "p7",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Past participle of lie, meaning rested or reclined."
+    },
+    {
+      "id": "x013",
+      "quote": "indiscernible",
+      "anchor": "p7",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Impossible to distinguish or perceive."
+    },
+    {
+      "id": "x014",
+      "quote": "dolt",
+      "anchor": "p9",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A stupid person or a foolish manner."
+    },
+    {
+      "id": "x015",
+      "quote": "wilt",
+      "anchor": "p11",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Will."
+    },
+    {
+      "id": "x016",
+      "quote": "preoccupieth",
+      "anchor": "p14",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Preoccupies."
+    },
+    {
+      "id": "x017",
+      "quote": "liveth",
+      "anchor": "p14",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Lives."
+    },
+    {
+      "id": "x018",
+      "quote": "biteth",
+      "anchor": "p15",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Bites."
+    },
+    {
+      "id": "x019",
+      "quote": "livest",
+      "anchor": "p16",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Live."
+    },
+    {
+      "id": "x020",
+      "quote": "spake",
+      "anchor": "p17",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Spoke."
+    },
+    {
+      "id": "x021",
+      "quote": "reverential",
+      "anchor": "p17",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Showing deep respect or awe."
+    },
+    {
+      "id": "x022",
+      "quote": "elucidate",
+      "anchor": "p17",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Make clear by explaining."
+    },
+    {
+      "id": "x023",
+      "quote": "methinketh",
+      "anchor": "p17",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "It seems to me."
+    },
+    {
+      "id": "x024",
+      "quote": "CONSCIENTIOUS",
+      "anchor": "p18",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Careful to do what one takes to be right."
+    },
+    {
+      "id": "x025",
+      "quote": "sage",
+      "anchor": "p19",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A wise person or philosopher."
+    },
+    {
+      "id": "x026",
+      "quote": "approbation",
+      "anchor": "p19",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Approval or praise."
+    },
+    {
+      "id": "x027",
+      "quote": "thereon",
+      "anchor": "p21",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "On it or on that."
+    },
+    {
+      "id": "x028",
+      "quote": "investigatest",
+      "anchor": "p22",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Investigate."
+    },
+    {
+      "id": "x029",
+      "quote": "findeth",
+      "anchor": "p25",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Finds."
+    },
+    {
+      "id": "x030",
+      "quote": "requireth",
+      "anchor": "p28",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Requires."
+    },
+    {
+      "id": "x031",
+      "quote": "loathing",
+      "anchor": "p28",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Intense dislike."
+    },
+    {
+      "id": "x032",
+      "quote": "ceaseth",
+      "anchor": "p29",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Ceases."
+    },
+    {
+      "id": "x033",
+      "quote": "inexorable",
+      "anchor": "p29",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Impossible to persuade or stop."
+    },
+    {
+      "id": "x034",
+      "quote": "saidest",
+      "anchor": "p30",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Said."
+    },
+    {
+      "id": "x035",
+      "quote": "cutteth",
+      "anchor": "p30",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Cuts."
+    },
+    {
+      "id": "x036",
+      "quote": "allured",
+      "anchor": "p30",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Attract or entice."
+    },
+    {
+      "id": "x037",
+      "quote": "doctrine",
+      "anchor": "p30",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "An established teaching or belief."
+    },
+    {
+      "id": "x038",
+      "quote": "verily",
+      "anchor": "p30",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Truly or indeed."
+    },
+    {
+      "id": "x039",
+      "quote": "indicateth",
+      "anchor": "p31",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Indicates."
+    },
+    {
+      "id": "x040",
+      "quote": "fain",
+      "anchor": "p33",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Gladly or willingly."
+    },
+    {
+      "id": "x041",
+      "quote": "shalt",
+      "anchor": "p33",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Shall."
+    },
+    {
+      "id": "x042",
+      "quote": "amends",
+      "anchor": "p34",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Compensation for an injury or wrong."
+    },
+    {
+      "id": "x043",
+      "quote": "calleth",
+      "anchor": "p34",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Calls."
     }
   ],
   "commentary": {},

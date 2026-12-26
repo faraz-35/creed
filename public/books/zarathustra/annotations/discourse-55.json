@@ -50,6 +50,596 @@
       "confidence": "certain",
       "spoiler": false,
       "note": "The speaker has found a route through attempts and detours. He denies that there is a single path everyone must follow."
+    },
+    {
+      "id": "x001",
+      "quote": "cordially",
+      "anchor": "p2",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Warmly or wholeheartedly."
+    },
+    {
+      "id": "x002",
+      "quote": "soundeth",
+      "anchor": "p2",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Sounds."
+    },
+    {
+      "id": "x003",
+      "quote": "woe",
+      "anchor": "p3",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Great sorrow or misery."
+    },
+    {
+      "id": "x004",
+      "quote": "therewith",
+      "anchor": "p4",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "With that or at the same time."
+    },
+    {
+      "id": "x005",
+      "quote": "preferreth",
+      "anchor": "p5",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Prefers."
+    },
+    {
+      "id": "x006",
+      "quote": "verily",
+      "anchor": "p7",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Truly or indeed."
+    },
+    {
+      "id": "x007",
+      "quote": "whither",
+      "anchor": "p7",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "To what place or destination."
+    },
+    {
+      "id": "x008",
+      "quote": "Thereof",
+      "anchor": "p8",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Of it or of that."
+    },
+    {
+      "id": "x009",
+      "quote": "maketh",
+      "anchor": "p9",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Makes."
+    },
+    {
+      "id": "x010",
+      "quote": "eloquent",
+      "anchor": "p9",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Expressing an idea with force and fluency."
+    },
+    {
+      "id": "x011",
+      "quote": "teacheth",
+      "anchor": "p11",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Teaches."
+    },
+    {
+      "id": "x012",
+      "quote": "christen",
+      "anchor": "p11",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Name, originally at a Christian baptism."
+    },
+    {
+      "id": "x013",
+      "quote": "anew",
+      "anchor": "p11",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Again or afresh."
+    },
+    {
+      "id": "x014",
+      "quote": "runneth",
+      "anchor": "p12",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Runs."
+    },
+    {
+      "id": "x015",
+      "quote": "thrusteth",
+      "anchor": "p12",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Thrusts."
+    },
+    {
+      "id": "x016",
+      "quote": "WILLETH",
+      "anchor": "p13",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Wants or deliberately chooses."
+    },
+    {
+      "id": "x017",
+      "quote": "stinketh",
+      "anchor": "p14",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Stinks."
+    },
+    {
+      "id": "x018",
+      "quote": "christeneth",
+      "anchor": "p16",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Christens."
+    },
+    {
+      "id": "x019",
+      "quote": "dissembling",
+      "anchor": "p16",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Hiding one’s actual feelings or intentions."
+    },
+    {
+      "id": "x020",
+      "quote": "burdensome",
+      "anchor": "p16",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Difficult or oppressive to bear."
+    },
+    {
+      "id": "x021",
+      "quote": "to-morrow",
+      "anchor": "p17",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Tomorrow."
+    },
+    {
+      "id": "x022",
+      "quote": "causeth",
+      "anchor": "p18",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Causes."
+    },
+    {
+      "id": "x023",
+      "quote": "calleth",
+      "anchor": "p19",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Calls."
+    },
+    {
+      "id": "x024",
+      "quote": "dowry",
+      "anchor": "p19",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Property or wealth connected with marriage."
+    },
+    {
+      "id": "x025",
+      "quote": "suffereth",
+      "anchor": "p20",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Suffers."
+    },
+    {
+      "id": "x026",
+      "quote": "betimes",
+      "anchor": "p20",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Early or in good time."
+    },
+    {
+      "id": "x027",
+      "quote": "Yea",
+      "anchor": "p21",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Yes or indeed."
+    },
+    {
+      "id": "x028",
+      "quote": "carrieth",
+      "anchor": "p22",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Carries."
+    },
+    {
+      "id": "x029",
+      "quote": "kneeleth",
+      "anchor": "p22",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Kneels."
+    },
+    {
+      "id": "x030",
+      "quote": "letteth",
+      "anchor": "p22",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Lets."
+    },
+    {
+      "id": "x031",
+      "quote": "laden",
+      "anchor": "p22",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Heavily loaded or burdened."
+    },
+    {
+      "id": "x032",
+      "quote": "reverence",
+      "anchor": "p23",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Deep respect, often combined with awe."
+    },
+    {
+      "id": "x033",
+      "quote": "resideth",
+      "anchor": "p23",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Resides."
+    },
+    {
+      "id": "x034",
+      "quote": "loadeth",
+      "anchor": "p23",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Loads."
+    },
+    {
+      "id": "x035",
+      "quote": "seemeth",
+      "anchor": "p23",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Seems."
+    },
+    {
+      "id": "x036",
+      "quote": "repulsive",
+      "anchor": "p24",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Causing disgust or aversion."
+    },
+    {
+      "id": "x037",
+      "quote": "sagacious",
+      "anchor": "p25",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Wise or perceptive."
+    },
+    {
+      "id": "x038",
+      "quote": "deceiveth",
+      "anchor": "p26",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Deceives."
+    },
+    {
+      "id": "x039",
+      "quote": "choicest",
+      "anchor": "p26",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Of the finest quality."
+    },
+    {
+      "id": "x040",
+      "quote": "lieth",
+      "anchor": "p28",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Lies."
+    },
+    {
+      "id": "x041",
+      "quote": "saith",
+      "anchor": "p29",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Says."
+    },
+    {
+      "id": "x042",
+      "quote": "mole",
+      "anchor": "p29",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A burrowing animal with tiny eyes."
+    },
+    {
+      "id": "x043",
+      "quote": "knoweth",
+      "anchor": "p31",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Knows."
+    },
+    {
+      "id": "x044",
+      "quote": "refractory",
+      "anchor": "p31",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Unwilling to obey or difficult to control."
+    },
+    {
+      "id": "x045",
+      "quote": "Nay",
+      "anchor": "p31",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "No, or a correction of what has just been said."
+    },
+    {
+      "id": "x046",
+      "quote": "swine",
+      "anchor": "p32",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Pigs."
+    },
+    {
+      "id": "x047",
+      "quote": "wanteth",
+      "anchor": "p33",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Wants."
+    },
+    {
+      "id": "x048",
+      "quote": "mixeth",
+      "anchor": "p33",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Mixes."
+    },
+    {
+      "id": "x049",
+      "quote": "whitewasheth",
+      "anchor": "p33",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Whitewashes."
+    },
+    {
+      "id": "x050",
+      "quote": "betrayeth",
+      "anchor": "p33",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Betrays."
+    },
+    {
+      "id": "x051",
+      "quote": "repugnant",
+      "anchor": "p34",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A strong feeling of disgust or aversion."
+    },
+    {
+      "id": "x052",
+      "quote": "abide",
+      "anchor": "p35",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Remain, wait or endure."
+    },
+    {
+      "id": "x053",
+      "quote": "spitteth",
+      "anchor": "p35",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Spits."
+    },
+    {
+      "id": "x054",
+      "quote": "speweth",
+      "anchor": "p35",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Spews."
+    },
+    {
+      "id": "x055",
+      "quote": "tabernacle",
+      "anchor": "p37",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A portable sanctuary or a small shrine housing sacred objects."
+    },
+    {
+      "id": "x056",
+      "quote": "wisheth",
+      "anchor": "p40",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Wishes."
+    },
+    {
+      "id": "x057",
+      "quote": "bliss",
+      "anchor": "p41",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Perfect happiness."
+    },
+    {
+      "id": "x058",
+      "quote": "roveth",
+      "anchor": "p43",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Roves."
+    },
+    {
+      "id": "x059",
+      "quote": "spake",
+      "anchor": "p48",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Spoke."
     }
   ],
   "commentary": {},

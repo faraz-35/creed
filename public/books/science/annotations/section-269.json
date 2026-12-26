@@ -10,6 +10,36 @@
       "confidence": "certain",
       "spoiler": false,
       "note": "The relative importance assigned to things, as if values could be taken off a balance and weighed again."
+    },
+    {
+      "id": "x001",
+      "quote": "dost",
+      "anchor": "heading",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Do."
+    },
+    {
+      "id": "x002",
+      "quote": "thou",
+      "anchor": "heading",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "You, addressing one person."
+    },
+    {
+      "id": "x003",
+      "quote": "anew",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Again or afresh."
     }
   ],
   "commentary": {},

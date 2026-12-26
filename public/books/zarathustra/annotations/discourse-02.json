@@ -50,6 +50,266 @@
       "confidence": "certain",
       "spoiler": false,
       "note": "The closing blessing turns a life devoted to avoiding disturbance into a life spent preparing to disappear."
+    },
+    {
+      "id": "x001",
+      "quote": "discourse",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A discussion or extended speech."
+    },
+    {
+      "id": "x002",
+      "quote": "spake",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Spoke."
+    },
+    {
+      "id": "x003",
+      "quote": "stealeth",
+      "anchor": "p3",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Steals."
+    },
+    {
+      "id": "x004",
+      "quote": "carrieth",
+      "anchor": "p3",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Carries."
+    },
+    {
+      "id": "x005",
+      "quote": "causeth",
+      "anchor": "p5",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Causes."
+    },
+    {
+      "id": "x006",
+      "quote": "wilt",
+      "anchor": "p7",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Will."
+    },
+    {
+      "id": "x007",
+      "quote": "affliction",
+      "anchor": "p8",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Causes suffering or distress."
+    },
+    {
+      "id": "x008",
+      "quote": "accord",
+      "anchor": "p10",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Agreement, or to grant or agree."
+    },
+    {
+      "id": "x009",
+      "quote": "needful",
+      "anchor": "p11",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Necessary."
+    },
+    {
+      "id": "x010",
+      "quote": "desireth",
+      "anchor": "p13",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Desires."
+    },
+    {
+      "id": "x011",
+      "quote": "leadeth",
+      "anchor": "p15",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Leads."
+    },
+    {
+      "id": "x012",
+      "quote": "passeth",
+      "anchor": "p19",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Passes."
+    },
+    {
+      "id": "x013",
+      "quote": "cometh",
+      "anchor": "p19",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Comes."
+    },
+    {
+      "id": "x014",
+      "quote": "summon",
+      "anchor": "p19",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Call upon someone to come."
+    },
+    {
+      "id": "x015",
+      "quote": "disliketh",
+      "anchor": "p19",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Dislikes."
+    },
+    {
+      "id": "x016",
+      "quote": "overtaketh",
+      "anchor": "p22",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Overtakes."
+    },
+    {
+      "id": "x017",
+      "quote": "tappeth",
+      "anchor": "p23",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Taps."
+    },
+    {
+      "id": "x018",
+      "quote": "turneth",
+      "anchor": "p23",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Turns."
+    },
+    {
+      "id": "x019",
+      "quote": "toucheth",
+      "anchor": "p23",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Touches."
+    },
+    {
+      "id": "x020",
+      "quote": "remaineth",
+      "anchor": "p23",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Remains."
+    },
+    {
+      "id": "x021",
+      "quote": "Verily",
+      "anchor": "p24",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Truly or indeed."
+    },
+    {
+      "id": "x022",
+      "quote": "seemeth",
+      "anchor": "p27",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Seems."
+    },
+    {
+      "id": "x023",
+      "quote": "knoweth",
+      "anchor": "p27",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Knows."
+    },
+    {
+      "id": "x024",
+      "quote": "liveth",
+      "anchor": "p28",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Lives."
+    },
+    {
+      "id": "x025",
+      "quote": "resideth",
+      "anchor": "p29",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Resides."
+    },
+    {
+      "id": "x026",
+      "quote": "sages",
+      "anchor": "p32",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Wise people or philosophers."
     }
   ],
   "commentary": {},

@@ -40,6 +40,366 @@
       "confidence": "certain",
       "spoiler": false,
       "note": "The second fire-dog gives out gold and laughter. The contrast is between an eruption that spreads ash and one that leaves a gift."
+    },
+    {
+      "id": "x001",
+      "quote": "isle",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "An island."
+    },
+    {
+      "id": "x002",
+      "quote": "smoketh",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Smokes."
+    },
+    {
+      "id": "x003",
+      "quote": "nether-world",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The underworld or realm of the dead."
+    },
+    {
+      "id": "x004",
+      "quote": "leadeth",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Leads."
+    },
+    {
+      "id": "x005",
+      "quote": "conducteth",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Conducts."
+    },
+    {
+      "id": "x006",
+      "quote": "standeth",
+      "anchor": "p2",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Stands."
+    },
+    {
+      "id": "x007",
+      "quote": "goeth",
+      "anchor": "p3",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Goes."
+    },
+    {
+      "id": "x008",
+      "quote": "whither",
+      "anchor": "p4",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "To what place or destination."
+    },
+    {
+      "id": "x009",
+      "quote": "fathom",
+      "anchor": "p9",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A measure of depth equal to six feet, or to understand."
+    },
+    {
+      "id": "x010",
+      "quote": "o’er",
+      "anchor": "p9",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Over."
+    },
+    {
+      "id": "x011",
+      "quote": "verily",
+      "anchor": "p9",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Truly or indeed."
+    },
+    {
+      "id": "x012",
+      "quote": "Whence",
+      "anchor": "p11",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "From where."
+    },
+    {
+      "id": "x013",
+      "quote": "cometh",
+      "anchor": "p11",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Comes."
+    },
+    {
+      "id": "x014",
+      "quote": "snortest",
+      "anchor": "p11",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Snort."
+    },
+    {
+      "id": "x015",
+      "quote": "drinkest",
+      "anchor": "p12",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Drink."
+    },
+    {
+      "id": "x016",
+      "quote": "embittered",
+      "anchor": "p12",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Make resentful or bitter."
+    },
+    {
+      "id": "x017",
+      "quote": "eloquence",
+      "anchor": "p12",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Expressing an idea with force and fluency."
+    },
+    {
+      "id": "x018",
+      "quote": "sooth",
+      "anchor": "p12",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Truth."
+    },
+    {
+      "id": "x019",
+      "quote": "takest",
+      "anchor": "p12",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Take."
+    },
+    {
+      "id": "x020",
+      "quote": "mendacious",
+      "anchor": "p13",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Dishonest or given to lying."
+    },
+    {
+      "id": "x021",
+      "quote": "obscure",
+      "anchor": "p14",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Difficult to understand or unclear."
+    },
+    {
+      "id": "x022",
+      "quote": "wanteth",
+      "anchor": "p15",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Wants."
+    },
+    {
+      "id": "x023",
+      "quote": "Hullabaloo",
+      "anchor": "p17",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A noisy outcry or uproar."
+    },
+    {
+      "id": "x024",
+      "quote": "revolveth",
+      "anchor": "p18",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Revolves."
+    },
+    {
+      "id": "x025",
+      "quote": "contempt",
+      "anchor": "p21",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A feeling that someone or something is beneath consideration."
+    },
+    {
+      "id": "x026",
+      "quote": "diviner",
+      "anchor": "p22",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Someone claiming to discover hidden things or predict the future."
+    },
+    {
+      "id": "x027",
+      "quote": "o’erthrown",
+      "anchor": "p23",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Overthrown or overturned."
+    },
+    {
+      "id": "x028",
+      "quote": "spake",
+      "anchor": "p24",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Spoke."
+    },
+    {
+      "id": "x029",
+      "quote": "knowest",
+      "anchor": "p25",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Know."
+    },
+    {
+      "id": "x030",
+      "quote": "speaketh",
+      "anchor": "p26",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Speaks."
+    },
+    {
+      "id": "x031",
+      "quote": "seeketh",
+      "anchor": "p27",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Seeks."
+    },
+    {
+      "id": "x032",
+      "quote": "vexation",
+      "anchor": "p28",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Annoyance or distress."
+    },
+    {
+      "id": "x033",
+      "quote": "flitteth",
+      "anchor": "p33",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Flits."
+    },
+    {
+      "id": "x034",
+      "quote": "variegated",
+      "anchor": "p33",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Marked by many colours or different features."
+    },
+    {
+      "id": "x035",
+      "quote": "mayst",
+      "anchor": "p34",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "May, with “thou.”"
+    },
+    {
+      "id": "x036",
+      "quote": "Abashed",
+      "anchor": "p35",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Embarrass or make self-conscious."
     }
   ],
   "commentary": {},

@@ -50,6 +50,526 @@
       "confidence": "certain",
       "spoiler": false,
       "note": "A rooster announces the dawn. The speaker has to announce his own arrival because no one else is ready to do it."
+    },
+    {
+      "id": "x001",
+      "quote": "straightway",
+      "anchor": "p2",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Immediately."
+    },
+    {
+      "id": "x002",
+      "quote": "Lo",
+      "anchor": "p2",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Look! Behold!"
+    },
+    {
+      "id": "x003",
+      "quote": "floweth",
+      "anchor": "p2",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Flows."
+    },
+    {
+      "id": "x004",
+      "quote": "Verily",
+      "anchor": "p3",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Truly or indeed."
+    },
+    {
+      "id": "x005",
+      "quote": "dainty",
+      "anchor": "p5",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Delicate, refined or fastidious."
+    },
+    {
+      "id": "x006",
+      "quote": "therethrough",
+      "anchor": "p7",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Through that or by means of it."
+    },
+    {
+      "id": "x007",
+      "quote": "discourse",
+      "anchor": "p9",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A discussion or extended speech."
+    },
+    {
+      "id": "x008",
+      "quote": "seemeth",
+      "anchor": "p14",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Seems."
+    },
+    {
+      "id": "x009",
+      "quote": "thinketh",
+      "anchor": "p15",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Thinks."
+    },
+    {
+      "id": "x010",
+      "quote": "spreadeth",
+      "anchor": "p16",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Spreads."
+    },
+    {
+      "id": "x011",
+      "quote": "mantle",
+      "anchor": "p16",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A loose cloak or covering."
+    },
+    {
+      "id": "x012",
+      "quote": "girdle",
+      "anchor": "p21",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A belt or band around the waist."
+    },
+    {
+      "id": "x013",
+      "quote": "scratcheth",
+      "anchor": "p21",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Scratches."
+    },
+    {
+      "id": "x014",
+      "quote": "doeth",
+      "anchor": "p22",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Does."
+    },
+    {
+      "id": "x015",
+      "quote": "wanteth",
+      "anchor": "p22",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Wants."
+    },
+    {
+      "id": "x016",
+      "quote": "liketh",
+      "anchor": "p23",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Likes."
+    },
+    {
+      "id": "x017",
+      "quote": "fain",
+      "anchor": "p24",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Gladly or willingly."
+    },
+    {
+      "id": "x018",
+      "quote": "laud",
+      "anchor": "p24",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Praise or worthy of praise."
+    },
+    {
+      "id": "x019",
+      "quote": "THEREOF",
+      "anchor": "p25",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Of it or of that."
+    },
+    {
+      "id": "x020",
+      "quote": "DOCTRINE",
+      "anchor": "p25",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "An established teaching or belief."
+    },
+    {
+      "id": "x021",
+      "quote": "hindrance",
+      "anchor": "p27",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "An obstacle or impediment."
+    },
+    {
+      "id": "x022",
+      "quote": "servest",
+      "anchor": "p34",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Serve."
+    },
+    {
+      "id": "x023",
+      "quote": "chanteth",
+      "anchor": "p34",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Chants."
+    },
+    {
+      "id": "x024",
+      "quote": "alight",
+      "anchor": "p35",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Landed, settled or got down."
+    },
+    {
+      "id": "x025",
+      "quote": "draught",
+      "anchor": "p41",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A drink, a pull or a current of air."
+    },
+    {
+      "id": "x026",
+      "quote": "maketh",
+      "anchor": "p41",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Makes."
+    },
+    {
+      "id": "x027",
+      "quote": "Shrewd",
+      "anchor": "p42",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Keenly perceptive or clever in practical matters."
+    },
+    {
+      "id": "x028",
+      "quote": "therewith",
+      "anchor": "p43",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "With that or at the same time."
+    },
+    {
+      "id": "x029",
+      "quote": "saith",
+      "anchor": "p44",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Says."
+    },
+    {
+      "id": "x030",
+      "quote": "swine",
+      "anchor": "p44",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Pigs."
+    },
+    {
+      "id": "x031",
+      "quote": "MEDIOCRITY",
+      "anchor": "p45",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Ordinary or undistinguished ability or achievement."
+    },
+    {
+      "id": "x032",
+      "quote": "revile",
+      "anchor": "p48",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Abuse or attack in words."
+    },
+    {
+      "id": "x033",
+      "quote": "venery",
+      "anchor": "p48",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Sexual activity or pursuit of sexual pleasure."
+    },
+    {
+      "id": "x034",
+      "quote": "abet",
+      "anchor": "p49",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Encourage or help someone to do something wrong."
+    },
+    {
+      "id": "x035",
+      "quote": "whet",
+      "anchor": "p49",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Sharpen or stimulate."
+    },
+    {
+      "id": "x036",
+      "quote": "Yea",
+      "anchor": "p51",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Yes or indeed."
+    },
+    {
+      "id": "x037",
+      "quote": "aught",
+      "anchor": "p52",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Anything at all."
+    },
+    {
+      "id": "x038",
+      "quote": "preventeth",
+      "anchor": "p52",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Prevents."
+    },
+    {
+      "id": "x039",
+      "quote": "divest",
+      "anchor": "p54",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Strip away or remove."
+    },
+    {
+      "id": "x040",
+      "quote": "cometh",
+      "anchor": "p57",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Comes."
+    },
+    {
+      "id": "x041",
+      "quote": "perish",
+      "anchor": "p59",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Die or be destroyed."
+    },
+    {
+      "id": "x042",
+      "quote": "seeketh",
+      "anchor": "p61",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Seeks."
+    },
+    {
+      "id": "x043",
+      "quote": "weaveth",
+      "anchor": "p62",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Weaves."
+    },
+    {
+      "id": "x044",
+      "quote": "naught",
+      "anchor": "p62",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Nothing."
+    },
+    {
+      "id": "x045",
+      "quote": "liveth",
+      "anchor": "p62",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Lives."
+    },
+    {
+      "id": "x046",
+      "quote": "giveth",
+      "anchor": "p64",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Gives."
+    },
+    {
+      "id": "x047",
+      "quote": "TAKETH",
+      "anchor": "p64",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Takes."
+    },
+    {
+      "id": "x048",
+      "quote": "contempt",
+      "anchor": "p68",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A feeling that someone or something is beneath consideration."
+    },
+    {
+      "id": "x049",
+      "quote": "speaketh",
+      "anchor": "p68",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Speaks."
+    },
+    {
+      "id": "x050",
+      "quote": "Herald",
+      "anchor": "p74",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A messenger or a sign of what is coming."
+    },
+    {
+      "id": "x051",
+      "quote": "nigh",
+      "anchor": "p74",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Near or almost."
+    },
+    {
+      "id": "x052",
+      "quote": "spake",
+      "anchor": "p75",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Spoke."
     }
   ],
   "commentary": {},

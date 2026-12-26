@@ -50,6 +50,336 @@
       "confidence": "certain",
       "spoiler": false,
       "note": "A martyr’s death shows the strength of a conviction. It cannot establish that the conviction is true."
+    },
+    {
+      "id": "x001",
+      "quote": "spake",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Spoke."
+    },
+    {
+      "id": "x002",
+      "quote": "toucheth",
+      "anchor": "p4",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Touches."
+    },
+    {
+      "id": "x003",
+      "quote": "withal",
+      "anchor": "p5",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Also, besides or at the same time."
+    },
+    {
+      "id": "x004",
+      "quote": "moveth",
+      "anchor": "p7",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Moves."
+    },
+    {
+      "id": "x005",
+      "quote": "fetters",
+      "anchor": "p8",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Chains or restraints."
+    },
+    {
+      "id": "x006",
+      "quote": "fatuous",
+      "anchor": "p9",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Foolish or complacently silly."
+    },
+    {
+      "id": "x007",
+      "quote": "isle",
+      "anchor": "p10",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "An island."
+    },
+    {
+      "id": "x008",
+      "quote": "slumbereth",
+      "anchor": "p11",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Sleeps."
+    },
+    {
+      "id": "x009",
+      "quote": "waiteth",
+      "anchor": "p11",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Waits."
+    },
+    {
+      "id": "x010",
+      "quote": "cometh",
+      "anchor": "p12",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Comes."
+    },
+    {
+      "id": "x011",
+      "quote": "awaketh",
+      "anchor": "p12",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Awakes."
+    },
+    {
+      "id": "x012",
+      "quote": "devoureth",
+      "anchor": "p12",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Devours."
+    },
+    {
+      "id": "x013",
+      "quote": "engulfeth",
+      "anchor": "p12",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Engulfs."
+    },
+    {
+      "id": "x014",
+      "quote": "aloft",
+      "anchor": "p14",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Up in the air or high above."
+    },
+    {
+      "id": "x015",
+      "quote": "enjoineth",
+      "anchor": "p15",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Enjoins."
+    },
+    {
+      "id": "x016",
+      "quote": "Verily",
+      "anchor": "p16",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Truly or indeed."
+    },
+    {
+      "id": "x017",
+      "quote": "penitence",
+      "anchor": "p17",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Remorse for wrongdoing or a person who repents."
+    },
+    {
+      "id": "x018",
+      "quote": "looketh",
+      "anchor": "p18",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Looks."
+    },
+    {
+      "id": "x019",
+      "quote": "afflicted",
+      "anchor": "p19",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Causes suffering or distress."
+    },
+    {
+      "id": "x020",
+      "quote": "liveth",
+      "anchor": "p22",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Lives."
+    },
+    {
+      "id": "x021",
+      "quote": "nigh",
+      "anchor": "p22",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Near or almost."
+    },
+    {
+      "id": "x022",
+      "quote": "wherein",
+      "anchor": "p22",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "In which or in what respect."
+    },
+    {
+      "id": "x023",
+      "quote": "singeth",
+      "anchor": "p22",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Sings."
+    },
+    {
+      "id": "x024",
+      "quote": "affliction",
+      "anchor": "p24",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Causes suffering or distress."
+    },
+    {
+      "id": "x025",
+      "quote": "trod",
+      "anchor": "p25",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Stepped or walked on."
+    },
+    {
+      "id": "x026",
+      "quote": "brethren",
+      "anchor": "p29",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Brothers or fellow members."
+    },
+    {
+      "id": "x027",
+      "quote": "tainteth",
+      "anchor": "p31",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Taints."
+    },
+    {
+      "id": "x028",
+      "quote": "turneth",
+      "anchor": "p31",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Turns."
+    },
+    {
+      "id": "x029",
+      "quote": "goeth",
+      "anchor": "p32",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Goes."
+    },
+    {
+      "id": "x030",
+      "quote": "ariseth",
+      "anchor": "p33",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Arises."
+    },
+    {
+      "id": "x031",
+      "quote": "blusterer",
+      "anchor": "p33",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "One who speaks with noisy, empty bravado."
+    },
+    {
+      "id": "x032",
+      "quote": "rapturous",
+      "anchor": "p34",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Filled with intense delight."
+    },
+    {
+      "id": "x033",
+      "quote": "Superman",
+      "anchor": "p36",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Thomas Common’s rendering of Übermensch, a figure who goes beyond the present human form of life through self-overcoming."
     }
   ],
   "commentary": {},

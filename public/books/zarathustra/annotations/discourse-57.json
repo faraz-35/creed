@@ -81,6 +81,706 @@
       "confidence": "certain",
       "spoiler": false,
       "note": "An interwoven network. In the speech imagined by the animals, the same network of causes would bring about the same individual again."
+    },
+    {
+      "id": "x001",
+      "quote": "spake",
+      "anchor": "p2",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Spoke."
+    },
+    {
+      "id": "x002",
+      "quote": "abysmal",
+      "anchor": "p3",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Of the abyss, unimaginably deep."
+    },
+    {
+      "id": "x003",
+      "quote": "fetters",
+      "anchor": "p4",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Chains or restraints."
+    },
+    {
+      "id": "x004",
+      "quote": "shalt",
+      "anchor": "p6",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Shall."
+    },
+    {
+      "id": "x005",
+      "quote": "bid",
+      "anchor": "p6",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Tell, command or invite. Bade is the past tense."
+    },
+    {
+      "id": "x006",
+      "quote": "stirrest",
+      "anchor": "p7",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Stir."
+    },
+    {
+      "id": "x007",
+      "quote": "stretchest",
+      "anchor": "p7",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Stretch."
+    },
+    {
+      "id": "x008",
+      "quote": "wheezest",
+      "anchor": "p7",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Wheeze."
+    },
+    {
+      "id": "x009",
+      "quote": "calleth",
+      "anchor": "p7",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Calls."
+    },
+    {
+      "id": "x010",
+      "quote": "comest",
+      "anchor": "p9",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Come."
+    },
+    {
+      "id": "x011",
+      "quote": "abyss",
+      "anchor": "p9",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A chasm of seemingly bottomless depth."
+    },
+    {
+      "id": "x012",
+      "quote": "SPEAKETH",
+      "anchor": "p9",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Speaks."
+    },
+    {
+      "id": "x013",
+      "quote": "hither",
+      "anchor": "p10",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "To this place."
+    },
+    {
+      "id": "x014",
+      "quote": "herbage",
+      "anchor": "p12",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Grass and other green plants."
+    },
+    {
+      "id": "x015",
+      "quote": "hast",
+      "anchor": "p14",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Have, with “thou.”"
+    },
+    {
+      "id": "x016",
+      "quote": "lain",
+      "anchor": "p14",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Past participle of lie, meaning rested or reclined."
+    },
+    {
+      "id": "x017",
+      "quote": "wilt",
+      "anchor": "p14",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Will."
+    },
+    {
+      "id": "x018",
+      "quote": "waiteth",
+      "anchor": "p15",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Waits."
+    },
+    {
+      "id": "x019",
+      "quote": "playeth",
+      "anchor": "p15",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Plays."
+    },
+    {
+      "id": "x020",
+      "quote": "seeketh",
+      "anchor": "p15",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Seeks."
+    },
+    {
+      "id": "x021",
+      "quote": "grievous",
+      "anchor": "p17",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Severe or painful."
+    },
+    {
+      "id": "x022",
+      "quote": "layest",
+      "anchor": "p17",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Lay."
+    },
+    {
+      "id": "x023",
+      "quote": "refresheth",
+      "anchor": "p18",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Refreshes."
+    },
+    {
+      "id": "x024",
+      "quote": "twixt",
+      "anchor": "p19",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Between."
+    },
+    {
+      "id": "x025",
+      "quote": "belongeth",
+      "anchor": "p20",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Belongs."
+    },
+    {
+      "id": "x026",
+      "quote": "semblance",
+      "anchor": "p21",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "An outward appearance or likeness."
+    },
+    {
+      "id": "x027",
+      "quote": "therewith",
+      "anchor": "p23",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "With that or at the same time."
+    },
+    {
+      "id": "x028",
+      "quote": "danceth",
+      "anchor": "p23",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Dances."
+    },
+    {
+      "id": "x029",
+      "quote": "variegated",
+      "anchor": "p24",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Marked by many colours or different features."
+    },
+    {
+      "id": "x030",
+      "quote": "goeth",
+      "anchor": "p26",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Goes."
+    },
+    {
+      "id": "x031",
+      "quote": "returneth",
+      "anchor": "p26",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Returns."
+    },
+    {
+      "id": "x032",
+      "quote": "rolleth",
+      "anchor": "p26",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Rolls."
+    },
+    {
+      "id": "x033",
+      "quote": "dieth",
+      "anchor": "p26",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Dies."
+    },
+    {
+      "id": "x034",
+      "quote": "blossometh",
+      "anchor": "p26",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Blossoms."
+    },
+    {
+      "id": "x035",
+      "quote": "runneth",
+      "anchor": "p26",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Runs."
+    },
+    {
+      "id": "x036",
+      "quote": "breaketh",
+      "anchor": "p27",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Breaks."
+    },
+    {
+      "id": "x037",
+      "quote": "anew",
+      "anchor": "p27",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Again or afresh."
+    },
+    {
+      "id": "x038",
+      "quote": "buildeth",
+      "anchor": "p27",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Builds."
+    },
+    {
+      "id": "x039",
+      "quote": "remaineth",
+      "anchor": "p27",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Remains."
+    },
+    {
+      "id": "x040",
+      "quote": "beginneth",
+      "anchor": "p28",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Begins."
+    },
+    {
+      "id": "x041",
+      "quote": "salvation",
+      "anchor": "p31",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Deliverance from sin, suffering or destruction."
+    },
+    {
+      "id": "x042",
+      "quote": "crieth",
+      "anchor": "p34",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Cries."
+    },
+    {
+      "id": "x043",
+      "quote": "hangeth",
+      "anchor": "p34",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Hangs."
+    },
+    {
+      "id": "x044",
+      "quote": "Hearken",
+      "anchor": "p35",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Listen attentively."
+    },
+    {
+      "id": "x045",
+      "quote": "overcometh",
+      "anchor": "p36",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Overcomes."
+    },
+    {
+      "id": "x046",
+      "quote": "lovest",
+      "anchor": "p36",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Love."
+    },
+    {
+      "id": "x047",
+      "quote": "saith",
+      "anchor": "p36",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Says."
+    },
+    {
+      "id": "x048",
+      "quote": "insolent",
+      "anchor": "p36",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Boldly disrespectful."
+    },
+    {
+      "id": "x049",
+      "quote": "strangleth",
+      "anchor": "p42",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Strangles."
+    },
+    {
+      "id": "x050",
+      "quote": "convalescent",
+      "anchor": "p51",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Recovering from illness, or the period of recovery."
+    },
+    {
+      "id": "x051",
+      "quote": "consolation",
+      "anchor": "p54",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Comfort in distress."
+    },
+    {
+      "id": "x052",
+      "quote": "devised",
+      "anchor": "p54",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Invent or plan."
+    },
+    {
+      "id": "x053",
+      "quote": "devise",
+      "anchor": "p55",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Invent or plan."
+    },
+    {
+      "id": "x054",
+      "quote": "convalescence",
+      "anchor": "p55",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The period of recovery after illness."
+    },
+    {
+      "id": "x055",
+      "quote": "lyre",
+      "anchor": "p55",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "An ancient stringed instrument with a crossbar."
+    },
+    {
+      "id": "x056",
+      "quote": "thereof",
+      "anchor": "p55",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Of it or of that."
+    },
+    {
+      "id": "x057",
+      "quote": "mayest",
+      "anchor": "p58",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "May."
+    },
+    {
+      "id": "x058",
+      "quote": "ETERNAL RETURN",
+      "anchor": "p59",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The return of the same events in the same order without end. The thought asks what it would mean to affirm a life in every detail."
+    },
+    {
+      "id": "x059",
+      "quote": "teachest",
+      "anchor": "p61",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Teach."
+    },
+    {
+      "id": "x060",
+      "quote": "prodigy",
+      "anchor": "p62",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "An exceptional person or an extraordinary occurrence."
+    },
+    {
+      "id": "x061",
+      "quote": "wouldst",
+      "anchor": "p64",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Would."
+    },
+    {
+      "id": "x062",
+      "quote": "beseech",
+      "anchor": "p64",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Beg or plead earnestly. Besought is the past tense."
+    },
+    {
+      "id": "x063",
+      "quote": "buoyant",
+      "anchor": "p65",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Able to float, or cheerful and resilient."
+    },
+    {
+      "id": "x064",
+      "quote": "bliss",
+      "anchor": "p65",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Perfect happiness."
+    },
+    {
+      "id": "x065",
+      "quote": "mortal",
+      "anchor": "p66",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Subject to death or a human being."
+    },
+    {
+      "id": "x066",
+      "quote": "pertain",
+      "anchor": "p67",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Relate or belong to."
+    },
+    {
+      "id": "x067",
+      "quote": "selfsame",
+      "anchor": "p69",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Exactly the same."
+    },
+    {
+      "id": "x068",
+      "quote": "Superman",
+      "anchor": "p70",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Thomas Common’s rendering of Übermensch, a figure who goes beyond the present human form of life through self-overcoming."
+    },
+    {
+      "id": "x069",
+      "quote": "willeth",
+      "anchor": "p71",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Wants or deliberately chooses."
+    },
+    {
+      "id": "x070",
+      "quote": "ENDETH",
+      "anchor": "p72",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Ends."
     }
   ],
   "commentary": {},

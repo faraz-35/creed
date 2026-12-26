@@ -50,6 +50,376 @@
       "confidence": "certain",
       "spoiler": false,
       "note": "The contrast turns on the reason for seeking solitude. One person escapes the world through illness and another escapes the illness of the world."
+    },
+    {
+      "id": "x001",
+      "quote": "sitteth",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Sits."
+    },
+    {
+      "id": "x002",
+      "quote": "runneth",
+      "anchor": "p2",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Runs."
+    },
+    {
+      "id": "x003",
+      "quote": "escapeth",
+      "anchor": "p2",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Escapes."
+    },
+    {
+      "id": "x004",
+      "quote": "cleareth",
+      "anchor": "p4",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Clears."
+    },
+    {
+      "id": "x005",
+      "quote": "quieteth",
+      "anchor": "p4",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Quiets."
+    },
+    {
+      "id": "x006",
+      "quote": "suffereth",
+      "anchor": "p5",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Suffers."
+    },
+    {
+      "id": "x007",
+      "quote": "wanteth",
+      "anchor": "p5",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Wants."
+    },
+    {
+      "id": "x008",
+      "quote": "maketh",
+      "anchor": "p5",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Makes."
+    },
+    {
+      "id": "x009",
+      "quote": "willeth",
+      "anchor": "p7",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Wants or deliberately chooses."
+    },
+    {
+      "id": "x010",
+      "quote": "ardent",
+      "anchor": "p7",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Intense eagerness or passion."
+    },
+    {
+      "id": "x011",
+      "quote": "verily",
+      "anchor": "p9",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Truly or indeed."
+    },
+    {
+      "id": "x012",
+      "quote": "laugheth",
+      "anchor": "p9",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Laughs."
+    },
+    {
+      "id": "x013",
+      "quote": "wantoneth",
+      "anchor": "p9",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Acts with reckless or playful abandon."
+    },
+    {
+      "id": "x014",
+      "quote": "warmeth",
+      "anchor": "p11",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Warms."
+    },
+    {
+      "id": "x015",
+      "quote": "grumbleth",
+      "anchor": "p12",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Grumbles."
+    },
+    {
+      "id": "x016",
+      "quote": "taper",
+      "anchor": "p13",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A slender candle."
+    },
+    {
+      "id": "x017",
+      "quote": "rattleth",
+      "anchor": "p14",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Rattles."
+    },
+    {
+      "id": "x018",
+      "quote": "hoary",
+      "anchor": "p15",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "White or grey with age or frost."
+    },
+    {
+      "id": "x019",
+      "quote": "devised",
+      "anchor": "p17",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Invent or plan."
+    },
+    {
+      "id": "x020",
+      "quote": "roguish",
+      "anchor": "p18",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Playfully mischievous."
+    },
+    {
+      "id": "x021",
+      "quote": "countenance",
+      "anchor": "p19",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Face or expression. As a verb, allow."
+    },
+    {
+      "id": "x022",
+      "quote": "elude",
+      "anchor": "p22",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Escape someone’s grasp or understanding."
+    },
+    {
+      "id": "x023",
+      "quote": "devise",
+      "anchor": "p23",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Invent or plan."
+    },
+    {
+      "id": "x024",
+      "quote": "shrewd",
+      "anchor": "p24",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Keenly perceptive or clever in practical matters."
+    },
+    {
+      "id": "x025",
+      "quote": "veiled",
+      "anchor": "p24",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Hidden or disguised."
+    },
+    {
+      "id": "x026",
+      "quote": "therethrough",
+      "anchor": "p24",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Through that or by means of it."
+    },
+    {
+      "id": "x027",
+      "quote": "thereunder",
+      "anchor": "p24",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Under that thing or provision."
+    },
+    {
+      "id": "x028",
+      "quote": "wantonness",
+      "anchor": "p27",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Recklessness or lack of restraint."
+    },
+    {
+      "id": "x029",
+      "quote": "lest",
+      "anchor": "p28",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "For fear that or to prevent something."
+    },
+    {
+      "id": "x030",
+      "quote": "windeth",
+      "anchor": "p31",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Winds."
+    },
+    {
+      "id": "x031",
+      "quote": "commiserate",
+      "anchor": "p33",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Express sympathy for another person’s suffering."
+    },
+    {
+      "id": "x032",
+      "quote": "accidents",
+      "anchor": "p33",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A property that can change while the thing itself remains the same. Also an unexpected event."
+    },
+    {
+      "id": "x033",
+      "quote": "saith",
+      "anchor": "p33",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Says."
+    },
+    {
+      "id": "x034",
+      "quote": "swathed",
+      "anchor": "p36",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Wrap tightly in cloth."
+    },
+    {
+      "id": "x035",
+      "quote": "waggish",
+      "anchor": "p37",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Playfully mischievous or humorous."
+    },
+    {
+      "id": "x036",
+      "quote": "CONCEALETH",
+      "anchor": "p37",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Conceals."
+    },
+    {
+      "id": "x037",
+      "quote": "hither",
+      "anchor": "p41",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "To this place."
     }
   ],
   "commentary": {},

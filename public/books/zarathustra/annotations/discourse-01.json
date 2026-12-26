@@ -61,6 +61,396 @@
       "confidence": "certain",
       "spoiler": false,
       "note": "Pied means marked with patches of different colors. This is the name of the town where Zarathustra gives his early teachings."
+    },
+    {
+      "id": "x001",
+      "quote": "designate",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Identify or give a particular name to."
+    },
+    {
+      "id": "x002",
+      "quote": "becometh",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Becomes."
+    },
+    {
+      "id": "x003",
+      "quote": "reverence",
+      "anchor": "p2",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Deep respect, often combined with awe."
+    },
+    {
+      "id": "x004",
+      "quote": "dwelleth",
+      "anchor": "p2",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Dwells."
+    },
+    {
+      "id": "x005",
+      "quote": "longeth",
+      "anchor": "p2",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Longs."
+    },
+    {
+      "id": "x006",
+      "quote": "asketh",
+      "anchor": "p3",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Asks."
+    },
+    {
+      "id": "x007",
+      "quote": "kneeleth",
+      "anchor": "p3",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Kneels."
+    },
+    {
+      "id": "x008",
+      "quote": "wanteth",
+      "anchor": "p3",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Wants."
+    },
+    {
+      "id": "x009",
+      "quote": "laden",
+      "anchor": "p3",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Heavily loaded or burdened."
+    },
+    {
+      "id": "x010",
+      "quote": "rejoice",
+      "anchor": "p4",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Feel or express joy."
+    },
+    {
+      "id": "x011",
+      "quote": "mortify",
+      "anchor": "p5",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Discipline or suppress a desire, especially through self-denial."
+    },
+    {
+      "id": "x012",
+      "quote": "celebrateth",
+      "anchor": "p6",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Celebrates."
+    },
+    {
+      "id": "x013",
+      "quote": "ascend",
+      "anchor": "p6",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Go up or rise."
+    },
+    {
+      "id": "x014",
+      "quote": "foul",
+      "anchor": "p9",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Unpleasant, offensive or morally corrupt."
+    },
+    {
+      "id": "x015",
+      "quote": "disclaim",
+      "anchor": "p9",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Deny responsibility for or renounce a claim."
+    },
+    {
+      "id": "x016",
+      "quote": "taketh",
+      "anchor": "p11",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Takes."
+    },
+    {
+      "id": "x017",
+      "quote": "hasteneth",
+      "anchor": "p11",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Hastens."
+    },
+    {
+      "id": "x018",
+      "quote": "happeneth",
+      "anchor": "p12",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Happens."
+    },
+    {
+      "id": "x019",
+      "quote": "metamorphosis",
+      "anchor": "p12",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A transformation into a different form. Metamorphoses is the plural."
+    },
+    {
+      "id": "x020",
+      "quote": "seeketh",
+      "anchor": "p13",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Seeks."
+    },
+    {
+      "id": "x021",
+      "quote": "great dragon",
+      "anchor": "p13",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Zarathustra gives the dragon the voice of inherited commandments. Its glittering scales carry the values of earlier generations, each insisting “Thou shalt.”"
+    },
+    {
+      "id": "x022",
+      "quote": "saith",
+      "anchor": "p14",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Says."
+    },
+    {
+      "id": "x023",
+      "quote": "shalt",
+      "anchor": "p15",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Shall."
+    },
+    {
+      "id": "x024",
+      "quote": "lieth",
+      "anchor": "p15",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Lies."
+    },
+    {
+      "id": "x025",
+      "quote": "glittereth",
+      "anchor": "p15",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Glitters."
+    },
+    {
+      "id": "x026",
+      "quote": "speaketh",
+      "anchor": "p16",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Speaks."
+    },
+    {
+      "id": "x027",
+      "quote": "Verily",
+      "anchor": "p17",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Truly or indeed."
+    },
+    {
+      "id": "x028",
+      "quote": "brethren",
+      "anchor": "p18",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Brothers or fellow members."
+    },
+    {
+      "id": "x029",
+      "quote": "wherefore",
+      "anchor": "p18",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Why or for what reason."
+    },
+    {
+      "id": "x030",
+      "quote": "sufficeth",
+      "anchor": "p18",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Is sufficient or enough."
+    },
+    {
+      "id": "x031",
+      "quote": "renounceth",
+      "anchor": "p18",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Renounces."
+    },
+    {
+      "id": "x032",
+      "quote": "assumption",
+      "anchor": "p21",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A claim or belief taken for granted."
+    },
+    {
+      "id": "x033",
+      "quote": "arbitrariness",
+      "anchor": "p22",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Dependence on whim or choice in place of a necessary rule."
+    },
+    {
+      "id": "x034",
+      "quote": "Yea",
+      "anchor": "p24",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Yes or indeed."
+    },
+    {
+      "id": "x035",
+      "quote": "willeth",
+      "anchor": "p25",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Wants or deliberately chooses."
+    },
+    {
+      "id": "x036",
+      "quote": "winneth",
+      "anchor": "p25",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Wins."
+    },
+    {
+      "id": "x037",
+      "quote": "designated",
+      "anchor": "p26",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Identify or give a particular name to."
+    },
+    {
+      "id": "x038",
+      "quote": "spake",
+      "anchor": "p27",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Spoke."
+    },
+    {
+      "id": "x039",
+      "quote": "abode",
+      "anchor": "p27",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A dwelling or place of residence."
     }
   ],
   "commentary": {},

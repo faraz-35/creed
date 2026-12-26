@@ -50,6 +50,496 @@
       "confidence": "certain",
       "spoiler": false,
       "note": "The teacher accepts the celebration as an invention of his guests, an experiment in creating a festival of their own."
+    },
+    {
+      "id": "x001",
+      "quote": "blasphemers",
+      "anchor": "p3",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "People who speak irreverently about what others hold sacred."
+    },
+    {
+      "id": "x002",
+      "quote": "exalted",
+      "anchor": "p6",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Raised in rank, dignity or feeling."
+    },
+    {
+      "id": "x003",
+      "quote": "wilt",
+      "anchor": "p6",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Will."
+    },
+    {
+      "id": "x004",
+      "quote": "dictum",
+      "anchor": "p7",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A pronouncement or authoritative saying."
+    },
+    {
+      "id": "x005",
+      "quote": "leapeth",
+      "anchor": "p8",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Leaps."
+    },
+    {
+      "id": "x006",
+      "quote": "boundeth",
+      "anchor": "p8",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Bounds."
+    },
+    {
+      "id": "x007",
+      "quote": "pious",
+      "anchor": "p8",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Devoutly religious."
+    },
+    {
+      "id": "x008",
+      "quote": "callest",
+      "anchor": "p9",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Call."
+    },
+    {
+      "id": "x009",
+      "quote": "thinkest",
+      "anchor": "p9",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Think."
+    },
+    {
+      "id": "x010",
+      "quote": "free spirit",
+      "anchor": "p9",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A thinker who tests inherited beliefs and resists the authority of convention."
+    },
+    {
+      "id": "x011",
+      "quote": "practisest",
+      "anchor": "p9",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Practise."
+    },
+    {
+      "id": "x012",
+      "quote": "hierolatry",
+      "anchor": "p9",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Worship of sacred things or reverence for the priesthood."
+    },
+    {
+      "id": "x013",
+      "quote": "verily",
+      "anchor": "p10",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Truly or indeed."
+    },
+    {
+      "id": "x014",
+      "quote": "doest",
+      "anchor": "p10",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Do."
+    },
+    {
+      "id": "x015",
+      "quote": "liveth",
+      "anchor": "p11",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Lives."
+    },
+    {
+      "id": "x016",
+      "quote": "mayst",
+      "anchor": "p11",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "May, with “thou.”"
+    },
+    {
+      "id": "x017",
+      "quote": "prejudice",
+      "anchor": "p12",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A judgment formed in advance of examination."
+    },
+    {
+      "id": "x018",
+      "quote": "didst",
+      "anchor": "p13",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Did."
+    },
+    {
+      "id": "x019",
+      "quote": "believest",
+      "anchor": "p13",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Believe."
+    },
+    {
+      "id": "x020",
+      "quote": "couldst",
+      "anchor": "p14",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Could."
+    },
+    {
+      "id": "x021",
+      "quote": "shrewd",
+      "anchor": "p14",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Keenly perceptive or clever in practical matters."
+    },
+    {
+      "id": "x022",
+      "quote": "repugnant",
+      "anchor": "p15",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A strong feeling of disgust or aversion."
+    },
+    {
+      "id": "x023",
+      "quote": "conscientious",
+      "anchor": "p16",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Careful to do what one takes to be right."
+    },
+    {
+      "id": "x024",
+      "quote": "doeth",
+      "anchor": "p17",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Does."
+    },
+    {
+      "id": "x025",
+      "quote": "seemeth",
+      "anchor": "p18",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Seems."
+    },
+    {
+      "id": "x026",
+      "quote": "taketh",
+      "anchor": "p19",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Takes."
+    },
+    {
+      "id": "x027",
+      "quote": "sage",
+      "anchor": "p22",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A wise person or philosopher."
+    },
+    {
+      "id": "x028",
+      "quote": "teacheth",
+      "anchor": "p22",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Teaches."
+    },
+    {
+      "id": "x029",
+      "quote": "hast",
+      "anchor": "p23",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Have, with “thou.”"
+    },
+    {
+      "id": "x030",
+      "quote": "seemest",
+      "anchor": "p24",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Seem."
+    },
+    {
+      "id": "x031",
+      "quote": "mantle",
+      "anchor": "p24",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A loose cloak or covering."
+    },
+    {
+      "id": "x032",
+      "quote": "sublime",
+      "anchor": "p24",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Exalted or awe-inspiring."
+    },
+    {
+      "id": "x033",
+      "quote": "covereth",
+      "anchor": "p24",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Covers."
+    },
+    {
+      "id": "x034",
+      "quote": "knoweth",
+      "anchor": "p28",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Knows."
+    },
+    {
+      "id": "x035",
+      "quote": "wanteth",
+      "anchor": "p29",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Wants."
+    },
+    {
+      "id": "x036",
+      "quote": "LAUGHETH",
+      "anchor": "p29",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Laughs."
+    },
+    {
+      "id": "x037",
+      "quote": "wrath",
+      "anchor": "p30",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Intense anger."
+    },
+    {
+      "id": "x038",
+      "quote": "spakest",
+      "anchor": "p30",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Spoke."
+    },
+    {
+      "id": "x039",
+      "quote": "roguish",
+      "anchor": "p32",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Playfully mischievous."
+    },
+    {
+      "id": "x040",
+      "quote": "buffoons",
+      "anchor": "p33",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Clowns or people who make themselves ridiculous."
+    },
+    {
+      "id": "x041",
+      "quote": "dissemble",
+      "anchor": "p33",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Conceal one’s real thoughts or intentions."
+    },
+    {
+      "id": "x042",
+      "quote": "wantonness",
+      "anchor": "p36",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Recklessness or lack of restraint."
+    },
+    {
+      "id": "x043",
+      "quote": "tumult",
+      "anchor": "p36",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A noisy disturbance."
+    },
+    {
+      "id": "x044",
+      "quote": "aloft",
+      "anchor": "p37",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Up in the air or high above."
+    },
+    {
+      "id": "x045",
+      "quote": "valiant",
+      "anchor": "p42",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Brave or courage."
+    },
+    {
+      "id": "x046",
+      "quote": "blusterer",
+      "anchor": "p42",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "One who speaks with noisy, empty bravado."
+    },
+    {
+      "id": "x047",
+      "quote": "devise",
+      "anchor": "p43",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Invent or plan."
+    },
+    {
+      "id": "x048",
+      "quote": "omen",
+      "anchor": "p43",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "An event taken to foretell the future."
+    },
+    {
+      "id": "x049",
+      "quote": "spake",
+      "anchor": "p45",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Spoke."
     }
   ],
   "commentary": {},

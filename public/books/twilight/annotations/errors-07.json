@@ -61,6 +61,36 @@
       "confidence": "certain",
       "spoiler": false,
       "note": "A polemical description of a worldview that gives punishment a cosmic justification. The hangman represents the authority to judge and execute."
+    },
+    {
+      "id": "x001",
+      "quote": "doctrine",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "An established teaching or belief."
+    },
+    {
+      "id": "x002",
+      "quote": "immoralists",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Nietzsche’s name for someone who challenges the authority of prevailing moral evaluations."
+    },
+    {
+      "id": "x003",
+      "quote": "Christianity",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The religion centred on Jesus of Nazareth. Nietzsche often uses the name for a set of moral valuations he traces through the history of the churches."
     }
   ],
   "commentary": {},

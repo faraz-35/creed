@@ -132,6 +132,96 @@
       "confidence": "likely",
       "spoiler": false,
       "label": "A preview of essay II"
+    },
+    {
+      "id": "x001",
+      "quote": "perverse",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Deliberately contrary or a distortion of a usual purpose or tendency."
+    },
+    {
+      "id": "x002",
+      "quote": "vicious",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Cruel or morally corrupt."
+    },
+    {
+      "id": "x003",
+      "quote": "inherent",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Belonging to the nature of something."
+    },
+    {
+      "id": "x004",
+      "quote": "diametrically",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Directly and completely, as at opposite ends of a diameter."
+    },
+    {
+      "id": "x005",
+      "quote": "dogma",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A teaching accepted on the authority of a religious or philosophical system."
+    },
+    {
+      "id": "x006",
+      "quote": "albeit",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Although."
+    },
+    {
+      "id": "x007",
+      "quote": "relapse",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A return to a former condition or habit."
+    },
+    {
+      "id": "x008",
+      "quote": "aristocrats",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A person of noble rank. Nietzsche extends the word to a type of character that judges for itself."
+    },
+    {
+      "id": "x009",
+      "quote": "altruistic",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Concern for the welfare of others, especially at a cost to oneself."
     }
   ],
   "commentary": {

@@ -50,6 +50,456 @@
       "confidence": "certain",
       "spoiler": false,
       "note": "An ingredient that makes dough rise. A little reason mixed into things makes possible a richer play of unpredictability."
+    },
+    {
+      "id": "x001",
+      "quote": "abyss",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A chasm of seemingly bottomless depth."
+    },
+    {
+      "id": "x002",
+      "quote": "tremble",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Shake with fear or cold."
+    },
+    {
+      "id": "x003",
+      "quote": "veileth",
+      "anchor": "p3",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Covers or conceals."
+    },
+    {
+      "id": "x004",
+      "quote": "hidest",
+      "anchor": "p3",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Hide."
+    },
+    {
+      "id": "x005",
+      "quote": "speakest",
+      "anchor": "p3",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Speak."
+    },
+    {
+      "id": "x006",
+      "quote": "proclaimest",
+      "anchor": "p3",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Proclaim."
+    },
+    {
+      "id": "x007",
+      "quote": "o’er",
+      "anchor": "p4",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Over."
+    },
+    {
+      "id": "x008",
+      "quote": "hast",
+      "anchor": "p4",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Have, with “thou.”"
+    },
+    {
+      "id": "x009",
+      "quote": "camest",
+      "anchor": "p5",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Came."
+    },
+    {
+      "id": "x010",
+      "quote": "veiled",
+      "anchor": "p5",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Hidden or disguised."
+    },
+    {
+      "id": "x011",
+      "quote": "spakest",
+      "anchor": "p5",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Spoke."
+    },
+    {
+      "id": "x012",
+      "quote": "didst",
+      "anchor": "p6",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Did."
+    },
+    {
+      "id": "x013",
+      "quote": "ascend",
+      "anchor": "p10",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Go up or rise."
+    },
+    {
+      "id": "x014",
+      "quote": "labyrinthine",
+      "anchor": "p12",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A maze or something intricate and difficult to navigate."
+    },
+    {
+      "id": "x015",
+      "quote": "necessity",
+      "anchor": "p13",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "What cannot be otherwise, or a pressing need."
+    },
+    {
+      "id": "x016",
+      "quote": "wanteth",
+      "anchor": "p13",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Wants."
+    },
+    {
+      "id": "x017",
+      "quote": "tainteth",
+      "anchor": "p14",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Taints."
+    },
+    {
+      "id": "x018",
+      "quote": "detest",
+      "anchor": "p15",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Hate intensely."
+    },
+    {
+      "id": "x019",
+      "quote": "Yea",
+      "anchor": "p15",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Yes or indeed."
+    },
+    {
+      "id": "x020",
+      "quote": "oft",
+      "anchor": "p18",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Often."
+    },
+    {
+      "id": "x021",
+      "quote": "tempest",
+      "anchor": "p20",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A violent storm."
+    },
+    {
+      "id": "x022",
+      "quote": "discreet",
+      "anchor": "p20",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Tactful or careful to avoid attention."
+    },
+    {
+      "id": "x023",
+      "quote": "standeth",
+      "anchor": "p21",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Stands."
+    },
+    {
+      "id": "x024",
+      "quote": "Yea-sayer",
+      "anchor": "p22",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A person who affirms life or says yes to it."
+    },
+    {
+      "id": "x025",
+      "quote": "beneficent",
+      "anchor": "p22",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Doing good or wishing others well. Benevolence is goodwill towards others."
+    },
+    {
+      "id": "x026",
+      "quote": "Yea-saying",
+      "anchor": "p22",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Affirmation or saying yes to life."
+    },
+    {
+      "id": "x027",
+      "quote": "strove",
+      "anchor": "p23",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Past tense of strive, meaning struggled or made an effort."
+    },
+    {
+      "id": "x028",
+      "quote": "azure",
+      "anchor": "p24",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Bright sky blue."
+    },
+    {
+      "id": "x029",
+      "quote": "blesseth",
+      "anchor": "p24",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Blesses."
+    },
+    {
+      "id": "x030",
+      "quote": "Verily",
+      "anchor": "p26",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Truly or indeed."
+    },
+    {
+      "id": "x031",
+      "quote": "blasphemy",
+      "anchor": "p26",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Speech or conduct considered insulting to what is sacred."
+    },
+    {
+      "id": "x032",
+      "quote": "hazard",
+      "anchor": "p26",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Risk or danger."
+    },
+    {
+      "id": "x033",
+      "quote": "wantonness",
+      "anchor": "p26",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Recklessness or lack of restraint."
+    },
+    {
+      "id": "x034",
+      "quote": "emancipated",
+      "anchor": "p27",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Release from dependence or restriction. An emancipator is someone who brings about that release."
+    },
+    {
+      "id": "x035",
+      "quote": "bondage",
+      "anchor": "p27",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Slavery or a condition of dependence and restraint."
+    },
+    {
+      "id": "x036",
+      "quote": "celestial",
+      "anchor": "p28",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Of the heavens or sky."
+    },
+    {
+      "id": "x037",
+      "quote": "willeth",
+      "anchor": "p28",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Wants or deliberately chooses."
+    },
+    {
+      "id": "x038",
+      "quote": "lofty",
+      "anchor": "p32",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "High or exalted."
+    },
+    {
+      "id": "x039",
+      "quote": "blushest",
+      "anchor": "p34",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Blush."
+    },
+    {
+      "id": "x040",
+      "quote": "maketh",
+      "anchor": "p35",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Makes."
+    },
+    {
+      "id": "x041",
+      "quote": "Dost",
+      "anchor": "p35",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Do."
+    },
+    {
+      "id": "x042",
+      "quote": "bid",
+      "anchor": "p35",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Tell, command or invite. Bade is the past tense."
+    },
+    {
+      "id": "x043",
+      "quote": "cometh",
+      "anchor": "p35",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Comes."
+    },
+    {
+      "id": "x044",
+      "quote": "e’er",
+      "anchor": "p36",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Ever."
+    },
+    {
+      "id": "x045",
+      "quote": "spake",
+      "anchor": "p38",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Spoke."
     }
   ],
   "commentary": {},

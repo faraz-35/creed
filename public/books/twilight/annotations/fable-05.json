@@ -30,6 +30,26 @@
       "confidence": "certain",
       "spoiler": false,
       "note": "Make a noisy commotion or celebrate exuberantly."
+    },
+    {
+      "id": "x001",
+      "quote": "superfluous",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "More than necessary or redundant."
+    },
+    {
+      "id": "x002",
+      "quote": "Plato",
+      "anchor": "p2",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The Athenian philosopher who wrote dialogues featuring Socrates. His distinction between intelligible forms and visible things is central to Nietzsche’s criticism."
     }
   ],
   "commentary": {},

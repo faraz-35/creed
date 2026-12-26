@@ -88,6 +88,66 @@
       "confidence": "likely",
       "spoiler": false,
       "label": "Ideas as symptoms of a life"
+    },
+    {
+      "id": "x001",
+      "quote": "aphorisms",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A compact statement of an observation or judgment, often built around a surprising turn of thought."
+    },
+    {
+      "id": "x002",
+      "quote": "substance",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "In philosophy, what exists in its own right and bears changing properties."
+    },
+    {
+      "id": "x003",
+      "quote": "joyous",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Full of joy."
+    },
+    {
+      "id": "x004",
+      "quote": "capricious",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Subject to sudden changes of mood or opinion."
+    },
+    {
+      "id": "x005",
+      "quote": "phenomena",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Something as it appears or is experienced. Phenomena is the plural."
+    },
+    {
+      "id": "x006",
+      "quote": "necessity",
+      "anchor": "p2",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "What cannot be otherwise, or a pressing need."
     }
   ],
   "commentary": {

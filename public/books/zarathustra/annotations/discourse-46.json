@@ -92,6 +92,386 @@
       "confidence": "certain",
       "spoiler": false,
       "note": "The final transformation is heard as laughter. Zarathustra longs to experience the freedom he has witnessed."
+    },
+    {
+      "id": "x001",
+      "quote": "afar",
+      "anchor": "p2",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "At or from a distance."
+    },
+    {
+      "id": "x002",
+      "quote": "cunning",
+      "anchor": "p3",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Skill or cleverness, often suggesting deception."
+    },
+    {
+      "id": "x003",
+      "quote": "enigma",
+      "anchor": "p4",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A puzzle or mystery."
+    },
+    {
+      "id": "x004",
+      "quote": "allured",
+      "anchor": "p4",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Attract or entice."
+    },
+    {
+      "id": "x005",
+      "quote": "ascended",
+      "anchor": "p8",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Go up or rise."
+    },
+    {
+      "id": "x006",
+      "quote": "abyss",
+      "anchor": "p10",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A chasm of seemingly bottomless depth."
+    },
+    {
+      "id": "x007",
+      "quote": "mole",
+      "anchor": "p11",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A burrowing animal with tiny eyes."
+    },
+    {
+      "id": "x008",
+      "quote": "threwest",
+      "anchor": "p12",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Threw."
+    },
+    {
+      "id": "x009",
+      "quote": "verily",
+      "anchor": "p15",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Truly or indeed."
+    },
+    {
+      "id": "x010",
+      "quote": "wearieth",
+      "anchor": "p16",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Wearies."
+    },
+    {
+      "id": "x011",
+      "quote": "reawakeneth",
+      "anchor": "p16",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Reawakens."
+    },
+    {
+      "id": "x012",
+      "quote": "slain",
+      "anchor": "p17",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Killed or kill."
+    },
+    {
+      "id": "x013",
+      "quote": "dejection",
+      "anchor": "p17",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Low spirits."
+    },
+    {
+      "id": "x014",
+      "quote": "bade",
+      "anchor": "p17",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Ordered, invited or told."
+    },
+    {
+      "id": "x015",
+      "quote": "ATTACKETH",
+      "anchor": "p18",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Attacks."
+    },
+    {
+      "id": "x016",
+      "quote": "slayeth",
+      "anchor": "p20",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Slays."
+    },
+    {
+      "id": "x017",
+      "quote": "looketh",
+      "anchor": "p21",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Looks."
+    },
+    {
+      "id": "x018",
+      "quote": "saith",
+      "anchor": "p22",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Says."
+    },
+    {
+      "id": "x019",
+      "quote": "knowest",
+      "anchor": "p25",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Know."
+    },
+    {
+      "id": "x020",
+      "quote": "abysmal",
+      "anchor": "p25",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Of the abyss, unimaginably deep."
+    },
+    {
+      "id": "x021",
+      "quote": "couldst",
+      "anchor": "p25",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Could."
+    },
+    {
+      "id": "x022",
+      "quote": "sprite",
+      "anchor": "p26",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A spirit or supernatural being."
+    },
+    {
+      "id": "x023",
+      "quote": "continueth",
+      "anchor": "p28",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Continues."
+    },
+    {
+      "id": "x024",
+      "quote": "abut",
+      "anchor": "p29",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Border on or touch."
+    },
+    {
+      "id": "x025",
+      "quote": "thinkest",
+      "anchor": "p30",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Think."
+    },
+    {
+      "id": "x026",
+      "quote": "lieth",
+      "anchor": "p31",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Lies."
+    },
+    {
+      "id": "x027",
+      "quote": "runneth",
+      "anchor": "p33",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Runs."
+    },
+    {
+      "id": "x028",
+      "quote": "draweth",
+      "anchor": "p36",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Draws."
+    },
+    {
+      "id": "x029",
+      "quote": "creepeth",
+      "anchor": "p38",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Creeps."
+    },
+    {
+      "id": "x030",
+      "quote": "commiseration",
+      "anchor": "p43",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Sympathy for another person’s suffering."
+    },
+    {
+      "id": "x031",
+      "quote": "Twixt",
+      "anchor": "p45",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Between."
+    },
+    {
+      "id": "x032",
+      "quote": "countenance",
+      "anchor": "p47",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Face or expression. As a verb, allow."
+    },
+    {
+      "id": "x033",
+      "quote": "loathing",
+      "anchor": "p48",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Intense dislike."
+    },
+    {
+      "id": "x034",
+      "quote": "beheld",
+      "anchor": "p52",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Saw or looked at."
+    },
+    {
+      "id": "x035",
+      "quote": "admonished",
+      "anchor": "p55",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Warn or advise someone earnestly."
+    },
+    {
+      "id": "x036",
+      "quote": "brethren",
+      "anchor": "p57",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Brothers or fellow members."
+    },
+    {
+      "id": "x037",
+      "quote": "gnaweth",
+      "anchor": "p57",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Gnaws."
+    },
+    {
+      "id": "x038",
+      "quote": "spake",
+      "anchor": "p59",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Spoke."
     }
   ],
   "commentary": {},

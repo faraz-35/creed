@@ -50,6 +50,286 @@
       "confidence": "certain",
       "spoiler": false,
       "note": "The speaker offers a handhold beside a dangerous current. He cannot make the danger disappear."
+    },
+    {
+      "id": "x001",
+      "quote": "slay",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Killed or kill."
+    },
+    {
+      "id": "x002",
+      "quote": "Lo",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Look! Behold!"
+    },
+    {
+      "id": "x003",
+      "quote": "speaketh",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Speaks."
+    },
+    {
+      "id": "x004",
+      "quote": "contempt",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A feeling that someone or something is beneath consideration."
+    },
+    {
+      "id": "x005",
+      "quote": "exalted",
+      "anchor": "p3",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Raised in rank, dignity or feeling."
+    },
+    {
+      "id": "x006",
+      "quote": "relapse",
+      "anchor": "p3",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A return to a former condition or habit."
+    },
+    {
+      "id": "x007",
+      "quote": "salvation",
+      "anchor": "p4",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Deliverance from sin, suffering or destruction."
+    },
+    {
+      "id": "x008",
+      "quote": "suffereth",
+      "anchor": "p4",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Suffers."
+    },
+    {
+      "id": "x009",
+      "quote": "Superman",
+      "anchor": "p6",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Thomas Common’s rendering of Übermensch, a figure who goes beyond the present human form of life through self-overcoming."
+    },
+    {
+      "id": "x010",
+      "quote": "wretch",
+      "anchor": "p7",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A miserable or contemptible person."
+    },
+    {
+      "id": "x011",
+      "quote": "hast",
+      "anchor": "p8",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Have, with “thou.”"
+    },
+    {
+      "id": "x012",
+      "quote": "virulent",
+      "anchor": "p8",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Exceptionally hostile or harmful."
+    },
+    {
+      "id": "x013",
+      "quote": "causality",
+      "anchor": "p9",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The relation of cause and effect."
+    },
+    {
+      "id": "x014",
+      "quote": "bewitcheth",
+      "anchor": "p12",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Bewitches."
+    },
+    {
+      "id": "x015",
+      "quote": "Hearken",
+      "anchor": "p13",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Listen attentively."
+    },
+    {
+      "id": "x016",
+      "quote": "booty",
+      "anchor": "p14",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Goods taken by force."
+    },
+    {
+      "id": "x017",
+      "quote": "wishest",
+      "anchor": "p15",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Wish."
+    },
+    {
+      "id": "x018",
+      "quote": "lieth",
+      "anchor": "p17",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Lies."
+    },
+    {
+      "id": "x019",
+      "quote": "shaketh",
+      "anchor": "p18",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Shakes."
+    },
+    {
+      "id": "x020",
+      "quote": "turneth",
+      "anchor": "p22",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Turns."
+    },
+    {
+      "id": "x021",
+      "quote": "overtaketh",
+      "anchor": "p22",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Overtakes."
+    },
+    {
+      "id": "x022",
+      "quote": "seeketh",
+      "anchor": "p22",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Seeks."
+    },
+    {
+      "id": "x023",
+      "quote": "causeth",
+      "anchor": "p22",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Causes."
+    },
+    {
+      "id": "x024",
+      "quote": "hurteth",
+      "anchor": "p24",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Hurts."
+    },
+    {
+      "id": "x025",
+      "quote": "verily",
+      "anchor": "p25",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Truly or indeed."
+    },
+    {
+      "id": "x026",
+      "quote": "fidelity",
+      "anchor": "p26",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Faithfulness or loyalty."
+    },
+    {
+      "id": "x027",
+      "quote": "self-complacency",
+      "anchor": "p26",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Satisfaction with oneself that discourages self-criticism."
+    },
+    {
+      "id": "x028",
+      "quote": "spake",
+      "anchor": "p28",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Spoke."
     }
   ],
   "commentary": {},

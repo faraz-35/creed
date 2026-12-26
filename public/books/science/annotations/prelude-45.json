@@ -10,6 +10,36 @@
       "confidence": "certain",
       "spoiler": false,
       "note": "Suitable or fitting. The immortal claims the authority to decide when his time has come."
+    },
+    {
+      "id": "x001",
+      "quote": "Thou art",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "You are."
+    },
+    {
+      "id": "x002",
+      "quote": "thou",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "You, addressing one person."
+    },
+    {
+      "id": "x003",
+      "quote": "rabble",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A contemptuous term for a crowd or the people regarded as common."
     }
   ],
   "commentary": {},

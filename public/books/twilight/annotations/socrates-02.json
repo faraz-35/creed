@@ -62,6 +62,116 @@
       "confidence": "certain",
       "spoiler": false,
       "note": "One of the parties involved in a dispute."
+    },
+    {
+      "id": "x001",
+      "quote": "irreverent",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Showing little respect for things usually held sacred."
+    },
+    {
+      "id": "x002",
+      "quote": "sages",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Wise people or philosophers."
+    },
+    {
+      "id": "x003",
+      "quote": "decadent",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Decline or disintegration. Nietzsche uses the word for a condition in which impulses work against the health of the whole."
+    },
+    {
+      "id": "x004",
+      "quote": "vulgar",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Common or ordinary, sometimes coarse or lacking refinement."
+    },
+    {
+      "id": "x005",
+      "quote": "prejudice",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A judgment formed in advance of examination."
+    },
+    {
+      "id": "x006",
+      "quote": "Socrates",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The Athenian philosopher who tested his fellow citizens’ claims to knowledge through questioning. A jury condemned him to death in 399 BCE."
+    },
+    {
+      "id": "x007",
+      "quote": "Plato",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The Athenian philosopher who wrote dialogues featuring Socrates. His distinction between intelligible forms and visible things is central to Nietzsche’s criticism."
+    },
+    {
+      "id": "x008",
+      "quote": "physiological",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Relating to how a living body functions."
+    },
+    {
+      "id": "x009",
+      "quote": "subtle",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Delicate or difficult to perceive."
+    },
+    {
+      "id": "x010",
+      "quote": "axiom",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A proposition accepted as a starting point for reasoning."
+    },
+    {
+      "id": "x011",
+      "quote": "decadents",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "People Nietzsche characterizes as suffering from a decline or disorganization of their energies."
     }
   ],
   "commentary": {},

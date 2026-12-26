@@ -121,6 +121,76 @@
       "confidence": "likely",
       "spoiler": false,
       "label": "A way to read the book"
+    },
+    {
+      "id": "x001",
+      "quote": "obscure",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Difficult to understand or unclear."
+    },
+    {
+      "id": "x002",
+      "quote": "presuppose",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Assume something in advance. A presupposition is an unstated starting assumption."
+    },
+    {
+      "id": "x003",
+      "quote": "essence",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The defining nature of a thing."
+    },
+    {
+      "id": "x004",
+      "quote": "muster",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Gather or assemble."
+    },
+    {
+      "id": "x005",
+      "quote": "wrought",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Made or brought about."
+    },
+    {
+      "id": "x006",
+      "quote": "aphorism",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A short, pointed statement expressing an observation or judgment."
+    },
+    {
+      "id": "x007",
+      "quote": "exposition",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "An explanation or account of a subject."
     }
   ],
   "commentary": {

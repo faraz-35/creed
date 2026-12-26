@@ -41,6 +41,336 @@
       "confidence": "certain",
       "spoiler": false,
       "note": "The rising sun gives heat and light to what it loves. Its activity answers the moon’s hidden longing."
+    },
+    {
+      "id": "x001",
+      "quote": "Verily",
+      "anchor": "p3",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Truly or indeed."
+    },
+    {
+      "id": "x002",
+      "quote": "bad conscience",
+      "anchor": "p3",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "The experience of turning aggressive impulses back on oneself when external expression is obstructed."
+    },
+    {
+      "id": "x003",
+      "quote": "covetous",
+      "anchor": "p4",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Eager to possess what belongs to another."
+    },
+    {
+      "id": "x004",
+      "quote": "Nay",
+      "anchor": "p5",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "No, or a correction of what has just been said."
+    },
+    {
+      "id": "x005",
+      "quote": "spur",
+      "anchor": "p6",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A pointed device on a rider’s heel or a stimulus."
+    },
+    {
+      "id": "x006",
+      "quote": "jingleth",
+      "anchor": "p6",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Jingles."
+    },
+    {
+      "id": "x007",
+      "quote": "speaketh",
+      "anchor": "p7",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Speaks."
+    },
+    {
+      "id": "x008",
+      "quote": "stealeth",
+      "anchor": "p7",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Steals."
+    },
+    {
+      "id": "x009",
+      "quote": "Lo",
+      "anchor": "p7",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Look! Behold!"
+    },
+    {
+      "id": "x010",
+      "quote": "discerners",
+      "anchor": "p8",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Someone who perceives a subtle difference or recognizes what is hidden."
+    },
+    {
+      "id": "x011",
+      "quote": "goeth",
+      "anchor": "p11",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Goes."
+    },
+    {
+      "id": "x012",
+      "quote": "saith",
+      "anchor": "p12",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Says."
+    },
+    {
+      "id": "x013",
+      "quote": "loveth",
+      "anchor": "p14",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Loves."
+    },
+    {
+      "id": "x014",
+      "quote": "seeketh",
+      "anchor": "p18",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Seeks."
+    },
+    {
+      "id": "x015",
+      "quote": "perish",
+      "anchor": "p19",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Die or be destroyed."
+    },
+    {
+      "id": "x016",
+      "quote": "christened",
+      "anchor": "p21",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Name, originally at a Christian baptism."
+    },
+    {
+      "id": "x017",
+      "quote": "overfloweth",
+      "anchor": "p23",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Overflows."
+    },
+    {
+      "id": "x018",
+      "quote": "contemptible",
+      "anchor": "p24",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Deserving scorn."
+    },
+    {
+      "id": "x019",
+      "quote": "falleth",
+      "anchor": "p24",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Falls."
+    },
+    {
+      "id": "x020",
+      "quote": "therewith",
+      "anchor": "p25",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "With that or at the same time."
+    },
+    {
+      "id": "x021",
+      "quote": "Yea",
+      "anchor": "p25",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Yes or indeed."
+    },
+    {
+      "id": "x022",
+      "quote": "inward",
+      "anchor": "p27",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Directed towards oneself or the interior."
+    },
+    {
+      "id": "x023",
+      "quote": "lieth",
+      "anchor": "p27",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Lies."
+    },
+    {
+      "id": "x024",
+      "quote": "execrable",
+      "anchor": "p28",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Deserving condemnation."
+    },
+    {
+      "id": "x025",
+      "quote": "contemplative",
+      "anchor": "p29",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Devoted to sustained reflection or prayer."
+    },
+    {
+      "id": "x026",
+      "quote": "dupe",
+      "anchor": "p29",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A person easily deceived, or to trick someone."
+    },
+    {
+      "id": "x027",
+      "quote": "thereabouts",
+      "anchor": "p31",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Near that place or approximately."
+    },
+    {
+      "id": "x028",
+      "quote": "NIGH",
+      "anchor": "p32",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Near or almost."
+    },
+    {
+      "id": "x029",
+      "quote": "cometh",
+      "anchor": "p32",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Comes."
+    },
+    {
+      "id": "x030",
+      "quote": "riseth",
+      "anchor": "p36",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Rises."
+    },
+    {
+      "id": "x031",
+      "quote": "meaneth",
+      "anchor": "p39",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Means."
+    },
+    {
+      "id": "x032",
+      "quote": "ascend",
+      "anchor": "p39",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Go up or rise."
+    },
+    {
+      "id": "x033",
+      "quote": "spake",
+      "anchor": "p40",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Spoke."
     }
   ],
   "commentary": {},

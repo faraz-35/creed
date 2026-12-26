@@ -61,6 +61,26 @@
       "confidence": "likely",
       "spoiler": false,
       "note": "Nietzsche was preparing further works in 1888, including The Antichrist. The sentence leaves the promised book unnamed."
+    },
+    {
+      "id": "x001",
+      "quote": "Goethe",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Johann Wolfgang von Goethe, German poet, dramatist and student of nature. His Faust stages the restless pursuit of knowledge and experience."
+    },
+    {
+      "id": "x002",
+      "quote": "substance",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "In philosophy, what exists in its own right and bears changing properties."
     }
   ],
   "commentary": {},

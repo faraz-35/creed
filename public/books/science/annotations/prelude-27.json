@@ -10,6 +10,36 @@
       "confidence": "certain",
       "spoiler": false,
       "note": "Once a familiar path runs out, the wanderer must face the possibility that fear itself is stopping him."
+    },
+    {
+      "id": "x001",
+      "quote": "Thy",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Your, addressing one person."
+    },
+    {
+      "id": "x002",
+      "quote": "thou wast",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "You were."
+    },
+    {
+      "id": "x003",
+      "quote": "Thou'rt",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "You are."
     }
   ],
   "commentary": {},

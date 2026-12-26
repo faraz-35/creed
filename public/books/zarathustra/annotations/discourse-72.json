@@ -40,6 +40,146 @@
       "confidence": "certain",
       "spoiler": false,
       "note": "The guest discovers that a modest life in the mountains can still include a carefully prepared meal."
+    },
+    {
+      "id": "x001",
+      "quote": "sayest",
+      "anchor": "p2",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Say."
+    },
+    {
+      "id": "x002",
+      "quote": "didst",
+      "anchor": "p3",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Did."
+    },
+    {
+      "id": "x003",
+      "quote": "dost",
+      "anchor": "p3",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Do."
+    },
+    {
+      "id": "x004",
+      "quote": "spake",
+      "anchor": "p5",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Spoke."
+    },
+    {
+      "id": "x005",
+      "quote": "giveth",
+      "anchor": "p7",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Gives."
+    },
+    {
+      "id": "x006",
+      "quote": "anchorites",
+      "anchor": "p9",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Religious recluses who withdraw from society."
+    },
+    {
+      "id": "x007",
+      "quote": "dainty",
+      "anchor": "p10",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Delicate, refined or fastidious."
+    },
+    {
+      "id": "x008",
+      "quote": "repast",
+      "anchor": "p11",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A meal."
+    },
+    {
+      "id": "x009",
+      "quote": "wisheth",
+      "anchor": "p14",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Wishes."
+    },
+    {
+      "id": "x010",
+      "quote": "Abide",
+      "anchor": "p15",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Remain, wait or endure."
+    },
+    {
+      "id": "x011",
+      "quote": "belongeth",
+      "anchor": "p16",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Belongs."
+    },
+    {
+      "id": "x012",
+      "quote": "Joyous",
+      "anchor": "p17",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Full of joy."
+    },
+    {
+      "id": "x013",
+      "quote": "hale",
+      "anchor": "p17",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Healthy and strong."
+    },
+    {
+      "id": "x014",
+      "quote": "verily",
+      "anchor": "p20",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Truly or indeed."
     }
   ],
   "commentary": {},

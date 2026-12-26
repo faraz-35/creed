@@ -20,6 +20,56 @@
       "confidence": "certain",
       "spoiler": false,
       "note": "Perhaps or by chance."
+    },
+    {
+      "id": "x001",
+      "quote": "vigil",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A period of wakefulness, often spent in prayer."
+    },
+    {
+      "id": "x002",
+      "quote": "opiates",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A drug derived from opium. Figuratively, something that dulls awareness or pain."
+    },
+    {
+      "id": "x003",
+      "quote": "forswear",
+      "anchor": "p2",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Renounce on oath or break a sworn promise."
+    },
+    {
+      "id": "x004",
+      "quote": "strand",
+      "anchor": "p2",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A shore or beach."
+    },
+    {
+      "id": "x005",
+      "quote": "Naught",
+      "anchor": "p4",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Nothing."
     }
   ],
   "commentary": {},

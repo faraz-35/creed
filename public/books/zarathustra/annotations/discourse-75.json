@@ -40,6 +40,436 @@
       "confidence": "certain",
       "spoiler": false,
       "note": "The outer parts of a bird’s wings. The eagle and serpent from the prologue reappear as emblems of courage and wisdom."
+    },
+    {
+      "id": "x001",
+      "quote": "artful",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Clever, skilful or sly."
+    },
+    {
+      "id": "x002",
+      "quote": "melancholy",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Sadness or thoughtful gloom."
+    },
+    {
+      "id": "x003",
+      "quote": "conscientious",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Careful to do what one takes to be right."
+    },
+    {
+      "id": "x004",
+      "quote": "makest",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Make."
+    },
+    {
+      "id": "x005",
+      "quote": "seducest",
+      "anchor": "p2",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Seduce."
+    },
+    {
+      "id": "x006",
+      "quote": "subtle",
+      "anchor": "p2",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Delicate or difficult to perceive."
+    },
+    {
+      "id": "x007",
+      "quote": "ado",
+      "anchor": "p2",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Fuss, trouble or commotion."
+    },
+    {
+      "id": "x008",
+      "quote": "free spirits",
+      "anchor": "p3",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Thinkers who test inherited beliefs and resist the authority of convention."
+    },
+    {
+      "id": "x009",
+      "quote": "teachest",
+      "anchor": "p3",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Teach."
+    },
+    {
+      "id": "x010",
+      "quote": "temptest",
+      "anchor": "p3",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Tempt."
+    },
+    {
+      "id": "x011",
+      "quote": "lament",
+      "anchor": "p4",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Express grief or regret."
+    },
+    {
+      "id": "x012",
+      "quote": "soundeth",
+      "anchor": "p4",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Sounds."
+    },
+    {
+      "id": "x013",
+      "quote": "resemblest",
+      "anchor": "p4",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Resemble."
+    },
+    {
+      "id": "x014",
+      "quote": "chastity",
+      "anchor": "p4",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Sexual restraint or abstinence."
+    },
+    {
+      "id": "x015",
+      "quote": "spake",
+      "anchor": "p5",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Spoke."
+    },
+    {
+      "id": "x016",
+      "quote": "hast",
+      "anchor": "p6",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Have, with “thou.”"
+    },
+    {
+      "id": "x017",
+      "quote": "praisest",
+      "anchor": "p7",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Praise."
+    },
+    {
+      "id": "x018",
+      "quote": "separatest",
+      "anchor": "p7",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Separate."
+    },
+    {
+      "id": "x019",
+      "quote": "whither",
+      "anchor": "p8",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "To what place or destination."
+    },
+    {
+      "id": "x020",
+      "quote": "calleth",
+      "anchor": "p9",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Calls."
+    },
+    {
+      "id": "x021",
+      "quote": "verily",
+      "anchor": "p10",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Truly or indeed."
+    },
+    {
+      "id": "x022",
+      "quote": "ere",
+      "anchor": "p10",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Before."
+    },
+    {
+      "id": "x023",
+      "quote": "aloft",
+      "anchor": "p11",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Up in the air or high above."
+    },
+    {
+      "id": "x024",
+      "quote": "steadfast",
+      "anchor": "p11",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Firm and unwavering."
+    },
+    {
+      "id": "x025",
+      "quote": "tottereth",
+      "anchor": "p12",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Totters."
+    },
+    {
+      "id": "x026",
+      "quote": "quaketh",
+      "anchor": "p12",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Quaks."
+    },
+    {
+      "id": "x027",
+      "quote": "seemeth",
+      "anchor": "p12",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Seems."
+    },
+    {
+      "id": "x028",
+      "quote": "presumption",
+      "anchor": "p13",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "An assumption made without sufficient proof, or unwarranted boldness."
+    },
+    {
+      "id": "x029",
+      "quote": "frighteneth",
+      "anchor": "p14",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Frightens."
+    },
+    {
+      "id": "x030",
+      "quote": "labyrinthine",
+      "anchor": "p14",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A maze or something intricate and difficult to navigate."
+    },
+    {
+      "id": "x031",
+      "quote": "concealeth",
+      "anchor": "p17",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Conceals."
+    },
+    {
+      "id": "x032",
+      "quote": "feareth",
+      "anchor": "p17",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Fears."
+    },
+    {
+      "id": "x033",
+      "quote": "thinketh",
+      "anchor": "p18",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Thinks."
+    },
+    {
+      "id": "x034",
+      "quote": "discourse",
+      "anchor": "p19",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A discussion or extended speech."
+    },
+    {
+      "id": "x035",
+      "quote": "showeth",
+      "anchor": "p25",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Shows."
+    },
+    {
+      "id": "x036",
+      "quote": "looketh",
+      "anchor": "p26",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Looks."
+    },
+    {
+      "id": "x037",
+      "quote": "disliketh",
+      "anchor": "p26",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Dislikes."
+    },
+    {
+      "id": "x038",
+      "quote": "cometh",
+      "anchor": "p27",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Comes."
+    },
+    {
+      "id": "x039",
+      "quote": "laud",
+      "anchor": "p27",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Praise or worthy of praise."
+    },
+    {
+      "id": "x040",
+      "quote": "loveth",
+      "anchor": "p28",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Loves."
+    },
+    {
+      "id": "x041",
+      "quote": "knoweth",
+      "anchor": "p28",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Knows."
+    },
+    {
+      "id": "x042",
+      "quote": "taketh",
+      "anchor": "p28",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Takes."
+    },
+    {
+      "id": "x043",
+      "quote": "amends",
+      "anchor": "p29",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Compensation for an injury or wrong."
     }
   ],
   "commentary": {},

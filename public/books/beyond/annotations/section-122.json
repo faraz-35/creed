@@ -10,6 +10,26 @@
       "confidence": "certain",
       "spoiler": false,
       "note": "Receiving a compliment warmly may express pleasure in the giver’s kindness."
+    },
+    {
+      "id": "x001",
+      "quote": "rejoice",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Feel or express joy."
+    },
+    {
+      "id": "x002",
+      "quote": "vanity",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Excessive pride in one’s appearance or achievements."
     }
   ],
   "commentary": {},

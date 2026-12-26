@@ -30,6 +30,256 @@
       "confidence": "certain",
       "spoiler": false,
       "note": "An overflowing friend needs someone capable of receiving a gift. The image recalls Zarathustra’s appeal to the sun."
+    },
+    {
+      "id": "x001",
+      "quote": "fain",
+      "anchor": "p2",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Gladly or willingly."
+    },
+    {
+      "id": "x002",
+      "quote": "thereof",
+      "anchor": "p2",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Of it or of that."
+    },
+    {
+      "id": "x003",
+      "quote": "fathom",
+      "anchor": "p2",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A measure of depth equal to six feet, or to understand."
+    },
+    {
+      "id": "x004",
+      "quote": "consecrated",
+      "anchor": "p3",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Made sacred or dedicated to a purpose."
+    },
+    {
+      "id": "x005",
+      "quote": "presseth",
+      "anchor": "p3",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Presses."
+    },
+    {
+      "id": "x006",
+      "quote": "nigh",
+      "anchor": "p3",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Near or almost."
+    },
+    {
+      "id": "x007",
+      "quote": "runneth",
+      "anchor": "p6",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Runs."
+    },
+    {
+      "id": "x008",
+      "quote": "dost",
+      "anchor": "p6",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Do."
+    },
+    {
+      "id": "x009",
+      "quote": "fearest",
+      "anchor": "p6",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Fear."
+    },
+    {
+      "id": "x010",
+      "quote": "runnest",
+      "anchor": "p6",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Run."
+    },
+    {
+      "id": "x011",
+      "quote": "speaketh",
+      "anchor": "p10",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Speaks."
+    },
+    {
+      "id": "x012",
+      "quote": "intercourse",
+      "anchor": "p10",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Communication or dealings between people."
+    },
+    {
+      "id": "x013",
+      "quote": "belie",
+      "anchor": "p10",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Give a false impression of or contradict."
+    },
+    {
+      "id": "x014",
+      "quote": "saith",
+      "anchor": "p11",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Says."
+    },
+    {
+      "id": "x015",
+      "quote": "spoileth",
+      "anchor": "p11",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Spoils."
+    },
+    {
+      "id": "x016",
+      "quote": "goeth",
+      "anchor": "p12",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Goes."
+    },
+    {
+      "id": "x017",
+      "quote": "seeketh",
+      "anchor": "p12",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Seeks."
+    },
+    {
+      "id": "x018",
+      "quote": "maketh",
+      "anchor": "p12",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Makes."
+    },
+    {
+      "id": "x019",
+      "quote": "Superman",
+      "anchor": "p15",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Thomas Common’s rendering of Übermensch, a figure who goes beyond the present human form of life through self-overcoming."
+    },
+    {
+      "id": "x020",
+      "quote": "standeth",
+      "anchor": "p17",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Stands."
+    },
+    {
+      "id": "x021",
+      "quote": "bestow",
+      "anchor": "p17",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Gives or grants."
+    },
+    {
+      "id": "x022",
+      "quote": "rolleth",
+      "anchor": "p18",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Rolls."
+    },
+    {
+      "id": "x023",
+      "quote": "shalt",
+      "anchor": "p19",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Shall."
+    },
+    {
+      "id": "x024",
+      "quote": "brethren",
+      "anchor": "p20",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Brothers or fellow members."
+    },
+    {
+      "id": "x025",
+      "quote": "spake",
+      "anchor": "p21",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Spoke."
     }
   ],
   "commentary": {},

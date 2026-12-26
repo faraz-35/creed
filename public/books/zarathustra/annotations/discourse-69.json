@@ -50,6 +50,406 @@
       "confidence": "certain",
       "spoiler": false,
       "note": "A rigid belief can become especially tempting when the alternative is endless uncertainty."
+    },
+    {
+      "id": "x001",
+      "quote": "forsooth",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Indeed or in truth, often with an ironic tone."
+    },
+    {
+      "id": "x002",
+      "quote": "Whither",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "To what place or destination."
+    },
+    {
+      "id": "x003",
+      "quote": "spake",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Spoke."
+    },
+    {
+      "id": "x004",
+      "quote": "verily",
+      "anchor": "p2",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Truly or indeed."
+    },
+    {
+      "id": "x005",
+      "quote": "calleth",
+      "anchor": "p3",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Calls."
+    },
+    {
+      "id": "x006",
+      "quote": "hindmost",
+      "anchor": "p4",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Farthest back or last in a group."
+    },
+    {
+      "id": "x007",
+      "quote": "ludicrous",
+      "anchor": "p5",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "So absurd as to invite laughter."
+    },
+    {
+      "id": "x008",
+      "quote": "anchorites",
+      "anchor": "p5",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Religious recluses who withdraw from society."
+    },
+    {
+      "id": "x009",
+      "quote": "methinketh",
+      "anchor": "p7",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "It seems to me."
+    },
+    {
+      "id": "x010",
+      "quote": "apparition",
+      "anchor": "p8",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A figure that appears suddenly, often a spirit."
+    },
+    {
+      "id": "x011",
+      "quote": "swarthy",
+      "anchor": "p8",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Dark in complexion."
+    },
+    {
+      "id": "x012",
+      "quote": "doest",
+      "anchor": "p9",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Do."
+    },
+    {
+      "id": "x013",
+      "quote": "callest",
+      "anchor": "p9",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Call."
+    },
+    {
+      "id": "x014",
+      "quote": "hast",
+      "anchor": "p12",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Have, with “thou.”"
+    },
+    {
+      "id": "x015",
+      "quote": "taketh",
+      "anchor": "p13",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Takes."
+    },
+    {
+      "id": "x016",
+      "quote": "giveth",
+      "anchor": "p13",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Gives."
+    },
+    {
+      "id": "x017",
+      "quote": "hie",
+      "anchor": "p14",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Hurry or hasten."
+    },
+    {
+      "id": "x018",
+      "quote": "haunteth",
+      "anchor": "p15",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Haunts."
+    },
+    {
+      "id": "x019",
+      "quote": "o’erthrown",
+      "anchor": "p17",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Overthrown or overturned."
+    },
+    {
+      "id": "x020",
+      "quote": "casteth",
+      "anchor": "p18",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Castes."
+    },
+    {
+      "id": "x021",
+      "quote": "oft",
+      "anchor": "p19",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Often."
+    },
+    {
+      "id": "x022",
+      "quote": "liveth",
+      "anchor": "p22",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Lives."
+    },
+    {
+      "id": "x023",
+      "quote": "wisheth",
+      "anchor": "p23",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Wishes."
+    },
+    {
+      "id": "x024",
+      "quote": "knoweth",
+      "anchor": "p25",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Knows."
+    },
+    {
+      "id": "x025",
+      "quote": "saileth",
+      "anchor": "p25",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Sails."
+    },
+    {
+      "id": "x026",
+      "quote": "remaineth",
+      "anchor": "p26",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Remains."
+    },
+    {
+      "id": "x027",
+      "quote": "flippant",
+      "anchor": "p26",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Treating something serious too lightly."
+    },
+    {
+      "id": "x028",
+      "quote": "dost",
+      "anchor": "p27",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Do."
+    },
+    {
+      "id": "x029",
+      "quote": "eateth",
+      "anchor": "p27",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Eats."
+    },
+    {
+      "id": "x030",
+      "quote": "countenance",
+      "anchor": "p29",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Face or expression. As a verb, allow."
+    },
+    {
+      "id": "x031",
+      "quote": "free spirit",
+      "anchor": "p30",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A thinker who tests inherited beliefs and resists the authority of convention."
+    },
+    {
+      "id": "x032",
+      "quote": "seemeth",
+      "anchor": "p31",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Seems."
+    },
+    {
+      "id": "x033",
+      "quote": "Didst",
+      "anchor": "p31",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Did."
+    },
+    {
+      "id": "x034",
+      "quote": "lest",
+      "anchor": "p32",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "For fear that or to prevent something."
+    },
+    {
+      "id": "x035",
+      "quote": "seduceth",
+      "anchor": "p32",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Seduces."
+    },
+    {
+      "id": "x036",
+      "quote": "tempteth",
+      "anchor": "p32",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Tempts."
+    },
+    {
+      "id": "x037",
+      "quote": "wilt",
+      "anchor": "p33",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Will."
+    },
+    {
+      "id": "x038",
+      "quote": "forego",
+      "anchor": "p33",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Go before or give up, depending on context."
+    },
+    {
+      "id": "x039",
+      "quote": "leadeth",
+      "anchor": "p35",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Leads."
+    },
+    {
+      "id": "x040",
+      "quote": "lieth",
+      "anchor": "p35",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Lies."
     }
   ],
   "commentary": {},

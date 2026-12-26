@@ -40,6 +40,66 @@
       "confidence": "certain",
       "spoiler": false,
       "note": "Walter Savage Landor wrote fictional dialogues between figures from different periods of history, inventing a distinctive prose voice for each."
+    },
+    {
+      "id": "x001",
+      "quote": "gibe",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A mocking remark."
+    },
+    {
+      "id": "x002",
+      "quote": "despair",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Loss of hope."
+    },
+    {
+      "id": "x003",
+      "quote": "singular",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Unusual, exceptional or belonging to one person or thing."
+    },
+    {
+      "id": "x004",
+      "quote": "Goethe",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Johann Wolfgang von Goethe, German poet, dramatist and student of nature. His Faust stages the restless pursuit of knowledge and experience."
+    },
+    {
+      "id": "x005",
+      "quote": "Mérimée",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Prosper Mérimée, French writer of compact stories, including Carmen, and a historian of art and architecture."
+    },
+    {
+      "id": "x006",
+      "quote": "Landor",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Walter Savage Landor, English writer known for Imaginary Conversations, dialogues between historical and literary figures."
     }
   ],
   "commentary": {},
