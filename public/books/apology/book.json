@@ -1,0 +1,15 @@
+{
+  "id": "apology",
+  "title": "Apology",
+  "author": "Plato",
+  "translator": "Benjamin Jowett",
+  "source": "Project Gutenberg eBook #1656",
+  "edition_label": "The trial of Socrates · Athens, 399 BCE",
+  "foreign_label": "Greek",
+  "source_path": "source/pg1656.txt",
+  "rights": "Public domain in the US. Annotations are CC BY 4.0.",
+  "pipeline": {
+    "commentary_optional": true,
+    "strict_anchors": true
+  }
+}

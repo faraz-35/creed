@@ -4,7 +4,10 @@ export default function Library({ catalog }: { catalog: Catalog }) {
   return (
     <div className="home library">
       <div className="home-inner">
-        <div className="overline">reading editions</div>
+        <div className="library-heading">
+          <div className="overline">reading editions</div>
+          <a href="#/search">Search all books <span className="kbd">/</span></a>
+        </div>
 
         <div className="library-list">
           {catalog.books.map((b) => (

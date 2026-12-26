@@ -1,6 +1,15 @@
 {
   "books": [
     {
+      "id": "apology",
+      "title": "Apology",
+      "author": "Plato",
+      "translator": "Benjamin Jowett",
+      "chapters": 20,
+      "annotated": 20,
+      "unit": "sections"
+    },
+    {
       "id": "beyond",
       "title": "Beyond Good and Evil",
       "author": "Friedrich Nietzsche",

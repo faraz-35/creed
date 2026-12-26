@@ -100,12 +100,16 @@ export default function Reader({
   flat,
   multiPart,
   foreignLabel,
+  anchor,
+  noteId,
 }: {
   book: string;
   file: string;
   flat: ChapterMeta[];
   multiPart: boolean;
   foreignLabel?: string;
+  anchor: string | null;
+  noteId: string | null;
 }) {
   const [doc, setDoc] = useState<ChapterDoc | null>(null);
   const [ann, setAnn] = useState<AnnotationsDoc | null>(null);
@@ -144,6 +148,7 @@ export default function Reader({
         setAnn(a);
         if (a?.reflection && a?.commentary?.correader) setVoice("correader");
         const saved = loadProgress(book);
+        if (anchor) return;
         if (saved && saved.file === file && saved.pct > 0.01) {
           requestAnimationFrame(() => {
             const h =
@@ -269,6 +274,23 @@ export default function Reader({
     };
   }, [doc, ann, clean, foreignLabel]);
 
+  useEffect(() => {
+    if (!anchor || !doc || !bodyRef.current) return;
+    const paragraph = bodyRef.current.querySelector<HTMLElement>(`[data-pid="${CSS.escape(anchor)}"]`);
+    if (!paragraph) return;
+    const note = ann?.annotations.find(a => a.id === noteId && a.anchor === anchor);
+    const mark = note && paragraph.querySelector<HTMLElement>(`[data-aid="${CSS.escape(note.id)}"]`);
+    const target = mark || paragraph;
+    target.classList.add("search-target");
+    if (note?.placement === "page") setOpenPage(note);
+    else if (mark) mark.classList.add("open");
+    const frame = requestAnimationFrame(() => target.scrollIntoView({ block: "center" }));
+    return () => {
+      cancelAnimationFrame(frame);
+      target.classList.remove("search-target");
+    };
+  }, [anchor, noteId, doc, ann]);
+
   if (err)
     return (
       <div className="page-error">
@@ -367,8 +389,9 @@ export default function Reader({
                         foreignLabel={foreignLabel}
                       />
                     ))}
+                  {p.speaker && <span className="speaker-label">{p.speaker}</span>}
                   <p
-                    className={p.epigraph ? "opening-quote" : i === 0 || body[i - 1]?.epigraph ? "first" : undefined}
+                    className={p.speaker ? "reply" : p.epigraph ? "opening-quote" : i === 0 || body[i - 1]?.epigraph ? "first" : undefined}
                     data-pid={p.id}
                     dangerouslySetInnerHTML={{ __html: p.html }}
                   />

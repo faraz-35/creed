@@ -1,0 +1,209 @@
+.library-heading,
+.comparison-title,
+.result-actions {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.library-heading a,
+.search-controls,
+.search-status,
+.comparison-title button,
+.result-actions,
+.result-meta {
+  font: 14px/1.5 system-ui, sans-serif;
+}
+
+.library-heading a,
+.passage-toggle,
+.result-actions a,
+.result-actions button,
+.comparison-title button,
+.search-page [role="alert"] button {
+  color: var(--accent);
+}
+
+.library-heading a:hover,
+.search-page a:hover,
+.search-page button:hover {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+.search-page {
+  max-width: 1040px;
+  margin: 0 auto;
+  padding: 96px 28px 90px;
+}
+
+.search-page h1 {
+  font-size: clamp(30px, 4vw, 44px);
+  font-weight: 480;
+  letter-spacing: -.025em;
+}
+
+.search-controls {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) auto;
+  gap: 12px;
+  margin: 22px 0;
+}
+
+.search-controls input[type="search"],
+.search-controls select {
+  width: 100%;
+  min-width: 0;
+  padding: 10px 14px;
+  font: inherit;
+  border: 1px solid var(--hairline);
+  border-radius: 8px;
+  color: var(--text);
+  background: var(--bg-elev);
+}
+
+.search-controls input[type="search"] {
+  grid-column: 1 / -1;
+  font: 21px/1.5 "Source Serif 4", serif;
+}
+
+.search-controls input:focus,
+.search-controls select:focus {
+  outline: 1px solid var(--accent);
+}
+
+.search-controls label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--text-dim);
+  accent-color: var(--accent);
+}
+
+.search-status {
+  color: var(--text-dim);
+  margin: 28px 0 12px;
+}
+
+.search-result {
+  border-top: 1px solid var(--hairline);
+  padding: 20px 0;
+  overflow-wrap: anywhere;
+}
+
+.result-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 12px;
+  color: var(--text-dim);
+  font-size: 13px;
+}
+
+.result-meta a {
+  font-weight: 600;
+  color: var(--text);
+}
+
+.search-result p {
+  font-size: 19px;
+  margin: 10px 0 12px;
+}
+
+.search-result strong {
+  font-weight: 550;
+}
+
+.search-result mark,
+.search-target {
+  background: var(--accent-dim);
+  color: inherit;
+  border-radius: 3px;
+}
+
+.search-result mark {
+  color: var(--accent);
+}
+
+.search-target {
+  box-shadow: 0 0 0 4px var(--accent-dim);
+}
+
+.result-actions {
+  justify-content: flex-start;
+  font-size: 13px;
+}
+
+.result-actions button,
+.comparison-title button {
+  padding: 6px 8px;
+}
+
+.comparison {
+  background: var(--bg-elev);
+  padding: 18px 22px;
+  border: 1px solid var(--hairline);
+  border-radius: 12px;
+}
+
+.comparison-title h2 {
+  font-size: 20px;
+  font-weight: 520;
+}
+
+.comparison-columns {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 30px;
+  margin-top: 12px;
+}
+
+.comparison-columns article:only-child {
+  grid-column: 1 / -1;
+}
+
+.comparison-columns .search-result {
+  padding-bottom: 0;
+}
+
+.comparison-columns .passage-text,
+.comparison-columns aside p {
+  white-space: pre-line;
+}
+
+.passage-toggle {
+  font: 13px/1.5 system-ui, sans-serif;
+  padding: 0;
+}
+
+.comparison-columns aside {
+  border-left: 2px solid var(--accent);
+  margin: 18px 0;
+  padding-left: 14px;
+}
+
+.comparison-columns aside p {
+  font-size: 17px;
+}
+
+@media (max-width: 660px) {
+  .search-page {
+    padding: 76px 18px 54px;
+  }
+  .search-controls {
+    grid-template-columns: 1fr 1fr;
+  }
+  .search-controls label {
+    grid-column: 1 / -1;
+  }
+  .comparison-columns {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 14px;
+  }
+  .comparison {
+    padding: 14px;
+  }
+  .result-meta {
+    flex-direction: column;
+  }
+}

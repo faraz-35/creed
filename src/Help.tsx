@@ -3,6 +3,7 @@ export default function Help({ onClose }: { onClose: () => void }) {
     ["j / k", "scroll down / up"],
     ["n / p", "next / previous chapter"],
     ["t", "table of contents"],
+    ["/", "search all books"],
     ["a", "clean mode (hide all notes)"],
     ["s", "toggle spoilers globally"],
     ["m", "dark / paper theme"],

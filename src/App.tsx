@@ -6,6 +6,7 @@ import Home from "./Home";
 import Reader from "./Reader";
 import Toc from "./Toc";
 import Help from "./Help";
+import Search from "./Search";
 
 type Theme = "dark" | "paper";
 
@@ -63,10 +64,13 @@ export default function App() {
   }, []);
 
   // route: #/  #/b/<id>  #/b/<id>/guide  #/b/<id>/c/<file>
-  const bookMatch = route.match(/^#\/b\/([\w-]+)(?:\/guide|\/c\/(.+))?$/);
+  const [path, query] = route.split("?");
+  const searchOpen = path === "#/search";
+  const target = new URLSearchParams(query);
+  const bookMatch = path.match(/^#\/b\/([\w-]+)(?:\/guide|\/c\/(.+))?$/);
   const bookId = bookMatch ? bookMatch[1] : null;
   const manifest = loaded && loaded.id === bookId ? loaded.manifest : null;
-  const guideOpen = route === `#/b/${bookId}/guide`;
+  const guideOpen = path === `#/b/${bookId}/guide`;
   const currentFile = bookMatch?.[2]
     ? `${bookMatch[2].replace(/\.json$/, "")}.json`
     : null;
@@ -76,7 +80,7 @@ export default function App() {
     let active = true;
     setAnnIndex(new Set());
     if (!bookId) {
-      document.title = APP_TITLE;
+      document.title = searchOpen ? "Search — creed" : APP_TITLE;
       return;
     }
     fetch(`books/${bookId}/manifest.json`)
@@ -95,7 +99,7 @@ export default function App() {
       .then((d: { files: string[] }) => { if (active) setAnnIndex(new Set(d.files)); })
       .catch(() => {});
     return () => { active = false; };
-  }, [bookId]);
+  }, [bookId, searchOpen]);
 
   useEffect(() => {
     document.documentElement.dataset.theme = theme;
@@ -105,7 +109,11 @@ export default function App() {
   useEffect(() => {
     const onKey = (e: KeyboardEvent) => {
       if (e.metaKey || e.ctrlKey || e.altKey) return;
-      if (e.key === "t") setTocOpen((v) => !v);
+      if (e.target instanceof HTMLElement && e.target.matches("input, select, textarea, [contenteditable]")) return;
+      if (e.key === "/" && !searchOpen) {
+        e.preventDefault();
+        location.hash = "#/search";
+      } else if (e.key === "t") setTocOpen((v) => !v);
       else if (e.key === "m") setTheme((t) => (t === "dark" ? "paper" : "dark"));
       else if (e.key === "?") setHelpOpen((v) => !v);
       else if (e.key === "Escape") {
@@ -115,7 +123,7 @@ export default function App() {
     };
     window.addEventListener("keydown", onKey);
     return () => window.removeEventListener("keydown", onKey);
-  }, []);
+  }, [searchOpen]);
 
   const flat = useMemo<ChapterMeta[]>(() => {
     if (!manifest) return [];
@@ -156,6 +164,12 @@ export default function App() {
           )}
         </div>
         <div className="top-right">
+          <a className="icon-btn" href="#/search" title="Search all books (/)" aria-label="Search all books">
+            <svg width="17" height="17" viewBox="0 0 20 20" fill="none" stroke="currentColor" strokeWidth="1.6" aria-hidden="true">
+              <circle cx="8" cy="8" r="5.8" />
+              <path d="M12.4 12.4L18 18" strokeLinecap="round" />
+            </svg>
+          </a>
           <button
             className="icon-btn"
             title="Contents (t)"
@@ -179,7 +193,7 @@ export default function App() {
           </button>
         </div>
       </header>
-      {bookId && currentFile && manifest ? (
+      {searchOpen && catalog ? <Search catalog={catalog} route={route} /> : bookId && currentFile && manifest ? (
         <Reader
           key={`${bookId}/${currentFile}`}
           book={bookId}
@@ -187,6 +201,8 @@ export default function App() {
           flat={flat}
           multiPart={multiPart}
           foreignLabel={manifest.book.foreign_label}
+          anchor={target.get("at")}
+          noteId={target.get("note")}
         />
       ) : bookId && manifest && guideOpen && hasGuide(bookId) ? (
         <Guide book={bookId} flat={flat} title={manifest.book.title} />

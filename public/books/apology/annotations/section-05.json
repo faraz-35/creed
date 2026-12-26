@@ -1,0 +1,76 @@
+{
+  "chapter": "section-05.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "quote": "by the dog",
+      "anchor": "p8",
+      "placement": "inline",
+      "type": "context",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "A favourite oath of Socrates in Plato’s dialogues. Its precise origin is uncertain."
+    },
+    {
+      "id": "n02",
+      "quote": "in repute",
+      "anchor": "p8",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Held in high regard."
+    },
+    {
+      "id": "n03",
+      "quote": "Herculean",
+      "anchor": "p8",
+      "placement": "inline",
+      "type": "allusion",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Demanding immense effort. The reference is to the labours of Heracles, called Hercules in Latin, including the defeat of the Nemean lion."
+    },
+    {
+      "id": "n04",
+      "quote": "irrefutable",
+      "anchor": "p8",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Impossible to disprove."
+    },
+    {
+      "id": "n05",
+      "quote": "dithyrambic",
+      "anchor": "p8",
+      "placement": "inline",
+      "type": "context",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Relating to the dithyramb, a song performed by a chorus and traditionally associated with Dionysus, the god of wine and theatre."
+    },
+    {
+      "id": "n06",
+      "quote": "diviners or soothsayers",
+      "anchor": "p8",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "People who interpret signs or claim to foretell events through divine inspiration."
+    },
+    {
+      "id": "n07",
+      "quote": "artisans",
+      "anchor": "p9",
+      "placement": "inline",
+      "type": "vocab",
+      "confidence": "certain",
+      "spoiler": false,
+      "note": "Skilled craftspeople."
+    }
+  ],
+  "commentary": {}
+}

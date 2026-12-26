@@ -1,0 +1,176 @@
+{
+  "book": {
+    "title": "Apology",
+    "author": "Plato",
+    "translator": "Benjamin Jowett",
+    "source": "Project Gutenberg eBook #1656",
+    "edition_label": "The trial of Socrates · Athens, 399 BCE",
+    "foreign_label": "Greek"
+  },
+  "parts": [
+    {
+      "n": 1,
+      "roman": "I",
+      "books": [
+        {
+          "roman": "",
+          "title": "The defence",
+          "chapters": [
+            {
+              "file": "section-01.json",
+              "n": 1,
+              "roman": "1",
+              "title": "Speaking to the jury",
+              "order": 1
+            },
+            {
+              "file": "section-02.json",
+              "n": 2,
+              "roman": "2",
+              "title": "The old accusations",
+              "order": 2
+            },
+            {
+              "file": "section-03.json",
+              "n": 3,
+              "roman": "3",
+              "title": "Who can teach virtue?",
+              "order": 3
+            },
+            {
+              "file": "section-04.json",
+              "n": 4,
+              "roman": "4",
+              "title": "The oracle at Delphi",
+              "order": 4
+            },
+            {
+              "file": "section-05.json",
+              "n": 5,
+              "roman": "5",
+              "title": "Poets and craftspeople",
+              "order": 5
+            },
+            {
+              "file": "section-06.json",
+              "n": 6,
+              "roman": "6",
+              "title": "Why Socrates has enemies",
+              "order": 6
+            },
+            {
+              "file": "section-07.json",
+              "n": 7,
+              "roman": "7",
+              "title": "Who improves the young?",
+              "order": 7
+            },
+            {
+              "file": "section-08.json",
+              "n": 8,
+              "roman": "8",
+              "title": "Can corruption be intentional?",
+              "order": 8
+            },
+            {
+              "file": "section-09.json",
+              "n": 9,
+              "roman": "9",
+              "title": "The charge of disbelief",
+              "order": 9
+            },
+            {
+              "file": "section-10.json",
+              "n": 10,
+              "roman": "10",
+              "title": "The danger of doing wrong",
+              "order": 10
+            },
+            {
+              "file": "section-11.json",
+              "n": 11,
+              "roman": "11",
+              "title": "The gadfly of Athens",
+              "order": 11
+            },
+            {
+              "file": "section-12.json",
+              "n": 12,
+              "roman": "12",
+              "title": "The divine sign and public life",
+              "order": 12
+            },
+            {
+              "file": "section-13.json",
+              "n": 13,
+              "roman": "13",
+              "title": "The witnesses for the defence",
+              "order": 13
+            },
+            {
+              "file": "section-14.json",
+              "n": 14,
+              "roman": "14",
+              "title": "The jurors’ oath",
+              "order": 14
+            }
+          ]
+        },
+        {
+          "roman": "",
+          "title": "The penalty",
+          "chapters": [
+            {
+              "file": "section-15.json",
+              "n": 15,
+              "roman": "15",
+              "title": "The verdict and the proposed reward",
+              "order": 15
+            },
+            {
+              "file": "section-16.json",
+              "n": 16,
+              "roman": "16",
+              "title": "Exile, silence or a fine",
+              "order": 16
+            }
+          ]
+        },
+        {
+          "roman": "",
+          "title": "After sentencing",
+          "chapters": [
+            {
+              "file": "section-17.json",
+              "n": 17,
+              "roman": "17",
+              "title": "To those who voted for death",
+              "order": 17
+            },
+            {
+              "file": "section-18.json",
+              "n": 18,
+              "roman": "18",
+              "title": "To those who voted for acquittal",
+              "order": 18
+            },
+            {
+              "file": "section-19.json",
+              "n": 19,
+              "roman": "19",
+              "title": "Two possibilities for death",
+              "order": 19
+            },
+            {
+              "file": "section-20.json",
+              "n": 20,
+              "roman": "20",
+              "title": "A final request",
+              "order": 20
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

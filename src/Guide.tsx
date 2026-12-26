@@ -5,6 +5,18 @@ import "./guide.css";
 
 type Link = (file: string, label: string) => ReactNode;
 const guides: Record<string, (link: Link) => ReactNode> = {
+  apology: (link) => <>
+    <p>In 399 BCE, Socrates stood before a jury of Athenian citizens accused of corrupting the young and religious wrongdoing. The Greek word <em>apologia</em> means a speech in defence. Listen to how Socrates addresses people who have the power to put him to death.</p>
+    <p>Plato names himself among those present. Read this as his account of the trial, with the speeches shaped for a reader. This edition uses Benjamin Jowett’s translation and adds section headings and speaker names to help you follow the exchanges.</p>
+    <h2>Two sets of accusers</h2>
+    <p>At first, Socrates defends himself against {link("section-02", "a reputation")}. Many jurors grew up hearing stories about a man who could make a weak argument sound strong. In {link("section-04", "the story of the oracle")}, listen for how a remark about wisdom turns into a lifelong habit of questioning people.</p>
+    <p>When {link("section-07", "Meletus answers him")}, follow the short replies. Each one gives Socrates something to use in the next question. The first dispute concerns the young. The second concerns {link("section-09", "which gods he believes in")}.</p>
+    <h2>Two votes</h2>
+    <p>The jury first votes on guilt. At {link("section-15", "the verdict")}, the prosecutors and Socrates each propose a penalty. The jurors must choose between them. That makes the suggestion of free meals in the city hall especially startling.</p>
+    <h2>Who is he speaking to now?</h2>
+    <p>After the second vote, Socrates addresses {link("section-17", "those who condemned him")} and then {link("section-18", "those who voted to acquit him")}. Notice how the tone changes. The final pages return to the question of what anyone can really know about death.</p>
+    <p>References such as 38a use the standard page and letter divisions of Plato’s works, known as Stephanus numbers. Creed’s twenty sections follow the turns of the speech.</p>
+  </>,
   dante: (link) => <>
     <p>Halfway through life, a man wakes to the discovery that he has lost the road. A sunlit hill looks like the obvious way out. Before you look up what the animals mean, watch what happens each time he tries to climb.</p>
     <h2>Two Dantes</h2>
