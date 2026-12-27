@@ -1,0 +1,362 @@
+{
+  "chapter": "03-08-02.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "anchor": "p1",
+      "quote": "kopecks",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "One hundredth of a rouble. A small-denomination Russian coin.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "kopecks"
+    },
+    {
+      "id": "n02",
+      "anchor": "p1",
+      "quote": "watchmaker",
+      "placement": "inline",
+      "type": "context",
+      "note": "A craftsman who repairs or sells watches. Dmitri’s watch provides him with a small amount of immediate cash.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n03",
+      "anchor": "p1",
+      "quote": "roubles",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "The main Russian unit of currency, divided into 100 kopecks.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "roubles"
+    },
+    {
+      "id": "n04",
+      "anchor": "p2",
+      "quote": "ecstasy",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Overwhelming joy or a state of spiritual exaltation.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "ecstasy"
+    },
+    {
+      "id": "n05",
+      "anchor": "p6",
+      "quote": "versts",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A Russian unit of distance, about 1.07 kilometres or two thirds of a mile.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "versts"
+    },
+    {
+      "id": "n06",
+      "anchor": "p7",
+      "quote": "amiable",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Friendly and pleasant in manner.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "amiable"
+    },
+    {
+      "id": "n07",
+      "anchor": "p7",
+      "quote": "forester",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A person responsible for guarding or managing a forest.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "forester"
+    },
+    {
+      "id": "n08",
+      "anchor": "p7",
+      "quote": "demur",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Raise an objection or hesitate.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "demur"
+    },
+    {
+      "id": "n09",
+      "anchor": "p7",
+      "quote": "verst",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A Russian unit of distance, about 1.07 kilometres or two thirds of a mile.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "verst"
+    },
+    {
+      "id": "n10",
+      "anchor": "p8",
+      "quote": "Gorstkin",
+      "placement": "inline",
+      "type": "context",
+      "note": "The timber dealer whom Samsonov sent Dmitri to find. Calling him by his nickname Lyagavy offends him.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n11",
+      "anchor": "p9",
+      "quote": "peasant",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Rural cultivators. In imperial Russia the term also indicated a distinct legal estate.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "peasant"
+    },
+    {
+      "id": "n12",
+      "anchor": "p9",
+      "quote": "trifles",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Things of little importance.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "trifles"
+    },
+    {
+      "id": "n13",
+      "anchor": "p10",
+      "quote": "tallow",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Rendered animal fat, commonly used to make cheap candles.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "tallow"
+    },
+    {
+      "id": "n14",
+      "anchor": "p10",
+      "quote": "samovar",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A metal urn for heating water for tea, traditionally with a central charcoal burner.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "samovar"
+    },
+    {
+      "id": "n15",
+      "anchor": "p10",
+      "quote": "perplexity",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Confusion or uncertainty.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "perplexity"
+    },
+    {
+      "id": "n16",
+      "anchor": "p23",
+      "quote": "Profound",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Deep or intense.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "Profound"
+    },
+    {
+      "id": "n17",
+      "anchor": "p23",
+      "quote": "dejection",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Sad or discouraged.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "dejection"
+    },
+    {
+      "id": "n18",
+      "anchor": "p24",
+      "quote": "waistcoat",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A sleeveless garment worn over a shirt and under a coat.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "waistcoat"
+    },
+    {
+      "id": "n19",
+      "anchor": "p29",
+      "quote": "charcoal fumes",
+      "placement": "inline",
+      "type": "context",
+      "note": "Burning charcoal in a poorly ventilated room produces carbon monoxide. Dmitri realizes that the sleeping dealer and he are in danger.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n20",
+      "anchor": "p31",
+      "quote": "contemptuously",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Showing scorn or a belief that someone is beneath respect.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "contemptuously"
+    },
+    {
+      "id": "n21",
+      "anchor": "p33",
+      "quote": "gravely",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Seriously or solemnly.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "gravely"
+    },
+    {
+      "id": "n22",
+      "anchor": "p34",
+      "quote": "composure",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Calm control over one’s emotions.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "composure"
+    },
+    {
+      "id": "n23",
+      "anchor": "p34",
+      "quote": "contemptuous",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Showing scorn or a belief that someone is beneath respect.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "contemptuous"
+    },
+    {
+      "id": "n24",
+      "anchor": "p34",
+      "quote": "condescension",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Treat someone as inferior or grant a favour from a position of superiority.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "condescension"
+    },
+    {
+      "id": "n25",
+      "anchor": "p35",
+      "quote": "copse",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A small group of trees.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "copse"
+    },
+    {
+      "id": "n26",
+      "anchor": "p45",
+      "quote": "scoundrel",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A thoroughly dishonest or contemptible person.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "scoundrel"
+    },
+    {
+      "id": "n27",
+      "anchor": "p46",
+      "quote": "cunningly",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "With cleverness or deception.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "cunningly"
+    },
+    {
+      "id": "n28",
+      "anchor": "p48",
+      "quote": "yielded",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Gave in or surrendered.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "yielded"
+    },
+    {
+      "id": "n29",
+      "anchor": "p48",
+      "quote": "folly",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Foolishness or an unwise action.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "folly"
+    },
+    {
+      "id": "n30",
+      "anchor": "p50",
+      "quote": "overcoat",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A heavy outer coat worn for warmth.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "overcoat"
+    },
+    {
+      "id": "n31",
+      "anchor": "p52",
+      "quote": "accursed",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Under a curse or intensely disliked.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "accursed"
+    },
+    {
+      "id": "n32",
+      "anchor": "p52",
+      "quote": "paltry",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Trifling or contemptibly small.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "paltry"
+    }
+  ],
+  "commentary": {
+    "scholarly": [
+      "The distance to the forester’s hut is measured in money as much as in versts. Every small payment reduces Dmitri’s ability to make the return journey.",
+      "The watch that has stopped running can still be exchanged for cash. The object briefly solves the practical problem of travel.",
+      "The priest is recruited to mediate a business transaction. His mounting embarrassment exposes the absurdity of the errand.",
+      "The charcoal fumes turn the search for an answer into a question of physical survival. Dmitri’s concern for the sleeping man interrupts his impatience to wake him."
+    ]
+  }
+}

@@ -1,0 +1,469 @@
+{
+  "chapter": "02-04-01.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "anchor": "p1",
+      "quote": "sacrament",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A sacred rite, such as baptism, confession or Communion.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "sacrament"
+    },
+    {
+      "id": "n02",
+      "anchor": "p3",
+      "quote": "ecstasy",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Overwhelming joy or a state of spiritual exaltation.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "ecstasy"
+    },
+    {
+      "id": "n03",
+      "anchor": "p4",
+      "quote": "Love one another",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "The command recalls John 13:34, where Jesus gives his disciples a new commandment to love each other as he has loved them.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n04",
+      "anchor": "p4",
+      "quote": "penitence",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Feeling or showing regret for wrongdoing.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "penitence"
+    },
+    {
+      "id": "n05",
+      "anchor": "p4",
+      "quote": "slander",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A false statement that harms someone’s reputation.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "slander"
+    },
+    {
+      "id": "n06",
+      "anchor": "p4",
+      "quote": "disdainful",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Scorn or contempt.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "disdainful"
+    },
+    {
+      "id": "n07",
+      "anchor": "p4",
+      "quote": "covetousness",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Eager to possess what belongs to another.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "covetousness"
+    },
+    {
+      "id": "n08",
+      "anchor": "p4",
+      "quote": "Expound",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Explain in detail.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "Expound"
+    },
+    {
+      "id": "n09",
+      "anchor": "p6",
+      "quote": "devout",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Deeply religious or sincerely devoted.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "devout"
+    },
+    {
+      "id": "n10",
+      "anchor": "p6",
+      "quote": "frivolous",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Lacking seriousness or treating something important lightly.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "frivolous"
+    },
+    {
+      "id": "n11",
+      "anchor": "p6",
+      "quote": "austere",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Strict, severe or plain in manner or appearance.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "austere"
+    },
+    {
+      "id": "n12",
+      "anchor": "p8",
+      "quote": "entreated",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "An earnest plea or request.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "entreated"
+    },
+    {
+      "id": "n13",
+      "anchor": "p8",
+      "quote": "reverence",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Deep respect or awe.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "reverence"
+    },
+    {
+      "id": "n14",
+      "anchor": "p8",
+      "quote": "humbly",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Modest or low in social standing.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "humbly"
+    },
+    {
+      "id": "n15",
+      "anchor": "p8",
+      "quote": "presumption",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Unwarranted boldness or taking something for granted.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "presumption"
+    },
+    {
+      "id": "n16",
+      "anchor": "p12",
+      "quote": "credulity",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Readiness to believe something on little evidence.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "credulity"
+    },
+    {
+      "id": "n17",
+      "anchor": "p13",
+      "quote": "St. Sylvester",
+      "placement": "inline",
+      "type": "context",
+      "note": "The name of the monastery associated with the visiting monk from Obdorsk. Sylvester is also the name of an early bishop of Rome.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n18",
+      "anchor": "p13",
+      "quote": "Obdorsk",
+      "placement": "inline",
+      "type": "context",
+      "note": "A remote town on the lower Ob River in western Siberia, now called Salekhard. The visitor has travelled a great distance from the Russian north.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n19",
+      "anchor": "p14",
+      "quote": "apiary",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A place where beehives are kept.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "apiary"
+    },
+    {
+      "id": "n20",
+      "anchor": "p14",
+      "quote": "pernicious",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Very harmful or destructive.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "pernicious"
+    },
+    {
+      "id": "n21",
+      "anchor": "p14",
+      "quote": "ascetic",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A person or practice associated with self-denial, often for religious reasons.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "ascetic"
+    },
+    {
+      "id": "n22",
+      "anchor": "p16",
+      "quote": "ikons",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A sacred image used in Orthodox prayer, often painted on wood.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "ikons"
+    },
+    {
+      "id": "n23",
+      "anchor": "p16",
+      "quote": "entreaties",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "An earnest plea or request.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "entreaties"
+    },
+    {
+      "id": "n24",
+      "anchor": "p17",
+      "quote": "surly",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Rude and unfriendly.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "surly"
+    },
+    {
+      "id": "n25",
+      "anchor": "p17",
+      "quote": "apprehension",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Anxiety about what may happen, or understanding of something.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "apprehension"
+    },
+    {
+      "id": "n26",
+      "anchor": "p22",
+      "quote": "hermit",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A person who lives in seclusion, often for religious reasons.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "hermit"
+    },
+    {
+      "id": "n27",
+      "anchor": "p26",
+      "quote": "dietary",
+      "placement": "inline",
+      "type": "context",
+      "note": "An old expression for the set of rules governing the community’s food.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n28",
+      "anchor": "p26",
+      "quote": "conventual",
+      "placement": "inline",
+      "type": "context",
+      "note": "Relating to a religious community or monastery.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n29",
+      "anchor": "p26",
+      "quote": "unseemly",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Improper or indecent.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "unseemly"
+    },
+    {
+      "id": "n30",
+      "anchor": "p26",
+      "quote": "abstinence",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Voluntarily going without something, often food or drink.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "abstinence"
+    },
+    {
+      "id": "n31",
+      "anchor": "p29",
+      "quote": "Haughty",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Arrogant and disdainful.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "Haughty"
+    },
+    {
+      "id": "n32",
+      "anchor": "p33",
+      "quote": "cassock",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A long garment worn by a priest or monk.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "cassock"
+    },
+    {
+      "id": "n33",
+      "anchor": "p35",
+      "quote": "sign of the cross",
+      "placement": "inline",
+      "type": "context",
+      "note": "In Russian Orthodox worship the person touches forehead, chest, right shoulder and left shoulder. Ferapont uses the gesture as a defence against a devil.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n34",
+      "anchor": "p58",
+      "quote": "perplexity",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Confusion or uncertainty.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "perplexity"
+    },
+    {
+      "id": "n35",
+      "anchor": "p58",
+      "quote": "meddlesome",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Too inclined to interfere in others’ affairs.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "meddlesome"
+    },
+    {
+      "id": "n36",
+      "anchor": "p59",
+      "quote": "novice",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A person training for admission to a monastic community.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "novice"
+    },
+    {
+      "id": "n37",
+      "anchor": "p65",
+      "quote": "rapture",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Intense delight or spiritual joy.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "rapture"
+    },
+    {
+      "id": "n38",
+      "anchor": "p65",
+      "quote": "exhortation",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Urge someone strongly to act.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "exhortation"
+    },
+    {
+      "id": "n39",
+      "anchor": "p66",
+      "quote": "renounced",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Give up or formally reject a claim or belief.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "renounced"
+    },
+    {
+      "id": "n40",
+      "anchor": "p66",
+      "quote": "hitherto",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Until now.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "hitherto"
+    },
+    {
+      "id": "n41",
+      "anchor": "p66",
+      "quote": "subtlety",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A fine distinction or a delicate quality.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "subtlety"
+    },
+    {
+      "id": "n42",
+      "anchor": "p66",
+      "quote": "grotesque",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Bizarre or distorted, often in a comic or disturbing way.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "grotesque"
+    }
+  ],
+  "commentary": {
+    "scholarly": [
+      "The visitor from Obdorsk has travelled from the far north. His admiration for Ferapont gives readers a first glimpse of a monastic culture outside Zossima’s circle.",
+      "Ferapont’s diet and silence are visible to the visitor. The elder’s account of love for others is more difficult to measure in this way.",
+      "The apiary lies apart from the busy rooms of the monastery. The setting makes Ferapont’s claims to be surrounded by devils particularly vivid.",
+      "The familiar sign of the cross becomes a weapon in the monk’s account of catching a devil. His visitor listens with a mixture of credulity and fear."
+    ]
+  }
+}

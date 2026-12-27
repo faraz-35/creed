@@ -1,0 +1,412 @@
+{
+  "chapter": "part-01-05.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "anchor": "p2",
+      "quote": "sinister",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Suggesting danger or evil.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "sinister"
+    },
+    {
+      "id": "n02",
+      "anchor": "p3",
+      "quote": "perplexity",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Confusion or uncertainty.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "perplexity"
+    },
+    {
+      "id": "n03",
+      "anchor": "p8",
+      "quote": "shudder",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Tremble suddenly from fear, disgust or cold.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "shudder"
+    },
+    {
+      "id": "n04",
+      "anchor": "p8",
+      "quote": "brooding",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Dwelling gloomily on a thought.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "brooding"
+    },
+    {
+      "id": "n05",
+      "anchor": "p8",
+      "quote": "the Lesser Neva",
+      "placement": "inline",
+      "type": "context",
+      "note": "A branch of the river between Vasilyevsky Island and the Petrograd side of St Petersburg.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n06",
+      "anchor": "p8",
+      "quote": "taverns",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "An establishment serving drink and often meals.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "taverns"
+    },
+    {
+      "id": "n07",
+      "anchor": "p8",
+      "quote": "morbid",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Unhealthily preoccupied with illness, death or suffering.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "morbid"
+    },
+    {
+      "id": "n08",
+      "anchor": "p8",
+      "quote": "copecks",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "One hundredth of a rouble. A small-denomination Russian coin.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "copecks"
+    },
+    {
+      "id": "n09",
+      "anchor": "p8",
+      "quote": "Petrovsky Ostrov",
+      "placement": "inline",
+      "type": "context",
+      "note": "Petrovsky Island, one of the islands in the Neva delta. The green spaces and summer houses contrast with the crowded neighbourhood around the Hay Market.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n10",
+      "anchor": "p9",
+      "quote": "Turgenev",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Ivan Turgenev, author of Fathers and Sons and a contemporary of Dostoevsky. The narrator names him with Pushkin as a standard of literary invention.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n11",
+      "anchor": "p9",
+      "quote": "overwrought",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Highly agitated or emotionally strained.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "overwrought"
+    },
+    {
+      "id": "n12",
+      "anchor": "p10",
+      "quote": "copse",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A small group of trees.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "copse"
+    },
+    {
+      "id": "n13",
+      "anchor": "p10",
+      "quote": "tavern",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "An establishment serving drink and often meals.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "tavern"
+    },
+    {
+      "id": "n14",
+      "anchor": "p10",
+      "quote": "aversion",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A strong dislike or reluctance.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "aversion"
+    },
+    {
+      "id": "n15",
+      "anchor": "p10",
+      "quote": "graveyard",
+      "placement": "inline",
+      "type": "context",
+      "note": "The dream combines a remembered walk with his father and visits to the graves of relatives. The church and the tavern occupy the same road.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n16",
+      "anchor": "p10",
+      "quote": "cupola",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A rounded roof or dome, often prominent on an Orthodox church.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "cupola"
+    },
+    {
+      "id": "n17",
+      "anchor": "p10",
+      "quote": "mass",
+      "placement": "inline",
+      "type": "context",
+      "note": "Garnett’s term for a Christian Eucharistic service, here the Orthodox Divine Liturgy.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n18",
+      "anchor": "p10",
+      "quote": "rice pudding",
+      "placement": "inline",
+      "type": "context",
+      "note": "A memorial dish known as kutya or kolivo, often made with boiled grain, raisins and sweetener. It is associated with prayers for the dead.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n19",
+      "anchor": "p10",
+      "quote": "ikons",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A sacred image used in Orthodox prayer, often painted on wood.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "ikons"
+    },
+    {
+      "id": "n20",
+      "anchor": "p10",
+      "quote": "reverently",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Deep respect or awe.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "reverently"
+    },
+    {
+      "id": "n21",
+      "anchor": "p10",
+      "quote": "peasant",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Rural cultivators. In imperial Russia the term also indicated a distinct legal estate.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "peasant"
+    },
+    {
+      "id": "n22",
+      "anchor": "p10",
+      "quote": "peasants",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Rural cultivators. In imperial Russia the term also indicated a distinct legal estate.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "peasants"
+    },
+    {
+      "id": "n23",
+      "anchor": "p10",
+      "quote": "uproar",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Loud confusion or public outrage.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "uproar"
+    },
+    {
+      "id": "n24",
+      "anchor": "p10",
+      "quote": "balalaïka",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A Russian stringed instrument with a triangular body, often played with the fingers.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "balalaïka"
+    },
+    {
+      "id": "n25",
+      "anchor": "p14",
+      "quote": "Mikolka",
+      "placement": "inline",
+      "type": "context",
+      "note": "A familiar form of Nikolay. The name recurs for the painter in the murder investigation, a different character from the man in the dream.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n26",
+      "anchor": "p22",
+      "quote": "fellows",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Companions or people of similar standing.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "fellows"
+    },
+    {
+      "id": "n27",
+      "anchor": "p45",
+      "quote": "crowbar",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A heavy metal bar used as a lever to force things open.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "crowbar"
+    },
+    {
+      "id": "n28",
+      "anchor": "p51",
+      "quote": "frenzy",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A state of uncontrollable excitement.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "frenzy"
+    },
+    {
+      "id": "n29",
+      "anchor": "p60",
+      "quote": "profound",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Deep or intense.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "profound"
+    },
+    {
+      "id": "n30",
+      "anchor": "p60",
+      "quote": "vile",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Extremely unpleasant or morally repulsive.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "vile"
+    },
+    {
+      "id": "n31",
+      "anchor": "p62",
+      "quote": "renounce",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Give up or formally reject a claim or belief.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "renounce"
+    },
+    {
+      "id": "n32",
+      "anchor": "p62",
+      "quote": "accursed",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Under a curse or intensely disliked.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "accursed"
+    },
+    {
+      "id": "n33",
+      "anchor": "p63",
+      "quote": "abscess",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A painful swelling containing pus, often caused by infection.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "abscess"
+    },
+    {
+      "id": "n34",
+      "anchor": "p64",
+      "quote": "Hay Market",
+      "placement": "inline",
+      "type": "context",
+      "note": "A market where food and household goods were sold. The crossroads of commerce gives Raskolnikov an accidental opportunity to overhear a conversation.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n35",
+      "anchor": "p65",
+      "quote": "contemptuous",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Showing scorn or a belief that someone is beneath respect.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "contemptuous"
+    },
+    {
+      "id": "n36",
+      "anchor": "p65",
+      "quote": "timid",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Showing a lack of confidence or courage.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "timid"
+    },
+    {
+      "id": "n37",
+      "anchor": "p65",
+      "quote": "submissive",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Willing to yield to another’s authority.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "submissive"
+    }
+  ],
+  "commentary": {
+    "scholarly": [
+      "The walk across the river takes the student away from the cramped streets of his neighbourhood. The islands supply the greenery and silence in which he can fall asleep.",
+      "The child’s walk to the cemetery passes both the tavern and the church. The remembered food and the small grave make the dream unusually specific.",
+      "The crowd appeals to Christian conduct even as it watches the horse being beaten. The child’s response is physical and immediate.",
+      "The return to the Hay Market makes a chance conversation decisive. A piece of information about Lizaveta’s evening gives the student a particular hour to think about."
+    ]
+  }
+}

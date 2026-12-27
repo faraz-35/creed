@@ -1,0 +1,12 @@
+{
+  "id": "hero",
+  "title": "A Hero of Our Time",
+  "author": "Mikhail Lermontov",
+  "translator": "J. H. Wisdom & Marr Murray",
+  "source": "Project Gutenberg #913",
+  "edition_label": "J. H. Wisdom & Marr Murray",
+  "pipeline": {
+    "strict_anchors": true,
+    "commentary_optional": true
+  }
+}

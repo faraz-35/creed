@@ -1,0 +1,379 @@
+{
+  "chapter": "part-06-02.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "anchor": "p1",
+      "quote": "pernicious",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Very harmful or destructive.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "pernicious"
+    },
+    {
+      "id": "n02",
+      "anchor": "p6",
+      "quote": "careworn",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Looking tired or anxious from persistent worry.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "careworn"
+    },
+    {
+      "id": "n03",
+      "anchor": "p7",
+      "quote": "unseemly",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Improper or indecent.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "unseemly"
+    },
+    {
+      "id": "n04",
+      "anchor": "p7",
+      "quote": "indecorous",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Improper or lacking dignity.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "indecorous"
+    },
+    {
+      "id": "n05",
+      "anchor": "p12",
+      "quote": "suffering",
+      "placement": "inline",
+      "type": "context",
+      "note": "Porfiry considers the religious idea that voluntarily undergoing suffering can cleanse a person of guilt. He uses it to explain the painter’s confession.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n06",
+      "anchor": "p14",
+      "quote": "ecstasy",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Overwhelming joy or a state of spiritual exaltation.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "ecstasy"
+    },
+    {
+      "id": "n07",
+      "anchor": "p14",
+      "quote": "preliminary",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Taking place before a main event, such as a trial.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "preliminary"
+    },
+    {
+      "id": "n08",
+      "anchor": "p14",
+      "quote": "malicious",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A desire to harm or distress someone.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "malicious"
+    },
+    {
+      "id": "n09",
+      "anchor": "p14",
+      "quote": "umsonst",
+      "placement": "inline",
+      "type": "translation",
+      "note": "German for “in vain” or “for nothing,” depending on its use.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n10",
+      "anchor": "p14",
+      "quote": "indignation",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Anger at something perceived as unjust or insulting.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "indignation"
+    },
+    {
+      "id": "n11",
+      "anchor": "p16",
+      "quote": "roubles",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "The main Russian unit of currency, divided into 100 kopecks.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "roubles"
+    },
+    {
+      "id": "n12",
+      "anchor": "p17",
+      "quote": "plausible",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Seeming reasonable or likely to be true.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "plausible"
+    },
+    {
+      "id": "n13",
+      "anchor": "p17",
+      "quote": "Morgenfrüh",
+      "placement": "inline",
+      "type": "translation",
+      "note": "German for “tomorrow morning.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n14",
+      "anchor": "p20",
+      "quote": "Old Believer",
+      "placement": "inline",
+      "type": "context",
+      "note": "A member of the Russian Orthodox communities that rejected the liturgical reforms of Patriarch Nikon in the seventeenth century. The resulting schism was called the raskol, the root of Raskolnikov’s name.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n15",
+      "anchor": "p20",
+      "quote": "dissenter",
+      "placement": "inline",
+      "type": "context",
+      "note": "Here a member of a religious community outside the established Orthodox Church. Porfiry uses Nikolay’s background to explain his attraction to voluntary suffering.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n16",
+      "anchor": "p20",
+      "quote": "Wanderers",
+      "placement": "inline",
+      "type": "context",
+      "note": "A radical Old Believer sect also called the Beguny, or Fugitives. Members rejected official registration and state institutions and sometimes lived on the move.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n17",
+      "anchor": "p20",
+      "quote": "fervour",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Strong enthusiasm or intensity of feeling.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "fervour"
+    },
+    {
+      "id": "n18",
+      "anchor": "p23",
+      "quote": "new juries",
+      "placement": "inline",
+      "type": "context",
+      "note": "The judicial reform of 1864 introduced public trials, professional advocates and juries in serious criminal cases. Porfiry is thinking about how his evidence might fare under the new system.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n19",
+      "anchor": "p24",
+      "quote": "peasants",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Rural cultivators. In imperial Russia the term also indicated a distinct legal estate.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "peasants"
+    },
+    {
+      "id": "n20",
+      "anchor": "p24",
+      "quote": "abjure",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Renounce a belief or commitment formally.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "abjure"
+    },
+    {
+      "id": "n21",
+      "anchor": "p25",
+      "quote": "delirious",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Confusion and agitation, often associated with fever or illness.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "delirious"
+    },
+    {
+      "id": "n22",
+      "anchor": "p26",
+      "quote": "shuddered",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Tremble suddenly from fear, disgust or cold.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "shuddered"
+    },
+    {
+      "id": "n23",
+      "anchor": "p30",
+      "quote": "convulsively",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Marked by sudden, involuntary movements.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "convulsively"
+    },
+    {
+      "id": "n24",
+      "anchor": "p34",
+      "quote": "scornfully",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Showing contempt.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "scornfully"
+    },
+    {
+      "id": "n25",
+      "anchor": "p40",
+      "quote": "inveterate",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Long established and difficult to change.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "inveterate"
+    },
+    {
+      "id": "n26",
+      "anchor": "p45",
+      "quote": "Providence",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Divine care or guidance of events.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "Providence"
+    },
+    {
+      "id": "n27",
+      "anchor": "p50",
+      "quote": "muddled",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A state of confusion or disorder.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "muddled"
+    },
+    {
+      "id": "n28",
+      "anchor": "p51",
+      "quote": "mournful",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Full of sorrow.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "mournful"
+    },
+    {
+      "id": "n29",
+      "anchor": "p55",
+      "quote": "disdain",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Scorn or contempt.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "disdain"
+    },
+    {
+      "id": "n30",
+      "anchor": "p62",
+      "quote": "deliberation",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Careful thought or discussion before a decision.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "deliberation"
+    },
+    {
+      "id": "n31",
+      "anchor": "p62",
+      "quote": "expiation",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Make amends or suffer a penalty for wrongdoing.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "expiation"
+    },
+    {
+      "id": "n32",
+      "anchor": "p65",
+      "quote": "Schiller",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Friedrich Schiller, German dramatist and poet of moral freedom and idealism. Porfiry anticipates that his moral appeal will sound like a speech from one of Schiller’s plays.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n33",
+      "anchor": "p69",
+      "quote": "peasant",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Rural cultivators. In imperial Russia the term also indicated a distinct legal estate.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "peasant"
+    },
+    {
+      "id": "n34",
+      "anchor": "p73",
+      "quote": "sullen",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Silent and resentful.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "sullen"
+    }
+  ],
+  "commentary": {
+    "scholarly": [
+      "Porfiry returns to the subject of the article. This time he explains why the behaviour of the author interested him as much as the argument on the page.",
+      "The painter’s religious background supplies an explanation for a confession that seems to contradict the evidence. The tradition of the Old Believers also brings the root of Raskolnikov’s name into view.",
+      "The reform of the courts changes the importance of evidence that can withstand public scrutiny. A magistrate’s private conviction may be difficult to present to a jury.",
+      "The name Schiller gives Porfiry a way to mock his own appeal to moral idealism. He hopes the young man will act on advice delivered by someone he has every reason to distrust."
+    ]
+  }
+}

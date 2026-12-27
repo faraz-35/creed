@@ -1,0 +1,251 @@
+{
+  "chapter": "01-03-02.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "anchor": "p1",
+      "quote": "pious",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Devotion to religious beliefs or duties.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "pious"
+    },
+    {
+      "id": "n02",
+      "anchor": "p1",
+      "quote": "smock",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A loose outer garment worn to protect clothing.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "smock"
+    },
+    {
+      "id": "n03",
+      "anchor": "p1",
+      "quote": "Spiteful",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Acting from a wish to hurt or offend.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "Spiteful"
+    },
+    {
+      "id": "n04",
+      "anchor": "p1",
+      "quote": "sheepskin",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "The skin of a sheep with the wool attached, used for warm clothing.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "sheepskin"
+    },
+    {
+      "id": "n05",
+      "anchor": "p1",
+      "quote": "roubles",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "The main Russian unit of currency, divided into 100 kopecks.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "roubles"
+    },
+    {
+      "id": "n06",
+      "anchor": "p2",
+      "quote": "provincial",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Of a region outside the capital, often suggesting a small-town outlook.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "provincial"
+    },
+    {
+      "id": "n07",
+      "anchor": "p2",
+      "quote": "unbridled",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Unrestrained or uncontrolled.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "unbridled"
+    },
+    {
+      "id": "n08",
+      "anchor": "p2",
+      "quote": "whimsical",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Fanciful or unpredictably playful.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "whimsical"
+    },
+    {
+      "id": "n09",
+      "anchor": "p2",
+      "quote": "repugnance",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Intense dislike or disgust.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "repugnance"
+    },
+    {
+      "id": "n10",
+      "anchor": "p2",
+      "quote": "buffoon",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A clown or a person who makes a spectacle of himself.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "buffoon"
+    },
+    {
+      "id": "n11",
+      "anchor": "p2",
+      "quote": "servile",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Excessive submission or obedience.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "servile"
+    },
+    {
+      "id": "n12",
+      "anchor": "p2",
+      "quote": "crape upon his hat",
+      "placement": "inline",
+      "type": "context",
+      "note": "A band of black crape signalled mourning. Fyodor wears the expected sign of grief while behaving very differently in private.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n13",
+      "anchor": "p2",
+      "quote": "shamelessly",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Without embarrassment or shame.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "shamelessly"
+    },
+    {
+      "id": "n14",
+      "anchor": "p2",
+      "quote": "indignation",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Anger at something perceived as unjust or insulting.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "indignation"
+    },
+    {
+      "id": "n15",
+      "anchor": "p2",
+      "quote": "grievance",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A complaint about unfair treatment.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "grievance"
+    },
+    {
+      "id": "n16",
+      "anchor": "p2",
+      "quote": "condescend",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Treat someone as inferior or grant a favour from a position of superiority.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "condescend"
+    },
+    {
+      "id": "n17",
+      "anchor": "p3",
+      "quote": "conjecture",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A guess based on incomplete evidence.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "conjecture"
+    },
+    {
+      "id": "n18",
+      "anchor": "p3",
+      "quote": "plausible",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Seeming reasonable or likely to be true.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "plausible"
+    },
+    {
+      "id": "n19",
+      "anchor": "p3",
+      "quote": "vigilance",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Watchfulness for danger or difficulty.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "vigilance"
+    },
+    {
+      "id": "n20",
+      "anchor": "p4",
+      "quote": "holy innocent",
+      "placement": "inline",
+      "type": "context",
+      "note": "Lizaveta belongs to the Russian tradition of the holy fool, a person whose disregard for ordinary respectability can be interpreted as a sign of holiness.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n21",
+      "anchor": "p5",
+      "quote": "Pavel",
+      "placement": "inline",
+      "type": "context",
+      "note": "The Russian form of Paul. A name given at baptism could be chosen from the saints commemorated around the time of birth.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n22",
+      "anchor": "p5",
+      "quote": "Fyodorovitch",
+      "placement": "inline",
+      "type": "context",
+      "note": "The patronymic means “son of Fyodor.” The neighbours can suggest who the father is simply by choosing the child’s middle name.",
+      "confidence": "certain",
+      "spoiler": false
+    }
+  ],
+  "commentary": {
+    "scholarly": [
+      "The town’s treatment of Lizaveta draws on a long Russian tradition of giving food and lodging to wandering holy fools. Public reverence for her innocence does little to protect her.",
+      "Her nickname supplies the child’s surname. The most visible mark of kinship comes from the community’s contempt for his mother.",
+      "The neighbours supply a patronymic at baptism. The form “Fyodorovitch” silently makes a claim about paternity that the narrator cannot prove.",
+      "Marfa has recently lost a child. The infant carried out of the bath-house enters the same household in which Grigory’s earlier judgment about the six-fingered boy still weighs on her."
+    ]
+  }
+}

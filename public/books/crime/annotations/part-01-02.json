@@ -1,0 +1,673 @@
+{
+  "chapter": "part-01-02.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "anchor": "p1",
+      "quote": "wretchedness",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A condition of misery or severe poverty.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "wretchedness"
+    },
+    {
+      "id": "n02",
+      "anchor": "p1",
+      "quote": "tavern",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "An establishment serving drink and often meals.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "tavern"
+    },
+    {
+      "id": "n03",
+      "anchor": "p2",
+      "quote": "waistcoat",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A sleeveless garment worn over a shirt and under a coat.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "waistcoat"
+    },
+    {
+      "id": "n04",
+      "anchor": "p3",
+      "quote": "ruffled",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Disturbed or irritated.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "ruffled"
+    },
+    {
+      "id": "n05",
+      "anchor": "p4",
+      "quote": "counsellor",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A member of a council or a title indicating an official rank.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "counsellor"
+    },
+    {
+      "id": "n06",
+      "anchor": "p4",
+      "quote": "Marmeladov",
+      "placement": "inline",
+      "type": "context",
+      "note": "The name recalls the Russian word for fruit jelly or marmalade. Its sweetness contrasts with the bitterness of the official’s account.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n07",
+      "anchor": "p5",
+      "quote": "aversion",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A strong dislike or reluctance.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "aversion"
+    },
+    {
+      "id": "n08",
+      "anchor": "p7",
+      "quote": "poverty is not a vice",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "A familiar Russian proverb and the title of an 1854 comedy by Alexander Ostrovsky. Marmeladov qualifies the maxim by distinguishing poverty from begging.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n09",
+      "anchor": "p7",
+      "quote": "beggary",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Extreme poverty or dependence on begging.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "beggary"
+    },
+    {
+      "id": "n10",
+      "anchor": "p10",
+      "quote": "languid",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Lacking energy or moving slowly.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "languid"
+    },
+    {
+      "id": "n11",
+      "anchor": "p12",
+      "quote": "petition",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A formal request to someone in authority.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "petition"
+    },
+    {
+      "id": "n12",
+      "anchor": "p16",
+      "quote": "yellow ticket",
+      "placement": "inline",
+      "type": "context",
+      "note": "An official document issued to a woman registered as a prostitute under the empire’s police and medical regulations. Sonia’s status affects where she can live and how others treat her.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n13",
+      "anchor": "p16",
+      "quote": "passport",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "An identity and travel document. In imperial Russia internal passports also regulated movement and residence.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "passport"
+    },
+    {
+      "id": "n14",
+      "anchor": "p16",
+      "quote": "composure",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Calm control over one’s emotions.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "composure"
+    },
+    {
+      "id": "n15",
+      "anchor": "p16",
+      "quote": "confounded",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Confuse or bewilder, or express intense annoyance.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "confounded"
+    },
+    {
+      "id": "n16",
+      "anchor": "p18",
+      "quote": "stolidly",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Calm and displaying little outward feeling.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "stolidly"
+    },
+    {
+      "id": "n17",
+      "anchor": "p18",
+      "quote": "Katerina Ivanovna",
+      "placement": "inline",
+      "type": "context",
+      "note": "Marmeladov’s second wife and Sonia’s stepmother. Her three young children are from her first marriage.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n18",
+      "anchor": "p18",
+      "quote": "scoundrel",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A thoroughly dishonest or contemptible person.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "scoundrel"
+    },
+    {
+      "id": "n19",
+      "anchor": "p20",
+      "quote": "consumption",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Suffering from tuberculosis, then commonly called consumption.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "consumption"
+    },
+    {
+      "id": "n20",
+      "anchor": "p21",
+      "quote": "shawl dance",
+      "placement": "inline",
+      "type": "context",
+      "note": "A formal display of grace and accomplishment associated with schools for young women of noble families. Katerina’s performance before the governor is a cherished sign of her former status.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n21",
+      "anchor": "p21",
+      "quote": "the certificate of merit",
+      "placement": "inline",
+      "type": "context",
+      "note": "The certificate records Katerina’s distinction at school. It survives when the gold medal she received with it has already been sold.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n22",
+      "anchor": "p21",
+      "quote": "conscientiously",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Careful to do what one believes is right.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "conscientiously"
+    },
+    {
+      "id": "n23",
+      "anchor": "p21",
+      "quote": "Bedlam",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "A name derived from London’s Bethlem psychiatric hospital, used in English for a place of extreme noise and confusion.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n24",
+      "anchor": "p21",
+      "quote": "Cyrus of Persia",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Cyrus the Great, founder of the Persian Empire in the sixth century BCE. The point at which Sonia’s history lessons stopped gives a measure of her interrupted education.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n25",
+      "anchor": "p21",
+      "quote": "Lewes’ Physiology",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "George Henry Lewes, a British writer on philosophy and science, published The Physiology of Common Life. His popular account of the body suggests the modern scientific reading that Lebeziatnikov favours.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n26",
+      "anchor": "p21",
+      "quote": "Klopstock",
+      "placement": "inline",
+      "type": "context",
+      "note": "Ivan Ivanitch Klopstock is the official named in Marmeladov’s story. The name also belonged to the German poet Friedrich Gottlieb Klopstock.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n27",
+      "anchor": "p21",
+      "quote": "civil counsellor",
+      "placement": "inline",
+      "type": "context",
+      "note": "An official in the imperial Russian civil service. Such titles reflected the hierarchy established by the Table of Ranks.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n28",
+      "anchor": "p21",
+      "quote": "roubles",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "The main Russian unit of currency, divided into 100 kopecks.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "roubles"
+    },
+    {
+      "id": "n29",
+      "anchor": "p21",
+      "quote": "drap de dames",
+      "placement": "inline",
+      "type": "translation",
+      "note": "French for “ladies’ cloth,” a fine woven woollen fabric used for women’s dresses.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n30",
+      "anchor": "p21",
+      "quote": "shuddering",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Tremble suddenly from fear, disgust or cold.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "shuddering"
+    },
+    {
+      "id": "n31",
+      "anchor": "p23",
+      "quote": "Sofya Semyonovna",
+      "placement": "inline",
+      "type": "context",
+      "note": "Sonia’s full given name and patronymic, “Sofya, daughter of Semyon.” Sonia is an affectionate form of Sofya.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n32",
+      "anchor": "p23",
+      "quote": "Kapernaumovs",
+      "placement": "inline",
+      "type": "context",
+      "note": "The tailor’s family name recalls Capernaum, the Galilean town associated with Jesus’s ministry and healings. It is an apt name for the family who gives Sonia shelter.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n33",
+      "anchor": "p23",
+      "quote": "even as wax melteth",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Psalm 68:2 compares the destruction of the wicked before God with wax melting before a fire. Marmeladov transfers the language to a sympathetic official’s tears.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n34",
+      "anchor": "p24",
+      "quote": "concertina",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A small accordion-like musical instrument played by compressing and expanding bellows.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "concertina"
+    },
+    {
+      "id": "n35",
+      "anchor": "p24",
+      "quote": "The Hamlet",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "A song performed by a child in the tavern. “Hamlet” here means a small village, a familiar subject in sentimental song.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n36",
+      "anchor": "p25",
+      "quote": "the kingdom of Heaven",
+      "placement": "inline",
+      "type": "context",
+      "note": "The phrase comes from the Gospels, especially Matthew. Marmeladov applies it to the brief domestic joy of being restored to his post.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n37",
+      "anchor": "p25",
+      "quote": "copecks",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "One hundredth of a rouble. A small-denomination Russian coin.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "copecks"
+    },
+    {
+      "id": "n38",
+      "anchor": "p25",
+      "quote": "propensity",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A natural tendency or inclination.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "propensity"
+    },
+    {
+      "id": "n39",
+      "anchor": "p25",
+      "quote": "wantonness",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Reckless or unrestrained, sometimes sexually suggestive.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "wantonness"
+    },
+    {
+      "id": "n40",
+      "anchor": "p26",
+      "quote": "vexed",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Annoyance or irritation.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "vexed"
+    },
+    {
+      "id": "n41",
+      "anchor": "p27",
+      "quote": "Egyptian bridge",
+      "placement": "inline",
+      "type": "context",
+      "note": "A bridge over the Fontanka River in St Petersburg, decorated with sphinxes and Egyptian motifs.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n42",
+      "anchor": "p28",
+      "quote": "affectation",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "An artificial manner adopted to make an impression.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "affectation"
+    },
+    {
+      "id": "n43",
+      "anchor": "p28",
+      "quote": "bravado",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A show of courage or confidence.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "bravado"
+    },
+    {
+      "id": "n44",
+      "anchor": "p29",
+      "quote": "pick-me-up",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A restorative drink or tonic. Here Marmeladov is asking his daughter for money to buy alcohol.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "pick-me-up"
+    },
+    {
+      "id": "n45",
+      "anchor": "p30",
+      "quote": "guffaw",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A loud, unrestrained laugh.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "guffaw"
+    },
+    {
+      "id": "n46",
+      "anchor": "p35",
+      "quote": "declaimed",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Speak dramatically or deliver a speech in a theatrical manner.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "declaimed"
+    },
+    {
+      "id": "n47",
+      "anchor": "p36",
+      "quote": "crucified on a cross",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Marmeladov borrows the language of Christ’s death to describe his own longing for punishment and mercy.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n48",
+      "anchor": "p36",
+      "quote": "tribulation",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Great trouble, suffering or distress.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "tribulation"
+    },
+    {
+      "id": "n49",
+      "anchor": "p36",
+      "quote": "consumptive",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Suffering from tuberculosis, then commonly called consumption.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "consumptive"
+    },
+    {
+      "id": "n50",
+      "anchor": "p36",
+      "quote": "Thy sins which are many",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Luke 7:47. Jesus speaks of a woman whose love and acts of devotion become evidence of forgiveness. Marmeladov imagines these words addressed to Sonia.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n51",
+      "anchor": "p36",
+      "quote": "Image of the Beast",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Revelation 13 describes the image of the beast and the mark on its followers. Marmeladov imagines even those who bear the mark being invited to come forward.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n52",
+      "anchor": "p36",
+      "quote": "Thy kingdom come",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "A petition from the Lord’s Prayer in Matthew 6:10. Marmeladov ends his imagined judgment with the hope of universal mercy.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n53",
+      "anchor": "p45",
+      "quote": "uproar",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Loud confusion or public outrage.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "uproar"
+    },
+    {
+      "id": "n54",
+      "anchor": "p46",
+      "quote": "chemise",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A loose undergarment worn beneath a dress.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "chemise"
+    },
+    {
+      "id": "n55",
+      "anchor": "p46",
+      "quote": "cashmere",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A fine, soft wool obtained from goats.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "cashmere"
+    },
+    {
+      "id": "n56",
+      "anchor": "p47",
+      "quote": "frenzy",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A state of uncontrollable excitement.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "frenzy"
+    },
+    {
+      "id": "n57",
+      "anchor": "p48",
+      "quote": "submissively",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Willing to yield to another’s authority.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "submissively"
+    },
+    {
+      "id": "n58",
+      "anchor": "p50",
+      "quote": "consolation",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Comfort in grief or disappointment.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "consolation"
+    },
+    {
+      "id": "n59",
+      "anchor": "p51",
+      "quote": "accursed",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Under a curse or intensely disliked.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "accursed"
+    },
+    {
+      "id": "n60",
+      "anchor": "p52",
+      "quote": "unseemly",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Improper or indecent.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "unseemly"
+    },
+    {
+      "id": "n61",
+      "anchor": "p52",
+      "quote": "sinister",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Suggesting danger or evil.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "sinister"
+    },
+    {
+      "id": "n62",
+      "anchor": "p52",
+      "quote": "rouble",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "The main Russian unit of currency, divided into 100 kopecks.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "rouble"
+    }
+  ],
+  "commentary": {
+    "scholarly": [
+      "Marmeladov begins with a proverb and then makes a distinction of his own. He can imagine keeping his dignity in poverty, but begging exposes him to the judgment of strangers.",
+      "A short history of Sonia’s education places an ancient king next to a modern work of physiology. Her interrupted studies tell us something about the kinds of reading circulating in the household.",
+      "The yellow ticket changes Sonia’s standing before the authorities and among the lodgers. The family now depends on someone whom the rules of the house exclude.",
+      "In his vision of judgment Marmeladov combines the forgiven woman of Luke’s Gospel with the terrifying mark of the beast in Revelation. He imagines the judge summoning even those who believe themselves beyond forgiveness."
+    ]
+  }
+}

@@ -1,0 +1,319 @@
+{
+  "chapter": "04-12-08.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "anchor": "p1",
+      "quote": "Smerdyakov",
+      "placement": "inline",
+      "type": "context",
+      "note": "The prosecutor has to explain why the man who knew the signals and the hiding place should be excluded as a suspect.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n02",
+      "anchor": "p2",
+      "quote": "diversion",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A distraction or amusement.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "diversion"
+    },
+    {
+      "id": "n03",
+      "anchor": "p3",
+      "quote": "epilepsy",
+      "placement": "inline",
+      "type": "context",
+      "note": "The prosecutor considers whether Smerdyakov’s seizure was genuine or feigned. The argument relies on the medical testimony and on assumptions about his character.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n04",
+      "anchor": "p3",
+      "quote": "confidant",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Someone entrusted with private thoughts or secrets.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "confidant"
+    },
+    {
+      "id": "n05",
+      "anchor": "p4",
+      "quote": "remorse",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Painful regret for a wrong one has done.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "remorse"
+    },
+    {
+      "id": "n06",
+      "anchor": "p4",
+      "quote": "morbid",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Unhealthily preoccupied with illness, death or suffering.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "morbid"
+    },
+    {
+      "id": "n07",
+      "anchor": "p5",
+      "quote": "besought",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Beg earnestly. “Besought” is the past tense.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "besought"
+    },
+    {
+      "id": "n08",
+      "anchor": "p5",
+      "quote": "timid",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Showing a lack of confidence or courage.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "timid"
+    },
+    {
+      "id": "n09",
+      "anchor": "p7",
+      "quote": "apprehension",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Anxiety about what may happen, or understanding of something.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "apprehension"
+    },
+    {
+      "id": "n10",
+      "anchor": "p7",
+      "quote": "counterfeit",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Imitation intended to pass for the real thing.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "counterfeit"
+    },
+    {
+      "id": "n11",
+      "anchor": "p9",
+      "quote": "roubles",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "The main Russian unit of currency, divided into 100 kopecks.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "roubles"
+    },
+    {
+      "id": "n12",
+      "anchor": "p9",
+      "quote": "audacious",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Boldness or daring, sometimes bordering on disrespect.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "audacious"
+    },
+    {
+      "id": "n13",
+      "anchor": "p11",
+      "quote": "feigned",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Pretended or simulated.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "feigned"
+    },
+    {
+      "id": "n14",
+      "anchor": "p11",
+      "quote": "vigilance",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Watchfulness for danger or difficulty.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "vigilance"
+    },
+    {
+      "id": "n15",
+      "anchor": "p11",
+      "quote": "sham",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A pretence or false appearance.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "sham"
+    },
+    {
+      "id": "n16",
+      "anchor": "p12",
+      "quote": "exasperated",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Intense irritation or frustration.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "exasperated"
+    },
+    {
+      "id": "n17",
+      "anchor": "p14",
+      "quote": "accomplice",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A partner in a plan, especially a crime.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "accomplice"
+    },
+    {
+      "id": "n18",
+      "anchor": "p14",
+      "quote": "accomplices",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A partner in a plan, especially a crime.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "accomplices"
+    },
+    {
+      "id": "n19",
+      "anchor": "p15",
+      "quote": "complicity",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Participation in someone else’s wrongdoing.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "complicity"
+    },
+    {
+      "id": "n20",
+      "anchor": "p15",
+      "quote": "acquiescence",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Accepted without objection or protest.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "acquiescence"
+    },
+    {
+      "id": "n21",
+      "anchor": "p15",
+      "quote": "acquiesced",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Accepted without objection or protest.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "acquiesced"
+    },
+    {
+      "id": "n22",
+      "anchor": "p17",
+      "quote": "melancholy",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A mood of deep sadness or reflection.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "melancholy"
+    },
+    {
+      "id": "n23",
+      "anchor": "p17",
+      "quote": "inclination",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A tendency or desire.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "inclination"
+    },
+    {
+      "id": "n24",
+      "anchor": "p18",
+      "quote": "ordeal",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A painful or difficult test of endurance.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "ordeal"
+    },
+    {
+      "id": "n25",
+      "anchor": "p20",
+      "quote": "conjecture",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A guess based on incomplete evidence.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "conjecture"
+    },
+    {
+      "id": "n26",
+      "anchor": "p20",
+      "quote": "stricken",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Deeply affected by grief, illness or misfortune.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "stricken"
+    },
+    {
+      "id": "n27",
+      "anchor": "p20",
+      "quote": "slander",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A false statement that harms someone’s reputation.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "slander"
+    },
+    {
+      "id": "n28",
+      "anchor": "p21",
+      "quote": "pestle",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A heavy instrument used to crush substances in a mortar.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "pestle"
+    }
+  ],
+  "commentary": {
+    "scholarly": [
+      "The prosecutor sets out to explain why suspicion fell on Smerdyakov. He must reckon with the knowledge of the household that made the servant a plausible suspect.",
+      "The testimony about epilepsy is made to bear on the likelihood of deception. The diagnosis and the truth of the reported attack are distinct questions.",
+      "The man’s birth and position in the servants’ quarters shape the speaker’s judgment of his character. The court receives a portrait of someone who cannot answer it.",
+      "The issue of the hidden money raises a practical problem of access. The prosecutor turns the servant’s familiarity with the house into a reason for doubting his guilt."
+    ]
+  }
+}

@@ -1,0 +1,502 @@
+{
+  "chapter": "part-02-07.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "anchor": "p1",
+      "quote": "coachman",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "The driver of a horse-drawn carriage.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "coachman"
+    },
+    {
+      "id": "n02",
+      "anchor": "p10",
+      "quote": "Marmeladov",
+      "placement": "inline",
+      "type": "context",
+      "note": "The accident brings Raskolnikov back to the family he met on his first evening in the tavern. He can identify the victim and give the police his address.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n03",
+      "anchor": "p11",
+      "quote": "besought",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Beg earnestly. “Besought” is the past tense.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "besought"
+    },
+    {
+      "id": "n04",
+      "anchor": "p15",
+      "quote": "Polenka",
+      "placement": "inline",
+      "type": "context",
+      "note": "An affectionate diminutive of Polina, Katerina Ivanovna’s eldest daughter by her first husband.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n05",
+      "anchor": "p16",
+      "quote": "consumptive",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Suffering from tuberculosis, then commonly called consumption.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "consumptive"
+    },
+    {
+      "id": "n06",
+      "anchor": "p17",
+      "quote": "chemise",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A loose undergarment worn beneath a dress.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "chemise"
+    },
+    {
+      "id": "n07",
+      "anchor": "p17",
+      "quote": "dish-clout",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A cloth used to wipe dishes.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "dish-clout"
+    },
+    {
+      "id": "n08",
+      "anchor": "p28",
+      "quote": "earthenware",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Objects made of fired clay.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "earthenware"
+    },
+    {
+      "id": "n09",
+      "anchor": "p30",
+      "quote": "Sonia",
+      "placement": "inline",
+      "type": "context",
+      "note": "The familiar form of Sofya. The name comes from the Greek word for wisdom.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n10",
+      "anchor": "p34",
+      "quote": "reproaches",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "An expression of disapproval or blame.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "reproaches"
+    },
+    {
+      "id": "n11",
+      "anchor": "p36",
+      "quote": "wrath",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Intense anger.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "wrath"
+    },
+    {
+      "id": "n12",
+      "anchor": "p36",
+      "quote": "quarrelsome",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Inclined to argue or fight.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "quarrelsome"
+    },
+    {
+      "id": "n13",
+      "anchor": "p38",
+      "quote": "haughtily",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Proud and disdainful towards others.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "haughtily"
+    },
+    {
+      "id": "n14",
+      "anchor": "p38",
+      "quote": "haughty",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Arrogant and disdainful.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "haughty"
+    },
+    {
+      "id": "n15",
+      "anchor": "p40",
+      "quote": "despicable",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Deserving contempt.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "despicable"
+    },
+    {
+      "id": "n16",
+      "anchor": "p40",
+      "quote": "benefactor",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Someone who provides help or a benefit to another.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "benefactor"
+    },
+    {
+      "id": "n17",
+      "anchor": "p48",
+      "quote": "timid",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Showing a lack of confidence or courage.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "timid"
+    },
+    {
+      "id": "n18",
+      "anchor": "p52",
+      "quote": "frenzied",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A state of uncontrollable excitement.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "frenzied"
+    },
+    {
+      "id": "n19",
+      "anchor": "p63",
+      "quote": "the priest",
+      "placement": "inline",
+      "type": "context",
+      "note": "The dying man receives a priest for confession. The household’s urgency is both religious and practical.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n20",
+      "anchor": "p63",
+      "quote": "sacrament",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A sacred rite, such as baptism, confession or Communion.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "sacrament"
+    },
+    {
+      "id": "n21",
+      "anchor": "p64",
+      "quote": "confession",
+      "placement": "inline",
+      "type": "context",
+      "note": "A private sacramental confession to a priest was part of Orthodox preparation for death. Marmeladov is being attended to as a dying man.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n22",
+      "anchor": "p66",
+      "quote": "gaudy",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Showily or excessively bright in colour.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "gaudy"
+    },
+    {
+      "id": "n23",
+      "anchor": "p66",
+      "quote": "unseemly",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Improper or indecent.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "unseemly"
+    },
+    {
+      "id": "n24",
+      "anchor": "p66",
+      "quote": "crinoline",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A stiff or hooped underskirt that gives a dress a broad, bell-like shape.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "crinoline"
+    },
+    {
+      "id": "n25",
+      "anchor": "p67",
+      "quote": "admonition",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A warning or careful rebuke.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "admonition"
+    },
+    {
+      "id": "n26",
+      "anchor": "p67",
+      "quote": "consolation",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Comfort in grief or disappointment.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "consolation"
+    },
+    {
+      "id": "n27",
+      "anchor": "p76",
+      "quote": "frenzy",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A state of uncontrollable excitement.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "frenzy"
+    },
+    {
+      "id": "n28",
+      "anchor": "p79",
+      "quote": "peremptorily",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Insisting on immediate obedience.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "peremptorily"
+    },
+    {
+      "id": "n29",
+      "anchor": "p88",
+      "quote": "reverence",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Deep respect or awe.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "reverence"
+    },
+    {
+      "id": "n30",
+      "anchor": "p88",
+      "quote": "roubles",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "The main Russian unit of currency, divided into 100 kopecks.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "roubles"
+    },
+    {
+      "id": "n31",
+      "anchor": "p91",
+      "quote": "consumption",
+      "placement": "inline",
+      "type": "context",
+      "note": "Tuberculosis. Katerina’s persistent cough and exhaustion give her outburst a physical urgency.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n32",
+      "anchor": "p92",
+      "quote": "waistcoat",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A sleeveless garment worn over a shirt and under a coat.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "waistcoat"
+    },
+    {
+      "id": "n33",
+      "anchor": "p97",
+      "quote": "rapture",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Intense delight or spiritual joy.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "rapture"
+    },
+    {
+      "id": "n34",
+      "anchor": "p103",
+      "quote": "earnestness",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Seriousness and sincerity.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "earnestness"
+    },
+    {
+      "id": "n35",
+      "anchor": "p106",
+      "quote": "sedate",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Calm, sober and dignified.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "sedate"
+    },
+    {
+      "id": "n36",
+      "anchor": "p114",
+      "quote": "defiantly",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Openly resisting authority or opposition.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "defiantly"
+    },
+    {
+      "id": "n37",
+      "anchor": "p117",
+      "quote": "samovars",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A metal urn for heating water for tea, traditionally with a central charcoal burner.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "samovars"
+    },
+    {
+      "id": "n38",
+      "anchor": "p117",
+      "quote": "perceptibly",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Noticeable or capable of being detected.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "perceptibly"
+    },
+    {
+      "id": "n39",
+      "anchor": "p121",
+      "quote": "confound",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Confuse or bewilder, or express intense annoyance.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "confound"
+    },
+    {
+      "id": "n40",
+      "anchor": "p137",
+      "quote": "giddy",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Dizzy or easily excited.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "giddy"
+    },
+    {
+      "id": "n41",
+      "anchor": "p140",
+      "quote": "garret",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A room just beneath a roof, often small and inexpensive.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "garret"
+    },
+    {
+      "id": "n42",
+      "anchor": "p150",
+      "quote": "delirious",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Confusion and agitation, often associated with fever or illness.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "delirious"
+    },
+    {
+      "id": "n43",
+      "anchor": "p150",
+      "quote": "anguish",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Severe mental or physical suffering.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "anguish"
+    },
+    {
+      "id": "n44",
+      "anchor": "p151",
+      "quote": "ecstasy",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Overwhelming joy or a state of spiritual exaltation.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "ecstasy"
+    },
+    {
+      "id": "n45",
+      "anchor": "p154",
+      "quote": "Providence",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Divine care or guidance of events.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "Providence"
+    }
+  ],
+  "commentary": {
+    "scholarly": [
+      "The accident takes place before a crowd that needs to identify the injured man. Raskolnikov’s previous encounter with Marmeladov gives him a use for his knowledge.",
+      "The priest’s visit brings the obligation to forgive into a household struggling to survive. Katerina’s exhaustion makes her answer more complicated than the expected response.",
+      "Sonia arrives in the clothes by which people in the street could identify her occupation. Her father’s recognition of her has a different significance.",
+      "Polenka’s prayers give the young man a chance to ask that someone remember him by name. His sudden sense of returning to life grows out of this brief exchange."
+    ]
+  }
+}

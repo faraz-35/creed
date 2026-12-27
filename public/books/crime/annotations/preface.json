@@ -1,0 +1,237 @@
+{
+  "chapter": "preface.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "anchor": "p3",
+      "quote": "Petersburg school of Engineering",
+      "placement": "inline",
+      "type": "context",
+      "note": "The military engineering academy in St Petersburg. Dostoevsky trained for a career as an engineer before devoting himself to literature.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n02",
+      "anchor": "p3",
+      "quote": "Poor Folk",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Dostoevsky’s first novel, published in 1846. Two poor people in Petersburg exchange letters about their lives, finances and hopes.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n03",
+      "anchor": "p4",
+      "quote": "Nekrassov",
+      "placement": "inline",
+      "type": "context",
+      "note": "Nikolai Nekrasov, a Russian poet and editor. He published Poor Folk in the Petersburg Collection and later edited the journal The Contemporary.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n04",
+      "anchor": "p4",
+      "quote": "acclamations",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Expressions of enthusiastic approval or applause.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "acclamations"
+    },
+    {
+      "id": "n05",
+      "anchor": "p5",
+      "quote": "Fourier",
+      "placement": "inline",
+      "type": "context",
+      "note": "Charles Fourier, a French social theorist who proposed cooperative communities organized around people’s natural inclinations.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n06",
+      "anchor": "p5",
+      "quote": "Proudhon",
+      "placement": "inline",
+      "type": "context",
+      "note": "Pierre-Joseph Proudhon, a French socialist and critic of private property, famous for the phrase “Property is theft.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n07",
+      "anchor": "p5",
+      "quote": "Byelinsky",
+      "placement": "inline",
+      "type": "context",
+      "note": "Vissarion Belinsky, the Russian critic whose 1847 letter to Gogol attacked his defence of the established church and social order. Reading the letter aloud was among the charges against Dostoevsky.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n08",
+      "anchor": "p5",
+      "quote": "Gogol",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Nikolai Gogol, author of Dead Souls and The Overcoat. His grotesque, closely observed Petersburg helped shape Dostoevsky’s early fiction.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n09",
+      "anchor": "p5",
+      "quote": "Nicholas I.",
+      "placement": "inline",
+      "type": "context",
+      "note": "The Russian emperor from 1825 to 1855. His government suppressed the Decembrist revolt and monitored political activity closely.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n10",
+      "anchor": "p5",
+      "quote": "Maurice Baring",
+      "placement": "inline",
+      "type": "context",
+      "note": "A British writer and critic who helped introduce English readers to Russian literature. Garnett quotes his description of Nicholas I with some irony.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n11",
+      "anchor": "p5",
+      "quote": "Semyonovsky Square",
+      "placement": "inline",
+      "type": "context",
+      "note": "The St Petersburg square where the imprisoned members of the Petrashevsky circle faced a staged execution in December 1849. Their sentences had been commuted, but the prisoners learned this only at the last moment.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n12",
+      "anchor": "p5",
+      "quote": "Mihail",
+      "placement": "inline",
+      "type": "context",
+      "note": "Mikhail Dostoevsky, Fyodor’s elder brother and later his partner in editing two literary journals.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n13",
+      "anchor": "p5",
+      "quote": "Plestcheiev",
+      "placement": "inline",
+      "type": "context",
+      "note": "Aleksey Pleshcheyev, a poet and fellow member of the Petrashevsky circle, sentenced alongside Dostoevsky.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n14",
+      "anchor": "p5",
+      "quote": "Dourov",
+      "placement": "inline",
+      "type": "context",
+      "note": "Sergei Durov, a poet and translator who hosted meetings and later shared Dostoevsky’s imprisonment in Omsk.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n15",
+      "anchor": "p5",
+      "quote": "beat a tattoo",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Sounded a military drum signal. Here the signal interrupts the preparations for execution.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "beat a tattoo"
+    },
+    {
+      "id": "n16",
+      "anchor": "p7",
+      "quote": "resignation",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Acceptance of something one believes cannot be changed.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "resignation"
+    },
+    {
+      "id": "n17",
+      "anchor": "p7",
+      "quote": "penal",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Relating to punishment for a crime.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "penal"
+    },
+    {
+      "id": "n18",
+      "anchor": "p7",
+      "quote": "Siberia",
+      "placement": "inline",
+      "type": "context",
+      "note": "Dostoevsky served four years of hard labour in the prison at Omsk before being sent to serve as a soldier in Semipalatinsk.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n19",
+      "anchor": "p7",
+      "quote": "Dead House",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Notes from the House of the Dead, Dostoevsky’s fictionalized account of life among prisoners in Siberia.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n20",
+      "anchor": "p8",
+      "quote": "Vremya",
+      "placement": "inline",
+      "type": "translation",
+      "note": "Russian for “Time.” The journal edited by the Dostoevsky brothers was banned in 1863 after a controversial article on Poland.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n21",
+      "anchor": "p8",
+      "quote": "The Epoch",
+      "placement": "inline",
+      "type": "context",
+      "note": "Epokha, the literary journal the brothers launched after the closure of Vremya. It ceased publication amid financial difficulties in 1865.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n22",
+      "anchor": "p9",
+      "quote": "Pushkin",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Alexander Pushkin, the poet and author of Eugene Onegin. Dostoevsky’s celebrated speech in 1880 was delivered during the festivities for a new Pushkin monument in Moscow.",
+      "confidence": "certain",
+      "spoiler": false
+    }
+  ],
+  "commentary": {
+    "scholarly": [
+      "Garnett introduces the novel through a life in which punishment came first and the question of its meaning followed. Her account of the mock execution gives that distinction a concrete setting.",
+      "The group around Petrashevsky read French social theory and discussed the condition of Russia. The charge involving Belinsky’s letter to Gogol shows how much political weight a literary argument could carry.",
+      "Dostoevsky’s time in the Omsk prison brought him into close contact with convicts from social backgrounds he barely knew. He returned to the experience in Notes from the House of the Dead.",
+      "The portrait ends with public recognition at the Pushkin celebrations. Garnett’s emphasis on the wisdom of suffering is her own way of directing the reader towards the novel."
+    ]
+  }
+}

@@ -1,0 +1,563 @@
+{
+  "chapter": "03-07-01.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "anchor": "p1",
+      "quote": "hermits",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A person who lives in seclusion, often for religious reasons.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "hermits"
+    },
+    {
+      "id": "n02",
+      "anchor": "p1",
+      "quote": "Church Ritual",
+      "placement": "inline",
+      "type": "context",
+      "note": "The rules for preparing a monk’s body differ from ordinary burial practice. The passage specifies the treatment of the body and the prayers to be read over it.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n03",
+      "anchor": "p1",
+      "quote": "monastic",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Relating to monks or life in a monastery.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "monastic"
+    },
+    {
+      "id": "n04",
+      "anchor": "p1",
+      "quote": "ikon",
+      "placement": "inline",
+      "type": "context",
+      "note": "An older spelling of “icon,” a sacred image before which Orthodox Christians pray.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n05",
+      "anchor": "p1",
+      "quote": "holy orders",
+      "placement": "inline",
+      "type": "context",
+      "note": "Ordination to a clerical office, here distinguishing priest-monks from other members of the monastery.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n06",
+      "anchor": "p1",
+      "quote": "unseemly",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Improper or indecent.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "unseemly"
+    },
+    {
+      "id": "n07",
+      "anchor": "p3",
+      "quote": "levity",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Lightness or lack of seriousness.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "levity"
+    },
+    {
+      "id": "n08",
+      "anchor": "p4",
+      "quote": "indignant",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Anger at something perceived as unjust or insulting.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "indignant"
+    },
+    {
+      "id": "n09",
+      "anchor": "p4",
+      "quote": "misgivings",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A feeling of doubt or worry.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "misgivings"
+    },
+    {
+      "id": "n10",
+      "anchor": "p4",
+      "quote": "aversion",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A strong dislike or reluctance.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "aversion"
+    },
+    {
+      "id": "n11",
+      "anchor": "p5",
+      "quote": "conspicuous",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Easily noticed or attracting attention.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "conspicuous"
+    },
+    {
+      "id": "n12",
+      "anchor": "p6",
+      "quote": "devout",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Deeply religious or sincerely devoted.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "devout"
+    },
+    {
+      "id": "n13",
+      "anchor": "p12",
+      "quote": "requiems",
+      "placement": "inline",
+      "type": "context",
+      "note": "Services of prayer for the dead. Garnett uses an English term associated with the Latin funeral Mass for Orthodox memorial prayers.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n14",
+      "anchor": "p12",
+      "quote": "frivolous",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Lacking seriousness or treating something important lightly.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "frivolous"
+    },
+    {
+      "id": "n15",
+      "anchor": "p13",
+      "quote": "frivolity",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Lacking seriousness or treating something important lightly.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "frivolity"
+    },
+    {
+      "id": "n16",
+      "anchor": "p14",
+      "quote": "exhortations",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Earnest appeals to act or change one’s ways.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "exhortations"
+    },
+    {
+      "id": "n17",
+      "anchor": "p15",
+      "quote": "decomposition",
+      "placement": "inline",
+      "type": "context",
+      "note": "The physical decay of the body. Some visitors expect a saint’s body to remain free from decay, which gives the smell its scandalous significance.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n18",
+      "anchor": "p15",
+      "quote": "relics",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Remains or objects associated with a saint and treated with reverence.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "relics"
+    },
+    {
+      "id": "n19",
+      "anchor": "p16",
+      "quote": "Job",
+      "placement": "inline",
+      "type": "context",
+      "note": "An earlier monk of this monastery, remembered for his ascetic life. The story about his burial becomes a local standard against which the crowd measures Zossima.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n20",
+      "anchor": "p16",
+      "quote": "ascetic",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A person or practice associated with self-denial, often for religious reasons.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "ascetic"
+    },
+    {
+      "id": "n21",
+      "anchor": "p16",
+      "quote": "pilgrims",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A person travelling to a sacred place.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "pilgrims"
+    },
+    {
+      "id": "n22",
+      "anchor": "p17",
+      "quote": "edifying",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Intended to improve someone morally or intellectually.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "edifying"
+    },
+    {
+      "id": "n23",
+      "anchor": "p17",
+      "quote": "malice",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A desire to harm or distress someone.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "malice"
+    },
+    {
+      "id": "n24",
+      "anchor": "p17",
+      "quote": "pernicious",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Very harmful or destructive.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "pernicious"
+    },
+    {
+      "id": "n25",
+      "anchor": "p17",
+      "quote": "innovation",
+      "placement": "inline",
+      "type": "context",
+      "note": "The disputed institution of eldership. Its critics consider the obedience given to a spiritual elder a departure from established practice.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n26",
+      "anchor": "p17",
+      "quote": "antipathy",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A strong dislike or aversion.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "antipathy"
+    },
+    {
+      "id": "n27",
+      "anchor": "p17",
+      "quote": "hitherto",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Until now.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "hitherto"
+    },
+    {
+      "id": "n28",
+      "anchor": "p17",
+      "quote": "reverently",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Deep respect or awe.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "reverently"
+    },
+    {
+      "id": "n29",
+      "anchor": "p17",
+      "quote": "mortified",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Deep embarrassment or wounded pride.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "mortified"
+    },
+    {
+      "id": "n30",
+      "anchor": "p17",
+      "quote": "affronted",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "An insult to someone’s dignity.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "affronted"
+    },
+    {
+      "id": "n31",
+      "anchor": "p18",
+      "quote": "mournfully",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Full of sorrow.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "mournfully"
+    },
+    {
+      "id": "n32",
+      "anchor": "p19",
+      "quote": "decorum",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Proper behaviour or good manners.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "decorum"
+    },
+    {
+      "id": "n33",
+      "anchor": "p19",
+      "quote": "piety",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Devotion to religious duties.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "piety"
+    },
+    {
+      "id": "n34",
+      "anchor": "p23",
+      "quote": "retort",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A sharp or angry reply.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "retort"
+    },
+    {
+      "id": "n35",
+      "anchor": "p26",
+      "quote": "sacrament of confession",
+      "placement": "inline",
+      "type": "context",
+      "note": "In Orthodox practice the penitent confesses sins before a priest. Zossima’s opponents object to the way he combined private confession with wider spiritual guidance.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n36",
+      "anchor": "p26",
+      "quote": "malicious",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A desire to harm or distress someone.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "malicious"
+    },
+    {
+      "id": "n37",
+      "anchor": "p26",
+      "quote": "ascetics",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A person or practice associated with self-denial, often for religious reasons.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "ascetics"
+    },
+    {
+      "id": "n38",
+      "anchor": "p30",
+      "quote": "uproar",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Loud confusion or public outrage.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "uproar"
+    },
+    {
+      "id": "n39",
+      "anchor": "p30",
+      "quote": "audacity",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Boldness or daring, sometimes bordering on disrespect.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "audacity"
+    },
+    {
+      "id": "n40",
+      "anchor": "p32",
+      "quote": "Satan, go hence!",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "An echo of Jesus’s words dismissing the tempter in Matthew 4:10. Ferapont performs an exorcism beside the elder’s coffin.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n41",
+      "anchor": "p41",
+      "quote": "zeal",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Fervent enthusiasm or devotion.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "zeal"
+    },
+    {
+      "id": "n42",
+      "anchor": "p41",
+      "quote": "haughty",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Arrogant and disdainful.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "haughty"
+    },
+    {
+      "id": "n43",
+      "anchor": "p42",
+      "quote": "fickle",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Often changing loyalties or opinions.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "fickle"
+    },
+    {
+      "id": "n44",
+      "anchor": "p43",
+      "quote": "aback",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Taken by surprise or startled.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "aback"
+    },
+    {
+      "id": "n45",
+      "anchor": "p43",
+      "quote": "subtlety",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A fine distinction or a delicate quality.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "subtlety"
+    },
+    {
+      "id": "n46",
+      "anchor": "p45",
+      "quote": "What earthly joy",
+      "placement": "inline",
+      "type": "context",
+      "note": "A funeral hymn traditionally attributed to John of Damascus. Garnett’s endnote distinguishes the chant for a monk from the one for a monk who was also a priest.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n47",
+      "anchor": "p45",
+      "quote": "canticle",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A song or hymn used in worship, often drawn from Scripture.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "canticle"
+    },
+    {
+      "id": "n48",
+      "anchor": "p46",
+      "quote": "frenzy",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A state of uncontrollable excitement.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "frenzy"
+    },
+    {
+      "id": "n49",
+      "anchor": "p48",
+      "quote": "melancholy",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A mood of deep sadness or reflection.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "melancholy"
+    },
+    {
+      "id": "n50",
+      "anchor": "p48",
+      "quote": "dejection",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Sad or discouraged.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "dejection"
+    },
+    {
+      "id": "n51",
+      "anchor": "p50",
+      "quote": "little faith",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Jesus repeatedly addresses his disciples as people of little faith in Matthew, including when they fear a storm in Matthew 8:26.",
+      "confidence": "certain",
+      "spoiler": false
+    }
+  ],
+  "commentary": {
+    "scholarly": [
+      "The instructions for preparing the body draw a distinction between a monk and an ordained priest. The choice of readings makes that distinction audible to visitors.",
+      "The local story of the monk Job provides a precedent for expecting a miracle. The crowd turns an exceptional memory into a test of sanctity.",
+      "The smell enters the narrative as a physical fact and then becomes the subject of competing interpretations. The elder’s opponents are quick to call it a verdict.",
+      "Ferapont’s exorcism brings another kind of performance to the room. Païssy answers by questioning whether a monk so certain of the devil can recognize his influence."
+    ]
+  }
+}

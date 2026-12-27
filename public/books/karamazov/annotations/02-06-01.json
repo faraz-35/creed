@@ -1,0 +1,596 @@
+{
+  "chapter": "02-06-01.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "anchor": "p1",
+      "quote": "austere",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Strict, severe or plain in manner or appearance.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "austere"
+    },
+    {
+      "id": "n02",
+      "anchor": "p1",
+      "quote": "peasant",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Rural cultivators. In imperial Russia the term also indicated a distinct legal estate.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "peasant"
+    },
+    {
+      "id": "n03",
+      "anchor": "p1",
+      "quote": "Kostroma",
+      "placement": "inline",
+      "type": "context",
+      "note": "A Russian town on the Volga, north-east of Moscow. The elder recalls a monk who lived there in poverty.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n04",
+      "anchor": "p1",
+      "quote": "alms",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Money, food or goods given to the poor.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "alms"
+    },
+    {
+      "id": "n05",
+      "anchor": "p2",
+      "quote": "novice",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A person training for admission to a monastic community.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "novice"
+    },
+    {
+      "id": "n06",
+      "anchor": "p2",
+      "quote": "ikons",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A sacred image used in Orthodox prayer, often painted on wood.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "ikons"
+    },
+    {
+      "id": "n07",
+      "anchor": "p5",
+      "quote": "quivering",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Trembling with small rapid movements.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "quivering"
+    },
+    {
+      "id": "n08",
+      "anchor": "p7",
+      "quote": "copecks",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "One hundredth of a rouble. A small-denomination Russian coin.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "copecks"
+    },
+    {
+      "id": "n09",
+      "anchor": "p7",
+      "quote": "penance",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "An act of repentance, sometimes imposed by a priest.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "penance"
+    },
+    {
+      "id": "n10",
+      "anchor": "p15",
+      "quote": "abideth",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Remains or stays.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "abideth"
+    },
+    {
+      "id": "n11",
+      "anchor": "p15",
+      "quote": "bringeth",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Brings.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "bringeth"
+    },
+    {
+      "id": "n12",
+      "anchor": "p15",
+      "quote": "mortification",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Deep embarrassment or wounded pride.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "mortification"
+    },
+    {
+      "id": "n13",
+      "anchor": "p20",
+      "quote": "Markel",
+      "placement": "inline",
+      "type": "context",
+      "note": "Zossima’s elder brother, the first person to teach him that everyone shares responsibility for everyone else. His illness and conversion frame the elder’s recollections.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n14",
+      "anchor": "p20",
+      "quote": "political exile",
+      "placement": "inline",
+      "type": "context",
+      "note": "A person ordered to live away from home by the state for political reasons. Markel’s encounter with a banished intellectual gives his disbelief a social history.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n15",
+      "anchor": "p21",
+      "quote": "serfs",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A peasant legally bound to a landowner. Russia abolished serfdom in 1861.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "serfs"
+    },
+    {
+      "id": "n16",
+      "anchor": "p21",
+      "quote": "roubles",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "The main Russian unit of currency, divided into 100 kopecks.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "roubles"
+    },
+    {
+      "id": "n17",
+      "anchor": "p22",
+      "quote": "consumption",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Suffering from tuberculosis, then commonly called consumption.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "consumption"
+    },
+    {
+      "id": "n18",
+      "anchor": "p22",
+      "quote": "entreated",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "An earnest plea or request.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "entreated"
+    },
+    {
+      "id": "n19",
+      "anchor": "p22",
+      "quote": "sacrament",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A sacred rite, such as baptism, confession or Communion.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "sacrament"
+    },
+    {
+      "id": "n20",
+      "anchor": "p23",
+      "quote": "Holy Week",
+      "placement": "inline",
+      "type": "context",
+      "note": "The week before Easter, commemorating the last days of Jesus, his death and burial. Markel’s change of heart unfolds during these services.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n21",
+      "anchor": "p24",
+      "quote": "Easter",
+      "placement": "inline",
+      "type": "context",
+      "note": "The feast of Christ’s resurrection. In the Orthodox calendar it is preceded by Lent and followed by a season of celebration.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n22",
+      "anchor": "p47",
+      "quote": "Cadet Corps",
+      "placement": "inline",
+      "type": "context",
+      "note": "An imperial military boarding school that educated boys for service as army officers.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n23",
+      "anchor": "p48",
+      "quote": "Testament",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A will, or one of the two major divisions of the Christian Bible.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "Testament"
+    },
+    {
+      "id": "n24",
+      "anchor": "p48",
+      "quote": "relic",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Remains or objects associated with a saint and treated with reverence.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "relic"
+    },
+    {
+      "id": "n25",
+      "anchor": "p48",
+      "quote": "censer",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A vessel in which incense is burned, often suspended from chains and swung by a priest.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "censer"
+    },
+    {
+      "id": "n26",
+      "anchor": "p48",
+      "quote": "land of Uz",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "The opening of Job 1 places Job in Uz, a land of uncertain location associated with the eastern peoples in biblical tradition.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n27",
+      "anchor": "p48",
+      "quote": "sons of God",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "In Job 1:6, heavenly beings assemble before God and the accuser appears among them. The passage sets up the testing of Job’s faith.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n28",
+      "anchor": "p48",
+      "quote": "my servant Job",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Job 1:8 and 2:3. God presents Job as a righteous man, and the accuser challenges whether Job would remain faithful after losing his blessings.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n29",
+      "anchor": "p49",
+      "quote": "Let my prayer rise up before Thee",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Psalm 141:2, numbered 140 in the Greek Psalter. The prayer compares its ascent to incense and is sung at Orthodox evening worship.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n30",
+      "anchor": "p49",
+      "quote": "mockery",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Ridicule or scorn.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "mockery"
+    },
+    {
+      "id": "n31",
+      "anchor": "p49",
+      "quote": "diversion",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A distraction or amusement.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "diversion"
+    },
+    {
+      "id": "n32",
+      "anchor": "p49",
+      "quote": "pot-sherd",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A broken fragment of pottery. Job scrapes his sores with one in Job 2:8.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "pot-sherd"
+    },
+    {
+      "id": "n33",
+      "anchor": "p49",
+      "quote": "verity",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Truth or a fundamental fact.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "verity"
+    },
+    {
+      "id": "n34",
+      "anchor": "p49",
+      "quote": "serenity",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Calm and untroubled.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "serenity"
+    },
+    {
+      "id": "n35",
+      "anchor": "p49",
+      "quote": "rapture",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Intense delight or spiritual joy.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "rapture"
+    },
+    {
+      "id": "n36",
+      "anchor": "p50",
+      "quote": "condescension",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Treat someone as inferior or grant a favour from a position of superiority.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "condescension"
+    },
+    {
+      "id": "n37",
+      "anchor": "p50",
+      "quote": "peasants",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Rural cultivators. In imperial Russia the term also indicated a distinct legal estate.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "peasants"
+    },
+    {
+      "id": "n38",
+      "anchor": "p50",
+      "quote": "Abraham and Sarah",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "In Genesis, the elderly couple receive the promise of a son. Isaac’s birth fulfils it despite Sarah’s initial disbelief.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n39",
+      "anchor": "p50",
+      "quote": "Isaac and Rebecca",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Genesis 24 tells how Abraham’s servant finds a wife for Isaac at a well. Rebecca becomes the mother of the twins Jacob and Esau.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n40",
+      "anchor": "p50",
+      "quote": "Jacob went to Laban",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Jacob flees to his uncle Laban, serves him for years and marries Leah and Rachel. On his return he wrestles through the night with a mysterious figure and receives the name Israel.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n41",
+      "anchor": "p50",
+      "quote": "devout",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Deeply religious or sincerely devoted.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "devout"
+    },
+    {
+      "id": "n42",
+      "anchor": "p50",
+      "quote": "Joseph",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "In Genesis 37 the brothers sell Joseph into slavery. In Egypt he interprets dreams, rises to power and eventually saves his family from famine.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n43",
+      "anchor": "p50",
+      "quote": "besought",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Beg earnestly. “Besought” is the past tense.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "besought"
+    },
+    {
+      "id": "n44",
+      "anchor": "p50",
+      "quote": "timid",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Showing a lack of confidence or courage.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "timid"
+    },
+    {
+      "id": "n45",
+      "anchor": "p51",
+      "quote": "Esther",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "The Jewish heroine of the Book of Esther becomes queen of Persia and risks her life to save her people from destruction.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n46",
+      "anchor": "p51",
+      "quote": "haughty",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Arrogant and disdainful.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "haughty"
+    },
+    {
+      "id": "n47",
+      "anchor": "p51",
+      "quote": "Vashti",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "The queen deposed for refusing to appear before the king’s guests in Esther 1. Esther takes her place.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n48",
+      "anchor": "p51",
+      "quote": "Jonah in the whale",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Jonah tries to flee his mission to Nineveh and spends three days inside a great fish before being delivered. The biblical narrative calls it a great fish.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n49",
+      "anchor": "p51",
+      "quote": "Gospel of St. Luke",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "The Gospel that contains the stories of the Good Samaritan, the prodigal son and the rich man and Lazarus. Zossima favours its parables for teaching.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n50",
+      "anchor": "p51",
+      "quote": "conversion of St. Paul",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "In Acts 9 the persecutor Saul encounters the risen Christ on the road to Damascus, loses his sight and recovers it through Ananias.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n51",
+      "anchor": "p51",
+      "quote": "Lives of the Saints",
+      "placement": "inline",
+      "type": "context",
+      "note": "Accounts of saints’ lives and miracles arranged for reading on their feast days. In Russian Orthodox culture these collections were an important source of popular stories.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n52",
+      "anchor": "p51",
+      "quote": "Alexey, the man of God",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "A saint who, according to medieval legend, gave up a wealthy life to live as a beggar. Alyosha bears the same name.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n53",
+      "anchor": "p51",
+      "quote": "martyr",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Someone who suffers or dies for a belief, or the suffering itself.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "martyr"
+    },
+    {
+      "id": "n54",
+      "anchor": "p51",
+      "quote": "Mary of Egypt",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "A saint remembered for leaving a life of sexual indulgence and spending decades in the desert in penitence. Her story is read during Great Lent.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n55",
+      "anchor": "p52",
+      "quote": "athirst",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Thirsty or eager for something.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "athirst"
+    }
+  ],
+  "commentary": {
+    "scholarly": [
+      "The account of Zossima reaches the reader through Alyosha’s recollection and arrangement. The shift to the elder’s first person still carries the marks of an edited document.",
+      "Markel’s illness follows the Orthodox calendar from Lent to Easter. His mother’s hopes for his return to worship are bound up with the passage of the seasons.",
+      "The reading of Job leaves a sensory memory of incense, music and light. The elder remembers the form of worship before he recalls the argument about suffering.",
+      "The list of stories for children is a miniature library of biblical and saints’ lives. Zossima imagines the priest reading them aloud in a cottage, with explanations offered as needed."
+    ]
+  }
+}

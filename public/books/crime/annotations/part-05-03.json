@@ -1,0 +1,480 @@
+{
+  "chapter": "part-05-03.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "anchor": "p1",
+      "quote": "hospitality",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Welcoming guests generously.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "hospitality"
+    },
+    {
+      "id": "n02",
+      "anchor": "p4",
+      "quote": "contemptuously",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Showing scorn or a belief that someone is beneath respect.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "contemptuously"
+    },
+    {
+      "id": "n03",
+      "anchor": "p4",
+      "quote": "clamour",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A loud confused noise or an insistent demand.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "clamour"
+    },
+    {
+      "id": "n04",
+      "anchor": "p4",
+      "quote": "incongruous",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Out of place or inconsistent with its surroundings.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "incongruous"
+    },
+    {
+      "id": "n05",
+      "anchor": "p4",
+      "quote": "Lebeziatnikov",
+      "placement": "inline",
+      "type": "context",
+      "note": "Luzhin’s younger acquaintance, whose name recalls the Russian verb for fawning or currying favour. His conduct here tests that impression.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n06",
+      "anchor": "p4",
+      "quote": "perplexed",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Confusion or uncertainty.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "perplexed"
+    },
+    {
+      "id": "n07",
+      "anchor": "p5",
+      "quote": "humbly",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Modest or low in social standing.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "humbly"
+    },
+    {
+      "id": "n08",
+      "anchor": "p5",
+      "quote": "hundred-rouble note",
+      "placement": "inline",
+      "type": "context",
+      "note": "The highest-denomination banknote in common use at the time. Its value makes the accusation against Sonia especially grave.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n09",
+      "anchor": "p6",
+      "quote": "Luzhin",
+      "placement": "inline",
+      "type": "context",
+      "note": "The lawyer who accuses Sonia of theft. His position as a well-dressed guest of independent means gives his allegation immediate weight.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n10",
+      "anchor": "p9",
+      "quote": "roubles",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "The main Russian unit of currency, divided into 100 kopecks.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "roubles"
+    },
+    {
+      "id": "n11",
+      "anchor": "p9",
+      "quote": "destitute",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Without money or basic necessities.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "destitute"
+    },
+    {
+      "id": "n12",
+      "anchor": "p9",
+      "quote": "ingratitude",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Failure to show gratitude.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "ingratitude"
+    },
+    {
+      "id": "n13",
+      "anchor": "p12",
+      "quote": "reproachfully",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "An expression of disapproval or blame.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "reproachfully"
+    },
+    {
+      "id": "n14",
+      "anchor": "p16",
+      "quote": "Gott der Barmherzige!",
+      "placement": "inline",
+      "type": "translation",
+      "note": "German for “Merciful God!”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n15",
+      "anchor": "p25",
+      "quote": "crinoline",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A stiff or hooped underskirt that gives a dress a broad, bell-like shape.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "crinoline"
+    },
+    {
+      "id": "n16",
+      "anchor": "p25",
+      "quote": "submissive",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Willing to yield to another’s authority.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "submissive"
+    },
+    {
+      "id": "n17",
+      "anchor": "p26",
+      "quote": "frenzy",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A state of uncontrollable excitement.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "frenzy"
+    },
+    {
+      "id": "n18",
+      "anchor": "p33",
+      "quote": "passport",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "An identity and travel document. In imperial Russia internal passports also regulated movement and residence.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "passport"
+    },
+    {
+      "id": "n19",
+      "anchor": "p34",
+      "quote": "consumptive",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Suffering from tuberculosis, then commonly called consumption.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "consumptive"
+    },
+    {
+      "id": "n20",
+      "anchor": "p35",
+      "quote": "accomplice",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A partner in a plan, especially a crime.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "accomplice"
+    },
+    {
+      "id": "n21",
+      "anchor": "p37",
+      "quote": "vile",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Extremely unpleasant or morally repulsive.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "vile"
+    },
+    {
+      "id": "n22",
+      "anchor": "p46",
+      "quote": "scoundrel",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A thoroughly dishonest or contemptible person.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "scoundrel"
+    },
+    {
+      "id": "n23",
+      "anchor": "p58",
+      "quote": "benevolence",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "The practice of doing good or the wish to help others.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "benevolence"
+    },
+    {
+      "id": "n24",
+      "anchor": "p58",
+      "quote": "benevolent",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Kindly or wishing others well.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "benevolent"
+    },
+    {
+      "id": "n25",
+      "anchor": "p59",
+      "quote": "vehemence",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Intense or forceful, especially in speech.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "vehemence"
+    },
+    {
+      "id": "n26",
+      "anchor": "p61",
+      "quote": "retort",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A sharp or angry reply.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "retort"
+    },
+    {
+      "id": "n27",
+      "anchor": "p62",
+      "quote": "contemptible",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Deserving contempt.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "contemptible"
+    },
+    {
+      "id": "n28",
+      "anchor": "p62",
+      "quote": "despicable",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Deserving contempt.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "despicable"
+    },
+    {
+      "id": "n29",
+      "anchor": "p65",
+      "quote": "spiteful",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Acting from a wish to hurt or offend.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "spiteful"
+    },
+    {
+      "id": "n30",
+      "anchor": "p65",
+      "quote": "squandering",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Spend wastefully.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "squandering"
+    },
+    {
+      "id": "n31",
+      "anchor": "p65",
+      "quote": "insinuations",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Hint at something indirectly, often an accusation.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "insinuations"
+    },
+    {
+      "id": "n32",
+      "anchor": "p68",
+      "quote": "commissariat",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A government office responsible for supplies, especially for an army.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "commissariat"
+    },
+    {
+      "id": "n33",
+      "anchor": "p68",
+      "quote": "The pan",
+      "placement": "inline",
+      "type": "translation",
+      "note": "Polish for “gentleman” or “sir.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n34",
+      "anchor": "p68",
+      "quote": "lajdak",
+      "placement": "inline",
+      "type": "translation",
+      "note": "Polish łajdak, “scoundrel” or “rascal.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n35",
+      "anchor": "p69",
+      "quote": "insolence",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Open disrespect or insulting boldness.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "insolence"
+    },
+    {
+      "id": "n36",
+      "anchor": "p70",
+      "quote": "notorious",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Widely known for something bad.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "notorious"
+    },
+    {
+      "id": "n37",
+      "anchor": "p71",
+      "quote": "fortnight",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Two weeks.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "fortnight"
+    },
+    {
+      "id": "n38",
+      "anchor": "p73",
+      "quote": "timid",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Showing a lack of confidence or courage.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "timid"
+    },
+    {
+      "id": "n39",
+      "anchor": "p73",
+      "quote": "justification",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A reason offered to show that something is right.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "justification"
+    },
+    {
+      "id": "n40",
+      "anchor": "p73",
+      "quote": "anguish",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Severe mental or physical suffering.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "anguish"
+    },
+    {
+      "id": "n41",
+      "anchor": "p74",
+      "quote": "lodgings",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Rented rooms in someone else’s house.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "lodgings"
+    },
+    {
+      "id": "n42",
+      "anchor": "p76",
+      "quote": "calumny",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A false and damaging accusation.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "calumny"
+    },
+    {
+      "id": "n43",
+      "anchor": "p77",
+      "quote": "incoherently",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Confused or difficult to understand.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "incoherently"
+    }
+  ],
+  "commentary": {
+    "scholarly": [
+      "The banknote has a specific value and a recognizable appearance. The accusation depends on the assumption that its location is enough to identify the thief.",
+      "Luzhin speaks as though his previous generosity established the credibility of his account. The guests’ responses reveal how quickly a public accusation can acquire the force of a verdict.",
+      "The witness has to distinguish what he saw from what he initially thought it meant. His explanation of the difference is essential to understanding the transaction.",
+      "Raskolnikov supplies a motive by connecting the scene with the meeting at which Luzhin was dismissed. The quarrel over a marriage now has consequences for a woman outside the family."
+    ]
+  }
+}

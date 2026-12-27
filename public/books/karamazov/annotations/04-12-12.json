@@ -1,0 +1,242 @@
+{
+  "chapter": "04-12-12.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "anchor": "p1",
+      "quote": "pestle",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A heavy instrument used to crush substances in a mortar.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "pestle"
+    },
+    {
+      "id": "n02",
+      "anchor": "p2",
+      "quote": "taverns",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "An establishment serving drink and often meals.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "taverns"
+    },
+    {
+      "id": "n03",
+      "anchor": "p2",
+      "quote": "forsooth",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Indeed or truly, often said mockingly.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "forsooth"
+    },
+    {
+      "id": "n04",
+      "anchor": "p2",
+      "quote": "garden",
+      "placement": "inline",
+      "type": "context",
+      "note": "The route through the garden is central to the competing accounts of the open door and Dmitri’s movements.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n05",
+      "anchor": "p3",
+      "quote": "pious",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Devotion to religious beliefs or duties.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "pious"
+    },
+    {
+      "id": "n06",
+      "anchor": "p3",
+      "quote": "preliminary",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Taking place before a main event, such as a trial.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "preliminary"
+    },
+    {
+      "id": "n07",
+      "anchor": "p5",
+      "quote": "pistols",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Small handheld firearms, also used for formal duels.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "pistols"
+    },
+    {
+      "id": "n08",
+      "anchor": "p8",
+      "quote": "delirium",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Confusion and agitation, often associated with fever or illness.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "delirium"
+    },
+    {
+      "id": "n09",
+      "anchor": "p9",
+      "quote": "subtlety",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A fine distinction or a delicate quality.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "subtlety"
+    },
+    {
+      "id": "n10",
+      "anchor": "p9",
+      "quote": "timidity",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Showing a lack of confidence or courage.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "timidity"
+    },
+    {
+      "id": "n11",
+      "anchor": "p9",
+      "quote": "naïveté",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Innocence or a lack of worldly experience.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "naïveté"
+    },
+    {
+      "id": "n12",
+      "anchor": "p9",
+      "quote": "spiteful",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Acting from a wish to hurt or offend.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "spiteful"
+    },
+    {
+      "id": "n13",
+      "anchor": "p9",
+      "quote": "vindictive",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Eager to take revenge.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "vindictive"
+    },
+    {
+      "id": "n14",
+      "anchor": "p9",
+      "quote": "roubles",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "The main Russian unit of currency, divided into 100 kopecks.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "roubles"
+    },
+    {
+      "id": "n15",
+      "anchor": "p9",
+      "quote": "morbid",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Unhealthily preoccupied with illness, death or suffering.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "morbid"
+    },
+    {
+      "id": "n16",
+      "anchor": "p11",
+      "quote": "Parricide",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "The killing of a parent, especially a father.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "Parricide"
+    },
+    {
+      "id": "n17",
+      "anchor": "p13",
+      "quote": "conjecture",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A guess based on incomplete evidence.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "conjecture"
+    },
+    {
+      "id": "n18",
+      "anchor": "p15",
+      "quote": "penitence",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Feeling or showing regret for wrongdoing.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "penitence"
+    },
+    {
+      "id": "n19",
+      "anchor": "p16",
+      "quote": "miscarriage of justice",
+      "placement": "inline",
+      "type": "context",
+      "note": "A failure of the legal process resulting in an unjust judgment, particularly a wrongful conviction.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n20",
+      "anchor": "p16",
+      "quote": "indignant",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Anger at something perceived as unjust or insulting.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "indignant"
+    },
+    {
+      "id": "n21",
+      "anchor": "p18",
+      "quote": "hitherto",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Until now.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "hitherto"
+    }
+  ],
+  "commentary": {
+    "scholarly": [
+      "The title announces the strongest claim the defence can make about Dmitri. It is built from doubts about access, sightlines and the sequence of the night.",
+      "The open door is central because Grigory swears he saw it. The advocate tests the point in time at which the witness could have seen it open.",
+      "Smerdyakov’s last letter poses a problem for a defence that depends on his guilt. The advocate supplies a possible motive for the omission of a confession.",
+      "The speech invites the jurors to find an error in the reconstruction. The appeal to their sense of fairness comes after a long effort to make certainty impossible."
+    ]
+  }
+}

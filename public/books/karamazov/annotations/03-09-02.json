@@ -1,0 +1,274 @@
+{
+  "chapter": "03-09-02.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "anchor": "p1",
+      "quote": "police captain",
+      "placement": "inline",
+      "type": "context",
+      "note": "The local police chief. Makarov’s military experience shapes his handling of the investigation.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n02",
+      "anchor": "p1",
+      "quote": "esteem",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Respect or high regard.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "esteem"
+    },
+    {
+      "id": "n03",
+      "anchor": "p1",
+      "quote": "recherché",
+      "placement": "inline",
+      "type": "translation",
+      "note": "French for “sought after,” hence unusually refined, elegant or affected.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n04",
+      "anchor": "p2",
+      "quote": "dowry",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Property or money a bride brings to a marriage.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "dowry"
+    },
+    {
+      "id": "n05",
+      "anchor": "p3",
+      "quote": "conspicuous",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Easily noticed or attracting attention.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "conspicuous"
+    },
+    {
+      "id": "n06",
+      "anchor": "p4",
+      "quote": "emancipation",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Release from legal bondage. In this Russian setting it often refers to the abolition of serfdom in 1861.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "emancipation"
+    },
+    {
+      "id": "n07",
+      "anchor": "p4",
+      "quote": "serfs",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A peasant legally bound to a landowner. Russia abolished serfdom in 1861.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "serfs"
+    },
+    {
+      "id": "n08",
+      "anchor": "p4",
+      "quote": "consumptive",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Suffering from tuberculosis, then commonly called consumption.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "consumptive"
+    },
+    {
+      "id": "n09",
+      "anchor": "p4",
+      "quote": "grievance",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A complaint about unfair treatment.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "grievance"
+    },
+    {
+      "id": "n10",
+      "anchor": "p4",
+      "quote": "barrister",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A lawyer who pleads cases in court.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "barrister"
+    },
+    {
+      "id": "n11",
+      "anchor": "p4",
+      "quote": "profoundly",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Deeply or intensely.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "profoundly"
+    },
+    {
+      "id": "n12",
+      "anchor": "p6",
+      "quote": "jests",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A joke or a playful remark.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "jests"
+    },
+    {
+      "id": "n13",
+      "anchor": "p6",
+      "quote": "peasant",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Rural cultivators. In imperial Russia the term also indicated a distinct legal estate.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "peasant"
+    },
+    {
+      "id": "n14",
+      "anchor": "p6",
+      "quote": "interrogation",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Formal questioning, especially by an official.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "interrogation"
+    },
+    {
+      "id": "n15",
+      "anchor": "p8",
+      "quote": "draught",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A current of air, or a quantity of liquid drunk at once.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "draught"
+    },
+    {
+      "id": "n16",
+      "anchor": "p8",
+      "quote": "bedstead",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "The frame supporting a bed.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "bedstead"
+    },
+    {
+      "id": "n17",
+      "anchor": "p13",
+      "quote": "alight",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Get down from a vehicle.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "alight"
+    },
+    {
+      "id": "n18",
+      "anchor": "p13",
+      "quote": "Parricide",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "The killing of a parent, especially a father.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "Parricide"
+    },
+    {
+      "id": "n19",
+      "anchor": "p17",
+      "quote": "zealous",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Fervent enthusiasm or devotion.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "zealous"
+    },
+    {
+      "id": "n20",
+      "anchor": "p18",
+      "quote": "pestle",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A heavy instrument used to crush substances in a mortar.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "pestle"
+    },
+    {
+      "id": "n21",
+      "anchor": "p18",
+      "quote": "roubles",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "The main Russian unit of currency, divided into 100 kopecks.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "roubles"
+    },
+    {
+      "id": "n22",
+      "anchor": "p19",
+      "quote": "investigating magistrate",
+      "placement": "inline",
+      "type": "context",
+      "note": "The judicial official who collects evidence, questions witnesses and prepares the case before trial. Nikolay Parfenovitch Nelyudov holds this post.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n23",
+      "anchor": "p19",
+      "quote": "pistols",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Small handheld firearms, also used for formal duels.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "pistols"
+    },
+    {
+      "id": "n24",
+      "anchor": "p20",
+      "quote": "fellows",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Companions or people of similar standing.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "fellows"
+    }
+  ],
+  "commentary": {
+    "scholarly": [
+      "The police captain’s military past explains his affection for decisive orders. The division of work among officials is more complicated than an army command.",
+      "The search of the house brings together the condition of the old man, Grigory’s account and the objects found in the room. Each has a different evidentiary status.",
+      "The investigating magistrate has a judicial task distinct from the prosecutor’s. Their shared excitement over the information arriving from town makes that distinction important.",
+      "Medical judgment about Smerdyakov’s seizures enters the investigation before he can be questioned. The timing of the attacks immediately shapes the list of possible suspects."
+    ]
+  }
+}

@@ -1,0 +1,478 @@
+{
+  "chapter": "part-05-01.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "anchor": "p1",
+      "quote": "countenance",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A person’s facial expression or appearance.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "countenance"
+    },
+    {
+      "id": "n02",
+      "anchor": "p1",
+      "quote": "rouble",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "The main Russian unit of currency, divided into 100 kopecks.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "rouble"
+    },
+    {
+      "id": "n03",
+      "anchor": "p2",
+      "quote": "anguish",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Severe mental or physical suffering.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "anguish"
+    },
+    {
+      "id": "n04",
+      "anchor": "p3",
+      "quote": "providence",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Divine care or guidance of events.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "providence"
+    },
+    {
+      "id": "n05",
+      "anchor": "p3",
+      "quote": "roubles",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "The main Russian unit of currency, divided into 100 kopecks.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "roubles"
+    },
+    {
+      "id": "n06",
+      "anchor": "p3",
+      "quote": "Knopp’s",
+      "placement": "inline",
+      "type": "context",
+      "note": "A fashionable shop invoked as a source of expensive clothing and accessories. Luzhin regrets what he might have gained from buying gifts.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n07",
+      "anchor": "p3",
+      "quote": "the English shop",
+      "placement": "inline",
+      "type": "context",
+      "note": "A fashionable source of imported luxury goods. The reference occurs as Luzhin thinks about the influence he could have bought with gifts.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n08",
+      "anchor": "p3",
+      "quote": "hitherto",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Until now.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "hitherto"
+    },
+    {
+      "id": "n09",
+      "anchor": "p6",
+      "quote": "allayed",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Reduce or relieve a feeling such as fear.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "allayed"
+    },
+    {
+      "id": "n10",
+      "anchor": "p7",
+      "quote": "scrofulous",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Tuberculosis affecting the lymph glands, especially those in the neck.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "scrofulous"
+    },
+    {
+      "id": "n11",
+      "anchor": "p7",
+      "quote": "incongruous",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Out of place or inconsistent with its surroundings.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "incongruous"
+    },
+    {
+      "id": "n12",
+      "anchor": "p7",
+      "quote": "caricature",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "An exaggerated representation, often for comic effect.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "caricature"
+    },
+    {
+      "id": "n13",
+      "anchor": "p8",
+      "quote": "Fourier",
+      "placement": "inline",
+      "type": "context",
+      "note": "Charles Fourier imagined communities organized around freely chosen work and shared resources. Lebeziatnikov borrows ideas from this tradition of French socialism.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n14",
+      "anchor": "p8",
+      "quote": "Darwinian theory",
+      "placement": "inline",
+      "type": "context",
+      "note": "Charles Darwin’s account of evolution by natural selection, published in 1859. The doctrine was part of the new scientific discussion among Russian intellectuals in the 1860s.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n15",
+      "anchor": "p8",
+      "quote": "muddle",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A state of confusion or disorder.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "muddle"
+    },
+    {
+      "id": "n16",
+      "anchor": "p8",
+      "quote": "commune",
+      "placement": "inline",
+      "type": "context",
+      "note": "A household or association meant to reorganize work, property and family relations around shared principles.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n17",
+      "anchor": "p8",
+      "quote": "christening",
+      "placement": "inline",
+      "type": "context",
+      "note": "Christian baptism, the ceremony of admission into the church. Refusing it for a child was a public break with religious convention.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n18",
+      "anchor": "p8",
+      "quote": "disdain",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Scorn or contempt.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "disdain"
+    },
+    {
+      "id": "n19",
+      "anchor": "p10",
+      "quote": "discourse",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A conversation, discussion or extended speech.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "discourse"
+    },
+    {
+      "id": "n20",
+      "anchor": "p13",
+      "quote": "destitute",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Without money or basic necessities.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "destitute"
+    },
+    {
+      "id": "n21",
+      "anchor": "p18",
+      "quote": "slander",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A false statement that harms someone’s reputation.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "slander"
+    },
+    {
+      "id": "n22",
+      "anchor": "p18",
+      "quote": "despotism",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Absolute or oppressive exercise of power.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "despotism"
+    },
+    {
+      "id": "n23",
+      "anchor": "p19",
+      "quote": "maliciously",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "With the intention of causing harm.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "maliciously"
+    },
+    {
+      "id": "n24",
+      "anchor": "p20",
+      "quote": "confound",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Confuse or bewilder, or express intense annoyance.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "confound"
+    },
+    {
+      "id": "n25",
+      "anchor": "p20",
+      "quote": "muddled",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A state of confusion or disorder.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "muddled"
+    },
+    {
+      "id": "n26",
+      "anchor": "p22",
+      "quote": "Terebyeva",
+      "placement": "inline",
+      "type": "context",
+      "note": "A woman in Lebeziatnikov’s circle cited as an example of a member of the proposed commune. Her case illustrates his views on personal independence.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n27",
+      "anchor": "p27",
+      "quote": "lodgings",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Rented rooms in someone else’s house.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "lodgings"
+    },
+    {
+      "id": "n28",
+      "anchor": "p35",
+      "quote": "timid",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Showing a lack of confidence or courage.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "timid"
+    },
+    {
+      "id": "n29",
+      "anchor": "p37",
+      "quote": "chastity",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Sexual restraint or abstinence.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "chastity"
+    },
+    {
+      "id": "n30",
+      "anchor": "p44",
+      "quote": "aversion",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A strong dislike or reluctance.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "aversion"
+    },
+    {
+      "id": "n31",
+      "anchor": "p44",
+      "quote": "vexed",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Annoyance or irritation.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "vexed"
+    },
+    {
+      "id": "n32",
+      "anchor": "p44",
+      "quote": "novice",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A person training for admission to a monastic community.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "novice"
+    },
+    {
+      "id": "n33",
+      "anchor": "p47",
+      "quote": "cesspool",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A pit or tank for collecting sewage or waste.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "cesspool"
+    },
+    {
+      "id": "n34",
+      "anchor": "p48",
+      "quote": "oppose",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Resist or disagree with.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "oppose"
+    },
+    {
+      "id": "n35",
+      "anchor": "p49",
+      "quote": "haughty",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Arrogant and disdainful.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "haughty"
+    },
+    {
+      "id": "n36",
+      "anchor": "p53",
+      "quote": "affably",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Friendly and easy to talk to.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "affably"
+    },
+    {
+      "id": "n37",
+      "anchor": "p66",
+      "quote": "indecorous",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Improper or lacking dignity.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "indecorous"
+    },
+    {
+      "id": "n38",
+      "anchor": "p67",
+      "quote": "ascertain",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Find out or establish with certainty.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "ascertain"
+    },
+    {
+      "id": "n39",
+      "anchor": "p73",
+      "quote": "patronage",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Support or influence offered by someone with means or status.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "patronage"
+    },
+    {
+      "id": "n40",
+      "anchor": "p87",
+      "quote": "disconcerted",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Thrown off balance or embarrassed.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "disconcerted"
+    },
+    {
+      "id": "n41",
+      "anchor": "p88",
+      "quote": "drawback",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A disadvantage or difficulty.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "drawback"
+    },
+    {
+      "id": "n42",
+      "anchor": "p91",
+      "quote": "Children are a social question",
+      "placement": "inline",
+      "type": "context",
+      "note": "Lebeziatnikov is invoking a radical debate over whether responsibility for raising children should fall on the household or the community.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n43",
+      "anchor": "p91",
+      "quote": "despicable",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Deserving contempt.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "despicable"
+    }
+  ],
+  "commentary": {
+    "scholarly": [
+      "The conversation about purchases begins with Luzhin’s regret over gifts he never made. He calculates how much harder it would have been for Dounia to dismiss him if she owed him money.",
+      "Fourier and Darwin belong to different branches of nineteenth-century thought. Lebeziatnikov’s eagerness to discuss both illustrates the wide range of ideas that could pass for progress.",
+      "The proposed commune would change ordinary arrangements for courtship, marriage and childcare. The argument becomes especially revealing when it touches a personal relationship.",
+      "Luzhin makes a private arrangement with Sonia while another man is present. The details of who can see the transaction will matter more than the words of the invitation."
+    ]
+  }
+}

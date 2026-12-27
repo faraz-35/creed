@@ -1,0 +1,521 @@
+{
+  "chapter": "04-12-06.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "anchor": "p1",
+      "quote": "Ippolit Kirillovitch",
+      "placement": "inline",
+      "type": "context",
+      "note": "The public prosecutor. His first name and patronymic serve as the usual respectful form of address for a Russian official.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n02",
+      "anchor": "p1",
+      "quote": "swan-song",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A last work or performance. The expression comes from the tradition that a swan sings just before dying.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "swan-song"
+    },
+    {
+      "id": "n03",
+      "anchor": "p1",
+      "quote": "consumption",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Suffering from tuberculosis, then commonly called consumption.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "consumption"
+    },
+    {
+      "id": "n04",
+      "anchor": "p2",
+      "quote": "the prosecutor",
+      "placement": "inline",
+      "type": "context",
+      "note": "Ippolit Kirillovitch, the lawyer representing the state. His address expands the family murder into a diagnosis of Russian society.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n05",
+      "anchor": "p2",
+      "quote": "ominous",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Suggesting that something bad will happen.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "ominous"
+    },
+    {
+      "id": "n06",
+      "anchor": "p2",
+      "quote": "timid",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Showing a lack of confidence or courage.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "timid"
+    },
+    {
+      "id": "n07",
+      "anchor": "p2",
+      "quote": "unbridled",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Unrestrained or uncontrolled.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "unbridled"
+    },
+    {
+      "id": "n08",
+      "anchor": "p4",
+      "quote": "morbid",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Unhealthily preoccupied with illness, death or suffering.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "morbid"
+    },
+    {
+      "id": "n09",
+      "anchor": "p4",
+      "quote": "slander",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A false statement that harms someone’s reputation.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "slander"
+    },
+    {
+      "id": "n10",
+      "anchor": "p4",
+      "quote": "Hamlet’s question",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "In Hamlet’s “To be or not to be” soliloquy, uncertainty about what follows death makes him hesitate to end his life.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n11",
+      "anchor": "p5",
+      "quote": "gloat",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Take obvious pleasure in someone else’s misfortune or one’s own success.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "gloat"
+    },
+    {
+      "id": "n12",
+      "anchor": "p5",
+      "quote": "eccentric",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Unconventional or peculiar behaviour.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "eccentric"
+    },
+    {
+      "id": "n13",
+      "anchor": "p5",
+      "quote": "sober",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Free from drink, or serious and restrained.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "sober"
+    },
+    {
+      "id": "n14",
+      "anchor": "p6",
+      "quote": "troika",
+      "placement": "inline",
+      "type": "context",
+      "note": "A carriage pulled by three horses abreast. The central horse normally trots while the two outer horses gallop.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n15",
+      "anchor": "p6",
+      "quote": "birdlike troika",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "The closing image of the first part of Gogol’s Dead Souls. Russia races forward like a three-horse carriage while other nations stand aside. The prosecutor questions who is driving and where it is going.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n16",
+      "anchor": "p6",
+      "quote": "ecstasy",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Overwhelming joy or a state of spiritual exaltation.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "ecstasy"
+    },
+    {
+      "id": "n17",
+      "anchor": "p6",
+      "quote": "naïve",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Innocence or a lack of worldly experience.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "naïve"
+    },
+    {
+      "id": "n18",
+      "anchor": "p6",
+      "quote": "Sobakevitch",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "A hard-headed landowner in Dead Souls who bargains fiercely over the price of his dead serfs.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n19",
+      "anchor": "p6",
+      "quote": "Nozdryov",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "A boastful gambler and habitual liar in Dead Souls. He nearly exposes Chichikov’s dealings through his indiscretion.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n20",
+      "anchor": "p6",
+      "quote": "Tchitchikov",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Chichikov, the protagonist of Dead Souls. His scheme depends on the gap between the official register and the actual deaths of serfs.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n21",
+      "anchor": "p8",
+      "quote": "melancholy",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A mood of deep sadness or reflection.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "melancholy"
+    },
+    {
+      "id": "n22",
+      "anchor": "p8",
+      "quote": "buffoon",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A clown or a person who makes a spectacle of himself.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "buffoon"
+    },
+    {
+      "id": "n23",
+      "anchor": "p8",
+      "quote": "abject",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Utterly wretched or humiliating.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "abject"
+    },
+    {
+      "id": "n24",
+      "anchor": "p8",
+      "quote": "servile",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Excessive submission or obedience.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "servile"
+    },
+    {
+      "id": "n25",
+      "anchor": "p8",
+      "quote": "malicious",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A desire to harm or distress someone.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "malicious"
+    },
+    {
+      "id": "n26",
+      "anchor": "p8",
+      "quote": "Après moi le déluge",
+      "placement": "inline",
+      "type": "translation",
+      "note": "French for “After me, the flood.” A saying traditionally associated with Louis XV or Madame de Pompadour, expressing indifference to the consequences of one’s conduct.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n27",
+      "anchor": "p11",
+      "quote": "preliminary",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Taking place before a main event, such as a trial.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "preliminary"
+    },
+    {
+      "id": "n28",
+      "anchor": "p11",
+      "quote": "audacity",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Boldness or daring, sometimes bordering on disrespect.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "audacity"
+    },
+    {
+      "id": "n29",
+      "anchor": "p13",
+      "quote": "devout",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Deeply religious or sincerely devoted.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "devout"
+    },
+    {
+      "id": "n30",
+      "anchor": "p13",
+      "quote": "decrepit",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Worn out or weakened by age.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "decrepit"
+    },
+    {
+      "id": "n31",
+      "anchor": "p14",
+      "quote": "mysticism",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "The pursuit of direct spiritual experience or union with the divine.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "mysticism"
+    },
+    {
+      "id": "n32",
+      "anchor": "p14",
+      "quote": "chauvinism",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "An excessive belief in the superiority of one’s own country or group.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "chauvinism"
+    },
+    {
+      "id": "n33",
+      "anchor": "p15",
+      "quote": "consumptive",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Suffering from tuberculosis, then commonly called consumption.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "consumptive"
+    },
+    {
+      "id": "n34",
+      "anchor": "p16",
+      "quote": "taverns",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "An establishment serving drink and often meals.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "taverns"
+    },
+    {
+      "id": "n35",
+      "anchor": "p16",
+      "quote": "dissipation",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Wasteful indulgence in pleasure, often drink or gambling.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "dissipation"
+    },
+    {
+      "id": "n36",
+      "anchor": "p17",
+      "quote": "duel",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A formal fight between two people over a point of honour, often with pistols.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "duel"
+    },
+    {
+      "id": "n37",
+      "anchor": "p18",
+      "quote": "frivolous",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Lacking seriousness or treating something important lightly.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "frivolous"
+    },
+    {
+      "id": "n38",
+      "anchor": "p18",
+      "quote": "profligate",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Reckless spending or shameless indulgence.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "profligate"
+    },
+    {
+      "id": "n39",
+      "anchor": "p18",
+      "quote": "conjecture",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A guess based on incomplete evidence.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "conjecture"
+    },
+    {
+      "id": "n40",
+      "anchor": "p18",
+      "quote": "indignation",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Anger at something perceived as unjust or insulting.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "indignation"
+    },
+    {
+      "id": "n41",
+      "anchor": "p18",
+      "quote": "mockery",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Ridicule or scorn.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "mockery"
+    },
+    {
+      "id": "n42",
+      "anchor": "p18",
+      "quote": "insufferable",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Intolerable or extremely irritating.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "insufferable"
+    },
+    {
+      "id": "n43",
+      "anchor": "p18",
+      "quote": "roubles",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "The main Russian unit of currency, divided into 100 kopecks.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "roubles"
+    },
+    {
+      "id": "n44",
+      "anchor": "p19",
+      "quote": "reverence",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Deep respect or awe.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "reverence"
+    },
+    {
+      "id": "n45",
+      "anchor": "p19",
+      "quote": "incongruous",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Out of place or inconsistent with its surroundings.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "incongruous"
+    },
+    {
+      "id": "n46",
+      "anchor": "p20",
+      "quote": "debauchery",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Excessive indulgence in drinking, sex or other pleasures.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "debauchery"
+    },
+    {
+      "id": "n47",
+      "anchor": "p21",
+      "quote": "scoundrel",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A thoroughly dishonest or contemptible person.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "scoundrel"
+    }
+  ],
+  "commentary": {
+    "scholarly": [
+      "The prosecutor’s illness and ambition become part of the account of the speech. The narrator notices the bodily effort behind the public display.",
+      "Gogol’s troika originally races towards an unknown destination. The prosecutor asks what would happen if the characters of Dead Souls were actually driving it.",
+      "The speaker extends a family’s pattern of behaviour to the nation. The applause measures how readily an individual case can become a collective diagnosis.",
+      "The portraits of the brothers assign each a recognizable moral position. Ivan’s and Alyosha’s differences become part of an explanation of Dmitri that goes back to their father."
+    ]
+  }
+}

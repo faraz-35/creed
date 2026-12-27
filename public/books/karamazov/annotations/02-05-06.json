@@ -1,0 +1,286 @@
+{
+  "chapter": "02-05-06.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "anchor": "p1",
+      "quote": "insufferable",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Intolerable or extremely irritating.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "insufferable"
+    },
+    {
+      "id": "n02",
+      "anchor": "p2",
+      "quote": "apprehension",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Anxiety about what may happen, or understanding of something.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "apprehension"
+    },
+    {
+      "id": "n03",
+      "anchor": "p2",
+      "quote": "deigned",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Consent to do something considered beneath one’s dignity.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "deigned"
+    },
+    {
+      "id": "n04",
+      "anchor": "p2",
+      "quote": "rigmarole",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A confusing or unnecessarily long explanation or procedure.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "rigmarole"
+    },
+    {
+      "id": "n05",
+      "anchor": "p2",
+      "quote": "vexation",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Annoyance or irritation.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "vexation"
+    },
+    {
+      "id": "n06",
+      "anchor": "p3",
+      "quote": "obtrude",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Force oneself or something on others.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "obtrude"
+    },
+    {
+      "id": "n07",
+      "anchor": "p3",
+      "quote": "trifling",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Of little importance or value.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "trifling"
+    },
+    {
+      "id": "n08",
+      "anchor": "p5",
+      "quote": "valet",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A personal male servant who attends to clothing and daily needs.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "valet"
+    },
+    {
+      "id": "n09",
+      "anchor": "p5",
+      "quote": "Smerdyakov",
+      "placement": "inline",
+      "type": "context",
+      "note": "His position in the household lets him overhear disputes and pass messages between family members. Ivan is increasingly uneasy about his familiarity.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n10",
+      "anchor": "p6",
+      "quote": "fourth day",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Genesis 1:14–19 puts the creation of the sun, moon and stars on day four. Alyosha’s recollection links the brothers’ argument to Smerdyakov’s earlier question about light.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n11",
+      "anchor": "p6",
+      "quote": "aversion",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A strong dislike or reluctance.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "aversion"
+    },
+    {
+      "id": "n12",
+      "anchor": "p8",
+      "quote": "profound",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Deep or intense.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "profound"
+    },
+    {
+      "id": "n13",
+      "anchor": "p11",
+      "quote": "sullenly",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Silent and resentful.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "sullenly"
+    },
+    {
+      "id": "n14",
+      "anchor": "p17",
+      "quote": "serenity",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Calm and untroubled.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "serenity"
+    },
+    {
+      "id": "n15",
+      "anchor": "p23",
+      "quote": "scoundrel",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A thoroughly dishonest or contemptible person.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "scoundrel"
+    },
+    {
+      "id": "n16",
+      "anchor": "p35",
+      "quote": "accomplice",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A partner in a plan, especially a crime.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "accomplice"
+    },
+    {
+      "id": "n17",
+      "anchor": "p39",
+      "quote": "pedantic",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Excessively concerned with rules or minor details.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "pedantic"
+    },
+    {
+      "id": "n18",
+      "anchor": "p39",
+      "quote": "composure",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Calm control over one’s emotions.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "composure"
+    },
+    {
+      "id": "n19",
+      "anchor": "p51",
+      "quote": "roubles",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "The main Russian unit of currency, divided into 100 kopecks.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "roubles"
+    },
+    {
+      "id": "n20",
+      "anchor": "p53",
+      "quote": "rouble",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "The main Russian unit of currency, divided into 100 kopecks.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "rouble"
+    },
+    {
+      "id": "n21",
+      "anchor": "p59",
+      "quote": "paroxysm",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A sudden, violent attack of emotion or illness.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "paroxysm"
+    },
+    {
+      "id": "n22",
+      "anchor": "p59",
+      "quote": "perplexity",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Confusion or uncertainty.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "perplexity"
+    },
+    {
+      "id": "n23",
+      "anchor": "p62",
+      "quote": "timid",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Showing a lack of confidence or courage.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "timid"
+    },
+    {
+      "id": "n24",
+      "anchor": "p65",
+      "quote": "disconcerted",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Thrown off balance or embarrassed.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "disconcerted"
+    },
+    {
+      "id": "n25",
+      "anchor": "p67",
+      "quote": "frenzy",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A state of uncontrollable excitement.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "frenzy"
+    }
+  ],
+  "commentary": {
+    "scholarly": [
+      "The brothers have finished a public conversation in a private corner of a tavern. The street brings Ivan back to the people whose lives his ideas can affect.",
+      "The puzzle about the first and fourth days of creation returns. Alyosha remembers a servant’s question in the middle of the most intimate argument of his life.",
+      "Ivan’s uneasiness about Smerdyakov is expressed through habits and small annoyances. The servant’s familiarity feels like a claim to a relationship Ivan wants to deny.",
+      "The encounter takes place near the household boundary. The setting gives the coming discussion of journeys and destinations unusual weight."
+    ]
+  }
+}

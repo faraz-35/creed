@@ -1,0 +1,158 @@
+@font-face {
+  font-family: "Noto Nastaliq Urdu";
+  src: url("./fonts/NotoNastaliqUrdu.ttf") format("truetype");
+  font-display: swap;
+}
+
+.journey {
+  margin: 24px auto;
+  border-block: 1px solid var(--hairline);
+  text-align: left;
+  max-width: 680px;
+}
+
+.journey summary, .languages, .folio-controls {
+  font: 500 13px/1.5 system-ui, sans-serif;
+  color: var(--accent);
+}
+
+.journey summary {
+  cursor: pointer;
+  padding: 14px 0;
+}
+
+.journey-grid {
+  display: grid;
+  grid-template-columns: 40% 1fr;
+  gap: 5%;
+  margin-bottom: 24px;
+}
+
+.orbits {
+  display: flex;
+  flex-direction: column-reverse;
+  justify-content: space-between;
+  background: repeating-radial-gradient(circle at 0 100%, transparent 0 32px,
+    var(--accent-dim) 33px, transparent 34px), var(--bg-elev);
+  border-radius: 12px;
+  padding: 12px 4px;
+}
+.orbits button, .languages button, .folio-controls button {
+  color: var(--text);
+  font: 500 13px/1.5 system-ui, sans-serif;
+  border: 0;
+  border-radius: 20px;
+  padding: 7px 10px;
+  cursor: pointer;
+  background: transparent;
+}
+.orbits button {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.orb {
+  width: 13px;
+  height: 13px;
+  background: radial-gradient(circle at 30% 24%, #fff3cb, #b47b37 45%, #382715 85%);
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+.orbits button:nth-child(1) .orb { filter: hue-rotate(150deg); }
+.orbits button:nth-child(2) .orb { filter: grayscale(1); }
+.orbits button:nth-child(5) .orb { filter: hue-rotate(-25deg); }
+.orbits button:nth-child(6) .orb { transform: scale(1.3); }
+.orbits button:nth-child(7) .orb { outline: 1px solid var(--accent); outline-offset: 2px; }
+.orbits button:nth-child(n+8) .orb { background: var(--accent); clip-path: polygon(50% 0, 65% 35%, 100% 50%, 65% 65%, 50% 100%, 35% 65%, 0 50%, 35% 35%); }
+.orbits [aria-pressed=true], .languages [aria-pressed=true], .folio-controls button:hover {
+  background: var(--accent-dim);
+  color: var(--accent);
+}
+.journey nav { padding-block: 10px; }
+.journey nav strong { font-size: 24px; }
+.journey nav p { font-size: 16px; margin: 8px 0 15px; color: var(--text-dim); }
+.journey nav a { display: block; padding: 7px 0; font-size: 16px; border-top: 1px solid var(--hairline); }
+.journey nav a[aria-current], .journey nav a:hover { color: var(--accent); }
+.reader[data-book=javid] .chapter-head { margin-bottom: 18px; }
+.javid-heading, .persian {
+  font: 400 clamp(20px, 2.1vw, 25px)/2.45 "Noto Nastaliq Urdu", serif;
+  text-align: center;
+  padding: 10px 0;
+}
+.javid-heading { color: var(--accent); }
+.languages, .folio-controls {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  margin-bottom: 10px;
+}
+.folio-controls { gap: 12px; }
+.folio-controls button { font-size: 18px; padding-block: 2px; }
+.folio-controls button:disabled { opacity: .35; cursor: default; }
+.urdu-folio { text-align: center; }
+.urdu-folio img { max-width: 100%; max-height: 78vh; vertical-align: middle; border-radius: 5px; }
+:root[data-theme=dark] .urdu-folio img { filter: grayscale(1) invert(1) sepia(.2) contrast(1.3); }
+:root[data-theme=paper] .urdu-folio img { filter: grayscale(1) sepia(.28) brightness(1.19); }
+.parallel-text { position: relative; }
+.javid[data-mode="0"] .parallel-text {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  width: min(1060px, 94vw);
+  left: 50%;
+  margin-left: max(-530px, -47vw);
+  align-items: start;
+  gap: 22px;
+}
+.javid[data-mode="0"] .urdu-folio {
+  position: sticky;
+  top: 74px;
+}
+.couplet {
+  text-align: center;
+  border-bottom: 1px solid var(--hairline);
+  padding: 16px 0;
+}
+.javid-english { font-size: 18px; line-height: 1.55; margin-top: 10px; }
+.javid[data-mode="3"] .persian { display: none; }
+.persian .vw-pop [lang=ur] {
+  display: block;
+  text-align: right;
+  font: 18px/2.3 "Noto Nastaliq Urdu", serif;
+  color: var(--accent);
+}
+.persian .vw-word { display: none; }
+.persian :is(.vw-pop, .ann-pop) {
+  direction: ltr;
+  font: 16px/1.5 "Source Serif 4", serif;
+  position: fixed;
+  inset: auto 0 18px;
+  margin: auto;
+  transform: none;
+  width: min(400px, 90vw);
+  max-width: none;
+  max-height: 45vh;
+  overflow-y: auto;
+}
+.reader[data-book=paradise] .chapter-body p,
+.reader[data-book=asrar]:not([data-file="01.json"]) .chapter-body p {
+  text-align: left;
+  text-indent: -1em;
+  padding-left: 1em;
+  hyphens: none;
+}
+.reader:is([data-book=paradise], [data-book=asrar]) .chapter-body p.first::first-letter {
+  float: none;
+  font-size: inherit;
+  padding: 0;
+  color: inherit;
+}
+@media (max-width: 740px) {
+  .javid[data-mode="0"] .parallel-text { display: flex; flex-direction: column-reverse; align-items: stretch; gap: 0; }
+  .javid[data-mode="0"] .urdu-folio { top: 54px; background: var(--bg); z-index: 2; padding-bottom: 6px; }
+  .javid[data-mode="0"] .urdu-folio a { display: block; max-height: 32svh; overflow-y: auto; }
+  .javid[data-mode="0"] .urdu-folio img { max-height: none; width: min(100%, 380px); }
+  .persian { scroll-margin-top: calc(32svh + 112px); }
+  .orbits button { padding-inline: 6px; gap: 6px; }
+  .journey-grid { grid-template-columns: 43% 1fr; gap: 4%; }
+}

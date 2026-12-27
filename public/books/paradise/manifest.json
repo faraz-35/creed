@@ -1,0 +1,112 @@
+{
+  "book": {
+    "id": "paradise",
+    "title": "Paradise Lost",
+    "author": "John Milton",
+    "translator": "",
+    "source": "Project Gutenberg #26",
+    "edition_label": "English verse",
+    "pipeline": {
+      "strict_anchors": true,
+      "commentary_optional": true
+    }
+  },
+  "parts": [
+    {
+      "n": 1,
+      "roman": "",
+      "books": [
+        {
+          "roman": "",
+          "title": "Paradise Lost",
+          "chapters": [
+            {
+              "file": "01.json",
+              "order": 1,
+              "n": 1,
+              "roman": "",
+              "title": "Book I"
+            },
+            {
+              "file": "02.json",
+              "order": 2,
+              "n": 2,
+              "roman": "",
+              "title": "Book II"
+            },
+            {
+              "file": "03.json",
+              "order": 3,
+              "n": 3,
+              "roman": "",
+              "title": "Book III"
+            },
+            {
+              "file": "04.json",
+              "order": 4,
+              "n": 4,
+              "roman": "",
+              "title": "Book IV"
+            },
+            {
+              "file": "05.json",
+              "order": 5,
+              "n": 5,
+              "roman": "",
+              "title": "Book V"
+            },
+            {
+              "file": "06.json",
+              "order": 6,
+              "n": 6,
+              "roman": "",
+              "title": "Book VI"
+            },
+            {
+              "file": "07.json",
+              "order": 7,
+              "n": 7,
+              "roman": "",
+              "title": "Book VII"
+            },
+            {
+              "file": "08.json",
+              "order": 8,
+              "n": 8,
+              "roman": "",
+              "title": "Book VIII"
+            },
+            {
+              "file": "09.json",
+              "order": 9,
+              "n": 9,
+              "roman": "",
+              "title": "Book IX"
+            },
+            {
+              "file": "10.json",
+              "order": 10,
+              "n": 10,
+              "roman": "",
+              "title": "Book X"
+            },
+            {
+              "file": "11.json",
+              "order": 11,
+              "n": 11,
+              "roman": "",
+              "title": "Book XI"
+            },
+            {
+              "file": "12.json",
+              "order": 12,
+              "n": 12,
+              "roman": "",
+              "title": "Book XII"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

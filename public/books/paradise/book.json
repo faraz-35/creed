@@ -1,0 +1,12 @@
+{
+  "id": "paradise",
+  "title": "Paradise Lost",
+  "author": "John Milton",
+  "translator": "",
+  "source": "Project Gutenberg #26",
+  "edition_label": "English verse",
+  "pipeline": {
+    "strict_anchors": true,
+    "commentary_optional": true
+  }
+}

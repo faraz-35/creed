@@ -1,0 +1,286 @@
+{
+  "chapter": "06.json",
+  "annotations": [
+    {
+      "id": "n1",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "context",
+      "quote": "عقل تو حاصل حیات ، عشق تو سر کائنات",
+      "note": "The stars address the traveller directly. The change from narrative couplets to a song lets the objects of his gaze look back and address him.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n2",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "عالم",
+      "note": "A world or realm when read as alam. Alim means a learned person.",
+      "confidence": "certain",
+      "spoiler": false,
+      "render": "دنیا"
+    },
+    {
+      "id": "n3",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "پیکر",
+      "note": "A body or visible form given to something.",
+      "confidence": "certain",
+      "spoiler": false,
+      "render": "جسم یا صورت"
+    },
+    {
+      "id": "n4",
+      "anchor": "p2",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "زہرہ",
+      "note": "Zuhra, the bright morning or evening star. In Persian poetic convention she is a celestial musician.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n5",
+      "anchor": "p2",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "مشتری",
+      "note": "Mushtari is the planet Jupiter, traditionally associated with good fortune and wisdom. It is the travellers’ fifth planetary station.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n6",
+      "anchor": "p2",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "رقیب",
+      "note": "A rival or a watcher.",
+      "confidence": "certain",
+      "spoiler": false,
+      "render": "مدمقابل"
+    },
+    {
+      "id": "n7",
+      "anchor": "p3",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "آرزو",
+      "note": "A desire for something still out of reach.",
+      "confidence": "certain",
+      "spoiler": false,
+      "render": "خواہش"
+    },
+    {
+      "id": "n8",
+      "anchor": "p3",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "جلوہ",
+      "note": "An appearance in splendour. The beloved shows what had been hidden.",
+      "confidence": "certain",
+      "spoiler": false,
+      "render": "دید، نمائش"
+    },
+    {
+      "id": "n9",
+      "anchor": "p3",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "شوق",
+      "note": "An eager longing that draws someone towards a goal.",
+      "confidence": "certain",
+      "spoiler": false,
+      "render": "لگن"
+    },
+    {
+      "id": "n10",
+      "anchor": "p4",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "ابد",
+      "note": "Eternity stretching without end.",
+      "confidence": "certain",
+      "spoiler": false,
+      "render": "جس کی انتہا نہیں"
+    },
+    {
+      "id": "n11",
+      "anchor": "p4",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "ازل",
+      "note": "Eternity before the beginning of time.",
+      "confidence": "certain",
+      "spoiler": false,
+      "render": "جس کی ابتدا نہیں"
+    },
+    {
+      "id": "n12",
+      "anchor": "p5",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "غزل",
+      "note": "A lyric poem in couplets, usually held together by a recurring rhyme.",
+      "confidence": "certain",
+      "spoiler": false,
+      "render": "اشعار کی ایک صنف"
+    },
+    {
+      "id": "n13",
+      "anchor": "p7",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "سیل",
+      "note": "A flood or torrent.",
+      "confidence": "certain",
+      "spoiler": false,
+      "render": "سیلاب"
+    },
+    {
+      "id": "n14",
+      "anchor": "p7",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "موج",
+      "note": "A wave.",
+      "confidence": "certain",
+      "spoiler": false,
+      "render": "لہر"
+    },
+    {
+      "id": "n15",
+      "anchor": "p7",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "دل",
+      "note": "Heart, the seat of feeling and inward perception.",
+      "confidence": "certain",
+      "spoiler": false,
+      "render": "احساس کا مرکز"
+    },
+    {
+      "id": "n16",
+      "anchor": "p8",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "برہنہ",
+      "note": "Uncovered or exposed.",
+      "confidence": "certain",
+      "spoiler": false,
+      "render": "بے لباس"
+    },
+    {
+      "id": "n17",
+      "anchor": "p8",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "فقیر",
+      "note": "A poor person or a spiritual seeker who cultivates independence from wealth.",
+      "confidence": "certain",
+      "spoiler": false,
+      "render": "درویش یا محتاج"
+    },
+    {
+      "id": "n18",
+      "anchor": "p8",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "آتش",
+      "note": "Fire. A repeated image for love that acts upon a person.",
+      "confidence": "certain",
+      "spoiler": false,
+      "render": "آگ"
+    },
+    {
+      "id": "n19",
+      "anchor": "p9",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "سامری",
+      "note": "In Qur’an 20:85–97 the Samiri fashions a calf that makes a sound and draws the people away from Moses. He is a model of deceptive craftsmanship.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n20",
+      "anchor": "p9",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "کلیم",
+      "note": "Kalim, the one spoken to, is a title of Moses. Qur’an 4:164 singles him out as the prophet to whom God spoke directly.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n21",
+      "anchor": "p9",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "سکندری",
+      "note": "Alexander the Great enters Persian literature as Iskandar, conqueror and seeker of wisdom. Legends send him in search of the water of life.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n22",
+      "anchor": "p10",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "نگاہ",
+      "note": "A look or a gaze, also a way of understanding.",
+      "confidence": "certain",
+      "spoiler": false,
+      "render": "نظر"
+    },
+    {
+      "id": "n23",
+      "anchor": "p10",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "سپاہ",
+      "note": "An army or troops.",
+      "confidence": "certain",
+      "spoiler": false,
+      "render": "لشکر"
+    },
+    {
+      "id": "n24",
+      "anchor": "p11",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "قاہری",
+      "note": "The power to subdue or master something.",
+      "confidence": "certain",
+      "spoiler": false,
+      "render": "غلبہ"
+    },
+    {
+      "id": "n25",
+      "anchor": "p11",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "دوام",
+      "note": "Lasting continuity.",
+      "confidence": "certain",
+      "spoiler": false,
+      "render": "ہمیشگی"
+    },
+    {
+      "id": "n26",
+      "anchor": "p11",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "جہان",
+      "note": "The world, the whole realm in which creatures live.",
+      "confidence": "certain",
+      "spoiler": false,
+      "render": "دنیا"
+    }
+  ],
+  "commentary": {}
+}

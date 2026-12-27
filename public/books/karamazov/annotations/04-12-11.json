@@ -1,0 +1,142 @@
+{
+  "chapter": "04-12-11.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "anchor": "p1",
+      "quote": "roubles",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "The main Russian unit of currency, divided into 100 kopecks.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "roubles"
+    },
+    {
+      "id": "n02",
+      "anchor": "p2",
+      "quote": "envelope",
+      "placement": "inline",
+      "type": "context",
+      "note": "The prosecution treats the empty envelope as evidence of theft. The defence asks whether anyone actually saw money inside it.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n03",
+      "anchor": "p7",
+      "quote": "costermonger",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A street seller of fruit, vegetables or other goods.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "costermonger"
+    },
+    {
+      "id": "n04",
+      "anchor": "p7",
+      "quote": "moneychanger",
+      "placement": "inline",
+      "type": "context",
+      "note": "A trader who exchanges currencies or coins. The advocate cites a different robbery to distinguish proof of loss from guesswork.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n05",
+      "anchor": "p7",
+      "quote": "audacity",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Boldness or daring, sometimes bordering on disrespect.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "audacity"
+    },
+    {
+      "id": "n06",
+      "anchor": "p8",
+      "quote": "carousing",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Drink and celebrate noisily.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "carousing"
+    },
+    {
+      "id": "n07",
+      "anchor": "p8",
+      "quote": "preliminary",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Taking place before a main event, such as a trial.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "preliminary"
+    },
+    {
+      "id": "n08",
+      "anchor": "p8",
+      "quote": "crevice",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A narrow opening or crack.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "crevice"
+    },
+    {
+      "id": "n09",
+      "anchor": "p8",
+      "quote": "Udolpho",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "The castle in Ann Radcliffe’s Gothic novel The Mysteries of Udolpho. The defence mocks the prosecution’s story as an implausible tale of hidden treasures and secret chambers.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n10",
+      "anchor": "p13",
+      "quote": "scoundrel",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A thoroughly dishonest or contemptible person.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "scoundrel"
+    },
+    {
+      "id": "n11",
+      "anchor": "p14",
+      "quote": "taverns",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "An establishment serving drink and often meals.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "taverns"
+    },
+    {
+      "id": "n12",
+      "anchor": "p17",
+      "quote": "indignation",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Anger at something perceived as unjust or insulting.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "indignation"
+    }
+  ],
+  "commentary": {
+    "scholarly": [
+      "The advocate questions the existence of a sum of money that has dominated the trial. He separates testimony about the envelope from testimony about its contents.",
+      "The allusion to Udolpho puts the hidden treasure into the world of Gothic fiction. The joke targets an inference that has begun to seem like an observed fact.",
+      "A case from Petersburg supplies a contrast. In that example there was evidence of a specific loss, which made the question of who took the money meaningful.",
+      "Dmitri’s explanation of the concealed half of Katerina’s money needs to account for his gestures as well as his spending. The defence makes the movement of his hand a central detail."
+    ]
+  }
+}

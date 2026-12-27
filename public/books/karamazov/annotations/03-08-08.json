@@ -1,0 +1,373 @@
+{
+  "chapter": "03-08-08.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "anchor": "p3",
+      "quote": "delirious",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Confusion and agitation, often associated with fever or illness.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "delirious"
+    },
+    {
+      "id": "n02",
+      "anchor": "p5",
+      "quote": "peasants",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Rural cultivators. In imperial Russia the term also indicated a distinct legal estate.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "peasants"
+    },
+    {
+      "id": "n03",
+      "anchor": "p5",
+      "quote": "samovars",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A metal urn for heating water for tea, traditionally with a central charcoal burner.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "samovars"
+    },
+    {
+      "id": "n04",
+      "anchor": "p6",
+      "quote": "obsequiously",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Excessively eager to please or obey.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "obsequiously"
+    },
+    {
+      "id": "n05",
+      "anchor": "p6",
+      "quote": "Rhine wine",
+      "placement": "inline",
+      "type": "context",
+      "note": "Wine from the Rhine valley in Germany. Serving it to the peasants is part of Dmitri’s extravagant hospitality.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n06",
+      "anchor": "p6",
+      "quote": "indignant",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Anger at something perceived as unjust or insulting.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "indignant"
+    },
+    {
+      "id": "n07",
+      "anchor": "p19",
+      "quote": "fellows",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Companions or people of similar standing.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "fellows"
+    },
+    {
+      "id": "n08",
+      "anchor": "p22",
+      "quote": "dejected",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Sad or discouraged.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "dejected"
+    },
+    {
+      "id": "n09",
+      "anchor": "p24",
+      "quote": "unseemly",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Improper or indecent.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "unseemly"
+    },
+    {
+      "id": "n10",
+      "anchor": "p25",
+      "quote": "sententiously",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Expressing judgments in a pompous, moralizing way.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "sententiously"
+    },
+    {
+      "id": "n11",
+      "anchor": "p25",
+      "quote": "ecstatic",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Overwhelming joy or a state of spiritual exaltation.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "ecstatic"
+    },
+    {
+      "id": "n12",
+      "anchor": "p27",
+      "quote": "peasant",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Rural cultivators. In imperial Russia the term also indicated a distinct legal estate.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "peasant"
+    },
+    {
+      "id": "n13",
+      "anchor": "p44",
+      "quote": "affront",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "An insult to someone’s dignity.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "affront"
+    },
+    {
+      "id": "n14",
+      "anchor": "p51",
+      "quote": "naïve",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Innocence or a lack of worldly experience.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "naïve"
+    },
+    {
+      "id": "n15",
+      "anchor": "p65",
+      "quote": "pistols",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Small handheld firearms, also used for formal duels.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "pistols"
+    },
+    {
+      "id": "n16",
+      "anchor": "p69",
+      "quote": "disconcerted",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Thrown off balance or embarrassed.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "disconcerted"
+    },
+    {
+      "id": "n17",
+      "anchor": "p79",
+      "quote": "rapture",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Intense delight or spiritual joy.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "rapture"
+    },
+    {
+      "id": "n18",
+      "anchor": "p80",
+      "quote": "vile",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Extremely unpleasant or morally repulsive.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "vile"
+    },
+    {
+      "id": "n19",
+      "anchor": "p84",
+      "quote": "sober",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Free from drink, or serious and restrained.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "sober"
+    },
+    {
+      "id": "n20",
+      "anchor": "p88",
+      "quote": "cambric",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A fine, closely woven cotton or linen cloth.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "cambric"
+    },
+    {
+      "id": "n21",
+      "anchor": "p95",
+      "quote": "scoundrel",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A thoroughly dishonest or contemptible person.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "scoundrel"
+    },
+    {
+      "id": "n22",
+      "anchor": "p107",
+      "quote": "abominable",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Hateful or disgusting.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "abominable"
+    },
+    {
+      "id": "n23",
+      "anchor": "p122",
+      "quote": "peremptorily",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Insisting on immediate obedience.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "peremptorily"
+    },
+    {
+      "id": "n24",
+      "anchor": "p123",
+      "quote": "overcoat",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A heavy outer coat worn for warmth.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "overcoat"
+    },
+    {
+      "id": "n25",
+      "anchor": "p123",
+      "quote": "cockade",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A badge of ribbon or cloth worn on a hat.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "cockade"
+    },
+    {
+      "id": "n26",
+      "anchor": "p123",
+      "quote": "deputy prosecutor",
+      "placement": "inline",
+      "type": "context",
+      "note": "An official acting for the state in a criminal case. The investigating magistrate conducts the formal inquiry.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n27",
+      "anchor": "p123",
+      "quote": "chronometer",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A particularly accurate timepiece, here an expensive watch.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "chronometer"
+    },
+    {
+      "id": "n28",
+      "anchor": "p123",
+      "quote": "roubles",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "The main Russian unit of currency, divided into 100 kopecks.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "roubles"
+    },
+    {
+      "id": "n29",
+      "anchor": "p123",
+      "quote": "jurisprudence",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "The study or theory of law.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "jurisprudence"
+    },
+    {
+      "id": "n30",
+      "anchor": "p130",
+      "quote": "parricide",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "The killing of a parent, especially a father.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "parricide"
+    },
+    {
+      "id": "n31",
+      "anchor": "p131",
+      "quote": "quivering",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Trembling with small rapid movements.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "quivering"
+    },
+    {
+      "id": "n32",
+      "anchor": "p133",
+      "quote": "delirium",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Confusion and agitation, often associated with fever or illness.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "delirium"
+    },
+    {
+      "id": "n33",
+      "anchor": "p136",
+      "quote": "Ex-Lieutenant",
+      "placement": "inline",
+      "type": "context",
+      "note": "Dmitri’s former rank. The official uses it to identify the man he is about to arrest.",
+      "confidence": "certain",
+      "spoiler": false
+    }
+  ],
+  "commentary": {
+    "scholarly": [
+      "The festivities spread beyond the private room. The village performers and spectators become witnesses to very different versions of Dmitri’s mood.",
+      "The gifts of cigars and Rhine wine involve goods whose price and origin signal luxury. The extravagance is visible even to people who know little about the visitor.",
+      "The songs draw on recent popular entertainment. Dmitri hears the quality of the verses differently as his hopes change.",
+      "The announcement of arrest brings the ceremonial language of official rank back into the room. The man addressed as a former lieutenant must now answer as a suspect."
+    ]
+  }
+}

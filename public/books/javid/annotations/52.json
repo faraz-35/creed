@@ -1,0 +1,331 @@
+{
+  "chapter": "52.json",
+  "annotations": [
+    {
+      "id": "n1",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "context",
+      "quote": "حرف رومی در دلم سوزی فکند",
+      "note": "Ali Hamadani was a fourteenth-century Sufi teacher associated with Kashmir. Ghani Kashmiri was a seventeenth-century Persian poet from Srinagar. The garden brings them together across centuries.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n2",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "ارجمند",
+      "note": "Worthy of esteem, precious.",
+      "confidence": "certain",
+      "spoiler": false,
+      "render": "قابل قدر"
+    },
+    {
+      "id": "n3",
+      "anchor": "p2",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "بہشت",
+      "note": "Paradise, imagined as a garden.",
+      "confidence": "certain",
+      "spoiler": false,
+      "render": "جنت"
+    },
+    {
+      "id": "n4",
+      "anchor": "p3",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "کوثر",
+      "note": "Al-Kawthar means abundance in Qur’an 108:1. Tradition also identifies it with a river or fountain in Paradise.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n5",
+      "anchor": "p3",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "دردمند",
+      "note": "A person acquainted with pain, especially the pain of others.",
+      "confidence": "certain",
+      "spoiler": false,
+      "render": "دوسروں کا درد رکھنے والا"
+    },
+    {
+      "id": "n6",
+      "anchor": "p3",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "گلشن",
+      "note": "A flower garden.",
+      "confidence": "certain",
+      "spoiler": false,
+      "render": "پھولوں کا باغ"
+    },
+    {
+      "id": "n7",
+      "anchor": "p4",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "گمان",
+      "note": "Supposition, conjecture or suspicion.",
+      "confidence": "certain",
+      "spoiler": false,
+      "render": "اندازہ"
+    },
+    {
+      "id": "n8",
+      "anchor": "p4",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "خویش",
+      "note": "One’s own, or oneself.",
+      "confidence": "certain",
+      "spoiler": false,
+      "render": "اپنا"
+    },
+    {
+      "id": "n9",
+      "anchor": "p5",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "رومی",
+      "note": "Rumi lived in Konya in Anatolia, a region Persian speakers called Rum after the Eastern Roman Empire. The geographical name became the poet’s epithet.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n10",
+      "anchor": "p5",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "آنچہ",
+      "note": "That which, whatever.",
+      "confidence": "certain",
+      "spoiler": false,
+      "render": "جو کچھ"
+    },
+    {
+      "id": "n11",
+      "anchor": "p5",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "دل",
+      "note": "Heart, the seat of feeling and inward perception.",
+      "confidence": "certain",
+      "spoiler": false,
+      "render": "احساس کا مرکز"
+    },
+    {
+      "id": "n12",
+      "anchor": "p6",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "طاہر غنی",
+      "note": "Ghani means rich or self-sufficient. Repeating the poet’s name makes the apparent contradiction between poverty and riches audible in Persian.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n13",
+      "anchor": "p6",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "ظاہر",
+      "note": "The visible exterior.",
+      "confidence": "certain",
+      "spoiler": false,
+      "render": "باہر کا پہلو"
+    },
+    {
+      "id": "n14",
+      "anchor": "p6",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "باطن",
+      "note": "The hidden inward aspect.",
+      "confidence": "certain",
+      "spoiler": false,
+      "render": "اندر کا پہلو"
+    },
+    {
+      "id": "n15",
+      "anchor": "p7",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "مدام",
+      "note": "Continually, without pause.",
+      "confidence": "certain",
+      "spoiler": false,
+      "render": "ہمیشہ"
+    },
+    {
+      "id": "n16",
+      "anchor": "p7",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "مقام",
+      "note": "A place or rank, also a stage on a spiritual journey.",
+      "confidence": "certain",
+      "spoiler": false,
+      "render": "جگہ یا مرتبہ"
+    },
+    {
+      "id": "n17",
+      "anchor": "p7",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "نغمہ",
+      "note": "A melody or song.",
+      "confidence": "certain",
+      "spoiler": false,
+      "render": "گیت"
+    },
+    {
+      "id": "n18",
+      "anchor": "p8",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "تقدیر",
+      "note": "Destiny or the measure allotted to a being. The poem asks what room it leaves for initiative.",
+      "confidence": "certain",
+      "spoiler": false,
+      "render": "مقدر یا مقررہ اندازہ"
+    },
+    {
+      "id": "n19",
+      "anchor": "p8",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "دست",
+      "note": "Hand, also the power to act.",
+      "confidence": "certain",
+      "spoiler": false,
+      "render": "ہاتھ"
+    },
+    {
+      "id": "n20",
+      "anchor": "p9",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "غزالی",
+      "note": "Abu Hamid al-Ghazali, the Persian theologian whose account of his own crisis of certainty leads to the practice of Sufism.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n21",
+      "anchor": "p9",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "ذکر",
+      "note": "Remembrance, especially the repeated invocation of God.",
+      "confidence": "certain",
+      "spoiler": false,
+      "render": "یاد"
+    },
+    {
+      "id": "n22",
+      "anchor": "p9",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "فکر",
+      "note": "Reflection, thought or an idea.",
+      "confidence": "certain",
+      "spoiler": false,
+      "render": "سوچ"
+    },
+    {
+      "id": "n23",
+      "anchor": "p10",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "درویش",
+      "note": "A seeker who has renounced attachment to possessions.",
+      "confidence": "certain",
+      "spoiler": false,
+      "render": "دنیا سے بے نیاز شخص"
+    },
+    {
+      "id": "n24",
+      "anchor": "p10",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "مرشد",
+      "note": "A spiritual teacher or guide.",
+      "confidence": "certain",
+      "spoiler": false,
+      "render": "رہنما"
+    },
+    {
+      "id": "n25",
+      "anchor": "p11",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "آستین",
+      "note": "A sleeve, often a place in which a hand or object is hidden.",
+      "confidence": "certain",
+      "spoiler": false,
+      "render": "کپڑے کی بانہہ"
+    },
+    {
+      "id": "n26",
+      "anchor": "p11",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "تہذیب",
+      "note": "Culture, civilisation or cultivated conduct.",
+      "confidence": "certain",
+      "spoiler": false,
+      "render": "تمدن"
+    },
+    {
+      "id": "n27",
+      "anchor": "p11",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "دریا",
+      "note": "A sea or great river.",
+      "confidence": "certain",
+      "spoiler": false,
+      "render": "سمندر یا ندی"
+    },
+    {
+      "id": "n28",
+      "anchor": "p12",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "غریب",
+      "note": "A stranger far from home, sometimes someone in need.",
+      "confidence": "certain",
+      "spoiler": false,
+      "render": "پردیسی، محتاج"
+    },
+    {
+      "id": "n29",
+      "anchor": "p13",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "نگاہ",
+      "note": "A look or a gaze, also a way of understanding.",
+      "confidence": "certain",
+      "spoiler": false,
+      "render": "نظر"
+    },
+    {
+      "id": "n30",
+      "anchor": "p13",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "خیز",
+      "note": "Rise or get up.",
+      "confidence": "certain",
+      "spoiler": false,
+      "render": "اٹھ"
+    }
+  ],
+  "commentary": {}
+}

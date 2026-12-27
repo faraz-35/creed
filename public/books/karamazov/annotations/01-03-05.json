@@ -1,0 +1,219 @@
+{
+  "chapter": "01-03-05.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "anchor": "p5",
+      "quote": "betrothed",
+      "placement": "inline",
+      "type": "context",
+      "note": "Formally engaged to be married.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n02",
+      "anchor": "p6",
+      "quote": "banknote",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A piece of paper currency.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "banknote"
+    },
+    {
+      "id": "n03",
+      "anchor": "p6",
+      "quote": "roubles",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "The main Russian unit of currency, divided into 100 kopecks.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "roubles"
+    },
+    {
+      "id": "n04",
+      "anchor": "p8",
+      "quote": "Arabian fairy-tale",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "The sudden reversal of fortune recalls the surprise inheritances and miraculous rescues of the Arabian Nights.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n05",
+      "anchor": "p9",
+      "quote": "chattel",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "An item of personal property.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "chattel"
+    },
+    {
+      "id": "n06",
+      "anchor": "p9",
+      "quote": "dowry",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Property or money a bride brings to a marriage.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "dowry"
+    },
+    {
+      "id": "n07",
+      "anchor": "p14",
+      "quote": "ikons",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A sacred image used in Orthodox prayer, often painted on wood.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "ikons"
+    },
+    {
+      "id": "n08",
+      "anchor": "p25",
+      "quote": "mournfully",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Full of sorrow.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "mournfully"
+    },
+    {
+      "id": "n09",
+      "anchor": "p26",
+      "quote": "versts",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A Russian unit of distance, about 1.07 kilometres or two thirds of a mile.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "versts"
+    },
+    {
+      "id": "n10",
+      "anchor": "p26",
+      "quote": "peasants",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Rural cultivators. In imperial Russia the term also indicated a distinct legal estate.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "peasants"
+    },
+    {
+      "id": "n11",
+      "anchor": "p29",
+      "quote": "delirium",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Confusion and agitation, often associated with fever or illness.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "delirium"
+    },
+    {
+      "id": "n12",
+      "anchor": "p33",
+      "quote": "samovar",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A metal urn for heating water for tea, traditionally with a central charcoal burner.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "samovar"
+    },
+    {
+      "id": "n13",
+      "anchor": "p45",
+      "quote": "atone",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Make amends for a wrong.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "atone"
+    },
+    {
+      "id": "n14",
+      "anchor": "p47",
+      "quote": "valet",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A personal male servant who attends to clothing and daily needs.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "valet"
+    },
+    {
+      "id": "n15",
+      "anchor": "p49",
+      "quote": "watchman",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A guard who keeps watch, often at night.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "watchman"
+    },
+    {
+      "id": "n16",
+      "anchor": "p53",
+      "quote": "copse",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A small group of trees.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "copse"
+    },
+    {
+      "id": "n17",
+      "anchor": "p56",
+      "quote": "frenzied",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A state of uncontrollable excitement.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "frenzied"
+    },
+    {
+      "id": "n18",
+      "anchor": "p59",
+      "quote": "Providence",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Divine care or guidance of events.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "Providence"
+    },
+    {
+      "id": "n19",
+      "anchor": "p61",
+      "quote": "with the money or without the money",
+      "placement": "inline",
+      "type": "context",
+      "note": "Dmitri is distinguishing the price of a transaction from the shame attached to it. The phrase refers back to the encounter with Katerina in his room.",
+      "confidence": "certain",
+      "spoiler": false
+    }
+  ],
+  "commentary": {
+    "scholarly": [
+      "The inheritance in Moscow reverses the family’s fortunes with the speed of an Arabian tale. It arrives too late to undo the earlier encounter.",
+      "An offer of marriage can appear to the public as an act of gratitude. Dmitri suspects that Katerina has chosen a way of proving her own virtue.",
+      "The verses interrupt the confession where plain explanation fails. Dmitri recalls the language of mutual affection while questioning the motives behind it.",
+      "The money Katerina entrusts to him for her sister gives his sense of dishonour a precise amount. His spending at Mokroe will follow him into court."
+    ]
+  }
+}

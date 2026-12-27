@@ -1,0 +1,515 @@
+{
+  "book": {
+    "id": "javid",
+    "title": "Javid Nama",
+    "author": "Muhammad Iqbal",
+    "translator": "Persian · Urdu · English",
+    "source": "Iqbal Academy Pakistan · Iqbal Demystified · Ganjoor",
+    "edition_label": "Persian · Urdu · English",
+    "pipeline": {
+      "strict_anchors": true,
+      "commentary_optional": true
+    }
+  },
+  "parts": [
+    {
+      "n": 1,
+      "roman": "",
+      "books": [
+        {
+          "roman": "",
+          "title": "The Preludes",
+          "chapters": [
+            {
+              "file": "01.json",
+              "order": 1,
+              "n": 1,
+              "roman": "",
+              "title": "Prayer"
+            },
+            {
+              "file": "02.json",
+              "order": 2,
+              "n": 2,
+              "roman": "",
+              "title": "Heaven Rebukes Earth"
+            },
+            {
+              "file": "03.json",
+              "order": 3,
+              "n": 3,
+              "roman": "",
+              "title": "Song of the Angels"
+            },
+            {
+              "file": "04.json",
+              "order": 4,
+              "n": 4,
+              "roman": "",
+              "title": "Rumi and the Mystery of the Ascent"
+            },
+            {
+              "file": "05.json",
+              "order": 5,
+              "n": 5,
+              "roman": "",
+              "title": "Zarvan, Spirit of Time and Space"
+            },
+            {
+              "file": "06.json",
+              "order": 6,
+              "n": 6,
+              "roman": "",
+              "title": "Chant of the Stars"
+            }
+          ]
+        },
+        {
+          "roman": "",
+          "title": "Moon",
+          "chapters": [
+            {
+              "file": "07.json",
+              "order": 7,
+              "n": 1,
+              "roman": "",
+              "title": "Arrival on the Moon"
+            },
+            {
+              "file": "08.json",
+              "order": 8,
+              "n": 2,
+              "roman": "",
+              "title": "Jahan-Dost, the Indian Ascetic"
+            },
+            {
+              "file": "09.json",
+              "order": 9,
+              "n": 3,
+              "roman": "",
+              "title": "Nine Sayings of the Sage"
+            },
+            {
+              "file": "10.json",
+              "order": 10,
+              "n": 4,
+              "roman": "",
+              "title": "The Appearance of Sarosh"
+            },
+            {
+              "file": "11.json",
+              "order": 11,
+              "n": 5,
+              "roman": "",
+              "title": "Song of Sarosh"
+            },
+            {
+              "file": "12.json",
+              "order": 12,
+              "n": 6,
+              "roman": "",
+              "title": "The Valley of Yarghamid"
+            },
+            {
+              "file": "13.json",
+              "order": 13,
+              "n": 7,
+              "roman": "",
+              "title": "Gautama and the Penitent"
+            },
+            {
+              "file": "14.json",
+              "order": 14,
+              "n": 8,
+              "roman": "",
+              "title": "Zoroaster and Ahriman"
+            },
+            {
+              "file": "15.json",
+              "order": 15,
+              "n": 9,
+              "roman": "",
+              "title": "Christ in Tolstoy’s Vision"
+            },
+            {
+              "file": "16.json",
+              "order": 16,
+              "n": 10,
+              "roman": "",
+              "title": "Muhammad in the Lament of Abu Jahl"
+            }
+          ]
+        },
+        {
+          "roman": "",
+          "title": "Mercury",
+          "chapters": [
+            {
+              "file": "17.json",
+              "order": 17,
+              "n": 1,
+              "roman": "",
+              "title": "Afghani and Said Halim Pasha"
+            },
+            {
+              "file": "18.json",
+              "order": 18,
+              "n": 2,
+              "roman": "",
+              "title": "Religion and Country"
+            },
+            {
+              "file": "19.json",
+              "order": 19,
+              "n": 3,
+              "roman": "",
+              "title": "Communism and Capitalism"
+            },
+            {
+              "file": "20.json",
+              "order": 20,
+              "n": 4,
+              "roman": "",
+              "title": "East and West"
+            },
+            {
+              "file": "21.json",
+              "order": 21,
+              "n": 5,
+              "roman": "",
+              "title": "Man as God’s Deputy"
+            },
+            {
+              "file": "22.json",
+              "order": 22,
+              "n": 6,
+              "roman": "",
+              "title": "Divine Government"
+            },
+            {
+              "file": "23.json",
+              "order": 23,
+              "n": 7,
+              "roman": "",
+              "title": "The Earth Is the Lord’s"
+            },
+            {
+              "file": "24.json",
+              "order": 24,
+              "n": 8,
+              "roman": "",
+              "title": "Wisdom Is a Great Good"
+            },
+            {
+              "file": "25.json",
+              "order": 25,
+              "n": 9,
+              "roman": "",
+              "title": "Afghani’s Message to Russia"
+            },
+            {
+              "file": "26.json",
+              "order": 26,
+              "n": 10,
+              "roman": "",
+              "title": "Song of Zinda-Rud"
+            }
+          ]
+        },
+        {
+          "roman": "",
+          "title": "Venus",
+          "chapters": [
+            {
+              "file": "27.json",
+              "order": 27,
+              "n": 1,
+              "roman": "",
+              "title": "The Sphere of Venus"
+            },
+            {
+              "file": "28.json",
+              "order": 28,
+              "n": 2,
+              "roman": "",
+              "title": "Assembly of the Ancient Gods"
+            },
+            {
+              "file": "29.json",
+              "order": 29,
+              "n": 3,
+              "roman": "",
+              "title": "Song of Baal"
+            },
+            {
+              "file": "30.json",
+              "order": 30,
+              "n": 4,
+              "roman": "",
+              "title": "Pharaoh and Kitchener"
+            },
+            {
+              "file": "31.json",
+              "order": 31,
+              "n": 5,
+              "roman": "",
+              "title": "The Sudanese Dervish"
+            }
+          ]
+        },
+        {
+          "roman": "",
+          "title": "Mars",
+          "chapters": [
+            {
+              "file": "32.json",
+              "order": 32,
+              "n": 1,
+              "roman": "",
+              "title": "The Martians"
+            },
+            {
+              "file": "33.json",
+              "order": 33,
+              "n": 2,
+              "roman": "",
+              "title": "The Astronomer"
+            },
+            {
+              "file": "34.json",
+              "order": 34,
+              "n": 3,
+              "roman": "",
+              "title": "The City of Marghadin"
+            },
+            {
+              "file": "35.json",
+              "order": 35,
+              "n": 4,
+              "roman": "",
+              "title": "The Claimant to Prophecy"
+            },
+            {
+              "file": "36.json",
+              "order": 36,
+              "n": 5,
+              "roman": "",
+              "title": "The Prophetess Speaks"
+            }
+          ]
+        },
+        {
+          "roman": "",
+          "title": "Jupiter",
+          "chapters": [
+            {
+              "file": "37.json",
+              "order": 37,
+              "n": 1,
+              "roman": "",
+              "title": "Hallaj, Ghalib and Tahira"
+            },
+            {
+              "file": "38.json",
+              "order": 38,
+              "n": 2,
+              "roman": "",
+              "title": "Song of Hallaj"
+            },
+            {
+              "file": "39.json",
+              "order": 39,
+              "n": 3,
+              "roman": "",
+              "title": "Song of Ghalib"
+            },
+            {
+              "file": "40.json",
+              "order": 40,
+              "n": 4,
+              "roman": "",
+              "title": "Song of Tahira"
+            },
+            {
+              "file": "41.json",
+              "order": 41,
+              "n": 5,
+              "roman": "",
+              "title": "Questions for the Three Spirits"
+            },
+            {
+              "file": "42.json",
+              "order": 42,
+              "n": 6,
+              "roman": "",
+              "title": "Iblis Appears"
+            },
+            {
+              "file": "43.json",
+              "order": 43,
+              "n": 7,
+              "roman": "",
+              "title": "Satan’s Lament"
+            }
+          ]
+        },
+        {
+          "roman": "",
+          "title": "Saturn",
+          "chapters": [
+            {
+              "file": "44.json",
+              "order": 44,
+              "n": 1,
+              "roman": "",
+              "title": "The Spirits Refused by Hell"
+            },
+            {
+              "file": "45.json",
+              "order": 45,
+              "n": 2,
+              "roman": "",
+              "title": "The Sea of Blood"
+            },
+            {
+              "file": "46.json",
+              "order": 46,
+              "n": 3,
+              "roman": "",
+              "title": "The Spirit of India Appears"
+            },
+            {
+              "file": "47.json",
+              "order": 47,
+              "n": 4,
+              "roman": "",
+              "title": "India’s Lament"
+            },
+            {
+              "file": "48.json",
+              "order": 48,
+              "n": 5,
+              "roman": "",
+              "title": "The Boatman’s Lament"
+            }
+          ]
+        },
+        {
+          "roman": "",
+          "title": "Beyond the Spheres",
+          "chapters": [
+            {
+              "file": "49.json",
+              "order": 49,
+              "n": 1,
+              "roman": "",
+              "title": "The Station of Nietzsche"
+            }
+          ]
+        },
+        {
+          "roman": "",
+          "title": "Paradise",
+          "chapters": [
+            {
+              "file": "50.json",
+              "order": 50,
+              "n": 1,
+              "roman": "",
+              "title": "Entering the Garden"
+            },
+            {
+              "file": "51.json",
+              "order": 51,
+              "n": 2,
+              "roman": "",
+              "title": "The Palace of Sharaf al-Nisa"
+            },
+            {
+              "file": "52.json",
+              "order": 52,
+              "n": 3,
+              "roman": "",
+              "title": "Hamadani and Ghani of Kashmir"
+            },
+            {
+              "file": "53.json",
+              "order": 53,
+              "n": 4,
+              "roman": "",
+              "title": "In the Presence of Shah Hamadan"
+            },
+            {
+              "file": "54.json",
+              "order": 54,
+              "n": 5,
+              "roman": "",
+              "title": "The Poet Bhartrihari"
+            },
+            {
+              "file": "55.json",
+              "order": 55,
+              "n": 6,
+              "roman": "",
+              "title": "The Palace of the Eastern Kings"
+            },
+            {
+              "file": "56.json",
+              "order": 56,
+              "n": 7,
+              "roman": "",
+              "title": "Nasir Khusrau and the Kings"
+            },
+            {
+              "file": "57.json",
+              "order": 57,
+              "n": 8,
+              "roman": "",
+              "title": "Tipu Sultan’s Message to the Cauvery"
+            },
+            {
+              "file": "58.json",
+              "order": 58,
+              "n": 9,
+              "roman": "",
+              "title": "Farewell to the Garden"
+            },
+            {
+              "file": "59.json",
+              "order": 59,
+              "n": 10,
+              "roman": "",
+              "title": "Ghazal of Zinda-Rud"
+            }
+          ]
+        },
+        {
+          "roman": "",
+          "title": "The Divine Presence",
+          "chapters": [
+            {
+              "file": "60.json",
+              "order": 60,
+              "n": 1,
+              "roman": "",
+              "title": "The Divine Presence"
+            }
+          ]
+        },
+        {
+          "roman": "",
+          "title": "Epilogue",
+          "chapters": [
+            {
+              "file": "61.json",
+              "order": 61,
+              "n": 1,
+              "roman": "",
+              "title": "Address to Javid"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

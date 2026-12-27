@@ -1,0 +1,252 @@
+{
+  "chapter": "04-12-14.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "anchor": "p3",
+      "quote": "Byronic hero",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "A proud, alienated and often defiant figure associated with Lord Byron’s poetry. The speaker mocks the idea that Smerdyakov has become a romantic avenger.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n02",
+      "anchor": "p4",
+      "quote": "admonished",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A warning or careful rebuke.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "admonished"
+    },
+    {
+      "id": "n03",
+      "anchor": "p4",
+      "quote": "tribune",
+      "placement": "inline",
+      "type": "context",
+      "note": "A speaker’s platform, or the public forum from which someone addresses an audience.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n04",
+      "anchor": "p4",
+      "quote": "parricide",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "The killing of a parent, especially a father.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "parricide"
+    },
+    {
+      "id": "n05",
+      "anchor": "p4",
+      "quote": "frivolous",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Lacking seriousness or treating something important lightly.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "frivolous"
+    },
+    {
+      "id": "n06",
+      "anchor": "p4",
+      "quote": "justification",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A reason offered to show that something is right.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "justification"
+    },
+    {
+      "id": "n07",
+      "anchor": "p4",
+      "quote": "acquittal",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A verdict of not guilty.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "acquittal"
+    },
+    {
+      "id": "n08",
+      "anchor": "p4",
+      "quote": "mysticism",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "The pursuit of direct spiritual experience or union with the divine.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "mysticism"
+    },
+    {
+      "id": "n09",
+      "anchor": "p5",
+      "quote": "indignation",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Anger at something perceived as unjust or insulting.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "indignation"
+    },
+    {
+      "id": "n10",
+      "anchor": "p5",
+      "quote": "Jupiter, you are angry, therefore you are wrong",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "A proverbial retort addressed to the Roman king of the gods. It treats anger as a sign that someone’s argument has failed.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n11",
+      "anchor": "p5",
+      "quote": "insinuation",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Hint at something indirectly, often an accusation.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "insinuation"
+    },
+    {
+      "id": "n12",
+      "anchor": "p5",
+      "quote": "approbation",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Approval or praise.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "approbation"
+    },
+    {
+      "id": "n13",
+      "anchor": "p10",
+      "quote": "adjourned",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Suspended proceedings until a later time.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "adjourned"
+    },
+    {
+      "id": "n14",
+      "anchor": "p10",
+      "quote": "dejected",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Sad or discouraged.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "dejected"
+    },
+    {
+      "id": "n15",
+      "anchor": "p10",
+      "quote": "acquitted",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A verdict of not guilty.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "acquitted"
+    },
+    {
+      "id": "n16",
+      "anchor": "p10",
+      "quote": "fawning",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Excessively flattering in order to win favour.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "fawning"
+    },
+    {
+      "id": "n17",
+      "anchor": "p12",
+      "quote": "peasants",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Rural cultivators. In imperial Russia the term also indicated a distinct legal estate.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "peasants"
+    },
+    {
+      "id": "n18",
+      "anchor": "p22",
+      "quote": "frenzy",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A state of uncontrollable excitement.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "frenzy"
+    },
+    {
+      "id": "n19",
+      "anchor": "p22",
+      "quote": "pestle",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A heavy instrument used to crush substances in a mortar.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "pestle"
+    },
+    {
+      "id": "n20",
+      "anchor": "p22",
+      "quote": "valet",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A personal male servant who attends to clothing and daily needs.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "valet"
+    },
+    {
+      "id": "n21",
+      "anchor": "p45",
+      "quote": "profound",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Deep or intense.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "profound"
+    },
+    {
+      "id": "n22",
+      "anchor": "p47",
+      "quote": "extenuating",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Making an offence seem less blameworthy.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "extenuating"
+    }
+  ],
+  "commentary": {
+    "scholarly": [
+      "The audience applauds the advocate’s moral appeal. The prosecutor’s reply interprets the same speech as an attack on the foundations of civil life.",
+      "The comparison with a Byronic hero exposes a dispute about literary plausibility. Both lawyers accuse the other of constructing a romance.",
+      "The jury’s deliberations are inaccessible to the spectators. The narrator records the rumours and confident predictions that fill this gap.",
+      "The repeated answers of guilty give the proceedings a blunt ending. The peasants’ role is remembered through the disappointed judgment of people outside the jury room."
+    ]
+  }
+}

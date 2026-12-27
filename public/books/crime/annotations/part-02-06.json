@@ -1,0 +1,491 @@
+{
+  "chapter": "part-02-06.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "anchor": "p1",
+      "quote": "delirium",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Confusion and agitation, often associated with fever or illness.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "delirium"
+    },
+    {
+      "id": "n02",
+      "anchor": "p1",
+      "quote": "roubles",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "The main Russian unit of currency, divided into 100 kopecks.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "roubles"
+    },
+    {
+      "id": "n03",
+      "anchor": "p1",
+      "quote": "samovar",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A metal urn for heating water for tea, traditionally with a central charcoal burner.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "samovar"
+    },
+    {
+      "id": "n04",
+      "anchor": "p3",
+      "quote": "the Hay Market",
+      "placement": "inline",
+      "type": "context",
+      "note": "The same district where Raskolnikov overheard Lizaveta’s arrangements. His return brings him close to the beginning of the crime.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n05",
+      "anchor": "p3",
+      "quote": "barrel organ",
+      "placement": "inline",
+      "type": "context",
+      "note": "A portable mechanical instrument played by turning a handle. Street singers accompanied the music in exchange for coins.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n06",
+      "anchor": "p3",
+      "quote": "crinoline",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A stiff or hooped underskirt that gives a dress a broad, bell-like shape.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "crinoline"
+    },
+    {
+      "id": "n07",
+      "anchor": "p3",
+      "quote": "copeck",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "One hundredth of a rouble. A small-denomination Russian coin.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "copeck"
+    },
+    {
+      "id": "n08",
+      "anchor": "p9",
+      "quote": "superciliously",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Behaving as if others are beneath one’s notice.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "superciliously"
+    },
+    {
+      "id": "n09",
+      "anchor": "p15",
+      "quote": "tavern",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "An establishment serving drink and often meals.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "tavern"
+    },
+    {
+      "id": "n10",
+      "anchor": "p16",
+      "quote": "billiard-room",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A room containing a billiard table, often attached to a tavern.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "billiard-room"
+    },
+    {
+      "id": "n11",
+      "anchor": "p17",
+      "quote": "peasants",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Rural cultivators. In imperial Russia the term also indicated a distinct legal estate.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "peasants"
+    },
+    {
+      "id": "n12",
+      "anchor": "p17",
+      "quote": "unaccountable",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Difficult to explain.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "unaccountable"
+    },
+    {
+      "id": "n13",
+      "anchor": "p17",
+      "quote": "inclination",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A tendency or desire.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "inclination"
+    },
+    {
+      "id": "n14",
+      "anchor": "p20",
+      "quote": "uproar",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Loud confusion or public outrage.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "uproar"
+    },
+    {
+      "id": "n15",
+      "anchor": "p29",
+      "quote": "peasant",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Rural cultivators. In imperial Russia the term also indicated a distinct legal estate.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "peasant"
+    },
+    {
+      "id": "n16",
+      "anchor": "p36",
+      "quote": "copecks",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "One hundredth of a rouble. A small-denomination Russian coin.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "copecks"
+    },
+    {
+      "id": "n17",
+      "anchor": "p42",
+      "quote": "pock-marked",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Scarred with small pits, especially after smallpox.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "pock-marked"
+    },
+    {
+      "id": "n18",
+      "anchor": "p42",
+      "quote": "wench",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "An older term for a girl or young woman, often contemptuous in this setting.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "wench"
+    },
+    {
+      "id": "n19",
+      "anchor": "p42",
+      "quote": "tempest",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A violent storm.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "tempest"
+    },
+    {
+      "id": "n20",
+      "anchor": "p42",
+      "quote": "vile",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Extremely unpleasant or morally repulsive.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "vile"
+    },
+    {
+      "id": "n21",
+      "anchor": "p43",
+      "quote": "Palais de Cristal",
+      "placement": "inline",
+      "type": "translation",
+      "note": "French for “Crystal Palace.” The restaurant borrows the name of the glass-and-iron exhibition building in London.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n22",
+      "anchor": "p48",
+      "quote": "waistcoat",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A sleeveless garment worn over a shirt and under a coat.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "waistcoat"
+    },
+    {
+      "id": "n23",
+      "anchor": "p70",
+      "quote": "delirious",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Confusion and agitation, often associated with fever or illness.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "delirious"
+    },
+    {
+      "id": "n24",
+      "anchor": "p78",
+      "quote": "perplexed",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Confusion or uncertainty.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "perplexed"
+    },
+    {
+      "id": "n25",
+      "anchor": "p85",
+      "quote": "melancholy",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A mood of deep sadness or reflection.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "melancholy"
+    },
+    {
+      "id": "n26",
+      "anchor": "p88",
+      "quote": "Moscow News",
+      "placement": "inline",
+      "type": "context",
+      "note": "A long-established Russian newspaper, Moskovskie vedomosti. Zametov invokes a news report of a gang of counterfeiters.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n27",
+      "anchor": "p88",
+      "quote": "false coiners",
+      "placement": "inline",
+      "type": "context",
+      "note": "People who manufacture counterfeit money. The newspaper case gives Raskolnikov an excuse for discussing how a crime might be concealed.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n28",
+      "anchor": "p99",
+      "quote": "maliciously",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "With the intention of causing harm.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "maliciously"
+    },
+    {
+      "id": "n29",
+      "anchor": "p105",
+      "quote": "earnestness",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Seriousness and sincerity.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "earnestness"
+    },
+    {
+      "id": "n30",
+      "anchor": "p108",
+      "quote": "shuddered",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Tremble suddenly from fear, disgust or cold.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "shuddered"
+    },
+    {
+      "id": "n31",
+      "anchor": "p109",
+      "quote": "quivering",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Trembling with small rapid movements.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "quivering"
+    },
+    {
+      "id": "n32",
+      "anchor": "p119",
+      "quote": "Assez causé!",
+      "placement": "inline",
+      "type": "translation",
+      "note": "French for “Enough talking!”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n33",
+      "anchor": "p120",
+      "quote": "insufferable",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Intolerable or extremely irritating.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "insufferable"
+    },
+    {
+      "id": "n34",
+      "anchor": "p120",
+      "quote": "rapture",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Intense delight or spiritual joy.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "rapture"
+    },
+    {
+      "id": "n35",
+      "anchor": "p124",
+      "quote": "garret",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A room just beneath a roof, often small and inexpensive.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "garret"
+    },
+    {
+      "id": "n36",
+      "anchor": "p129",
+      "quote": "benevolence",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "The practice of doing good or the wish to help others.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "benevolence"
+    },
+    {
+      "id": "n37",
+      "anchor": "p130",
+      "quote": "gloating",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Take obvious pleasure in someone else’s misfortune or one’s own success.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "gloating"
+    },
+    {
+      "id": "n38",
+      "anchor": "p130",
+      "quote": "frenzy",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A state of uncontrollable excitement.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "frenzy"
+    },
+    {
+      "id": "n39",
+      "anchor": "p144",
+      "quote": "Confound",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Confuse or bewilder, or express intense annoyance.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "Confound"
+    },
+    {
+      "id": "n40",
+      "anchor": "p152",
+      "quote": "apathy",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Showing little feeling or interest.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "apathy"
+    },
+    {
+      "id": "n41",
+      "anchor": "p155",
+      "quote": "fellows",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Companions or people of similar standing.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "fellows"
+    },
+    {
+      "id": "n42",
+      "anchor": "p160",
+      "quote": "sententiously",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Expressing judgments in a pompous, moralizing way.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "sententiously"
+    },
+    {
+      "id": "n43",
+      "anchor": "p161",
+      "quote": "ikons",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A sacred image used in Orthodox prayer, often painted on wood.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "ikons"
+    },
+    {
+      "id": "n44",
+      "anchor": "p161",
+      "quote": "askance",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Sideways, often with suspicion or disapproval.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "askance"
+    }
+  ],
+  "commentary": {
+    "scholarly": [
+      "The street organ and the sound of singing offer Raskolnikov a way of speaking to strangers. His questions about music have an urgency the listeners cannot explain.",
+      "The Hay Market is now a place he revisits rather than a place he happens to pass through. The route draws him towards the surroundings of the crime.",
+      "The newspaper story about forgery allows him to discuss practical details of concealment without initially naming the murder. Zametov’s presence makes the conversation dangerous.",
+      "The bridge provides another interruption to the student’s private thoughts. The woman in the water gives him a sight of an action he has been contemplating himself."
+    ]
+  }
+}

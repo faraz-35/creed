@@ -1093,7 +1093,8 @@ button {
 }
 
 @media (max-width: 900px) {
-  .reader:is([data-book="science"], [data-book="apology"], [data-book="crito"], [data-book="phaedo"]) :is(.ann-pop, .vw-pop) {
+  .reader:is([data-book="science"], [data-book="apology"], [data-book="crito"], [data-book="phaedo"],
+    [data-book="karamazov"], [data-book="crime"]) :is(.ann-pop, .vw-pop) {
     position: fixed;
     inset: auto 0 16px;
     margin: auto;

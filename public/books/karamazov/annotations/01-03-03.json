@@ -1,0 +1,388 @@
+{
+  "chapter": "01-03-03.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "anchor": "p1",
+      "quote": "irresolute",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Unable to make up one’s mind.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "irresolute"
+    },
+    {
+      "id": "n02",
+      "anchor": "p1",
+      "quote": "peremptory",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Insisting on immediate obedience.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "peremptory"
+    },
+    {
+      "id": "n03",
+      "anchor": "p1",
+      "quote": "crockery",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Plates, cups and other earthenware dishes.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "crockery"
+    },
+    {
+      "id": "n04",
+      "anchor": "p1",
+      "quote": "sober",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Free from drink, or serious and restrained.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "sober"
+    },
+    {
+      "id": "n05",
+      "anchor": "p2",
+      "quote": "entreated",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "An earnest plea or request.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "entreated"
+    },
+    {
+      "id": "n06",
+      "anchor": "p2",
+      "quote": "apprehension",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Anxiety about what may happen, or understanding of something.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "apprehension"
+    },
+    {
+      "id": "n07",
+      "anchor": "p3",
+      "quote": "foreboding",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A feeling that something bad is about to happen.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "foreboding"
+    },
+    {
+      "id": "n08",
+      "anchor": "p5",
+      "quote": "adjoining",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Next to or sharing a boundary with.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "adjoining"
+    },
+    {
+      "id": "n09",
+      "anchor": "p5",
+      "quote": "bedridden",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Unable to leave bed because of illness or weakness.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "bedridden"
+    },
+    {
+      "id": "n10",
+      "anchor": "p6",
+      "quote": "gesticulating",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Make expressive movements with the arms or hands while speaking.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "gesticulating"
+    },
+    {
+      "id": "n11",
+      "anchor": "p8",
+      "quote": "cassock",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A long garment worn by a priest or monk.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "cassock"
+    },
+    {
+      "id": "n12",
+      "anchor": "p8",
+      "quote": "agility",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "The ability to move or think quickly and easily.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "agility"
+    },
+    {
+      "id": "n13",
+      "anchor": "p15",
+      "quote": "roubles",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "The main Russian unit of currency, divided into 100 kopecks.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "roubles"
+    },
+    {
+      "id": "n14",
+      "anchor": "p17",
+      "quote": "apparition",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A ghostly figure or sudden appearance.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "apparition"
+    },
+    {
+      "id": "n15",
+      "anchor": "p20",
+      "quote": "exaltation",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Intense excitement or spiritual elevation.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "exaltation"
+    },
+    {
+      "id": "n16",
+      "anchor": "p21",
+      "quote": "ecstasy",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Overwhelming joy or a state of spiritual exaltation.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "ecstasy"
+    },
+    {
+      "id": "n17",
+      "anchor": "p33",
+      "quote": "Schiller’s Hymn to Joy",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Friedrich Schiller’s 1785 ode celebrates universal fellowship. Beethoven set part of it in the finale of his Ninth Symphony. Dmitri invokes that vision of brotherhood before describing his own divided desires.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n18",
+      "anchor": "p33",
+      "quote": "An die Freude",
+      "placement": "inline",
+      "type": "translation",
+      "note": "German for “To Joy,” the title of Schiller’s ode.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n19",
+      "anchor": "p34",
+      "quote": "Silenus",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "An elderly companion and tutor of Dionysus in Greek mythology, often portrayed tipsy and riding a donkey. Dmitri imagines himself as this comic drunk.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n20",
+      "anchor": "p34",
+      "quote": "phiz",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A joking word for someone’s face, shortened from “physiognomy.”",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "phiz"
+    },
+    {
+      "id": "n21",
+      "anchor": "p35",
+      "quote": "I am strong",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Garnett’s note gives the Russian word silen. Dmitri makes a pun on the sound of the name Silenus.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n22",
+      "anchor": "p37",
+      "quote": "troglodyte",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A cave dweller.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "troglodyte"
+    },
+    {
+      "id": "n23",
+      "anchor": "p37",
+      "quote": "nomad",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A person who moves from place to place rather than settling permanently.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "nomad"
+    },
+    {
+      "id": "n24",
+      "anchor": "p38",
+      "quote": "Olympus",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "The mountain traditionally regarded as the home of the Greek gods.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n25",
+      "anchor": "p38",
+      "quote": "Ceres",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "The Roman goddess of grain and agriculture, equivalent to the Greek Demeter. Dmitri quotes Schiller’s poem The Eleusinian Festival, in which she brings agriculture and ordered life to humanity.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n26",
+      "anchor": "p38",
+      "quote": "Proserpine",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "The Roman name for Persephone, daughter of Ceres. The lord of the underworld carries her away, and her mother wanders the earth looking for her.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n27",
+      "anchor": "p39",
+      "quote": "melancholy",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A mood of deep sadness or reflection.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "melancholy"
+    },
+    {
+      "id": "n28",
+      "anchor": "p42",
+      "quote": "Mother Earth",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Dmitri is still thinking of Ceres and the cultivation of the land. He turns the poem into a question about whether he can belong to the earth and its people.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n29",
+      "anchor": "p43",
+      "quote": "cleave",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Hold closely to or remain faithful to something.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "cleave"
+    },
+    {
+      "id": "n30",
+      "anchor": "p43",
+      "quote": "peasant",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Rural cultivators. In imperial Russia the term also indicated a distinct legal estate.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "peasant"
+    },
+    {
+      "id": "n31",
+      "anchor": "p43",
+      "quote": "accursed",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Under a curse or intensely disliked.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "accursed"
+    },
+    {
+      "id": "n32",
+      "anchor": "p47",
+      "quote": "tempest",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A violent storm.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "tempest"
+    },
+    {
+      "id": "n33",
+      "anchor": "p47",
+      "quote": "Madonna",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "The Virgin Mary, especially as the mother of Jesus in Christian art. Dmitri uses the image as a name for an ideal of beauty and purity.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n34",
+      "anchor": "p47",
+      "quote": "Sodom",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "The city destroyed in Genesis 19. Dmitri uses its name as shorthand for forbidden sexual desire, in contrast to his ideal of the Madonna.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n35",
+      "anchor": "p47",
+      "quote": "renounce",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Give up or formally reject a claim or belief.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "renounce"
+    }
+  ],
+  "commentary": {
+    "scholarly": [
+      "Dmitri borrows the opening of his confession from Schiller. An ode to fellowship gives him a way to address the brother he most wants to trust.",
+      "The image of Silenus makes a literary joke out of his drunkenness. Even the Russian sound of “strong” lets him keep the joke going.",
+      "The Ceres passage shifts attention from private pleasure to the founding of an agricultural community. Dmitri wonders whether he could join the world that the poem celebrates.",
+      "The ideal of the Madonna and the ideal of Sodom occupy the same heart. Dmitri’s argument depends on the frightening possibility that both can appear beautiful at once."
+    ]
+  }
+}

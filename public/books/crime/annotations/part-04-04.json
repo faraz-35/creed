@@ -1,0 +1,530 @@
+{
+  "chapter": "part-04-04.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "anchor": "p7",
+      "quote": "disconcerted",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Thrown off balance or embarrassed.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "disconcerted"
+    },
+    {
+      "id": "n02",
+      "anchor": "p8",
+      "quote": "grotesque",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Bizarre or distorted, often in a comic or disturbing way.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "grotesque"
+    },
+    {
+      "id": "n03",
+      "anchor": "p8",
+      "quote": "bedstead",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "The frame supporting a bed.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "bedstead"
+    },
+    {
+      "id": "n04",
+      "anchor": "p9",
+      "quote": "scrutinising",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Examine closely or critically.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "scrutinising"
+    },
+    {
+      "id": "n05",
+      "anchor": "p9",
+      "quote": "arbiter",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Someone who settles a dispute or has authority to judge a matter.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "arbiter"
+    },
+    {
+      "id": "n06",
+      "anchor": "p17",
+      "quote": "brooding",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Dwelling gloomily on a thought.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "brooding"
+    },
+    {
+      "id": "n07",
+      "anchor": "p36",
+      "quote": "serf",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A peasant legally bound to a landowner. Russia abolished serfdom in 1861.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "serf"
+    },
+    {
+      "id": "n08",
+      "anchor": "p47",
+      "quote": "plaintive",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Sounding sad or mournful.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "plaintive"
+    },
+    {
+      "id": "n09",
+      "anchor": "p48",
+      "quote": "anguish",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Severe mental or physical suffering.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "anguish"
+    },
+    {
+      "id": "n10",
+      "anchor": "p53",
+      "quote": "mournfully",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Full of sorrow.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "mournfully"
+    },
+    {
+      "id": "n11",
+      "anchor": "p60",
+      "quote": "wrung",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Twisted or squeezed. Wringing the hands can show distress.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "wrung"
+    },
+    {
+      "id": "n12",
+      "anchor": "p62",
+      "quote": "Lizaveta",
+      "placement": "inline",
+      "type": "context",
+      "note": "The woman who gave Sonia the Testament was the second victim of the murder. The book passes between these two lives before Raskolnikov touches it.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n13",
+      "anchor": "p62",
+      "quote": "pedlar",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A travelling seller of small goods.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "pedlar"
+    },
+    {
+      "id": "n14",
+      "anchor": "p65",
+      "quote": "consumption",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Suffering from tuberculosis, then commonly called consumption.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "consumption"
+    },
+    {
+      "id": "n15",
+      "anchor": "p78",
+      "quote": "imploringly",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Beg earnestly.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "imploringly"
+    },
+    {
+      "id": "n16",
+      "anchor": "p78",
+      "quote": "entreaty",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "An earnest plea or request.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "entreaty"
+    },
+    {
+      "id": "n17",
+      "anchor": "p79",
+      "quote": "dejection",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Sad or discouraged.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "dejection"
+    },
+    {
+      "id": "n18",
+      "anchor": "p94",
+      "quote": "reproach",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "An expression of disapproval or blame.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "reproach"
+    },
+    {
+      "id": "n19",
+      "anchor": "p99",
+      "quote": "insolent",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Open disrespect or insulting boldness.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "insolent"
+    },
+    {
+      "id": "n20",
+      "anchor": "p101",
+      "quote": "frenzy",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A state of uncontrollable excitement.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "frenzy"
+    },
+    {
+      "id": "n21",
+      "anchor": "p103",
+      "quote": "reproaches",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "An expression of disapproval or blame.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "reproaches"
+    },
+    {
+      "id": "n22",
+      "anchor": "p103",
+      "quote": "hitherto",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Until now.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "hitherto"
+    },
+    {
+      "id": "n23",
+      "anchor": "p104",
+      "quote": "depravity",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Morally corrupt or wicked.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "depravity"
+    },
+    {
+      "id": "n24",
+      "anchor": "p108",
+      "quote": "obstinately",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Stubborn refusal to change one’s mind.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "obstinately"
+    },
+    {
+      "id": "n25",
+      "anchor": "p118",
+      "quote": "morbid",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Unhealthily preoccupied with illness, death or suffering.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "morbid"
+    },
+    {
+      "id": "n26",
+      "anchor": "p118",
+      "quote": "indignation",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Anger at something perceived as unjust or insulting.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "indignation"
+    },
+    {
+      "id": "n27",
+      "anchor": "p119",
+      "quote": "Testament",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A will, or one of the two major divisions of the Christian Bible.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "Testament"
+    },
+    {
+      "id": "n28",
+      "anchor": "p127",
+      "quote": "Lazarus",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "The man raised from the dead in John 11. He is distinct from the poor Lazarus in the parable of the rich man in Luke 16.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n29",
+      "anchor": "p132",
+      "quote": "sullenly",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Silent and resentful.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "sullenly"
+    },
+    {
+      "id": "n30",
+      "anchor": "p143",
+      "quote": "requiem service",
+      "placement": "inline",
+      "type": "context",
+      "note": "An Orthodox prayer service for the dead. Sonia has had the service for Lizaveta, the woman who gave her the Gospel. Raskolnikov has just asked about her father’s funeral.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n31",
+      "anchor": "p152",
+      "quote": "exasperation",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Intense irritation or frustration.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "exasperation"
+    },
+    {
+      "id": "n32",
+      "anchor": "p156",
+      "quote": "Bethany",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "A village near Jerusalem, home of Lazarus and his sisters Martha and Mary.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n33",
+      "anchor": "p157",
+      "quote": "unseemly",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Improper or indecent.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "unseemly"
+    },
+    {
+      "id": "n34",
+      "anchor": "p157",
+      "quote": "the eleventh chapter",
+      "placement": "inline",
+      "type": "context",
+      "note": "John 11 is the account of the raising of Lazarus. The chapter opens with an illness, then moves through the grief of the sisters to the emptying of the tomb.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n35",
+      "anchor": "p157",
+      "quote": "St. John",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "The fourth Gospel. Sonia reads from John 11, beginning with the opening verse and continuing from verse 19 through the raising of Lazarus.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n36",
+      "anchor": "p158",
+      "quote": "Martha and Mary",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "The sisters of Lazarus. Martha goes out to meet Jesus, while Mary initially remains at home. Both later tell him their brother would not have died had he been present.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n37",
+      "anchor": "p165",
+      "quote": "I am the resurrection",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "John 11:25. Jesus speaks to Martha about life beyond death before asking whether she believes him. Sonia reads the words as a declaration of her own faith.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n38",
+      "anchor": "p165",
+      "quote": "believeth",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Believes.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "believeth"
+    },
+    {
+      "id": "n39",
+      "anchor": "p166",
+      "quote": "Believest",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Believe, when addressing someone as “thou.”",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "Believest"
+    },
+    {
+      "id": "n40",
+      "anchor": "p177",
+      "quote": "censure",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Express strong disapproval.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "censure"
+    },
+    {
+      "id": "n41",
+      "anchor": "p177",
+      "quote": "quivering",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Trembling with small rapid movements.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "quivering"
+    },
+    {
+      "id": "n42",
+      "anchor": "p179",
+      "quote": "four days",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "John 11:39. Martha warns that the body will already smell. The length of time in the tomb underlines the impossibility of an ordinary recovery.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n43",
+      "anchor": "p184",
+      "quote": "Lazarus, come forth",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "John 11:43. Jesus calls Lazarus out of the tomb. The command is the climax of the passage Raskolnikov asked Sonia to read.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n44",
+      "anchor": "p186",
+      "quote": "ecstasy",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Overwhelming joy or a state of spiritual exaltation.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "ecstasy"
+    },
+    {
+      "id": "n45",
+      "anchor": "p187",
+      "quote": "Bound hand and foot",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "The strips of cloth in which the dead man was wrapped for burial. In John 11:44 Jesus tells the onlookers to untie him.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n46",
+      "anchor": "p194",
+      "quote": "accursed",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Under a curse or intensely disliked.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "accursed"
+    },
+    {
+      "id": "n47",
+      "anchor": "p211",
+      "quote": "delirious",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Confusion and agitation, often associated with fever or illness.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "delirious"
+    },
+    {
+      "id": "n48",
+      "anchor": "p212",
+      "quote": "inconvenience",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Trouble or difficulty.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "inconvenience"
+    }
+  ],
+  "commentary": {
+    "scholarly": [
+      "Sonia’s room has an irregular shape and is divided from the tailor’s household by a closed door. The physical arrangement explains how another person might hear an intimate conversation.",
+      "The Gospel has a history of its own. It came to Sonia from Lizaveta, whose death gives the reading an importance Sonia cannot yet understand.",
+      "The passage from John begins with illness and resumes with the grief of the sisters. The skipped verses and the pauses in the reading allow the narrator to show how difficult the words are for Sonia to say.",
+      "The command to Lazarus to come out of the tomb follows the warning about the smell of the body. Raskolnikov has asked to hear a story in which the possibility of renewal appears least credible."
+    ]
+  }
+}

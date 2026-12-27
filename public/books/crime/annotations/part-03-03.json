@@ -1,0 +1,471 @@
+{
+  "chapter": "part-03-03.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "anchor": "p4",
+      "quote": "abscess",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A painful swelling containing pus, often caused by infection.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "abscess"
+    },
+    {
+      "id": "n02",
+      "anchor": "p4",
+      "quote": "dejection",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Sad or discouraged.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "dejection"
+    },
+    {
+      "id": "n03",
+      "anchor": "p4",
+      "quote": "zest",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Enthusiasm or enjoyment.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "zest"
+    },
+    {
+      "id": "n04",
+      "anchor": "p4",
+      "quote": "monomaniac",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A historical term for an obsessive preoccupation with a single idea.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "monomaniac"
+    },
+    {
+      "id": "n05",
+      "anchor": "p4",
+      "quote": "frenzy",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A state of uncontrollable excitement.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "frenzy"
+    },
+    {
+      "id": "n06",
+      "anchor": "p8",
+      "quote": "morbid",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Unhealthily preoccupied with illness, death or suffering.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "morbid"
+    },
+    {
+      "id": "n07",
+      "anchor": "p10",
+      "quote": "mockery",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Ridicule or scorn.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "mockery"
+    },
+    {
+      "id": "n08",
+      "anchor": "p14",
+      "quote": "fellows",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Companions or people of similar standing.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "fellows"
+    },
+    {
+      "id": "n09",
+      "anchor": "p19",
+      "quote": "unfeigned",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Genuine or sincere.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "unfeigned"
+    },
+    {
+      "id": "n10",
+      "anchor": "p19",
+      "quote": "ecstatic",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Overwhelming joy or a state of spiritual exaltation.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "ecstatic"
+    },
+    {
+      "id": "n11",
+      "anchor": "p21",
+      "quote": "delirium",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Confusion and agitation, often associated with fever or illness.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "delirium"
+    },
+    {
+      "id": "n12",
+      "anchor": "p21",
+      "quote": "Pyotr Petrovitch",
+      "placement": "inline",
+      "type": "context",
+      "note": "Luzhin’s name and patronymic, meaning Pyotr, son of Pyotr. The repeated name is common in Russian families.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n13",
+      "anchor": "p21",
+      "quote": "plaintively",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Sounding sad or mournful.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "plaintively"
+    },
+    {
+      "id": "n14",
+      "anchor": "p22",
+      "quote": "perplexity",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Confusion or uncertainty.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "perplexity"
+    },
+    {
+      "id": "n15",
+      "anchor": "p28",
+      "quote": "delirious",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Confusion and agitation, often associated with fever or illness.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "delirious"
+    },
+    {
+      "id": "n16",
+      "anchor": "p38",
+      "quote": "consumption",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Suffering from tuberculosis, then commonly called consumption.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "consumption"
+    },
+    {
+      "id": "n17",
+      "anchor": "p38",
+      "quote": "Crevez, chiens, si vous n’êtes pas contents",
+      "placement": "inline",
+      "type": "translation",
+      "note": "French for “Drop dead, dogs, if you’re not satisfied.” The contempt of the imagined retort contrasts with the politeness of the letter under discussion.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n18",
+      "anchor": "p40",
+      "quote": "vexed",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Annoyance or irritation.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "vexed"
+    },
+    {
+      "id": "n19",
+      "anchor": "p44",
+      "quote": "askance",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Sideways, often with suspicion or disapproval.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "askance"
+    },
+    {
+      "id": "n20",
+      "anchor": "p44",
+      "quote": "timid",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Showing a lack of confidence or courage.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "timid"
+    },
+    {
+      "id": "n21",
+      "anchor": "p50",
+      "quote": "letter",
+      "placement": "inline",
+      "type": "context",
+      "note": "Luzhin’s letter tries to dictate who may be present when the family meets. It gives Dounia a written test of how much authority he expects over her.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n22",
+      "anchor": "p54",
+      "quote": "shudder",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Tremble suddenly from fear, disgust or cold.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "shudder"
+    },
+    {
+      "id": "n23",
+      "anchor": "p68",
+      "quote": "perceptible",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Noticeable or capable of being detected.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "perceptible"
+    },
+    {
+      "id": "n24",
+      "anchor": "p68",
+      "quote": "anguish",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Severe mental or physical suffering.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "anguish"
+    },
+    {
+      "id": "n25",
+      "anchor": "p87",
+      "quote": "fiancé",
+      "placement": "inline",
+      "type": "translation",
+      "note": "A man engaged to be married.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n26",
+      "anchor": "p90",
+      "quote": "disconcerted",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Thrown off balance or embarrassed.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "disconcerted"
+    },
+    {
+      "id": "n27",
+      "anchor": "p93",
+      "quote": "alms",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Money, food or goods given to the poor.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "alms"
+    },
+    {
+      "id": "n28",
+      "anchor": "p98",
+      "quote": "melancholy",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A mood of deep sadness or reflection.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "melancholy"
+    },
+    {
+      "id": "n29",
+      "anchor": "p101",
+      "quote": "gravely",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Seriously or solemnly.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "gravely"
+    },
+    {
+      "id": "n30",
+      "anchor": "p101",
+      "quote": "scoundrel",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A thoroughly dishonest or contemptible person.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "scoundrel"
+    },
+    {
+      "id": "n31",
+      "anchor": "p102",
+      "quote": "mournfully",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Full of sorrow.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "mournfully"
+    },
+    {
+      "id": "n32",
+      "anchor": "p104",
+      "quote": "haughty",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Arrogant and disdainful.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "haughty"
+    },
+    {
+      "id": "n33",
+      "anchor": "p108",
+      "quote": "obstinacy",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Stubborn refusal to change one’s mind.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "obstinacy"
+    },
+    {
+      "id": "n34",
+      "anchor": "p109",
+      "quote": "composure",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Calm control over one’s emotions.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "composure"
+    },
+    {
+      "id": "n35",
+      "anchor": "p109",
+      "quote": "despotism",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Absolute or oppressive exercise of power.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "despotism"
+    },
+    {
+      "id": "n36",
+      "anchor": "p125",
+      "quote": "frivolous",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Lacking seriousness or treating something important lightly.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "frivolous"
+    },
+    {
+      "id": "n37",
+      "anchor": "p125",
+      "quote": "trifling",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Of little importance or value.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "trifling"
+    },
+    {
+      "id": "n38",
+      "anchor": "p127",
+      "quote": "slander",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A false statement that harms someone’s reputation.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "slander"
+    },
+    {
+      "id": "n39",
+      "anchor": "p127",
+      "quote": "contemptible",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Deserving contempt.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "contemptible"
+    },
+    {
+      "id": "n40",
+      "anchor": "p127",
+      "quote": "notorious",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Widely known for something bad.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "notorious"
+    },
+    {
+      "id": "n41",
+      "anchor": "p127",
+      "quote": "naïve",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Innocence or a lack of worldly experience.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "naïve"
+    },
+    {
+      "id": "n42",
+      "anchor": "p127",
+      "quote": "esteem",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Respect or high regard.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "esteem"
+    }
+  ],
+  "commentary": {
+    "scholarly": [
+      "The family’s conversation repeatedly shifts between familiar forms of address and formal titles. The changes in tone register the pressure of speaking openly about the marriage.",
+      "Raskolnikov’s explanation of the blood on his clothes refers to a real act of assistance. Its truth helps conceal the question his family has no reason to ask.",
+      "The letter gives Luzhin a way of describing Sonia in her absence. The accusation turns a gift to a bereaved household into a story about improper conduct.",
+      "The imagined French retort exposes the contempt Raskolnikov hears beneath the polite prose. The letter becomes evidence about the intentions of its author."
+    ]
+  }
+}

@@ -1,0 +1,481 @@
+{
+  "chapter": "part-02-05.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "anchor": "p1",
+      "quote": "portly",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Large and stout in build.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "portly"
+    },
+    {
+      "id": "n02",
+      "anchor": "p1",
+      "quote": "countenance",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A person’s facial expression or appearance.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "countenance"
+    },
+    {
+      "id": "n03",
+      "anchor": "p1",
+      "quote": "affectation",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "An artificial manner adopted to make an impression.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "affectation"
+    },
+    {
+      "id": "n04",
+      "anchor": "p1",
+      "quote": "affronted",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "An insult to someone’s dignity.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "affronted"
+    },
+    {
+      "id": "n05",
+      "anchor": "p1",
+      "quote": "dishevelled",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Untidy or disordered in appearance.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "dishevelled"
+    },
+    {
+      "id": "n06",
+      "anchor": "p1",
+      "quote": "deliberation",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Careful thought or discussion before a decision.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "deliberation"
+    },
+    {
+      "id": "n07",
+      "anchor": "p1",
+      "quote": "uncouth",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Rough or lacking manners.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "uncouth"
+    },
+    {
+      "id": "n08",
+      "anchor": "p7",
+      "quote": "anguish",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Severe mental or physical suffering.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "anguish"
+    },
+    {
+      "id": "n09",
+      "anchor": "p7",
+      "quote": "defiant",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Openly resisting authority or opposition.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "defiant"
+    },
+    {
+      "id": "n10",
+      "anchor": "p12",
+      "quote": "disconcerted",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Thrown off balance or embarrassed.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "disconcerted"
+    },
+    {
+      "id": "n11",
+      "anchor": "p13",
+      "quote": "languidly",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Lacking energy or moving slowly.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "languidly"
+    },
+    {
+      "id": "n12",
+      "anchor": "p14",
+      "quote": "fortnight",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Two weeks.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "fortnight"
+    },
+    {
+      "id": "n13",
+      "anchor": "p17",
+      "quote": "delirious",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Confusion and agitation, often associated with fever or illness.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "delirious"
+    },
+    {
+      "id": "n14",
+      "anchor": "p20",
+      "quote": "impudent",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Shameless disrespect or boldness.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "impudent"
+    },
+    {
+      "id": "n15",
+      "anchor": "p26",
+      "quote": "vexation",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Annoyance or irritation.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "vexation"
+    },
+    {
+      "id": "n16",
+      "anchor": "p26",
+      "quote": "fiancé",
+      "placement": "inline",
+      "type": "translation",
+      "note": "French for a man engaged to be married.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n17",
+      "anchor": "p28",
+      "quote": "complacent",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Self-satisfied, particularly when unaware of danger or fault.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "complacent"
+    },
+    {
+      "id": "n18",
+      "anchor": "p28",
+      "quote": "waistcoat",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A sleeveless garment worn over a shirt and under a coat.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "waistcoat"
+    },
+    {
+      "id": "n19",
+      "anchor": "p28",
+      "quote": "cambric",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A fine, closely woven cotton or linen cloth.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "cambric"
+    },
+    {
+      "id": "n20",
+      "anchor": "p30",
+      "quote": "conjecture",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A guess based on incomplete evidence.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "conjecture"
+    },
+    {
+      "id": "n21",
+      "anchor": "p49",
+      "quote": "indulgence",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Allowing oneself or others a pleasure or a leniency.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "indulgence"
+    },
+    {
+      "id": "n22",
+      "anchor": "p53",
+      "quote": "affably",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Friendly and easy to talk to.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "affably"
+    },
+    {
+      "id": "n23",
+      "anchor": "p55",
+      "quote": "Hitherto",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Until now.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "Hitherto"
+    },
+    {
+      "id": "n24",
+      "anchor": "p55",
+      "quote": "love thy neighbour",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Leviticus 19:18 and Matthew 22:39 command love of one’s neighbour. Luzhin rewrites the command as an argument about self-interest and economic growth.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n25",
+      "anchor": "p56",
+      "quote": "incessant",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Continuing without interruption.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "incessant"
+    },
+    {
+      "id": "n26",
+      "anchor": "p56",
+      "quote": "acquirements",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Skills or knowledge gained through study.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "acquirements"
+    },
+    {
+      "id": "n27",
+      "anchor": "p56",
+      "quote": "unscrupulous",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Willing to act without moral restraint.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "unscrupulous"
+    },
+    {
+      "id": "n28",
+      "anchor": "p69",
+      "quote": "ruffian",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A rough, violent or disreputable person.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "ruffian"
+    },
+    {
+      "id": "n29",
+      "anchor": "p70",
+      "quote": "roubles",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "The main Russian unit of currency, divided into 100 kopecks.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "roubles"
+    },
+    {
+      "id": "n30",
+      "anchor": "p71",
+      "quote": "prudence",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Careful judgment about risks and consequences.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "prudence"
+    },
+    {
+      "id": "n31",
+      "anchor": "p75",
+      "quote": "banknotes",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A piece of paper currency.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "banknotes"
+    },
+    {
+      "id": "n32",
+      "anchor": "p75",
+      "quote": "peasants",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Rural cultivators. In imperial Russia the term also indicated a distinct legal estate.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "peasants"
+    },
+    {
+      "id": "n33",
+      "anchor": "p77",
+      "quote": "inveterate",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Long established and difficult to change.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "inveterate"
+    },
+    {
+      "id": "n34",
+      "anchor": "p79",
+      "quote": "forging notes",
+      "placement": "inline",
+      "type": "context",
+      "note": "Making counterfeit paper money. Luzhin treats the case as evidence of the spread of crime through educated society.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n35",
+      "anchor": "p80",
+      "quote": "The emancipation of the serfs",
+      "placement": "inline",
+      "type": "context",
+      "note": "Alexander II’s 1861 reform ended the legal ownership of privately held serfs. Garnett’s footnote identifies the reform behind the discussion of new freedoms.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n36",
+      "anchor": "p88",
+      "quote": "superciliously",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Behaving as if others are beneath one’s notice.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "superciliously"
+    },
+    {
+      "id": "n37",
+      "anchor": "p89",
+      "quote": "quivering",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Trembling with small rapid movements.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "quivering"
+    },
+    {
+      "id": "n38",
+      "anchor": "p89",
+      "quote": "fiancée",
+      "placement": "inline",
+      "type": "translation",
+      "note": "French for a woman engaged to be married.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n39",
+      "anchor": "p89",
+      "quote": "reproach",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "An expression of disapproval or blame.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "reproach"
+    },
+    {
+      "id": "n40",
+      "anchor": "p89",
+      "quote": "benefactor",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Someone who provides help or a benefit to another.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "benefactor"
+    },
+    {
+      "id": "n41",
+      "anchor": "p100",
+      "quote": "perplexity",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Confusion or uncertainty.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "perplexity"
+    },
+    {
+      "id": "n42",
+      "anchor": "p101",
+      "quote": "frenzy",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A state of uncontrollable excitement.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "frenzy"
+    },
+    {
+      "id": "n43",
+      "anchor": "p109",
+      "quote": "confound",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Confuse or bewilder, or express intense annoyance.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "confound"
+    }
+  ],
+  "commentary": {
+    "scholarly": [
+      "Luzhin arrives with the confidence of a man who has made careful arrangements for his future. The company gathered in the sickroom gives him an audience he cannot manage.",
+      "The injunction to love one’s neighbour becomes a discussion about coats and private prosperity. His economic argument depends on an assumption about what benefits a whole society.",
+      "The reference to the emancipation of the serfs puts the conversation in the first years of Alexander II’s reforms. Luzhin hopes to appear abreast of the latest ideas.",
+      "The case of the counterfeiters lets him shift from celebrating progress to deploring crime. Raskolnikov draws the logic of self-interest towards a conclusion Luzhin firmly rejects."
+    ]
+  }
+}

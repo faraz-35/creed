@@ -1,0 +1,295 @@
+{
+  "chapter": "part-03-04.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "anchor": "p1",
+      "quote": "Sofya Semyonovna",
+      "placement": "inline",
+      "type": "context",
+      "note": "Sonia’s formal name. Semyonovna identifies her as the daughter of Semyon Marmeladov.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n02",
+      "anchor": "p1",
+      "quote": "notorious",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Widely known for something bad.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "notorious"
+    },
+    {
+      "id": "n03",
+      "anchor": "p1",
+      "quote": "calumny",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A false and damaging accusation.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "calumny"
+    },
+    {
+      "id": "n04",
+      "anchor": "p8",
+      "quote": "shudder",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Tremble suddenly from fear, disgust or cold.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "shudder"
+    },
+    {
+      "id": "n05",
+      "anchor": "p10",
+      "quote": "gravely",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Seriously or solemnly.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "gravely"
+    },
+    {
+      "id": "n06",
+      "anchor": "p10",
+      "quote": "perplexity",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Confusion or uncertainty.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "perplexity"
+    },
+    {
+      "id": "n07",
+      "anchor": "p44",
+      "quote": "melancholy",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A mood of deep sadness or reflection.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "melancholy"
+    },
+    {
+      "id": "n08",
+      "anchor": "p44",
+      "quote": "haughty",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Arrogant and disdainful.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "haughty"
+    },
+    {
+      "id": "n09",
+      "anchor": "p47",
+      "quote": "contemptuously",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Showing scorn or a belief that someone is beneath respect.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "contemptuously"
+    },
+    {
+      "id": "n10",
+      "anchor": "p53",
+      "quote": "vexation",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Annoyance or irritation.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "vexation"
+    },
+    {
+      "id": "n11",
+      "anchor": "p57",
+      "quote": "contemptible",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Deserving contempt.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "contemptible"
+    },
+    {
+      "id": "n12",
+      "anchor": "p66",
+      "quote": "trifles",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Things of little importance.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "trifles"
+    },
+    {
+      "id": "n13",
+      "anchor": "p66",
+      "quote": "roubles",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "The main Russian unit of currency, divided into 100 kopecks.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "roubles"
+    },
+    {
+      "id": "n14",
+      "anchor": "p84",
+      "quote": "unknown gentleman",
+      "placement": "inline",
+      "type": "context",
+      "note": "A passer-by overhears Sonia asking for Raskolnikov’s address and follows her home. His knowledge of her address will matter when the narrator returns to him.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n15",
+      "anchor": "p88",
+      "quote": "Kapernaumov",
+      "placement": "inline",
+      "type": "context",
+      "note": "The tailor whose family shelters Sonia. The name recalls Capernaum, the town where Jesus performed many of the healings described in the Gospels.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n16",
+      "anchor": "p89",
+      "quote": "waistcoat",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A sleeveless garment worn over a shirt and under a coat.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "waistcoat"
+    },
+    {
+      "id": "n17",
+      "anchor": "p98",
+      "quote": "conspicuous",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Easily noticed or attracting attention.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "conspicuous"
+    },
+    {
+      "id": "n18",
+      "anchor": "p98",
+      "quote": "solicitude",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Concern or care for another person.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "solicitude"
+    },
+    {
+      "id": "n19",
+      "anchor": "p98",
+      "quote": "rouble",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "The main Russian unit of currency, divided into 100 kopecks.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "rouble"
+    },
+    {
+      "id": "n20",
+      "anchor": "p98",
+      "quote": "accursed",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Under a curse or intensely disliked.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "accursed"
+    },
+    {
+      "id": "n21",
+      "anchor": "p98",
+      "quote": "delirium",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Confusion and agitation, often associated with fever or illness.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "delirium"
+    },
+    {
+      "id": "n22",
+      "anchor": "p103",
+      "quote": "incredulous",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Disbelief or unwillingness to believe.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "incredulous"
+    },
+    {
+      "id": "n23",
+      "anchor": "p103",
+      "quote": "sceptical",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Inclined to question the truth of a claim.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "sceptical"
+    },
+    {
+      "id": "n24",
+      "anchor": "p103",
+      "quote": "circumstantial",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Based on surrounding facts from which a conclusion is inferred.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "circumstantial"
+    },
+    {
+      "id": "n25",
+      "anchor": "p111",
+      "quote": "ecstatic",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Overwhelming joy or a state of spiritual exaltation.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "ecstatic"
+    },
+    {
+      "id": "n26",
+      "anchor": "p121",
+      "quote": "Romeo",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "The lover in Shakespeare’s Romeo and Juliet. Raskolnikov teases Razumihin about the signs of his attraction to Dounia.",
+      "confidence": "certain",
+      "spoiler": false
+    }
+  ],
+  "commentary": {
+    "scholarly": [
+      "Sonia’s arrival interrupts the conversation about her. The women must adjust their behaviour in the presence of the person whose character they have just been discussing.",
+      "Dounia’s greeting is a gesture of acknowledgment. Her mother finds it harder to set aside the picture of Sonia supplied in Luzhin’s letter.",
+      "The formal invitation brings the death of Marmeladov back into the family’s plans. Sonia is carrying out a task on her stepmother’s behalf.",
+      "A stranger follows Sonia through the streets and learns where she lives. The narrator gives readers a view of the encounter unavailable to Raskolnikov."
+    ]
+  }
+}

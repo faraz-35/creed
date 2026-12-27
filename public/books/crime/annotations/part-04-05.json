@@ -1,0 +1,511 @@
+{
+  "chapter": "part-04-05.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "anchor": "p1",
+      "quote": "enigmatic",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Mysterious or difficult to understand.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "enigmatic"
+    },
+    {
+      "id": "n02",
+      "anchor": "p1",
+      "quote": "conjecture",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A guess based on incomplete evidence.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "conjecture"
+    },
+    {
+      "id": "n03",
+      "anchor": "p1",
+      "quote": "indignation",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Anger at something perceived as unjust or insulting.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "indignation"
+    },
+    {
+      "id": "n04",
+      "anchor": "p2",
+      "quote": "genial",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Warm and friendly.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "genial"
+    },
+    {
+      "id": "n05",
+      "anchor": "p3",
+      "quote": "tout court",
+      "placement": "inline",
+      "type": "translation",
+      "note": "French for “simply” or “without further qualification.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n06",
+      "anchor": "p9",
+      "quote": "quivering",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Trembling with small rapid movements.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "quivering"
+    },
+    {
+      "id": "n07",
+      "anchor": "p15",
+      "quote": "incongruous",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Out of place or inconsistent with its surroundings.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "incongruous"
+    },
+    {
+      "id": "n08",
+      "anchor": "p15",
+      "quote": "brooding",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Dwelling gloomily on a thought.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "brooding"
+    },
+    {
+      "id": "n09",
+      "anchor": "p17",
+      "quote": "insolently",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Open disrespect or insulting boldness.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "insolently"
+    },
+    {
+      "id": "n10",
+      "anchor": "p17",
+      "quote": "insolence",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Open disrespect or insulting boldness.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "insolence"
+    },
+    {
+      "id": "n11",
+      "anchor": "p19",
+      "quote": "guffaw",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A loud, unrestrained laugh.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "guffaw"
+    },
+    {
+      "id": "n12",
+      "anchor": "p22",
+      "quote": "confounded",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Confuse or bewilder, or express intense annoyance.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "confounded"
+    },
+    {
+      "id": "n13",
+      "anchor": "p24",
+      "quote": "c’est de rigueur",
+      "placement": "inline",
+      "type": "translation",
+      "note": "French for “it’s required” or “it’s the done thing.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n14",
+      "anchor": "p26",
+      "quote": "Privy Councillors",
+      "placement": "inline",
+      "type": "context",
+      "note": "Senior officials in Russia’s Table of Ranks. The rank of Privy Councillor stood in the third class of the civil service.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n15",
+      "anchor": "p26",
+      "quote": "muddle",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A state of confusion or disorder.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "muddle"
+    },
+    {
+      "id": "n16",
+      "anchor": "p26",
+      "quote": "peasant",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Rural cultivators. In imperial Russia the term also indicated a distinct legal estate.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "peasant"
+    },
+    {
+      "id": "n17",
+      "anchor": "p27",
+      "quote": "gesticulations",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Make expressive movements with the arms or hands while speaking.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "gesticulations"
+    },
+    {
+      "id": "n18",
+      "anchor": "p33",
+      "quote": "Sevastopol",
+      "placement": "inline",
+      "type": "context",
+      "note": "A port in Crimea besieged by British, French and Ottoman forces during the Crimean War of 1853–56.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n19",
+      "anchor": "p33",
+      "quote": "Alma",
+      "placement": "inline",
+      "type": "context",
+      "note": "The battle in September 1854 in which allied forces defeated the Russian army on the Alma River, opening the way to Sevastopol.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n20",
+      "anchor": "p33",
+      "quote": "peasants",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Rural cultivators. In imperial Russia the term also indicated a distinct legal estate.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "peasants"
+    },
+    {
+      "id": "n21",
+      "anchor": "p33",
+      "quote": "psychologically",
+      "placement": "inline",
+      "type": "context",
+      "note": "Porfiry is interested in how a suspect reacts to an interviewer’s words and presence. His repeated use of the adverb helps conceal when a formal inquiry is taking place.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n22",
+      "anchor": "p36",
+      "quote": "ordeal",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A painful or difficult test of endurance.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "ordeal"
+    },
+    {
+      "id": "n23",
+      "anchor": "p37",
+      "quote": "buffoon",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A clown or a person who makes a spectacle of himself.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "buffoon"
+    },
+    {
+      "id": "n24",
+      "anchor": "p37",
+      "quote": "Hof-kriegsrath",
+      "placement": "inline",
+      "type": "translation",
+      "note": "German for the Austrian Court War Council, the imperial authority that administered military affairs. Porfiry jokes that a sound plan on paper can collapse in practice.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n25",
+      "anchor": "p37",
+      "quote": "General Mack",
+      "placement": "inline",
+      "type": "context",
+      "note": "Karl Mack von Leiberich, the Austrian general who surrendered to Napoleon at Ulm in 1805. His defeat is a warning against mistaking theory for control of events.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n26",
+      "anchor": "p37",
+      "quote": "calculation",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A deliberate assessment of likely consequences.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "calculation"
+    },
+    {
+      "id": "n27",
+      "anchor": "p37",
+      "quote": "consolation",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Comfort in grief or disappointment.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "consolation"
+    },
+    {
+      "id": "n28",
+      "anchor": "p37",
+      "quote": "allegorical",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Using a story or image to express a further symbolic meaning.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "allegorical"
+    },
+    {
+      "id": "n29",
+      "anchor": "p48",
+      "quote": "decanter",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A glass vessel for serving wine or spirits.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "decanter"
+    },
+    {
+      "id": "n30",
+      "anchor": "p52",
+      "quote": "disconcerted",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Thrown off balance or embarrassed.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "disconcerted"
+    },
+    {
+      "id": "n31",
+      "anchor": "p57",
+      "quote": "solicitude",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Concern or care for another person.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "solicitude"
+    },
+    {
+      "id": "n32",
+      "anchor": "p57",
+      "quote": "inclination",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A tendency or desire.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "inclination"
+    },
+    {
+      "id": "n33",
+      "anchor": "p58",
+      "quote": "morbid",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Unhealthily preoccupied with illness, death or suffering.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "morbid"
+    },
+    {
+      "id": "n34",
+      "anchor": "p58",
+      "quote": "dejection",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Sad or discouraged.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "dejection"
+    },
+    {
+      "id": "n35",
+      "anchor": "p58",
+      "quote": "acquitted",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A verdict of not guilty.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "acquitted"
+    },
+    {
+      "id": "n36",
+      "anchor": "p58",
+      "quote": "delirium",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Confusion and agitation, often associated with fever or illness.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "delirium"
+    },
+    {
+      "id": "n37",
+      "anchor": "p58",
+      "quote": "delirious",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Confusion and agitation, often associated with fever or illness.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "delirious"
+    },
+    {
+      "id": "n38",
+      "anchor": "p63",
+      "quote": "perplexity",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Confusion or uncertainty.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "perplexity"
+    },
+    {
+      "id": "n39",
+      "anchor": "p69",
+      "quote": "monomania",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A historical term for an obsessive preoccupation with a single idea.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "monomania"
+    },
+    {
+      "id": "n40",
+      "anchor": "p76",
+      "quote": "melancholy",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A mood of deep sadness or reflection.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "melancholy"
+    },
+    {
+      "id": "n41",
+      "anchor": "p77",
+      "quote": "haughtily",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Proud and disdainful towards others.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "haughtily"
+    },
+    {
+      "id": "n42",
+      "anchor": "p77",
+      "quote": "contemptuously",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Showing scorn or a belief that someone is beneath respect.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "contemptuously"
+    },
+    {
+      "id": "n43",
+      "anchor": "p83",
+      "quote": "peremptory",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Insisting on immediate obedience.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "peremptory"
+    },
+    {
+      "id": "n44",
+      "anchor": "p84",
+      "quote": "frenzy",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A state of uncontrollable excitement.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "frenzy"
+    },
+    {
+      "id": "n45",
+      "anchor": "p84",
+      "quote": "paroxysm",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A sudden, violent attack of emotion or illness.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "paroxysm"
+    },
+    {
+      "id": "n46",
+      "anchor": "p86",
+      "quote": "gloating",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Take obvious pleasure in someone else’s misfortune or one’s own success.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "gloating"
+    }
+  ],
+  "commentary": {
+    "scholarly": [
+      "Porfiry’s rooms have the informality of a private study and the authority of a government office. The visitor cannot be sure which kind of conversation he has entered.",
+      "French expressions of etiquette give the magistrate a way to prolong the exchange while pretending that everything is ordinary.",
+      "The references to Sevastopol and General Mack are examples of military plans disrupted by events. Porfiry applies them to the difficulty of predicting how a suspect will behave.",
+      "The promised surprise makes the door itself a source of pressure. The question of who might be on the other side joins the psychological questions under discussion."
+    ]
+  }
+}

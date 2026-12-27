@@ -1,0 +1,432 @@
+{
+  "chapter": "part-02-02.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "anchor": "p3",
+      "quote": "overcoat",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A heavy outer coat worn for warmth.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "overcoat"
+    },
+    {
+      "id": "n02",
+      "anchor": "p4",
+      "quote": "delirium",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Confusion and agitation, often associated with fever or illness.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "delirium"
+    },
+    {
+      "id": "n03",
+      "anchor": "p4",
+      "quote": "Ekaterininsky Canal",
+      "placement": "inline",
+      "type": "context",
+      "note": "The Catherine Canal, now the Griboyedov Canal. Its winding course supplies many of the novel’s bridges and embankments.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n04",
+      "anchor": "p5",
+      "quote": "Neva",
+      "placement": "inline",
+      "type": "context",
+      "note": "The river that flows through St Petersburg into the Gulf of Finland. Its branches and canals divide the city into islands.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n05",
+      "anchor": "p6",
+      "quote": "Prospect",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A broad street or avenue in a Russian city. Elsewhere the word can also mean a future possibility.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "Prospect"
+    },
+    {
+      "id": "n06",
+      "anchor": "p6",
+      "quote": "the Islands",
+      "placement": "inline",
+      "type": "context",
+      "note": "The green islands of the Neva delta, a destination for summer walks and recreation outside the densely built centre.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n07",
+      "anchor": "p9",
+      "quote": "twenty copecks",
+      "placement": "inline",
+      "type": "context",
+      "note": "One fifth of a rouble. The women mistake Raskolnikov for a beggar after he is struck by a driver.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n08",
+      "anchor": "p11",
+      "quote": "folly",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Foolishness or an unwise action.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "folly"
+    },
+    {
+      "id": "n09",
+      "anchor": "p11",
+      "quote": "fawning",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Excessively flattering in order to win favour.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "fawning"
+    },
+    {
+      "id": "n10",
+      "anchor": "p12",
+      "quote": "perplexed",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Confusion or uncertainty.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "perplexed"
+    },
+    {
+      "id": "n11",
+      "anchor": "p12",
+      "quote": "confounded",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Confuse or bewilder, or express intense annoyance.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "confounded"
+    },
+    {
+      "id": "n12",
+      "anchor": "p16",
+      "quote": "obstinate",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Stubborn refusal to change one’s mind.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "obstinate"
+    },
+    {
+      "id": "n13",
+      "anchor": "p19",
+      "quote": "garret",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A room just beneath a roof, often small and inexpensive.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "garret"
+    },
+    {
+      "id": "n14",
+      "anchor": "p19",
+      "quote": "dressing-gown",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A loose robe worn indoors over nightclothes or informal clothing.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "dressing-gown"
+    },
+    {
+      "id": "n15",
+      "anchor": "p24",
+      "quote": "delirious",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Confusion and agitation, often associated with fever or illness.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "delirious"
+    },
+    {
+      "id": "n16",
+      "anchor": "p32",
+      "quote": "Jove",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Another name for Jupiter, the Roman king of the gods. “By Jove” is a mild exclamation in Garnett’s English.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n17",
+      "anchor": "p32",
+      "quote": "charlatanism",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "The practice of pretending to possess expert knowledge.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "charlatanism"
+    },
+    {
+      "id": "n18",
+      "anchor": "p32",
+      "quote": "Is woman a human being?",
+      "placement": "inline",
+      "type": "context",
+      "note": "The book title is an example of the sensational publishing projects Razumihin proposes to translate for a bookseller.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n19",
+      "anchor": "p32",
+      "quote": "rouble",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "The main Russian unit of currency, divided into 100 kopecks.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "rouble"
+    },
+    {
+      "id": "n20",
+      "anchor": "p32",
+      "quote": "roubles",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "The main Russian unit of currency, divided into 100 kopecks.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "roubles"
+    },
+    {
+      "id": "n21",
+      "anchor": "p32",
+      "quote": "Les Confessions",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "French for “The Confessions,” Jean-Jacques Rousseau’s autobiographical account of his life, including episodes he considered deeply shameful.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n22",
+      "anchor": "p32",
+      "quote": "Radishchev",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Alexander Radishchev, author of Journey from Petersburg to Moscow. His 1790 critique of serfdom and arbitrary power earned him exile to Siberia.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n23",
+      "anchor": "p39",
+      "quote": "confound",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Confuse or bewilder, or express intense annoyance.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "confound"
+    },
+    {
+      "id": "n24",
+      "anchor": "p40",
+      "quote": "Nikolaevsky Bridge",
+      "placement": "inline",
+      "type": "context",
+      "note": "The bridge across the Neva linking Vasilyevsky Island with the city centre, now known as the Blagoveshchensky Bridge.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n25",
+      "anchor": "p40",
+      "quote": "coachman",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "The driver of a horse-drawn carriage.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "coachman"
+    },
+    {
+      "id": "n26",
+      "anchor": "p47",
+      "quote": "copecks",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "One hundredth of a rouble. A small-denomination Russian coin.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "copecks"
+    },
+    {
+      "id": "n27",
+      "anchor": "p47",
+      "quote": "alms",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Money, food or goods given to the poor.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "alms"
+    },
+    {
+      "id": "n28",
+      "anchor": "p48",
+      "quote": "the palace",
+      "placement": "inline",
+      "type": "context",
+      "note": "The Winter Palace, the imperial residence on the south bank of the Neva. The panoramic view is one of Petersburg’s most celebrated sights.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n29",
+      "anchor": "p48",
+      "quote": "enigmatic",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Mysterious or difficult to understand.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "enigmatic"
+    },
+    {
+      "id": "n30",
+      "anchor": "p48",
+      "quote": "grotesque",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Bizarre or distorted, often in a comic or disturbing way.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "grotesque"
+    },
+    {
+      "id": "n31",
+      "anchor": "p48",
+      "quote": "wrung",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Twisted or squeezed. Wringing the hands can show distress.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "wrung"
+    },
+    {
+      "id": "n32",
+      "anchor": "p49",
+      "quote": "quivering",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Trembling with small rapid movements.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "quivering"
+    },
+    {
+      "id": "n33",
+      "anchor": "p49",
+      "quote": "oblivion",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A state of being forgotten or unaware.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "oblivion"
+    },
+    {
+      "id": "n34",
+      "anchor": "p51",
+      "quote": "frenzy",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A state of uncontrollable excitement.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "frenzy"
+    },
+    {
+      "id": "n35",
+      "anchor": "p51",
+      "quote": "incoherently",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Confused or difficult to understand.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "incoherently"
+    },
+    {
+      "id": "n36",
+      "anchor": "p51",
+      "quote": "assailant",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Someone who attacks another person.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "assailant"
+    },
+    {
+      "id": "n37",
+      "anchor": "p51",
+      "quote": "uproar",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Loud confusion or public outrage.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "uproar"
+    },
+    {
+      "id": "n38",
+      "anchor": "p52",
+      "quote": "anguish",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Severe mental or physical suffering.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "anguish"
+    },
+    {
+      "id": "n39",
+      "anchor": "p69",
+      "quote": "earthenware",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Objects made of fired clay.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "earthenware"
+    }
+  ],
+  "commentary": {
+    "scholarly": [
+      "The canal offers an apparent hiding place for the stolen objects. The difficulty of finding privacy on its banks reveals the density of the city.",
+      "Razumihin’s translation work connects Rousseau’s intimate disclosures with the Russian tradition of criticism represented by Radishchev. The bookseller’s interest in scandal gives the comparison a commercial value.",
+      "The view across the Neva has the perfection of a familiar Petersburg panorama. Raskolnikov remembers feeling cut off from it even before the crime.",
+      "The coin given in Christ’s name is a stranger’s act of kindness. His response makes the separation from other people visible in a single movement."
+    ]
+  }
+}

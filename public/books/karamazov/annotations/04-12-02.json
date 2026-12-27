@@ -1,0 +1,472 @@
+{
+  "chapter": "04-12-02.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "anchor": "p1",
+      "quote": "superfluous",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Unnecessary or excessive.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "superfluous"
+    },
+    {
+      "id": "n02",
+      "anchor": "p1",
+      "quote": "sinister",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Suggesting danger or evil.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "sinister"
+    },
+    {
+      "id": "n03",
+      "anchor": "p2",
+      "quote": "conspicuous",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Easily noticed or attracting attention.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "conspicuous"
+    },
+    {
+      "id": "n04",
+      "anchor": "p2",
+      "quote": "acquittal",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A verdict of not guilty.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "acquittal"
+    },
+    {
+      "id": "n05",
+      "anchor": "p2",
+      "quote": "mortified",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Deep embarrassment or wounded pride.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "mortified"
+    },
+    {
+      "id": "n06",
+      "anchor": "p2",
+      "quote": "acquitted",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A verdict of not guilty.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "acquitted"
+    },
+    {
+      "id": "n07",
+      "anchor": "p3",
+      "quote": "perplexed",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Confusion or uncertainty.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "perplexed"
+    },
+    {
+      "id": "n08",
+      "anchor": "p4",
+      "quote": "disconcerted",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Thrown off balance or embarrassed.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "disconcerted"
+    },
+    {
+      "id": "n09",
+      "anchor": "p4",
+      "quote": "lurid",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Shocking or sensational.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "lurid"
+    },
+    {
+      "id": "n10",
+      "anchor": "p4",
+      "quote": "profound",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Deep or intense.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "profound"
+    },
+    {
+      "id": "n11",
+      "anchor": "p4",
+      "quote": "reverence",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Deep respect or awe.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "reverence"
+    },
+    {
+      "id": "n12",
+      "anchor": "p5",
+      "quote": "roubles",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "The main Russian unit of currency, divided into 100 kopecks.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "roubles"
+    },
+    {
+      "id": "n13",
+      "anchor": "p5",
+      "quote": "composure",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Calm control over one’s emotions.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "composure"
+    },
+    {
+      "id": "n14",
+      "anchor": "p5",
+      "quote": "infidel",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A polemical term for someone outside the speaker’s religion.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "infidel"
+    },
+    {
+      "id": "n15",
+      "anchor": "p5",
+      "quote": "obstinately",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Stubborn refusal to change one’s mind.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "obstinately"
+    },
+    {
+      "id": "n16",
+      "anchor": "p7",
+      "quote": "preliminary",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Taking place before a main event, such as a trial.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "preliminary"
+    },
+    {
+      "id": "n17",
+      "anchor": "p16",
+      "quote": "pious",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Devotion to religious beliefs or duties.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "pious"
+    },
+    {
+      "id": "n18",
+      "anchor": "p32",
+      "quote": "aback",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Taken by surprise or startled.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "aback"
+    },
+    {
+      "id": "n19",
+      "anchor": "p34",
+      "quote": "admonished",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A warning or careful rebuke.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "admonished"
+    },
+    {
+      "id": "n20",
+      "anchor": "p38",
+      "quote": "Pierrot",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A traditional comic figure in white clothing, often a melancholy or lovesick clown.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "Pierrot"
+    },
+    {
+      "id": "n21",
+      "anchor": "p41",
+      "quote": "contemptuous",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Showing scorn or a belief that someone is beneath respect.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "contemptuous"
+    },
+    {
+      "id": "n22",
+      "anchor": "p42",
+      "quote": "serfdom",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A peasant legally bound to a landowner. Russia abolished serfdom in 1861.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "serfdom"
+    },
+    {
+      "id": "n23",
+      "anchor": "p42",
+      "quote": "discourse",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A conversation, discussion or extended speech.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "discourse"
+    },
+    {
+      "id": "n24",
+      "anchor": "p43",
+      "quote": "adroitly",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "With skill and quickness.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "adroitly"
+    },
+    {
+      "id": "n25",
+      "anchor": "p43",
+      "quote": "loftiness",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Great height, nobility or an air of superiority.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "loftiness"
+    },
+    {
+      "id": "n26",
+      "anchor": "p43",
+      "quote": "contemptuously",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Showing scorn or a belief that someone is beneath respect.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "contemptuously"
+    },
+    {
+      "id": "n27",
+      "anchor": "p44",
+      "quote": "affable",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Friendly and easy to talk to.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "affable"
+    },
+    {
+      "id": "n28",
+      "anchor": "p44",
+      "quote": "devout",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Deeply religious or sincerely devoted.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "devout"
+    },
+    {
+      "id": "n29",
+      "anchor": "p46",
+      "quote": "patronage",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Support or influence offered by someone with means or status.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "patronage"
+    },
+    {
+      "id": "n30",
+      "anchor": "p46",
+      "quote": "appreciable",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Large enough to notice or measure.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "appreciable"
+    },
+    {
+      "id": "n31",
+      "anchor": "p48",
+      "quote": "élite",
+      "placement": "inline",
+      "type": "translation",
+      "note": "French for a select or privileged group.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n32",
+      "anchor": "p48",
+      "quote": "monastic",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Relating to monks or life in a monastery.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "monastic"
+    },
+    {
+      "id": "n33",
+      "anchor": "p52",
+      "quote": "Bernard",
+      "placement": "inline",
+      "type": "context",
+      "note": "Claude Bernard, a French physiologist whose experiments linked bodily functions with the nervous system. Dmitri has turned his name into a shorthand for the scientific view of humanity he fears.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n34",
+      "anchor": "p52",
+      "quote": "cross-examination",
+      "placement": "inline",
+      "type": "context",
+      "note": "The questioning of a witness by the other side in a lawsuit or criminal trial, used to test the reliability of testimony.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n35",
+      "anchor": "p54",
+      "quote": "vigilance",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Watchfulness for danger or difficulty.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "vigilance"
+    },
+    {
+      "id": "n36",
+      "anchor": "p59",
+      "quote": "peasants",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Rural cultivators. In imperial Russia the term also indicated a distinct legal estate.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "peasants"
+    },
+    {
+      "id": "n37",
+      "anchor": "p61",
+      "quote": "refute",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Show that a claim is false.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "refute"
+    },
+    {
+      "id": "n38",
+      "anchor": "p61",
+      "quote": "carousal",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A noisy drinking party.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "carousal"
+    },
+    {
+      "id": "n39",
+      "anchor": "p61",
+      "quote": "peasant",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Rural cultivators. In imperial Russia the term also indicated a distinct legal estate.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "peasant"
+    },
+    {
+      "id": "n40",
+      "anchor": "p63",
+      "quote": "derision",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Mockery or scorn.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "derision"
+    },
+    {
+      "id": "n41",
+      "anchor": "p63",
+      "quote": "refuted",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Show that a claim is false.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "refuted"
+    },
+    {
+      "id": "n42",
+      "anchor": "p63",
+      "quote": "serene",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Calm and untroubled.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "serene"
+    }
+  ],
+  "commentary": {
+    "scholarly": [
+      "The counsel for the defence questions witnesses who seem to have little in common. Family servants, officials and spectators all bring different standards of accuracy.",
+      "Grigory’s memory of the door becomes a point of dispute. The question of whether a witness is sincere remains distinct from the question of whether he is right.",
+      "The defence can draw an admission from a witness and still wound the defendant. Dmitri resists an attack on the man who once cared for him.",
+      "The audience responds to the advocate’s ability to expose weakness. The scene prepares the reader for the possibility that courtroom skill may outrun the evidence."
+    ]
+  }
+}

@@ -10,6 +10,7 @@ import { loadProgress, saveProgress } from "./App";
 import Narration from "./Narration";
 import { DanteMap, DanteVerse } from "./Dante";
 import { FaustText } from "./Faust";
+import { Journey, JavidText } from "./Javid";
 
 const CONFIDENCE_GLYPH: Record<string, string> = {
   certain: "●",
@@ -89,6 +90,13 @@ function wrapQuote(
     const def = document.createElement("span");
     def.className = "vw-def";
     def.textContent = a.note;
+    if (a.render && p.lang === "fa") {
+      const meaning = document.createElement("span");
+      meaning.lang = "ur";
+      meaning.dir = "rtl";
+      meaning.textContent = a.render;
+      pop.append(meaning);
+    }
     pop.append(word, def);
     span.appendChild(pop);
   }
@@ -258,6 +266,11 @@ export default function Reader({
       if (a.placement === "page") {
         setOpenPage(a);
       } else {
+        if (book === "javid") {
+          container.querySelectorAll(".persian .open").forEach(other => {
+            if (other !== t) other.classList.remove("open");
+          });
+        }
         t.classList.toggle("open");
         e.stopPropagation();
       }
@@ -272,7 +285,7 @@ export default function Reader({
         if (element) element.innerHTML = paragraph.html;
       }
     };
-  }, [doc, ann, clean, foreignLabel]);
+  }, [doc, ann, clean, foreignLabel, book]);
 
   useEffect(() => {
     if (!anchor || !doc || !bodyRef.current) return;
@@ -328,7 +341,7 @@ export default function Reader({
   return (
     <>
       <div className="progress-hairline" style={{ width: `${pct * 100}%` }} />
-      <div className="reader" data-book={book} ref={bodyRef}>
+      <div className="reader" data-book={book} data-file={file} ref={bodyRef}>
         <div className="chapter-col">
           <header className="chapter-head">
             {doc.book_title !== doc.title && (
@@ -347,6 +360,10 @@ export default function Reader({
               ) : doc.title}
             </h1>
             {book === "dante" && <DanteMap flat={flat} order={doc.order} />}
+            {book === "javid" && <>
+              <div lang="fa" dir="rtl" className="javid-heading">{doc.persianTitle}</div>
+              <Journey flat={flat} order={doc.order} />
+            </>}
             {ann && (
               <button className="pill reading-mode" onClick={() => setClean((v) => !v)}>
                 {clean ? "Show notes" : "Clean reading"}
@@ -374,7 +391,7 @@ export default function Reader({
             <Narration file={file} paragraphs={doc.paragraphs} reader={bodyRef} clean={clean} />
           )}
           <div className={"chapter-body" + (clean ? " clean" : "") + (verse ? " verse" : "")}>
-            {book === "dante" ? <DanteVerse lines={body} /> : book === "faust" ? <FaustText paragraphs={body} /> : body.map((p, i) => {
+            {book === "javid" ? <JavidText doc={doc} /> : book === "dante" ? <DanteVerse lines={body} /> : book === "faust" ? <FaustText paragraphs={body} /> : body.map((p, i) => {
               const notes = byAnchor.get(p.id) ?? [];
               const before = notes.filter((a) => a.placement === "before");
               const after = notes.filter((a) => a.placement === "after");

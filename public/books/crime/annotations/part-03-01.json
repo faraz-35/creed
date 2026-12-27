@@ -1,0 +1,482 @@
+{
+  "chapter": "part-03-01.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "anchor": "p1",
+      "quote": "incoherent",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Confused or difficult to understand.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "incoherent"
+    },
+    {
+      "id": "n02",
+      "anchor": "p2",
+      "quote": "Avdotya Romanovna",
+      "placement": "inline",
+      "type": "context",
+      "note": "The formal name of Dounia, Rodion’s sister. The patronymic and the diminutive may appear only a few lines apart.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n03",
+      "anchor": "p6",
+      "quote": "presiding",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Directing a meeting or court proceeding.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "presiding"
+    },
+    {
+      "id": "n04",
+      "anchor": "p11",
+      "quote": "muddled",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A state of confusion or disorder.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "muddled"
+    },
+    {
+      "id": "n05",
+      "anchor": "p15",
+      "quote": "perplexity",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Confusion or uncertainty.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "perplexity"
+    },
+    {
+      "id": "n06",
+      "anchor": "p19",
+      "quote": "delirious",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Confusion and agitation, often associated with fever or illness.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "delirious"
+    },
+    {
+      "id": "n07",
+      "anchor": "p22",
+      "quote": "crest-fallen",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Disappointed or humiliated.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "crest-fallen"
+    },
+    {
+      "id": "n08",
+      "anchor": "p25",
+      "quote": "scoundrel",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A thoroughly dishonest or contemptible person.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "scoundrel"
+    },
+    {
+      "id": "n09",
+      "anchor": "p31",
+      "quote": "lodgings",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Rented rooms in someone else’s house.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "lodgings"
+    },
+    {
+      "id": "n10",
+      "anchor": "p31",
+      "quote": "blackguard",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A dishonourable or contemptible person.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "blackguard"
+    },
+    {
+      "id": "n11",
+      "anchor": "p32",
+      "quote": "beseech",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Beg earnestly. “Besought” is the past tense.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "beseech"
+    },
+    {
+      "id": "n12",
+      "anchor": "p33",
+      "quote": "ecstasy",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Overwhelming joy or a state of spiritual exaltation.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "ecstasy"
+    },
+    {
+      "id": "n13",
+      "anchor": "p33",
+      "quote": "eccentric",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Unconventional or peculiar behaviour.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "eccentric"
+    },
+    {
+      "id": "n14",
+      "anchor": "p33",
+      "quote": "disposition",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A person’s usual temperament or inclination.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "disposition"
+    },
+    {
+      "id": "n15",
+      "anchor": "p34",
+      "quote": "frenzy",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A state of uncontrollable excitement.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "frenzy"
+    },
+    {
+      "id": "n16",
+      "anchor": "p34",
+      "quote": "Zossimov",
+      "placement": "inline",
+      "type": "context",
+      "note": "A young doctor and friend of Razumihin. He treats Raskolnikov’s fever while trying to understand what is troubling him.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n17",
+      "anchor": "p34",
+      "quote": "unaccountable",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Difficult to explain.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "unaccountable"
+    },
+    {
+      "id": "n18",
+      "anchor": "p47",
+      "quote": "entreat",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "An earnest plea or request.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "entreat"
+    },
+    {
+      "id": "n19",
+      "anchor": "p49",
+      "quote": "fiancé",
+      "placement": "inline",
+      "type": "translation",
+      "note": "French for a man engaged to be married. The term refers to Luzhin, Dounia’s intended husband.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n20",
+      "anchor": "p51",
+      "quote": "buffoon",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A clown or a person who makes a spectacle of himself.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "buffoon"
+    },
+    {
+      "id": "n21",
+      "anchor": "p51",
+      "quote": "bullock",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A young male cattle animal, often used for draught work.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "bullock"
+    },
+    {
+      "id": "n22",
+      "anchor": "p54",
+      "quote": "sullen",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Silent and resentful.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "sullen"
+    },
+    {
+      "id": "n23",
+      "anchor": "p59",
+      "quote": "infatuation",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Intense, often short-lived attraction.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "infatuation"
+    },
+    {
+      "id": "n24",
+      "anchor": "p59",
+      "quote": "melancholy",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A mood of deep sadness or reflection.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "melancholy"
+    },
+    {
+      "id": "n25",
+      "anchor": "p59",
+      "quote": "detract",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Take away from the worth or importance of something.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "detract"
+    },
+    {
+      "id": "n26",
+      "anchor": "p59",
+      "quote": "pallor",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Unusual paleness of the skin.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "pallor"
+    },
+    {
+      "id": "n27",
+      "anchor": "p59",
+      "quote": "haughty",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Arrogant and disdainful.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "haughty"
+    },
+    {
+      "id": "n28",
+      "anchor": "p59",
+      "quote": "sober",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Free from drink, or serious and restrained.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "sober"
+    },
+    {
+      "id": "n29",
+      "anchor": "p59",
+      "quote": "indignation",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Anger at something perceived as unjust or insulting.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "indignation"
+    },
+    {
+      "id": "n30",
+      "anchor": "p59",
+      "quote": "insolent",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Open disrespect or insulting boldness.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "insolent"
+    },
+    {
+      "id": "n31",
+      "anchor": "p60",
+      "quote": "serenity",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Calm and untroubled.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "serenity"
+    },
+    {
+      "id": "n32",
+      "anchor": "p60",
+      "quote": "timid",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Showing a lack of confidence or courage.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "timid"
+    },
+    {
+      "id": "n33",
+      "anchor": "p66",
+      "quote": "flattered",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Pleased by praise or attention.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "flattered"
+    },
+    {
+      "id": "n34",
+      "anchor": "p66",
+      "quote": "monomania",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A historical term for an obsessive preoccupation with a single idea.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "monomania"
+    },
+    {
+      "id": "n35",
+      "anchor": "p66",
+      "quote": "delirium",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Confusion and agitation, often associated with fever or illness.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "delirium"
+    },
+    {
+      "id": "n36",
+      "anchor": "p66",
+      "quote": "affable",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Friendly and easy to talk to.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "affable"
+    },
+    {
+      "id": "n37",
+      "anchor": "p66",
+      "quote": "entreaties",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "An earnest plea or request.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "entreaties"
+    },
+    {
+      "id": "n38",
+      "anchor": "p70",
+      "quote": "guffaw",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A loud, unrestrained laugh.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "guffaw"
+    },
+    {
+      "id": "n39",
+      "anchor": "p72",
+      "quote": "folly",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Foolishness or an unwise action.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "folly"
+    },
+    {
+      "id": "n40",
+      "anchor": "p74",
+      "quote": "whims",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A sudden, passing desire.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "whims"
+    },
+    {
+      "id": "n41",
+      "anchor": "p79",
+      "quote": "maître",
+      "placement": "inline",
+      "type": "translation",
+      "note": "French for “master” or “teacher.” Razumihin uses the title when addressing the doctor.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n42",
+      "anchor": "p87",
+      "quote": "hysterics",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "An outburst of uncontrollable emotion. The term also reflects older medical assumptions about intense distress.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "hysterics"
+    },
+    {
+      "id": "n43",
+      "anchor": "p89",
+      "quote": "samovar",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A metal urn for heating water for tea, traditionally with a central charcoal burner.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "samovar"
+    }
+  ],
+  "commentary": {
+    "scholarly": [
+      "The visitors have spent hours in the garret waiting for Raskolnikov. Razumihin’s account of the illness supplies a way for the family to understand his strange reception.",
+      "Luzhin is present in the conversation chiefly as a fiancé. The borrowed French title lends a polite surface to the question of whether the marriage should proceed.",
+      "Razumihin’s drunken enthusiasm makes him an unreliable judge of his own behaviour. He nevertheless notices practical matters that everyone else has overlooked.",
+      "The doctor’s diagnosis depends on an account of what occupied the patient’s mind before he fell ill. His friend is trying to provide that account while concealing the worst of what he fears."
+    ]
+  }
+}

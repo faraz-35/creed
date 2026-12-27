@@ -1,0 +1,300 @@
+{
+  "chapter": "epilogue-02.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "anchor": "p1",
+      "quote": "contemptuous",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Showing scorn or a belief that someone is beneath respect.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "contemptuous"
+    },
+    {
+      "id": "n02",
+      "anchor": "p1",
+      "quote": "exasperated",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Intense irritation or frustration.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "exasperated"
+    },
+    {
+      "id": "n03",
+      "anchor": "p3",
+      "quote": "repentance",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Sincere regret and a wish to change one’s conduct.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "repentance"
+    },
+    {
+      "id": "n04",
+      "anchor": "p4",
+      "quote": "grotesque",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Bizarre or distorted, often in a comic or disturbing way.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "grotesque"
+    },
+    {
+      "id": "n05",
+      "anchor": "p11",
+      "quote": "Polish exiles",
+      "placement": "inline",
+      "type": "context",
+      "note": "Poles sent to Siberia for political offences, particularly after the failed uprisings against Russian rule. Their political status sets them apart from other prisoners.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n06",
+      "anchor": "p13",
+      "quote": "Lent",
+      "placement": "inline",
+      "type": "context",
+      "note": "The period of fasting and prayer before Easter. The sequence of Lent, illness and Easter gives the last chapter a liturgical calendar.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n07",
+      "anchor": "p13",
+      "quote": "sacrament",
+      "placement": "inline",
+      "type": "context",
+      "note": "Here Communion, the reception of consecrated bread and wine at the Eucharist.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n08",
+      "anchor": "p14",
+      "quote": "infidel",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A polemical term for someone outside the speaker’s religion.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "infidel"
+    },
+    {
+      "id": "n09",
+      "anchor": "p15",
+      "quote": "frenzy",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A state of uncontrollable excitement.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "frenzy"
+    },
+    {
+      "id": "n10",
+      "anchor": "p15",
+      "quote": "assailant",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Someone who attacks another person.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "assailant"
+    },
+    {
+      "id": "n11",
+      "anchor": "p16",
+      "quote": "Christmas",
+      "placement": "inline",
+      "type": "context",
+      "note": "The Christian celebration of Jesus’s birth. Sonia brings food to the prisoners as a sign of care.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n12",
+      "anchor": "p17",
+      "quote": "Easter",
+      "placement": "inline",
+      "type": "context",
+      "note": "The feast of Christ’s resurrection. Raskolnikov falls ill before it and begins to recover afterwards.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n13",
+      "anchor": "p17",
+      "quote": "delirious",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Confusion and agitation, often associated with fever or illness.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "delirious"
+    },
+    {
+      "id": "n14",
+      "anchor": "p17",
+      "quote": "plague",
+      "placement": "inline",
+      "type": "context",
+      "note": "The dream imagines an infection whose victims believe they alone possess the truth. The disaster begins with certainty and the inability to agree on a common judgment.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n15",
+      "anchor": "p17",
+      "quote": "microbes",
+      "placement": "inline",
+      "type": "context",
+      "note": "The imagined germs have intelligence and will. The dream turns the certainty of possessing an exclusive truth into a contagious disease.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n16",
+      "anchor": "p17",
+      "quote": "wrung",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Twisted or squeezed. Wringing the hands can show distress.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "wrung"
+    },
+    {
+      "id": "n17",
+      "anchor": "p18",
+      "quote": "delirium",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Confusion and agitation, often associated with fever or illness.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "delirium"
+    },
+    {
+      "id": "n18",
+      "anchor": "p19",
+      "quote": "shuddered",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Tremble suddenly from fear, disgust or cold.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "shuddered"
+    },
+    {
+      "id": "n19",
+      "anchor": "p21",
+      "quote": "alabaster",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A smooth, pale mineral used for carvings, or a description of very white skin.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "alabaster"
+    },
+    {
+      "id": "n20",
+      "anchor": "p21",
+      "quote": "Abraham and his flocks",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Genesis depicts the patriarch Abraham travelling with his household and herds. The distant tents make the landscape appear to Raskolnikov as if biblical time had continued unchanged.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n21",
+      "anchor": "p21",
+      "quote": "timidity",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Showing a lack of confidence or courage.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "timidity"
+    },
+    {
+      "id": "n22",
+      "anchor": "p21",
+      "quote": "repugnance",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Intense dislike or disgust.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "repugnance"
+    },
+    {
+      "id": "n23",
+      "anchor": "p21",
+      "quote": "vexed",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Annoyance or irritation.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "vexed"
+    },
+    {
+      "id": "n24",
+      "anchor": "p21",
+      "quote": "obstinately",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Stubborn refusal to change one’s mind.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "obstinately"
+    },
+    {
+      "id": "n25",
+      "anchor": "p25",
+      "quote": "barracks",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Buildings in which soldiers are housed.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "barracks"
+    },
+    {
+      "id": "n26",
+      "anchor": "p27",
+      "quote": "New Testament",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "The Christian Scriptures that include the four Gospels. This is the same book from which Sonia read the raising of Lazarus.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n27",
+      "anchor": "p29",
+      "quote": "seven days",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Genesis 29:20 says that Jacob’s seven years of service for Rachel seemed like only a few days because of his love for her. Raskolnikov and Sonia imagine their remaining seven years in the same terms.",
+      "confidence": "certain",
+      "spoiler": false
+    }
+  ],
+  "commentary": {
+    "scholarly": [
+      "The prisoners’ affection for Sonia grows through a succession of small services. Raskolnikov is puzzled by the warmth of people whose own company he finds difficult to bear.",
+      "The dream of intelligent microbes turns intellectual certainty into a contagious disease. Each infected person believes that the truth belongs to them alone.",
+      "The landscape beyond the river is described through the age of Abraham. Its apparent distance from modern life accompanies a change in the way the prisoner sees Sonia.",
+      "The seven remaining years recall Jacob’s service for Rachel. The narrator closes at the beginning of a new story, leaving the difficult work of renewal outside the novel."
+    ]
+  }
+}

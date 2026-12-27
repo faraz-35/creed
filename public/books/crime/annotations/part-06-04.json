@@ -1,0 +1,552 @@
+{
+  "chapter": "part-06-04.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "anchor": "p1",
+      "quote": "debtors’ prison",
+      "placement": "inline",
+      "type": "context",
+      "note": "A place where people who had failed to pay debts could be held. Marfa Petrovna helped Svidrigaïlov leave by settling with his creditor.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n02",
+      "anchor": "p1",
+      "quote": "particulars",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Details of a matter or event.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "particulars"
+    },
+    {
+      "id": "n03",
+      "anchor": "p1",
+      "quote": "hysterics",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "An outburst of uncontrollable emotion. The term also reflects older medical assumptions about intense distress.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "hysterics"
+    },
+    {
+      "id": "n04",
+      "anchor": "p1",
+      "quote": "reproaches",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "An expression of disapproval or blame.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "reproaches"
+    },
+    {
+      "id": "n05",
+      "anchor": "p1",
+      "quote": "condescended",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Treat someone as inferior or grant a favour from a position of superiority.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "condescended"
+    },
+    {
+      "id": "n06",
+      "anchor": "p1",
+      "quote": "frenzy",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A state of uncontrollable excitement.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "frenzy"
+    },
+    {
+      "id": "n07",
+      "anchor": "p1",
+      "quote": "dissolute",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Living in a way considered morally corrupt or excessively indulgent.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "dissolute"
+    },
+    {
+      "id": "n08",
+      "anchor": "p1",
+      "quote": "profligate",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Reckless spending or shameless indulgence.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "profligate"
+    },
+    {
+      "id": "n09",
+      "anchor": "p1",
+      "quote": "renounce",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Give up or formally reject a claim or belief.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "renounce"
+    },
+    {
+      "id": "n10",
+      "anchor": "p1",
+      "quote": "oraison funèbre",
+      "placement": "inline",
+      "type": "translation",
+      "note": "French for “funeral oration” or eulogy.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n11",
+      "anchor": "p1",
+      "quote": "governess",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A woman employed in a household to educate children.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "governess"
+    },
+    {
+      "id": "n12",
+      "anchor": "p1",
+      "quote": "ardent",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Intense enthusiasm or warmth of feeling.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "ardent"
+    },
+    {
+      "id": "n13",
+      "anchor": "p4",
+      "quote": "footman",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A male servant who attends guests, opens doors and serves at table.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "footman"
+    },
+    {
+      "id": "n14",
+      "anchor": "p7",
+      "quote": "spiteful",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Acting from a wish to hurt or offend.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "spiteful"
+    },
+    {
+      "id": "n15",
+      "anchor": "p7",
+      "quote": "mockery",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Ridicule or scorn.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "mockery"
+    },
+    {
+      "id": "n16",
+      "anchor": "p8",
+      "quote": "aversion",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A strong dislike or reluctance.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "aversion"
+    },
+    {
+      "id": "n17",
+      "anchor": "p8",
+      "quote": "pro-consul",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A Roman official entrusted with provincial government, often a former consul.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "pro-consul"
+    },
+    {
+      "id": "n18",
+      "anchor": "p8",
+      "quote": "Asia Minor",
+      "placement": "inline",
+      "type": "context",
+      "note": "An older name for Anatolia, the main Asian part of modern Turkey. Under Rome it was divided into provinces governed by imperial officials.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n19",
+      "anchor": "p8",
+      "quote": "martyrdom",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Death or suffering for a belief or cause.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "martyrdom"
+    },
+    {
+      "id": "n20",
+      "anchor": "p8",
+      "quote": "heedless",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Careless or inattentive.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "heedless"
+    },
+    {
+      "id": "n21",
+      "anchor": "p8",
+      "quote": "disconcerted",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Thrown off balance or embarrassed.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "disconcerted"
+    },
+    {
+      "id": "n22",
+      "anchor": "p8",
+      "quote": "exhortations",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Earnest appeals to act or change one’s ways.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "exhortations"
+    },
+    {
+      "id": "n23",
+      "anchor": "p8",
+      "quote": "entreaties",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "An earnest plea or request.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "entreaties"
+    },
+    {
+      "id": "n24",
+      "anchor": "p8",
+      "quote": "prostrate",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Lying face down, often as an act of worship or submission.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "prostrate"
+    },
+    {
+      "id": "n25",
+      "anchor": "p8",
+      "quote": "flattered",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Pleased by praise or attention.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "flattered"
+    },
+    {
+      "id": "n26",
+      "anchor": "p8",
+      "quote": "shamelessly",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Without embarrassment or shame.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "shamelessly"
+    },
+    {
+      "id": "n27",
+      "anchor": "p8",
+      "quote": "reproach",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "An expression of disapproval or blame.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "reproach"
+    },
+    {
+      "id": "n28",
+      "anchor": "p8",
+      "quote": "yielded",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Gave in or surrendered.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "yielded"
+    },
+    {
+      "id": "n29",
+      "anchor": "p8",
+      "quote": "roubles",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "The main Russian unit of currency, divided into 100 kopecks.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "roubles"
+    },
+    {
+      "id": "n30",
+      "anchor": "p8",
+      "quote": "rapture",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Intense delight or spiritual joy.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "rapture"
+    },
+    {
+      "id": "n31",
+      "anchor": "p15",
+      "quote": "naïve",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Innocence or a lack of worldly experience.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "naïve"
+    },
+    {
+      "id": "n32",
+      "anchor": "p15",
+      "quote": "epithet",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A descriptive name or label, sometimes insulting.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "epithet"
+    },
+    {
+      "id": "n33",
+      "anchor": "p19",
+      "quote": "annihilate",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Destroy completely.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "annihilate"
+    },
+    {
+      "id": "n34",
+      "anchor": "p21",
+      "quote": "betrothed",
+      "placement": "inline",
+      "type": "context",
+      "note": "Formally engaged to be married. Svidrigaïlov’s proposed marriage is negotiated through the young woman’s family.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n35",
+      "anchor": "p23",
+      "quote": "la nature et la vérité",
+      "placement": "inline",
+      "type": "translation",
+      "note": "French for “nature and truth.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n36",
+      "anchor": "p23",
+      "quote": "Sistine Madonna",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Raphael’s painting of the Virgin holding the Christ child, made for the church of San Sisto in Piacenza and later housed in Dresden. Svidrigaïlov uses its face as a standard of comparison.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n37",
+      "anchor": "p23",
+      "quote": "mournful",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Full of sorrow.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "mournful"
+    },
+    {
+      "id": "n38",
+      "anchor": "p23",
+      "quote": "ecstasy",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Overwhelming joy or a state of spiritual exaltation.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "ecstasy"
+    },
+    {
+      "id": "n39",
+      "anchor": "p23",
+      "quote": "muslin",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A light, finely woven cotton fabric.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "muslin"
+    },
+    {
+      "id": "n40",
+      "anchor": "p27",
+      "quote": "peasants",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Rural cultivators. In imperial Russia the term also indicated a distinct legal estate.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "peasants"
+    },
+    {
+      "id": "n41",
+      "anchor": "p27",
+      "quote": "debauchery",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Excessive indulgence in drinking, sex or other pleasures.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "debauchery"
+    },
+    {
+      "id": "n42",
+      "anchor": "p27",
+      "quote": "cancan",
+      "placement": "inline",
+      "type": "context",
+      "note": "A lively, high-kicking dance associated with Parisian dance halls. It had a reputation for indecency.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n43",
+      "anchor": "p27",
+      "quote": "vis-à-vis",
+      "placement": "inline",
+      "type": "translation",
+      "note": "French for “face to face” or the person seated opposite.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n44",
+      "anchor": "p27",
+      "quote": "ill-bred",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Lacking good manners.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "ill-bred"
+    },
+    {
+      "id": "n45",
+      "anchor": "p28",
+      "quote": "vile",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Extremely unpleasant or morally repulsive.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "vile"
+    },
+    {
+      "id": "n46",
+      "anchor": "p28",
+      "quote": "depraved",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Morally corrupt or wicked.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "depraved"
+    },
+    {
+      "id": "n47",
+      "anchor": "p29",
+      "quote": "O la vertu va-t-elle se nicher?",
+      "placement": "inline",
+      "type": "translation",
+      "note": "French for “Oh, where will virtue find a hiding place?” A sarcastic comment on the persistence of moral scruples.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n48",
+      "anchor": "p32",
+      "quote": "assez causé",
+      "placement": "inline",
+      "type": "translation",
+      "note": "French for “enough talking.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n49",
+      "anchor": "p34",
+      "quote": "scrutinising",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Examine closely or critically.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "scrutinising"
+    },
+    {
+      "id": "n50",
+      "anchor": "p37",
+      "quote": "adieu, mon plaisir",
+      "placement": "inline",
+      "type": "translation",
+      "note": "French for “farewell, my pleasure.”",
+      "confidence": "certain",
+      "spoiler": false
+    }
+  ],
+  "commentary": {
+    "scholarly": [
+      "Svidrigaïlov’s history of debt and marriage makes his wife’s generosity part of a negotiated agreement. He describes the terms as if they were a contract between equals.",
+      "The imagined Roman governor and Raphael’s Madonna supply two grand settings for his portrait of Dounia. Both analogies reveal as much about the observer’s desires as about the woman.",
+      "The French phrases and the cancan belong to the fashionable world of pleasure. The speaker uses their lightness to tell stories with a darker implication.",
+      "The proposed marriage to a very young woman is presented as an arrangement with her family. The resemblance to the terms once offered to Dounia makes his apparent confidence especially unsettling."
+    ]
+  }
+}

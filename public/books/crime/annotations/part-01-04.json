@@ -1,0 +1,366 @@
+{
+  "chapter": "part-01-04.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "anchor": "p1",
+      "quote": "Luzhin",
+      "placement": "inline",
+      "type": "context",
+      "note": "Pyotr Petrovitch, the intended husband. His patronymic and surname can alternate in the same conversation.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n02",
+      "anchor": "p1",
+      "quote": "Kazan",
+      "placement": "inline",
+      "type": "context",
+      "note": "A city on the Volga. The icon of Our Lady of Kazan, one of the most revered images of the Virgin Mary in Russia, takes its name from the city.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n03",
+      "anchor": "p1",
+      "quote": "Golgotha",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "The place outside Jerusalem where Jesus was crucified. Raskolnikov compares his sister’s proposed marriage to the ascent to the place of sacrifice.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n04",
+      "anchor": "p2",
+      "quote": "vexed",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Annoyance or irritation.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "vexed"
+    },
+    {
+      "id": "n05",
+      "anchor": "p2",
+      "quote": "naïve",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Innocence or a lack of worldly experience.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "naïve"
+    },
+    {
+      "id": "n06",
+      "anchor": "p4",
+      "quote": "versts",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A Russian unit of distance, about 1.07 kilometres or two thirds of a mile.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "versts"
+    },
+    {
+      "id": "n07",
+      "anchor": "p4",
+      "quote": "roubles",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "The main Russian unit of currency, divided into 100 kopecks.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "roubles"
+    },
+    {
+      "id": "n08",
+      "anchor": "p4",
+      "quote": "Schilleresque",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "In the idealistic manner associated with the German poet and dramatist Friedrich Schiller. Raskolnikov uses the adjective sarcastically for people who discover the truth after acting on noble feelings.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n09",
+      "anchor": "p4",
+      "quote": "confound",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Confuse or bewilder, or express intense annoyance.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "confound"
+    },
+    {
+      "id": "n10",
+      "anchor": "p5",
+      "quote": "destitution",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Without money or basic necessities.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "destitution"
+    },
+    {
+      "id": "n11",
+      "anchor": "p5",
+      "quote": "Schleswig-Holstein",
+      "placement": "inline",
+      "type": "context",
+      "note": "The two duchies contested by Denmark and the German powers in the nineteenth century. Their fate was a prominent European question in the 1860s.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n12",
+      "anchor": "p5",
+      "quote": "governess",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A woman employed in a household to educate children.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "governess"
+    },
+    {
+      "id": "n13",
+      "anchor": "p5",
+      "quote": "a Lett",
+      "placement": "inline",
+      "type": "context",
+      "note": "A Latvian. German-speaking Baltic landowners had long dominated much of the region in which Latvian peasants lived.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n14",
+      "anchor": "p5",
+      "quote": "concubine",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A woman living with a man as a sexual partner outside marriage.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "concubine"
+    },
+    {
+      "id": "n15",
+      "anchor": "p5",
+      "quote": "Jesuitical",
+      "placement": "inline",
+      "type": "context",
+      "note": "A polemical word for clever reasoning used to excuse a questionable act. Raskolnikov applies it to the way people justify accepting a sacrifice from a relative.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n16",
+      "anchor": "p5",
+      "quote": "Sonia Marmeladov",
+      "placement": "inline",
+      "type": "context",
+      "note": "Raskolnikov compares the marriage offered to Dounia with Sonia’s decision to support a family through prostitution. The connection comes from the account he heard in the tavern.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n17",
+      "anchor": "p5",
+      "quote": "aversion",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A strong dislike or reluctance.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "aversion"
+    },
+    {
+      "id": "n18",
+      "anchor": "p7",
+      "quote": "Zeus",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "The ruler of the Olympian gods. Raskolnikov mocks the idea that a rich benefactor could descend like a god to solve the family’s problems.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n19",
+      "anchor": "p8",
+      "quote": "anguish",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Severe mental or physical suffering.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "anguish"
+    },
+    {
+      "id": "n20",
+      "anchor": "p8",
+      "quote": "frenzied",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A state of uncontrollable excitement.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "frenzied"
+    },
+    {
+      "id": "n21",
+      "anchor": "p8",
+      "quote": "clamouring",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A loud confused noise or an insistent demand.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "clamouring"
+    },
+    {
+      "id": "n22",
+      "anchor": "p9",
+      "quote": "frenzy",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A state of uncontrollable excitement.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "frenzy"
+    },
+    {
+      "id": "n23",
+      "anchor": "p9",
+      "quote": "humbly",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Modest or low in social standing.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "humbly"
+    },
+    {
+      "id": "n24",
+      "anchor": "p12",
+      "quote": "K---- Boulevard",
+      "placement": "inline",
+      "type": "context",
+      "note": "An abbreviated Petersburg street name. The concealment is characteristic of nineteenth-century accounts of scandal and crime.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n25",
+      "anchor": "p12",
+      "quote": "indecorously",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Improper or lacking dignity.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "indecorously"
+    },
+    {
+      "id": "n26",
+      "anchor": "p13",
+      "quote": "perplexity",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Confusion or uncertainty.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "perplexity"
+    },
+    {
+      "id": "n27",
+      "anchor": "p13",
+      "quote": "moustaches",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Hair grown on the upper lip. Older English sometimes used the plural for one moustache.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "moustaches"
+    },
+    {
+      "id": "n28",
+      "anchor": "p15",
+      "quote": "haughty",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Arrogant and disdainful.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "haughty"
+    },
+    {
+      "id": "n29",
+      "anchor": "p26",
+      "quote": "copecks",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "One hundredth of a rouble. A small-denomination Russian coin.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "copecks"
+    },
+    {
+      "id": "n30",
+      "anchor": "p29",
+      "quote": "indignant",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Anger at something perceived as unjust or insulting.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "indignant"
+    },
+    {
+      "id": "n31",
+      "anchor": "p36",
+      "quote": "contemptuous",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Showing scorn or a belief that someone is beneath respect.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "contemptuous"
+    },
+    {
+      "id": "n32",
+      "anchor": "p41",
+      "quote": "revulsion",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A sudden feeling of disgust or aversion.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "revulsion"
+    },
+    {
+      "id": "n33",
+      "anchor": "p49",
+      "quote": "taverns",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "An establishment serving drink and often meals.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "taverns"
+    }
+  ],
+  "commentary": {
+    "scholarly": [
+      "Raskolnikov rereads his mother’s letter as a document with concealed terms. The practical arrangements for the journey tell him as much as the declarations of affection.",
+      "The icon of Our Lady of Kazan belongs to the family’s private life. The reference to Golgotha gives Dounia’s decision the shape of a journey towards sacrifice.",
+      "The Schleswig-Holstein question had occupied European diplomats and newspapers. The reference makes the price Raskolnikov imagines for his sister’s independence extravagantly large.",
+      "Sonia returns to his thoughts as a person who has already made a comparable sacrifice. The encounter on the boulevard tests what he will do when he sees a young woman in danger."
+    ]
+  }
+}

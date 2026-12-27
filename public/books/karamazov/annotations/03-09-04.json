@@ -1,0 +1,287 @@
+{
+  "chapter": "03-09-04.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "anchor": "p3",
+      "quote": "grievance",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A complaint about unfair treatment.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "grievance"
+    },
+    {
+      "id": "n02",
+      "anchor": "p5",
+      "quote": "roubles",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "The main Russian unit of currency, divided into 100 kopecks.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "roubles"
+    },
+    {
+      "id": "n03",
+      "anchor": "p5",
+      "quote": "pistols",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Small handheld firearms, also used for formal duels.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "pistols"
+    },
+    {
+      "id": "n04",
+      "anchor": "p6",
+      "quote": "pledged",
+      "placement": "inline",
+      "type": "context",
+      "note": "Left the pistols as security for a loan. Perhotin’s evidence establishes how little money Dmitri had shortly before he returned with a large sum.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n05",
+      "anchor": "p8",
+      "quote": "versts",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A Russian unit of distance, about 1.07 kilometres or two thirds of a mile.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "versts"
+    },
+    {
+      "id": "n06",
+      "anchor": "p13",
+      "quote": "rigmarole",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A confusing or unnecessarily long explanation or procedure.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "rigmarole"
+    },
+    {
+      "id": "n07",
+      "anchor": "p15",
+      "quote": "vexed",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Annoyance or irritation.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "vexed"
+    },
+    {
+      "id": "n08",
+      "anchor": "p15",
+      "quote": "sober",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Free from drink, or serious and restrained.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "sober"
+    },
+    {
+      "id": "n09",
+      "anchor": "p15",
+      "quote": "peasants",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Rural cultivators. In imperial Russia the term also indicated a distinct legal estate.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "peasants"
+    },
+    {
+      "id": "n10",
+      "anchor": "p15",
+      "quote": "impertinence",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Rude or disrespectfully bold.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "impertinence"
+    },
+    {
+      "id": "n11",
+      "anchor": "p19",
+      "quote": "approbation",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Approval or praise.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "approbation"
+    },
+    {
+      "id": "n12",
+      "anchor": "p24",
+      "quote": "paltry",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Trifling or contemptibly small.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "paltry"
+    },
+    {
+      "id": "n13",
+      "anchor": "p24",
+      "quote": "trifling",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Of little importance or value.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "trifling"
+    },
+    {
+      "id": "n14",
+      "anchor": "p28",
+      "quote": "disconcerted",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Thrown off balance or embarrassed.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "disconcerted"
+    },
+    {
+      "id": "n15",
+      "anchor": "p30",
+      "quote": "indignation",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Anger at something perceived as unjust or insulting.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "indignation"
+    },
+    {
+      "id": "n16",
+      "anchor": "p30",
+      "quote": "surly",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Rude and unfriendly.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "surly"
+    },
+    {
+      "id": "n17",
+      "anchor": "p31",
+      "quote": "frigid",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Cold or lacking warmth.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "frigid"
+    },
+    {
+      "id": "n18",
+      "anchor": "p32",
+      "quote": "mournfully",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Full of sorrow.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "mournfully"
+    },
+    {
+      "id": "n19",
+      "anchor": "p32",
+      "quote": "anecdote",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A short account of an incident, often amusing.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "anecdote"
+    },
+    {
+      "id": "n20",
+      "anchor": "p33",
+      "quote": "pestle",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A heavy instrument used to crush substances in a mortar.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "pestle"
+    },
+    {
+      "id": "n21",
+      "anchor": "p44",
+      "quote": "wrath",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Intense anger.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "wrath"
+    },
+    {
+      "id": "n22",
+      "anchor": "p49",
+      "quote": "exasperated",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Intense irritation or frustration.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "exasperated"
+    },
+    {
+      "id": "n23",
+      "anchor": "p50",
+      "quote": "defiantly",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Openly resisting authority or opposition.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "defiantly"
+    },
+    {
+      "id": "n24",
+      "anchor": "p51",
+      "quote": "exasperation",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Intense irritation or frustration.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "exasperation"
+    },
+    {
+      "id": "n25",
+      "anchor": "p53",
+      "quote": "inclination",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A tendency or desire.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "inclination"
+    }
+  ],
+  "commentary": {
+    "scholarly": [
+      "The history of the pistols supplies dates, witnesses and a small sum of money. The officials use that transaction to challenge the prisoner’s chronology.",
+      "Dmitri wants to tell a continuous story. The magistrate needs to record separate answers, even when the interruption seems trivial to the speaker.",
+      "The journey to the forest can be measured in versts and hours. This is one of the few parts of Dmitri’s account that can be checked against several independent witnesses.",
+      "The account of Katerina’s money is more difficult to extract. The prisoner’s distress over a broken obligation keeps intruding on the practical question of what he spent."
+    ]
+  }
+}

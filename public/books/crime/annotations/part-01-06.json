@@ -1,0 +1,369 @@
+{
+  "chapter": "part-01-06.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "anchor": "p1",
+      "quote": "huckster",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A person who sells small goods, often in a market or from a stall.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "huckster"
+    },
+    {
+      "id": "n02",
+      "anchor": "p1",
+      "quote": "Lizaveta",
+      "placement": "inline",
+      "type": "context",
+      "note": "The Russian familiar form of Elizaveta. She is the pawnbroker’s younger half-sister and works for her.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n03",
+      "anchor": "p1",
+      "quote": "submissive",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Willing to yield to another’s authority.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "submissive"
+    },
+    {
+      "id": "n04",
+      "anchor": "p1",
+      "quote": "timid",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Showing a lack of confidence or courage.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "timid"
+    },
+    {
+      "id": "n05",
+      "anchor": "p2",
+      "quote": "superstition",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A belief in supernatural causes or omens.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "superstition"
+    },
+    {
+      "id": "n06",
+      "anchor": "p2",
+      "quote": "Harkov",
+      "placement": "inline",
+      "type": "context",
+      "note": "Kharkiv, now in Ukraine. In the novel’s period it was a major university city in the Russian Empire.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n07",
+      "anchor": "p2",
+      "quote": "roubles",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "The main Russian unit of currency, divided into 100 kopecks.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "roubles"
+    },
+    {
+      "id": "n08",
+      "anchor": "p2",
+      "quote": "tavern",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "An establishment serving drink and often meals.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "tavern"
+    },
+    {
+      "id": "n09",
+      "anchor": "p4",
+      "quote": "pledge",
+      "placement": "inline",
+      "type": "context",
+      "note": "The small wrapped item presented as collateral. Its construction is intended to keep the pawnbroker occupied while she opens it.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n10",
+      "anchor": "p4",
+      "quote": "fellows",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Companions or people of similar standing.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "fellows"
+    },
+    {
+      "id": "n11",
+      "anchor": "p5",
+      "quote": "spiteful",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Acting from a wish to hurt or offend.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "spiteful"
+    },
+    {
+      "id": "n12",
+      "anchor": "p7",
+      "quote": "charwoman",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A woman hired to clean houses or offices.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "charwoman"
+    },
+    {
+      "id": "n13",
+      "anchor": "p7",
+      "quote": "uncouth",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Rough or lacking manners.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "uncouth"
+    },
+    {
+      "id": "n14",
+      "anchor": "p11",
+      "quote": "shuddered",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Tremble suddenly from fear, disgust or cold.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "shuddered"
+    },
+    {
+      "id": "n15",
+      "anchor": "p14",
+      "quote": "destitution",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Without money or basic necessities.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "destitution"
+    },
+    {
+      "id": "n16",
+      "anchor": "p26",
+      "quote": "indignantly",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Anger at something perceived as unjust or insulting.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "indignantly"
+    },
+    {
+      "id": "n17",
+      "anchor": "p27",
+      "quote": "garret",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A room just beneath a roof, often small and inexpensive.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "garret"
+    },
+    {
+      "id": "n18",
+      "anchor": "p41",
+      "quote": "Egypt",
+      "placement": "inline",
+      "type": "context",
+      "note": "The vivid desert oasis breaks into the preparations for the crime. Its water, palm trees and coolness contrast with the oppressive city heat.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n19",
+      "anchor": "p41",
+      "quote": "overcoat",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A heavy outer coat worn for warmth.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "overcoat"
+    },
+    {
+      "id": "n20",
+      "anchor": "p41",
+      "quote": "fortnight",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Two weeks.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "fortnight"
+    },
+    {
+      "id": "n21",
+      "anchor": "p46",
+      "quote": "renounced",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Give up or formally reject a claim or belief.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "renounced"
+    },
+    {
+      "id": "n22",
+      "anchor": "p46",
+      "quote": "trifling",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Of little importance or value.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "trifling"
+    },
+    {
+      "id": "n23",
+      "anchor": "p47",
+      "quote": "trifles",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Things of little importance.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "trifles"
+    },
+    {
+      "id": "n24",
+      "anchor": "p47",
+      "quote": "frenzy",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A state of uncontrollable excitement.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "frenzy"
+    },
+    {
+      "id": "n25",
+      "anchor": "p47",
+      "quote": "casuistry",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Clever reasoning about moral cases, often used to justify dubious conduct.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "casuistry"
+    },
+    {
+      "id": "n26",
+      "anchor": "p48",
+      "quote": "prudence",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Careful judgment about risks and consequences.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "prudence"
+    },
+    {
+      "id": "n27",
+      "anchor": "p49",
+      "quote": "morbid",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Unhealthily preoccupied with illness, death or suffering.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "morbid"
+    },
+    {
+      "id": "n28",
+      "anchor": "p54",
+      "quote": "sedately",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Calm, sober and dignified.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "sedately"
+    },
+    {
+      "id": "n29",
+      "anchor": "p56",
+      "quote": "Yusupov garden",
+      "placement": "inline",
+      "type": "context",
+      "note": "The garden of the Yusupov estate near Sadovaya Street in Petersburg. Raskolnikov imagines a much larger public garden running through the centre.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n30",
+      "anchor": "p56",
+      "quote": "field of Mars",
+      "placement": "inline",
+      "type": "context",
+      "note": "A large open space in central Petersburg formerly used for military parades. Its name invokes Mars, the Roman god of war.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n31",
+      "anchor": "p56",
+      "quote": "Mihailovsky Palace",
+      "placement": "inline",
+      "type": "context",
+      "note": "The palace built for Grand Duke Mikhail Pavlovich. Its garden lies near the Field of Mars, and the palace now houses the State Russian Museum.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n32",
+      "anchor": "p60",
+      "quote": "mistrustful",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Unwilling to trust someone.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "mistrustful"
+    },
+    {
+      "id": "n33",
+      "anchor": "p62",
+      "quote": "soberly",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Seriously or without the influence of alcohol.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "soberly"
+    }
+  ],
+  "commentary": {
+    "scholarly": [
+      "The narrator goes back to an earlier conversation in a tavern. Its timing explains how Raskolnikov heard someone else express an argument that had already occurred to him.",
+      "The student’s calculation sets a single life against the supposed good of hundreds. The officer’s question about whether he would kill the woman himself exposes the distance between argument and action.",
+      "Raskolnikov’s scheme for improving the city brings together several real Petersburg gardens. He can imagine a whole population benefiting from a change to its surroundings.",
+      "The desert oasis is a different kind of imagined landscape. Its clean water and coolness interrupt the sequence of practical preparations."
+    ]
+  }
+}

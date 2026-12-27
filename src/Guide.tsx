@@ -5,6 +5,21 @@ import "./guide.css";
 
 type Link = (file: string, label: string) => ReactNode;
 const guides: Record<string, (link: Link) => ReactNode> = {
+  javid: (link) => <>
+    <p>In the {link("01", "opening prayer")}, a man looks at a sky crowded with stars and thinks how lonely each one must be. He wants someone who can answer him. By the last page he has become the one speaking to a younger listener, {link("61", "his son Javid")}.</p>
+    <h2>Read a couplet at a time</h2>
+    <p>Each Persian block gives you the two halves of a verse. Read them aloud together. The Urdu poet Abdul Aleem Siddiqui sometimes needs more lines to carry the same thought. Turn his pages independently alongside the Persian, or open a page at full size. A page can include the end of one scene and the start of another.</p>
+    <p>Choose Persian + English to see a translation under each verse. Tap an underlined Persian word for its meaning. The map opens at your current station. Choose a different stop to see who speaks there and jump to a section.</p>
+    <h2>Listen for the change of speaker</h2>
+    <p>Rumi gives the traveller the name Zinda-Rud, “living stream.” In the {link("16", "fourth tablet")}, it is Muhammad’s enemy Abu Jahl who complains about the barriers between classes breaking down. In {link("43", "Satan’s lament")}, even the adversary gets to pray. The speaker’s identity changes what a line means.</p>
+    <h2>Three words to carry with you</h2>
+    <p><i>Khudi</i> is the self that can choose and answer for an action. <i>Ishq</i> is love intense enough to set that self in motion. <i>Faqr</i> can mean material poverty or the independence of someone whose loyalty cannot be bought. Try both senses when you reach {link("23", "the argument about land")}.</p>
+    <h2>Other journeys in Creed</h2>
+    <p>Compare {link("02", "Heaven’s quarrel with Earth")} with the <a href="#/b/faust/c/scene-03.json">Prologue in Heaven in Faust</a>. Who is prepared to trust a human being? When {link("04", "Rumi arrives")}, recall how <a href="#/b/dante/c/inferno-01.json">Virgil meets Dante</a>. Virgil has a limit to how far he can guide Dante. Watch for Rumi’s last words here.</p>
+    <p>Read {link("49", "Rumi on Nietzsche")} after <a href="#/b/zarathustra/c/prologue-03.json">Zarathustra’s speech in the marketplace</a>. How much of the distance between a speaker and his listeners comes from the language he uses? Then compare {link("60", "the Divine Presence")} with <a href="#/b/phaedo/c/section-18.json">Socrates on the soul</a>. What makes a self able to survive an encounter with eternity?</p>
+    <h2>Texts and translations</h2>
+    <p>The Persian and English text uses <a href="https://github.com/AzeemGhumman/iqbal-demystified-dataset">Iqbal Demystified</a>, with repairs from <a href="https://ganjoor.net/iqbal/javidname">Ganjoor</a> and the <a href="https://iqbalcyberlibrary.net/en/849.html">Iqbal Academy edition</a>. A. J. Arberry translates the journey and Bashir Ahmad Dar the address to Javid. The Urdu pages are from <a href="https://iqbalcyberlibrary.net/ur/Javidnama-Urd-Abdul-Aleem-Siddiqui-2000.html" lang="ur" dir="rtl">سیرِ افلاک، عبدالعلیم صدیقی</a> (2000).</p>
+  </>,
   crito: (link) => <>
     <p>It is still dark when Crito arrives at the prison. His friend Socrates has been sentenced to death, and Crito has found a way to get him out. In <a href="#/b/apology/c/section-16.json">Apology</a>, Socrates rejected exile as a sentence. Here he gets a private chance to leave Athens.</p>
     <h2>The clock is running</h2>
@@ -130,6 +145,17 @@ const guides: Record<string, (link: Link) => ReactNode> = {
     <h2>A word about this translation</h2>
     <p>Thomas Common uses “Superman” for <em>Übermensch</em>. In {link("prologue-03", "the marketplace speech")}, listen for the idea of going beyond what human beings are now. Common’s “thou,” “ye” and repeated “thus” also give the speeches the cadence of scripture. Try saying a paragraph aloud, especially when the speaker sounds solemn enough to be funny.</p>
     <p>After the Prologue, one discourse at a time is plenty. Across the four parts, watch what happens to the teacher when he has to live with his own teaching.</p>
+  </>,
+  crime: (link) => <>
+    <p>Start in {link("part-01-01", "the garret in Petersburg")}. Raskolnikov knows the distance to the pawnbroker’s flat down to the number of steps. Watch how quickly he loses track of his own movements once he gets there.</p>
+    <p>Constance Garnett’s {link("preface", "preface")} tells the story of Dostoevsky’s mock execution and imprisonment in Siberia. It gives you a way into the novel’s questions about punishment. You can also come back to it after the epilogue.</p>
+    <h2>Who is speaking?</h2>
+    <p>Rodion Romanovitch Raskolnikov is Rodya to his family. His sister Avdotya Romanovna is Dounia. The shared middle name tells you that both are children of Roman. Sonia is Sofya Semyonovna, daughter of Semyon Marmeladov. The painter Nikolay and the man called Mikolka in the childhood dream share a name.</p>
+    <h2>Follow the money and the objects</h2>
+    <p>In {link("part-01-02", "Marmeladov’s story")}, notice who earns the money and who spends it. Keep an eye on the green shawl. In {link("part-01-07", "the pawnbroker’s room")}, notice where the purse hangs and what else is on the string. Those details return when Sonia and Raskolnikov meet again.</p>
+    <h2>Read the arguments in pairs</h2>
+    <p>Read {link("part-03-05", "Porfiry’s questions about the article")} alongside {link("part-05-04", "Raskolnikov’s confession to Sonia")}. In each conversation he uses Napoleon to explain what he wanted to prove. Listen for the difference between defending a theory and explaining a particular act.</p>
+    <p>Porfiry also asks about Lazarus. When Sonia reads {link("part-04-04", "the Gospel of John")}, pay attention to where she stops, what she skips and which words she can barely bring herself to say. Return to the book under the pillow in {link("epilogue-02", "the last chapter")}.</p>
   </>,
   karamazov: (link) => <>
     <p>Think of the opening as a local storyteller pulling up a chair to explain a family scandal. He knows the town, has strong opinions about the people in it and occasionally has to admit that he’s relying on gossip.</p>

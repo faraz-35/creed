@@ -57,6 +57,9 @@ export interface Paragraph {
 }
 
 export interface ChapterDoc {
+  persianTitle?: string;
+  english?: string[];
+  urduPages?: [number, number];
   file: string;
   order: number;
   part: number;

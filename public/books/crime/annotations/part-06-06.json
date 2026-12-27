@@ -1,0 +1,402 @@
+{
+  "chapter": "part-06-06.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "anchor": "p1",
+      "quote": "Katia",
+      "placement": "inline",
+      "type": "context",
+      "note": "The young singer from the tavern. Svidrigaïlov’s gifts to people he barely knows form part of his last evening in Petersburg.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n02",
+      "anchor": "p3",
+      "quote": "crooked",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Dishonest or bent out of shape.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "crooked"
+    },
+    {
+      "id": "n03",
+      "anchor": "p3",
+      "quote": "Vauxhall",
+      "placement": "inline",
+      "type": "context",
+      "note": "A pleasure garden or outdoor entertainment venue, named after the famous gardens at Vauxhall in London. Here the grand name belongs to a shabby drinking place.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n04",
+      "anchor": "p8",
+      "quote": "America",
+      "placement": "inline",
+      "type": "context",
+      "note": "A destination Svidrigaïlov has already used as a euphemism for suicide. His request that the watchman remember it makes the private phrase into a final message.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n05",
+      "anchor": "p8",
+      "quote": "roubles",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "The main Russian unit of currency, divided into 100 kopecks.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "roubles"
+    },
+    {
+      "id": "n06",
+      "anchor": "p16",
+      "quote": "apprehension",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Anxiety about what may happen, or understanding of something.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "apprehension"
+    },
+    {
+      "id": "n07",
+      "anchor": "p17",
+      "quote": "eccentric",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Unconventional or peculiar behaviour.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "eccentric"
+    },
+    {
+      "id": "n08",
+      "anchor": "p17",
+      "quote": "decrepit",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Worn out or weakened by age.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "decrepit"
+    },
+    {
+      "id": "n09",
+      "anchor": "p17",
+      "quote": "ascertain",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Find out or establish with certainty.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "ascertain"
+    },
+    {
+      "id": "n10",
+      "anchor": "p18",
+      "quote": "trifling",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Of little importance or value.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "trifling"
+    },
+    {
+      "id": "n11",
+      "anchor": "p19",
+      "quote": "Prospect",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A broad street or avenue in a Russian city. Elsewhere the word can also mean a future possibility.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "Prospect"
+    },
+    {
+      "id": "n12",
+      "anchor": "p19",
+      "quote": "Adrianople",
+      "placement": "inline",
+      "type": "context",
+      "note": "Edirne, a city in the Ottoman Empire, now in Turkey. The hotel name recalls the Russian victory and peace treaty of 1829.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n13",
+      "anchor": "p19",
+      "quote": "conspicuous",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Easily noticed or attracting attention.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "conspicuous"
+    },
+    {
+      "id": "n14",
+      "anchor": "p28",
+      "quote": "chantant",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "French for “singing.” A café chantant was a place where singers entertained patrons.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "chantant"
+    },
+    {
+      "id": "n15",
+      "anchor": "p31",
+      "quote": "Providence",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Divine care or guidance of events.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "Providence"
+    },
+    {
+      "id": "n16",
+      "anchor": "p31",
+      "quote": "reproaches",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "An expression of disapproval or blame.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "reproaches"
+    },
+    {
+      "id": "n17",
+      "anchor": "p31",
+      "quote": "sheepish",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Embarrassed or self-conscious.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "sheepish"
+    },
+    {
+      "id": "n18",
+      "anchor": "p33",
+      "quote": "contemptible",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Deserving contempt.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "contemptible"
+    },
+    {
+      "id": "n19",
+      "anchor": "p34",
+      "quote": "shudder",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Tremble suddenly from fear, disgust or cold.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "shudder"
+    },
+    {
+      "id": "n20",
+      "anchor": "p39",
+      "quote": "bedstead",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "The frame supporting a bed.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "bedstead"
+    },
+    {
+      "id": "n21",
+      "anchor": "p39",
+      "quote": "draught",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A current of air, or a quantity of liquid drunk at once.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "draught"
+    },
+    {
+      "id": "n22",
+      "anchor": "p39",
+      "quote": "incoherent",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Confused or difficult to understand.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "incoherent"
+    },
+    {
+      "id": "n23",
+      "anchor": "p39",
+      "quote": "Trinity day",
+      "placement": "inline",
+      "type": "context",
+      "note": "The Orthodox festival of Pentecost, fifty days after Easter. The day is associated with the descent of the Holy Spirit on the apostles.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n24",
+      "anchor": "p39",
+      "quote": "muslin",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A light, finely woven cotton fabric.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "muslin"
+    },
+    {
+      "id": "n25",
+      "anchor": "p42",
+      "quote": "waistcoat",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A sleeveless garment worn over a shirt and under a coat.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "waistcoat"
+    },
+    {
+      "id": "n26",
+      "anchor": "p42",
+      "quote": "overcoat",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A heavy outer coat worn for warmth.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "overcoat"
+    },
+    {
+      "id": "n27",
+      "anchor": "p44",
+      "quote": "folly",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Foolishness or an unwise action.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "folly"
+    },
+    {
+      "id": "n28",
+      "anchor": "p44",
+      "quote": "vexation",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Annoyance or irritation.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "vexation"
+    },
+    {
+      "id": "n29",
+      "anchor": "p44",
+      "quote": "quivering",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Trembling with small rapid movements.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "quivering"
+    },
+    {
+      "id": "n30",
+      "anchor": "p44",
+      "quote": "depravity",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Morally corrupt or wicked.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "depravity"
+    },
+    {
+      "id": "n31",
+      "anchor": "p44",
+      "quote": "Accursed",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Under a curse or intensely disliked.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "Accursed"
+    },
+    {
+      "id": "n32",
+      "anchor": "p47",
+      "quote": "cabman",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A driver of a hired horse-drawn carriage.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "cabman"
+    },
+    {
+      "id": "n33",
+      "anchor": "p47",
+      "quote": "dejected",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Sad or discouraged.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "dejected"
+    },
+    {
+      "id": "n34",
+      "anchor": "p48",
+      "quote": "Achilles",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "The Greek hero of the Iliad. Svidrigaïlov gives the watchman this grand name because of his copper helmet.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n35",
+      "anchor": "p48",
+      "quote": "dejection",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Sad or discouraged.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "dejection"
+    },
+    {
+      "id": "n36",
+      "anchor": "p48",
+      "quote": "Jewish",
+      "placement": "inline",
+      "type": "context",
+      "note": "The description of the watchman’s expression relies on an antisemitic stereotype. The comparison with Achilles turns an ordinary encounter into a darkly comic scene.",
+      "confidence": "certain",
+      "spoiler": false
+    }
+  ],
+  "commentary": {
+    "scholarly": [
+      "The final journey through the city moves among people whose circumstances Svidrigaïlov can change by giving away money. The visits are arranged as if he were settling accounts.",
+      "The hotel’s grand name and the shabby pleasure garden belong to a world of theatrical pretension. The room offers little shelter from the storm.",
+      "The holiday dream recalls a day of renewal in the church calendar. The image of a child’s coffin gives the scene a devastatingly different meaning.",
+      "The watchman’s helmet turns him into a comic Achilles. Svidrigaïlov’s reference to America leaves him with a message whose significance he has no way of knowing."
+    ]
+  }
+}

@@ -1,0 +1,377 @@
+{
+  "chapter": "part-04-01.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "anchor": "p3",
+      "quote": "bewilderment",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Confusion or inability to understand.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "bewilderment"
+    },
+    {
+      "id": "n02",
+      "anchor": "p11",
+      "quote": "et nihil humanum",
+      "placement": "inline",
+      "type": "translation",
+      "note": "Latin for “and nothing human.” A fragment of the line from Terence’s The Self-Tormentor, “I am human, and I consider nothing human foreign to me.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n03",
+      "anchor": "p16",
+      "quote": "bonne guerre",
+      "placement": "inline",
+      "type": "translation",
+      "note": "French for “fair play” or a legitimate tactic in a contest. Literally “good warfare.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n04",
+      "anchor": "p18",
+      "quote": "apprehension",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Anxiety about what may happen, or understanding of something.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "apprehension"
+    },
+    {
+      "id": "n05",
+      "anchor": "p18",
+      "quote": "apoplexy",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "An older term for a sudden loss of consciousness, often due to a stroke.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "apoplexy"
+    },
+    {
+      "id": "n06",
+      "anchor": "p21",
+      "quote": "atrocious",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Shockingly cruel or very bad.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "atrocious"
+    },
+    {
+      "id": "n07",
+      "anchor": "p21",
+      "quote": "wrung",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Twisted or squeezed. Wringing the hands can show distress.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "wrung"
+    },
+    {
+      "id": "n08",
+      "anchor": "p21",
+      "quote": "indignation",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Anger at something perceived as unjust or insulting.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "indignation"
+    },
+    {
+      "id": "n09",
+      "anchor": "p22",
+      "quote": "prudence",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Careful judgment about risks and consequences.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "prudence"
+    },
+    {
+      "id": "n10",
+      "anchor": "p32",
+      "quote": "vulgarity",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Coarse behaviour or a lack of refinement.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "vulgarity"
+    },
+    {
+      "id": "n11",
+      "anchor": "p32",
+      "quote": "propensity",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A natural tendency or inclination.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "propensity"
+    },
+    {
+      "id": "n12",
+      "anchor": "p34",
+      "quote": "emancipation",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Release from legal bondage. In this Russian setting it often refers to the abolition of serfdom in 1861.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "emancipation"
+    },
+    {
+      "id": "n13",
+      "anchor": "p34",
+      "quote": "serfs",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A peasant legally bound to a landowner. Russia abolished serfdom in 1861.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "serfs"
+    },
+    {
+      "id": "n14",
+      "anchor": "p36",
+      "quote": "Dussauts",
+      "placement": "inline",
+      "type": "context",
+      "note": "A fashionable Petersburg restaurant associated with the city’s well-to-do diners.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n15",
+      "anchor": "p36",
+      "quote": "card-sharper",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A person who makes money by cheating at cards.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "card-sharper"
+    },
+    {
+      "id": "n16",
+      "anchor": "p38",
+      "quote": "prison for debt",
+      "placement": "inline",
+      "type": "context",
+      "note": "Imprisonment for unpaid debts was possible in imperial Russia. Marfa Petrovna’s payment gives her an unusual degree of financial leverage over Svidrigaïlov.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n17",
+      "anchor": "p38",
+      "quote": "Nezhin",
+      "placement": "inline",
+      "type": "context",
+      "note": "Nizhyn, a town in present-day Ukraine with a long history of Greek merchant settlement.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n18",
+      "anchor": "p38",
+      "quote": "roubles",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "The main Russian unit of currency, divided into 100 kopecks.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "roubles"
+    },
+    {
+      "id": "n19",
+      "anchor": "p40",
+      "quote": "j’ai le vin mauvais",
+      "placement": "inline",
+      "type": "translation",
+      "note": "French for “Drink brings out the worst in me.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n20",
+      "anchor": "p50",
+      "quote": "pour vous plaire",
+      "placement": "inline",
+      "type": "translation",
+      "note": "French for “to please you.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n21",
+      "anchor": "p55",
+      "quote": "Malaya Vishera",
+      "placement": "inline",
+      "type": "context",
+      "note": "A station on the railway between Moscow and Petersburg. It supplies a concrete location for one of Svidrigaïlov’s reported encounters with his dead wife.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n22",
+      "anchor": "p68",
+      "quote": "vexation",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Annoyance or irritation.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "vexation"
+    },
+    {
+      "id": "n23",
+      "anchor": "p69",
+      "quote": "trifles",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Things of little importance.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "trifles"
+    },
+    {
+      "id": "n24",
+      "anchor": "p69",
+      "quote": "cookshop",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A shop or small eating house that sells prepared food.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "cookshop"
+    },
+    {
+      "id": "n25",
+      "anchor": "p69",
+      "quote": "serf",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A peasant legally bound to a landowner. Russia abolished serfdom in 1861.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "serf"
+    },
+    {
+      "id": "n26",
+      "anchor": "p85",
+      "quote": "anguish",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Severe mental or physical suffering.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "anguish"
+    },
+    {
+      "id": "n27",
+      "anchor": "p95",
+      "quote": "naïve",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Innocence or a lack of worldly experience.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "naïve"
+    },
+    {
+      "id": "n28",
+      "anchor": "p95",
+      "quote": "impudent",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Shameless disrespect or boldness.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "impudent"
+    },
+    {
+      "id": "n29",
+      "anchor": "p97",
+      "quote": "depravity",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Morally corrupt or wicked.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "depravity"
+    },
+    {
+      "id": "n30",
+      "anchor": "p98",
+      "quote": "depraved",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Morally corrupt or wicked.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "depraved"
+    },
+    {
+      "id": "n31",
+      "anchor": "p102",
+      "quote": "preliminary",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Taking place before a main event, such as a trial.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "preliminary"
+    },
+    {
+      "id": "n32",
+      "anchor": "p106",
+      "quote": "impertinence",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Rude or disrespectfully bold.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "impertinence"
+    },
+    {
+      "id": "n33",
+      "anchor": "p119",
+      "quote": "Raphael’s Madonna",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Raphael, the Italian Renaissance painter, painted many images of the Virgin and Child. Svidrigaïlov later specifies the Sistine Madonna.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n34",
+      "anchor": "p119",
+      "quote": "album",
+      "placement": "inline",
+      "type": "context",
+      "note": "An album kept by a fashionable host could contain visitors’ verses, drawings or remarks. Svidrigaïlov uses his contribution as proof of his social accomplishments.",
+      "confidence": "certain",
+      "spoiler": false
+    }
+  ],
+  "commentary": {
+    "scholarly": [
+      "Svidrigaïlov’s account of his marriage is built out of arrangements about money. The story of the debt explains the extent of Marfa Petrovna’s early power over him.",
+      "The Latin phrase borrowed from Terence makes a claim to universal sympathy. In this conversation it also serves as a broad excuse for the speaker’s appetites.",
+      "The railway station and the household clock give the stories of apparitions the precision of reports about ordinary visits. Their narrator admits that illness might be involved.",
+      "The image of eternity as a little room full of spiders strips the next world of grandeur. It leaves Raskolnikov facing a possibility that his visitor finds almost familiar."
+    ]
+  }
+}

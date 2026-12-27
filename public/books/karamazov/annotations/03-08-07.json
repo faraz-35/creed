@@ -1,0 +1,571 @@
+{
+  "chapter": "03-08-07.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "anchor": "p4",
+      "quote": "Panie",
+      "placement": "inline",
+      "type": "translation",
+      "note": "Polish for “sir,” the form used when directly addressing a man.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n02",
+      "anchor": "p8",
+      "quote": "timid",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Showing a lack of confidence or courage.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "timid"
+    },
+    {
+      "id": "n03",
+      "anchor": "p11",
+      "quote": "perplexity",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Confusion or uncertainty.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "perplexity"
+    },
+    {
+      "id": "n04",
+      "anchor": "p16",
+      "quote": "reproachfully",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "An expression of disapproval or blame.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "reproachfully"
+    },
+    {
+      "id": "n05",
+      "anchor": "p17",
+      "quote": "quivering",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Trembling with small rapid movements.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "quivering"
+    },
+    {
+      "id": "n06",
+      "anchor": "p18",
+      "quote": "peremptorily",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Insisting on immediate obedience.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "peremptorily"
+    },
+    {
+      "id": "n07",
+      "anchor": "p20",
+      "quote": "tirade",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A long, angry speech.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "tirade"
+    },
+    {
+      "id": "n08",
+      "anchor": "p25",
+      "quote": "insolently",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Open disrespect or insulting boldness.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "insolently"
+    },
+    {
+      "id": "n09",
+      "anchor": "p25",
+      "quote": "defiantly",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Openly resisting authority or opposition.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "defiantly"
+    },
+    {
+      "id": "n10",
+      "anchor": "p26",
+      "quote": "enigmatic",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Mysterious or difficult to understand.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "enigmatic"
+    },
+    {
+      "id": "n11",
+      "anchor": "p31",
+      "quote": "the twenties",
+      "placement": "inline",
+      "type": "context",
+      "note": "The 1820s, when Russian officers served in the Kingdom of Poland under the Russian emperor. The stories about marriages are told against that military background.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n12",
+      "anchor": "p32",
+      "quote": "ecstatic",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Overwhelming joy or a state of spiritual exaltation.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "ecstatic"
+    },
+    {
+      "id": "n13",
+      "anchor": "p33",
+      "quote": "capricious",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A sudden change of mind or an unpredictable whim.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "capricious"
+    },
+    {
+      "id": "n14",
+      "anchor": "p33",
+      "quote": "obstinate",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Stubborn refusal to change one’s mind.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "obstinate"
+    },
+    {
+      "id": "n15",
+      "anchor": "p34",
+      "quote": "affectation",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "An artificial manner adopted to make an impression.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "affectation"
+    },
+    {
+      "id": "n16",
+      "anchor": "p40",
+      "quote": "mazurka",
+      "placement": "inline",
+      "type": "context",
+      "note": "A Polish dance in triple time with distinctive accents. It became fashionable in nineteenth-century Russian ballrooms.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n17",
+      "anchor": "p40",
+      "quote": "a Uhlan",
+      "placement": "inline",
+      "type": "context",
+      "note": "A soldier in a light cavalry regiment traditionally armed with lances. The word comes from Polish military usage.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n18",
+      "anchor": "p40",
+      "quote": "pan",
+      "placement": "inline",
+      "type": "translation",
+      "note": "Polish for “gentleman” or “Mr.” It can serve as a respectful form of address.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n19",
+      "anchor": "p40",
+      "quote": "tittering",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Laugh quietly, often nervously or mockingly.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "tittering"
+    },
+    {
+      "id": "n20",
+      "anchor": "p41",
+      "quote": "lajdak",
+      "placement": "inline",
+      "type": "translation",
+      "note": "Polish łajdak, meaning “scoundrel” or “rascal.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n21",
+      "anchor": "p42",
+      "quote": "vexed",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Annoyance or irritation.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "vexed"
+    },
+    {
+      "id": "n22",
+      "anchor": "p43",
+      "quote": "Pani",
+      "placement": "inline",
+      "type": "translation",
+      "note": "Polish for “madam” or “Mrs.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n23",
+      "anchor": "p44",
+      "quote": "contemptuously",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Showing scorn or a belief that someone is beneath respect.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "contemptuously"
+    },
+    {
+      "id": "n24",
+      "anchor": "p48",
+      "quote": "Smolensk",
+      "placement": "inline",
+      "type": "context",
+      "note": "A western Russian city on the route between Moscow and Poland.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n25",
+      "anchor": "p56",
+      "quote": "monsieur",
+      "placement": "inline",
+      "type": "translation",
+      "note": "French for “sir” or “gentleman.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n26",
+      "anchor": "p57",
+      "quote": "Dead Souls",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Gogol’s novel about Chichikov, who buys the legal records of dead serfs still listed as living. Maximov claims that he was the model for one of its landowners.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n27",
+      "anchor": "p64",
+      "quote": "oppose",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Resist or disagree with.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "oppose"
+    },
+    {
+      "id": "n28",
+      "anchor": "p66",
+      "quote": "allegory",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A story in which events and characters carry a second, symbolic meaning.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "allegory"
+    },
+    {
+      "id": "n29",
+      "anchor": "p68",
+      "quote": "Piron",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Alexis Piron, an eighteenth-century French dramatist famous for his wit and for failing to gain admission to the French Academy.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n30",
+      "anchor": "p70",
+      "quote": "tavern",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "An establishment serving drink and often meals.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "tavern"
+    },
+    {
+      "id": "n31",
+      "anchor": "p72",
+      "quote": "unseemly",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Improper or indecent.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "unseemly"
+    },
+    {
+      "id": "n32",
+      "anchor": "p72",
+      "quote": "anecdote",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A short account of an incident, often amusing.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "anecdote"
+    },
+    {
+      "id": "n33",
+      "anchor": "p73",
+      "quote": "Ci-gît Piron qui ne fut rien, Pas même académicien.",
+      "placement": "inline",
+      "type": "translation",
+      "note": "French for “Here lies Piron, who was nothing, not even a member of the Academy.” The mock epitaph turns his exclusion from the French Academy into a punchline.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n34",
+      "anchor": "p76",
+      "quote": "sententiously",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Expressing judgments in a pompous, moralizing way.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "sententiously"
+    },
+    {
+      "id": "n35",
+      "anchor": "p78",
+      "quote": "haughty",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Arrogant and disdainful.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "haughty"
+    },
+    {
+      "id": "n36",
+      "anchor": "p82",
+      "quote": "panovie",
+      "placement": "inline",
+      "type": "translation",
+      "note": "Polish panowie, meaning “gentlemen,” the plural of pan.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n37",
+      "anchor": "p83",
+      "quote": "affable",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Friendly and easy to talk to.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "affable"
+    },
+    {
+      "id": "n38",
+      "anchor": "p83",
+      "quote": "condescension",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Treat someone as inferior or grant a favour from a position of superiority.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "condescension"
+    },
+    {
+      "id": "n39",
+      "anchor": "p98",
+      "quote": "before 1772",
+      "placement": "inline",
+      "type": "context",
+      "note": "The first partition of the Polish–Lithuanian Commonwealth took place in 1772. The toast wishes Russia back to its borders before it acquired Polish territory.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n40",
+      "anchor": "p118",
+      "quote": "gravely",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Seriously or solemnly.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "gravely"
+    },
+    {
+      "id": "n41",
+      "anchor": "p123",
+      "quote": "roubles",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "The main Russian unit of currency, divided into 100 kopecks.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "roubles"
+    },
+    {
+      "id": "n42",
+      "anchor": "p126",
+      "quote": "amiable",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Friendly and pleasant in manner.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "amiable"
+    },
+    {
+      "id": "n43",
+      "anchor": "p126",
+      "quote": "cordial",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Warm and friendly.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "cordial"
+    },
+    {
+      "id": "n44",
+      "anchor": "p139",
+      "quote": "rouble",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "The main Russian unit of currency, divided into 100 kopecks.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "rouble"
+    },
+    {
+      "id": "n45",
+      "anchor": "p165",
+      "quote": "aback",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Taken by surprise or startled.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "aback"
+    },
+    {
+      "id": "n46",
+      "anchor": "p184",
+      "quote": "briskly",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Quickly and energetically.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "briskly"
+    },
+    {
+      "id": "n47",
+      "anchor": "p184",
+      "quote": "crestfallen",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Disappointed or humiliated.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "crestfallen"
+    },
+    {
+      "id": "n48",
+      "anchor": "p196",
+      "quote": "scoundrel",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A thoroughly dishonest or contemptible person.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "scoundrel"
+    },
+    {
+      "id": "n49",
+      "anchor": "p200",
+      "quote": "abject",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Utterly wretched or humiliating.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "abject"
+    },
+    {
+      "id": "n50",
+      "anchor": "p206",
+      "quote": "banknotes",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A piece of paper currency.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "banknotes"
+    },
+    {
+      "id": "n51",
+      "anchor": "p220",
+      "quote": "consolation",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Comfort in grief or disappointment.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "consolation"
+    },
+    {
+      "id": "n52",
+      "anchor": "p224",
+      "quote": "indignation",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Anger at something perceived as unjust or insulting.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "indignation"
+    }
+  ],
+  "commentary": {
+    "scholarly": [
+      "The forms of address in Polish establish rank, gender and intimacy. Grushenka’s later demand that the Pole speak Russian makes a change of language a change of relationship.",
+      "The toast about 1772 assumes knowledge of the partitions of Poland. A gesture of fellowship becomes an argument over the borders of two countries.",
+      "Maximov’s story about Piron depends on a joke about literary distinction. His account of the joke is itself an attempt to be recognized as a man of culture.",
+      "The card game gives the men an agreed procedure for turning rivalry into money. The discovery of cheating makes the claims of honour sound hollow."
+    ]
+  }
+}

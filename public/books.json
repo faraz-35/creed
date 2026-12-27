@@ -10,12 +10,30 @@
       "unit": "sections"
     },
     {
+      "id": "asrar",
+      "title": "The Secrets of the Self",
+      "author": "Muhammad Iqbal",
+      "translator": "R. A. Nicholson",
+      "chapters": 20,
+      "annotated": 0,
+      "unit": "sections"
+    },
+    {
       "id": "beyond",
       "title": "Beyond Good and Evil",
       "author": "Friedrich Nietzsche",
       "translator": "Helen Zimmern (1909–1913) · L. A. Magnus (poem)",
       "chapters": 298,
       "annotated": 298,
+      "unit": "sections"
+    },
+    {
+      "id": "crime",
+      "title": "Crime and Punishment",
+      "author": "Fyodor Dostoevsky",
+      "translator": "Constance Garnett (1914)",
+      "chapters": 42,
+      "annotated": 42,
       "unit": "sections"
     },
     {
@@ -55,12 +73,39 @@
       "unit": "sections"
     },
     {
+      "id": "hero",
+      "title": "A Hero of Our Time",
+      "author": "Mikhail Lermontov",
+      "translator": "J. H. Wisdom & Marr Murray",
+      "chapters": 39,
+      "annotated": 0,
+      "unit": "sections"
+    },
+    {
+      "id": "javid",
+      "title": "Javid Nama",
+      "author": "Muhammad Iqbal",
+      "translator": "Persian · Urdu · English",
+      "chapters": 61,
+      "annotated": 61,
+      "unit": "sections"
+    },
+    {
       "id": "karamazov",
       "title": "The Brothers Karamazov",
       "author": "Fyodor Dostoevsky",
       "translator": "Constance Garnett (1912)",
       "chapters": 96,
-      "annotated": 13
+      "annotated": 96
+    },
+    {
+      "id": "paradise",
+      "title": "Paradise Lost",
+      "author": "John Milton",
+      "translator": "",
+      "chapters": 12,
+      "annotated": 0,
+      "unit": "sections"
     },
     {
       "id": "phaedo",

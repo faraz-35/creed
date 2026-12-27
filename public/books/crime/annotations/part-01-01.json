@@ -1,0 +1,409 @@
+{
+  "chapter": "part-01-01.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "anchor": "p1",
+      "quote": "garret",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A small room immediately beneath the roof, typically cheap and cramped.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "garret"
+    },
+    {
+      "id": "n02",
+      "anchor": "p1",
+      "quote": "S. Place",
+      "placement": "inline",
+      "type": "context",
+      "note": "Dostoevsky abbreviates many Petersburg locations. This one is usually identified with Stolyarny Lane, near the Hay Market. The concealed names give the account the feel of a local case report.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n03",
+      "anchor": "p1",
+      "quote": "K. bridge",
+      "placement": "inline",
+      "type": "context",
+      "note": "Usually identified with Kokushkin Bridge over the Catherine Canal, now the Griboyedov Canal.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n04",
+      "anchor": "p3",
+      "quote": "abject",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Utterly wretched or humiliating.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "abject"
+    },
+    {
+      "id": "n05",
+      "anchor": "p3",
+      "quote": "hypochondria",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Excessive anxiety about illness, historically also used for melancholy.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "hypochondria"
+    },
+    {
+      "id": "n06",
+      "anchor": "p3",
+      "quote": "fellows",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Companions or people of similar standing.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "fellows"
+    },
+    {
+      "id": "n07",
+      "anchor": "p3",
+      "quote": "prevaricate",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Avoid giving a straight answer.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "prevaricate"
+    },
+    {
+      "id": "n08",
+      "anchor": "p5",
+      "quote": "trifles",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Things of little importance.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "trifles"
+    },
+    {
+      "id": "n09",
+      "anchor": "p5",
+      "quote": "Jack the Giant-killer",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "The hero of English folk tales in which a boy defeats giants by cunning. Garnett uses a name familiar to English readers for Raskolnikov’s grandiose fantasies.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n10",
+      "anchor": "p6",
+      "quote": "overwrought",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Highly agitated or emotionally strained.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "overwrought"
+    },
+    {
+      "id": "n11",
+      "anchor": "p6",
+      "quote": "insufferable",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Intolerable or extremely irritating.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "insufferable"
+    },
+    {
+      "id": "n12",
+      "anchor": "p7",
+      "quote": "Hay Market",
+      "placement": "inline",
+      "type": "context",
+      "note": "Sennaya Square, a busy market district of St Petersburg. The cheap lodging houses, taverns and crowded streets nearby are essential to the novel’s geography.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n13",
+      "anchor": "p7",
+      "quote": "German hatter",
+      "placement": "inline",
+      "type": "context",
+      "note": "The drunk teases Raskolnikov about his hat. German craftsmen and merchants were conspicuous in Petersburg, and the shouted name makes the hat a memorable identifying feature.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n14",
+      "anchor": "p7",
+      "quote": "tremulously",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Trembling, especially from nervousness.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "tremulously"
+    },
+    {
+      "id": "n15",
+      "anchor": "p7",
+      "quote": "Zimmerman’s",
+      "placement": "inline",
+      "type": "context",
+      "note": "A fashionable Petersburg hat shop. An expensive hat that has become conspicuously shabby makes its wearer easy to recognize.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n16",
+      "anchor": "p7",
+      "quote": "unseemly",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Improper or indecent.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "unseemly"
+    },
+    {
+      "id": "n17",
+      "anchor": "p8",
+      "quote": "grotesque",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Bizarre or distorted, often in a comic or disturbing way.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "grotesque"
+    },
+    {
+      "id": "n18",
+      "anchor": "p8",
+      "quote": "conspicuous",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Easily noticed or attracting attention.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "conspicuous"
+    },
+    {
+      "id": "n19",
+      "anchor": "p11",
+      "quote": "flannel",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A soft fabric, usually of wool or cotton.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "flannel"
+    },
+    {
+      "id": "n20",
+      "anchor": "p12",
+      "quote": "Raskolnikov",
+      "placement": "inline",
+      "type": "context",
+      "note": "The name derives from raskol, “split” or “schism.” It recalls both inner division and the religious dissent associated with Russia’s Old Believers.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n21",
+      "anchor": "p14",
+      "quote": "errand",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A short trip made to carry out a task.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "errand"
+    },
+    {
+      "id": "n22",
+      "anchor": "p14",
+      "quote": "disconcerted",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Thrown off balance or embarrassed.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "disconcerted"
+    },
+    {
+      "id": "n23",
+      "anchor": "p17",
+      "quote": "muslin",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A light, finely woven cotton fabric.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "muslin"
+    },
+    {
+      "id": "n24",
+      "anchor": "p18",
+      "quote": "ikon",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A sacred image used in Orthodox prayer, often painted on wood.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "ikon"
+    },
+    {
+      "id": "n25",
+      "anchor": "p20",
+      "quote": "spiteful",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Acting from a wish to hurt or offend.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "spiteful"
+    },
+    {
+      "id": "n26",
+      "anchor": "p23",
+      "quote": "pledge",
+      "placement": "inline",
+      "type": "context",
+      "note": "An object deposited as security for a loan. The pawnbroker can sell it if the borrower fails to redeem it.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n27",
+      "anchor": "p24",
+      "quote": "interest",
+      "placement": "inline",
+      "type": "context",
+      "note": "The cost of borrowing money. The pawnbroker deducts it in advance, so Raskolnikov leaves with less cash than the nominal loan.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n28",
+      "anchor": "p26",
+      "quote": "Alyona Ivanovna",
+      "placement": "inline",
+      "type": "context",
+      "note": "Alyona is the given name. Ivanovna means “daughter of Ivan.” Using both together is a conventional form of respectful address.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n29",
+      "anchor": "p27",
+      "quote": "roubles",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "The main Russian unit of currency, divided into 100 kopecks.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "roubles"
+    },
+    {
+      "id": "n30",
+      "anchor": "p29",
+      "quote": "rouble",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "The main Russian unit of currency, divided into 100 kopecks.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "rouble"
+    },
+    {
+      "id": "n31",
+      "anchor": "p36",
+      "quote": "copecks",
+      "placement": "inline",
+      "type": "context",
+      "note": "One hundredth of a rouble. The exact amounts in the opening conversation show how the pawnbroker calculates the loan and the interest separately.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n32",
+      "anchor": "p45",
+      "quote": "atrocious",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Shockingly cruel or very bad.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "atrocious"
+    },
+    {
+      "id": "n33",
+      "anchor": "p45",
+      "quote": "wretchedness",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A condition of misery or severe poverty.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "wretchedness"
+    },
+    {
+      "id": "n34",
+      "anchor": "p45",
+      "quote": "tavern",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "An establishment serving drink and often meals.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "tavern"
+    },
+    {
+      "id": "n35",
+      "anchor": "p45",
+      "quote": "giddy",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Dizzy or easily excited.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "giddy"
+    },
+    {
+      "id": "n36",
+      "anchor": "p47",
+      "quote": "scornful",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Showing contempt.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "scornful"
+    },
+    {
+      "id": "n37",
+      "anchor": "p47",
+      "quote": "foreboding",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A feeling that something bad is about to happen.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "foreboding"
+    }
+  ],
+  "commentary": {
+    "scholarly": [
+      "The opening measures the distance to the pawnbroker’s door in steps. The initials that disguise the street names make a familiar district look like the setting of a confidential report.",
+      "The old hat is a small piece of evidence before there is any crime to investigate. A stranger’s remark tells Raskolnikov how quickly an ordinary object can attract attention.",
+      "The pawnbroker’s calculation begins with the original value of the loan and ends with the much smaller amount put into his hand. The terms explain why a second visit might be necessary.",
+      "The sound of keys and the position of the rooms become memorable through the student’s attention to them. His errand is also an inspection."
+    ]
+  }
+}

@@ -1,6 +1,6 @@
 # Pipeline — annotating the remaining chapters
 
-Status: **13 of 96 chapters done**. The annotation files on disk are the
+Status: **96 of 96 chapters done**. The annotation files on disk are the
 ledger — stopping is free. This count is rewritten by
 `scripts/validate.py`. `01-02-08` is the hand-made gold standard.
 ~15 min/chapter wall in a parallel wave; annotators run GLM-5.3-Flash,

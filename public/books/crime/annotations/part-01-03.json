@@ -1,0 +1,455 @@
+{
+  "chapter": "part-01-03.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "anchor": "p1",
+      "quote": "chintz",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A printed cotton fabric, often with a glazed surface.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "chintz"
+    },
+    {
+      "id": "n02",
+      "anchor": "p1",
+      "quote": "overcoat",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A heavy outer coat worn for warmth.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "overcoat"
+    },
+    {
+      "id": "n03",
+      "anchor": "p1",
+      "quote": "bolster",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A long supporting pillow.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "bolster"
+    },
+    {
+      "id": "n04",
+      "anchor": "p2",
+      "quote": "fortnight",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Two weeks.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "fortnight"
+    },
+    {
+      "id": "n05",
+      "anchor": "p17",
+      "quote": "sullenly",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Silent and resentful.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "sullenly"
+    },
+    {
+      "id": "n06",
+      "anchor": "p22",
+      "quote": "quivering",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Trembling with small rapid movements.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "quivering"
+    },
+    {
+      "id": "n07",
+      "anchor": "p34",
+      "quote": "copecks",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "One hundredth of a rouble. A small-denomination Russian coin.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "copecks"
+    },
+    {
+      "id": "n08",
+      "anchor": "p39",
+      "quote": "Rodya",
+      "placement": "inline",
+      "type": "context",
+      "note": "A familiar form of Rodion, used by his mother and sister. Rodion Romanovitch means “Rodion, son of Roman.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n09",
+      "anchor": "p39",
+      "quote": "Dounia",
+      "placement": "inline",
+      "type": "context",
+      "note": "A familiar form of Avdotya, also rendered Evdokia. She is Raskolnikov’s sister.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n10",
+      "anchor": "p39",
+      "quote": "roubles",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "The main Russian unit of currency, divided into 100 kopecks.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "roubles"
+    },
+    {
+      "id": "n11",
+      "anchor": "p39",
+      "quote": "hitherto",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Until now.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "hitherto"
+    },
+    {
+      "id": "n12",
+      "anchor": "p39",
+      "quote": "governess",
+      "placement": "inline",
+      "type": "context",
+      "note": "A woman hired to educate children within a household. The work required education but left Dounia financially dependent on her employers.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n13",
+      "anchor": "p39",
+      "quote": "Marfa Petrovna",
+      "placement": "inline",
+      "type": "context",
+      "note": "Svidrigaïlov’s wife and the mistress of the household in which Dounia served as governess.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n14",
+      "anchor": "p39",
+      "quote": "regimental",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Relating to a military regiment.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "regimental"
+    },
+    {
+      "id": "n15",
+      "anchor": "p39",
+      "quote": "Bacchus",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Roman god of wine, corresponding to the Greek Dionysus. To be under his influence is to have been drinking.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n16",
+      "anchor": "p39",
+      "quote": "fortitude",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Courage and endurance in hardship.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "fortitude"
+    },
+    {
+      "id": "n17",
+      "anchor": "p39",
+      "quote": "versts",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A Russian unit of distance, about 1.07 kilometres or two thirds of a mile.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "versts"
+    },
+    {
+      "id": "n18",
+      "anchor": "p39",
+      "quote": "mortified",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Deep embarrassment or wounded pride.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "mortified"
+    },
+    {
+      "id": "n19",
+      "anchor": "p39",
+      "quote": "indignant",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Anger at something perceived as unjust or insulting.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "indignant"
+    },
+    {
+      "id": "n20",
+      "anchor": "p39",
+      "quote": "trifles",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Things of little importance.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "trifles"
+    },
+    {
+      "id": "n21",
+      "anchor": "p39",
+      "quote": "contemptuous",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Showing scorn or a belief that someone is beneath respect.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "contemptuous"
+    },
+    {
+      "id": "n22",
+      "anchor": "p39",
+      "quote": "slander",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A false statement that harms someone’s reputation.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "slander"
+    },
+    {
+      "id": "n23",
+      "anchor": "p39",
+      "quote": "indignation",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Anger at something perceived as unjust or insulting.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "indignation"
+    },
+    {
+      "id": "n24",
+      "anchor": "p39",
+      "quote": "aback",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Taken by surprise or startled.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "aback"
+    },
+    {
+      "id": "n25",
+      "anchor": "p39",
+      "quote": "penitent",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Feeling or showing regret for wrongdoing.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "penitent"
+    },
+    {
+      "id": "n26",
+      "anchor": "p39",
+      "quote": "besought",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Beg earnestly. “Besought” is the past tense.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "besought"
+    },
+    {
+      "id": "n27",
+      "anchor": "p39",
+      "quote": "superfluous",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Unnecessary or excessive.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "superfluous"
+    },
+    {
+      "id": "n28",
+      "anchor": "p39",
+      "quote": "aggrieved",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Feeling unfairly treated.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "aggrieved"
+    },
+    {
+      "id": "n29",
+      "anchor": "p39",
+      "quote": "counsellor",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A member of a council or a title indicating an official rank.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "counsellor"
+    },
+    {
+      "id": "n30",
+      "anchor": "p39",
+      "quote": "Petersburg",
+      "placement": "inline",
+      "type": "context",
+      "note": "St Petersburg, the imperial capital of Russia at the time. Luzhin hopes to establish a legal practice there.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n31",
+      "anchor": "p39",
+      "quote": "prudence",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Careful judgment about risks and consequences.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "prudence"
+    },
+    {
+      "id": "n32",
+      "anchor": "p39",
+      "quote": "dowry",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Property or money a bride brings to a marriage.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "dowry"
+    },
+    {
+      "id": "n33",
+      "anchor": "p39",
+      "quote": "benefactor",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Someone who provides help or a benefit to another.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "benefactor"
+    },
+    {
+      "id": "n34",
+      "anchor": "p39",
+      "quote": "vexed",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Annoyance or irritation.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "vexed"
+    },
+    {
+      "id": "n35",
+      "anchor": "p39",
+      "quote": "ikon",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A sacred image used in Orthodox prayer, often painted on wood.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "ikon"
+    },
+    {
+      "id": "n36",
+      "anchor": "p39",
+      "quote": "fervently",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Strong enthusiasm or intensity of feeling.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "fervently"
+    },
+    {
+      "id": "n37",
+      "anchor": "p40",
+      "quote": "Senate",
+      "placement": "inline",
+      "type": "context",
+      "note": "The Governing Senate of the Russian Empire, a central administrative and judicial body. Luzhin’s business there is a mark of professional standing.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n38",
+      "anchor": "p40",
+      "quote": "conveyance",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A vehicle or a means of transport.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "conveyance"
+    },
+    {
+      "id": "n39",
+      "anchor": "p40",
+      "quote": "consolation",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Comfort in grief or disappointment.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "consolation"
+    },
+    {
+      "id": "n40",
+      "anchor": "p43",
+      "quote": "Vassilyevsky Ostrov",
+      "placement": "inline",
+      "type": "context",
+      "note": "Vasilyevsky Island, a large island in the Neva delta. It is home to the university and the district where Razumihin lives.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n41",
+      "anchor": "p43",
+      "quote": "Vassilyevsky Prospect",
+      "placement": "inline",
+      "type": "context",
+      "note": "A broad street on Vasilyevsky Island. Prospect translates the Russian prospekt, a major urban avenue.",
+      "confidence": "certain",
+      "spoiler": false
+    }
+  ],
+  "commentary": {
+    "scholarly": [
+      "The letter begins with the familiar name Rodya. Its affectionate tone makes it possible for the mother to communicate distressing news without directly asking her son for help.",
+      "Dounia’s position as governess gives her access to a prosperous household. The money advanced against her wages makes it hard to leave.",
+      "Marfa Petrovna repairs the damage to Dounia’s reputation by circulating a letter. The same network of visits and conversations that spread the scandal can now be used to reverse it.",
+      "Luzhin’s title and prospect of government business give the proposed marriage a public appearance of respectability. The mother’s account also reveals how much the family hopes to gain through it."
+    ]
+  }
+}

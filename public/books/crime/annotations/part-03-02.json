@@ -1,0 +1,383 @@
+{
+  "chapter": "part-03-02.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "anchor": "p1",
+      "quote": "befallen",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Happened to someone.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "befallen"
+    },
+    {
+      "id": "n02",
+      "anchor": "p1",
+      "quote": "accursed",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Under a curse or intensely disliked.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "accursed"
+    },
+    {
+      "id": "n03",
+      "anchor": "p2",
+      "quote": "fiancé",
+      "placement": "inline",
+      "type": "translation",
+      "note": "A man engaged to be married. The French word was familiar to educated Russian speakers.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n04",
+      "anchor": "p2",
+      "quote": "Avdotya Romanovna",
+      "placement": "inline",
+      "type": "context",
+      "note": "Dounia’s formal name. Romanovna means “daughter of Roman,” so her brother’s patronymic Romanovitch identifies the same father.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n05",
+      "anchor": "p2",
+      "quote": "lodgings",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Rented rooms in someone else’s house.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "lodgings"
+    },
+    {
+      "id": "n06",
+      "anchor": "p2",
+      "quote": "despicable",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Deserving contempt.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "despicable"
+    },
+    {
+      "id": "n07",
+      "anchor": "p2",
+      "quote": "justification",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A reason offered to show that something is right.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "justification"
+    },
+    {
+      "id": "n08",
+      "anchor": "p2",
+      "quote": "braggart",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Someone who boasts about himself.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "braggart"
+    },
+    {
+      "id": "n09",
+      "anchor": "p6",
+      "quote": "Confound",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Confuse or bewilder, or express intense annoyance.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "Confound"
+    },
+    {
+      "id": "n10",
+      "anchor": "p7",
+      "quote": "parlour",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A room used for receiving visitors.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "parlour"
+    },
+    {
+      "id": "n11",
+      "anchor": "p11",
+      "quote": "father confessor",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A priest who hears someone’s confession and offers religious counsel.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "father confessor"
+    },
+    {
+      "id": "n12",
+      "anchor": "p15",
+      "quote": "monomaniac",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A historical term for an obsessive preoccupation with a single idea.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "monomaniac"
+    },
+    {
+      "id": "n13",
+      "anchor": "p15",
+      "quote": "insolent",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Open disrespect or insulting boldness.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "insolent"
+    },
+    {
+      "id": "n14",
+      "anchor": "p15",
+      "quote": "morbid",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Unhealthily preoccupied with illness, death or suffering.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "morbid"
+    },
+    {
+      "id": "n15",
+      "anchor": "p23",
+      "quote": "bonjour",
+      "placement": "inline",
+      "type": "translation",
+      "note": "French for “good day” or “hello.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n16",
+      "anchor": "p23",
+      "quote": "samovar",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A metal urn for heating water for tea, traditionally with a central charcoal burner.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "samovar"
+    },
+    {
+      "id": "n17",
+      "anchor": "p24",
+      "quote": "countenance",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A person’s facial expression or appearance.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "countenance"
+    },
+    {
+      "id": "n18",
+      "anchor": "p26",
+      "quote": "circumstantial",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Based on surrounding facts from which a conclusion is inferred.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "circumstantial"
+    },
+    {
+      "id": "n19",
+      "anchor": "p32",
+      "quote": "haughty",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Arrogant and disdainful.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "haughty"
+    },
+    {
+      "id": "n20",
+      "anchor": "p32",
+      "quote": "trifles",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Things of little importance.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "trifles"
+    },
+    {
+      "id": "n21",
+      "anchor": "p34",
+      "quote": "diffident",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Shy or lacking confidence.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "diffident"
+    },
+    {
+      "id": "n22",
+      "anchor": "p41",
+      "quote": "piqued",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Annoyed or offended, especially in one’s pride.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "piqued"
+    },
+    {
+      "id": "n23",
+      "anchor": "p41",
+      "quote": "capricious",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A sudden change of mind or an unpredictable whim.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "capricious"
+    },
+    {
+      "id": "n24",
+      "anchor": "p43",
+      "quote": "entreaties",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "An earnest plea or request.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "entreaties"
+    },
+    {
+      "id": "n25",
+      "anchor": "p48",
+      "quote": "consternation",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Sudden alarm or dismay.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "consternation"
+    },
+    {
+      "id": "n26",
+      "anchor": "p50",
+      "quote": "dejected",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Sad or discouraged.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "dejected"
+    },
+    {
+      "id": "n27",
+      "anchor": "p52",
+      "quote": "deigned",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Consent to do something considered beneath one’s dignity.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "deigned"
+    },
+    {
+      "id": "n28",
+      "anchor": "p59",
+      "quote": "affront",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "An insult to someone’s dignity.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "affront"
+    },
+    {
+      "id": "n29",
+      "anchor": "p59",
+      "quote": "notorious",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Widely known for something bad.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "notorious"
+    },
+    {
+      "id": "n30",
+      "anchor": "p59",
+      "quote": "roubles",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "The main Russian unit of currency, divided into 100 kopecks.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "roubles"
+    },
+    {
+      "id": "n31",
+      "anchor": "p59",
+      "quote": "gravely",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Seriously or solemnly.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "gravely"
+    },
+    {
+      "id": "n32",
+      "anchor": "p67",
+      "quote": "Venetian chain",
+      "placement": "inline",
+      "type": "context",
+      "note": "A fine linked chain in a style associated with Venetian jewellery. The narrator uses it to register the discrepancy between an expensive object and the wearer’s modest circumstances.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n33",
+      "anchor": "p69",
+      "quote": "reverently",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Deep respect or awe.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "reverently"
+    },
+    {
+      "id": "n34",
+      "anchor": "p78",
+      "quote": "providence",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Divine care or guidance of events.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "providence"
+    }
+  ],
+  "commentary": {
+    "scholarly": [
+      "The morning gives Razumihin a chance to examine the previous evening’s conduct. His embarrassment is as energetic as his enthusiasm was the night before.",
+      "The mother and sister are waiting for a professional account of Raskolnikov’s condition. Their dependence on information brought by others has become exhausting.",
+      "The jewellery worn by Dounia offers a detail for the narrator’s observation of her appearance. The contrast with her clothes suggests how little money the family has available.",
+      "Luzhin’s written instructions turn a domestic visit into a test of loyalty. Dounia’s response depends on her own judgment of the men who want to decide for her."
+    ]
+  }
+}

@@ -1,0 +1,407 @@
+{
+  "chapter": "part-05-05.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "anchor": "p4",
+      "quote": "barrel-organ",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A mechanical instrument played by turning a handle.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "barrel-organ"
+    },
+    {
+      "id": "n02",
+      "anchor": "p4",
+      "quote": "Polenka",
+      "placement": "inline",
+      "type": "context",
+      "note": "Katerina’s eldest child. Her mother turns to her for help with the younger children during the improvised street performance.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n03",
+      "anchor": "p6",
+      "quote": "consumption",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Suffering from tuberculosis, then commonly called consumption.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "consumption"
+    },
+    {
+      "id": "n04",
+      "anchor": "p22",
+      "quote": "contemptible",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Deserving contempt.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "contemptible"
+    },
+    {
+      "id": "n05",
+      "anchor": "p22",
+      "quote": "indignant",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Anger at something perceived as unjust or insulting.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "indignant"
+    },
+    {
+      "id": "n06",
+      "anchor": "p22",
+      "quote": "indignation",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Anger at something perceived as unjust or insulting.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "indignation"
+    },
+    {
+      "id": "n07",
+      "anchor": "p33",
+      "quote": "shudder",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Tremble suddenly from fear, disgust or cold.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "shudder"
+    },
+    {
+      "id": "n08",
+      "anchor": "p44",
+      "quote": "consumptive",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Suffering from tuberculosis, then commonly called consumption.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "consumptive"
+    },
+    {
+      "id": "n09",
+      "anchor": "p44",
+      "quote": "coaxed",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Persuade gently or persistently.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "coaxed"
+    },
+    {
+      "id": "n10",
+      "anchor": "p44",
+      "quote": "a Turk",
+      "placement": "inline",
+      "type": "context",
+      "note": "The costume is a makeshift stage disguise. Katerina is trying to turn her children’s appearance into an attraction for passers-by.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n11",
+      "anchor": "p44",
+      "quote": "timid",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Showing a lack of confidence or courage.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "timid"
+    },
+    {
+      "id": "n12",
+      "anchor": "p44",
+      "quote": "perplexity",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Confusion or uncertainty.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "perplexity"
+    },
+    {
+      "id": "n13",
+      "anchor": "p45",
+      "quote": "fidelity",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Faithfulness or loyalty.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "fidelity"
+    },
+    {
+      "id": "n14",
+      "anchor": "p45",
+      "quote": "beggary",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Extreme poverty or dependence on begging.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "beggary"
+    },
+    {
+      "id": "n15",
+      "anchor": "p45",
+      "quote": "tenez vous droite",
+      "placement": "inline",
+      "type": "translation",
+      "note": "French for “Stand up straight.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n16",
+      "anchor": "p46",
+      "quote": "unseemly",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Improper or indecent.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "unseemly"
+    },
+    {
+      "id": "n17",
+      "anchor": "p47",
+      "quote": "scoundrels",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A thoroughly dishonest or contemptible person.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "scoundrels"
+    },
+    {
+      "id": "n18",
+      "anchor": "p47",
+      "quote": "parlez-moi français",
+      "placement": "inline",
+      "type": "translation",
+      "note": "French for “Speak to me in French.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n19",
+      "anchor": "p47",
+      "quote": "Punch and Judy",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "A traditional English puppet show involving noisy quarrels and comic violence. Garnett uses a familiar English comparison for the street spectacle Katerina fears.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n20",
+      "anchor": "p47",
+      "quote": "Nevsky",
+      "placement": "inline",
+      "type": "context",
+      "note": "Nevsky Prospect, the main avenue of St Petersburg. Its wealthier crowds make it an attractive destination for street performers.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n21",
+      "anchor": "p47",
+      "quote": "An Hussar",
+      "placement": "inline",
+      "type": "context",
+      "note": "A song about a hussar, a soldier in a light cavalry regiment. Katerina wants music that will signal the children’s genteel upbringing.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n22",
+      "anchor": "p48",
+      "quote": "Marlborough s’en va-t-en guerre Ne sait quand reviendra",
+      "placement": "inline",
+      "type": "translation",
+      "note": "French for “Marlborough is going to war. No one knows when he’ll return.” The French song concerns the English commander John Churchill, first Duke of Marlborough.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n23",
+      "anchor": "p49",
+      "quote": "Cinq sous, cinq sous Pour monter notre menage",
+      "placement": "inline",
+      "type": "translation",
+      "note": "French for “Five sous, five sous to set up our household.” A sou was a small French coin. The song makes a joke about trying to set up house on a tiny sum.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n24",
+      "anchor": "p53",
+      "quote": "overcoat",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A heavy outer coat worn for warmth.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "overcoat"
+    },
+    {
+      "id": "n25",
+      "anchor": "p72",
+      "quote": "implored",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Beg earnestly.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "implored"
+    },
+    {
+      "id": "n26",
+      "anchor": "p81",
+      "quote": "rouble",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "The main Russian unit of currency, divided into 100 kopecks.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "rouble"
+    },
+    {
+      "id": "n27",
+      "anchor": "p82",
+      "quote": "delirium",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Confusion and agitation, often associated with fever or illness.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "delirium"
+    },
+    {
+      "id": "n28",
+      "anchor": "p82",
+      "quote": "shuddered",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Tremble suddenly from fear, disgust or cold.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "shuddered"
+    },
+    {
+      "id": "n29",
+      "anchor": "p83",
+      "quote": "Glissez, glissez! pas de basque!",
+      "placement": "inline",
+      "type": "translation",
+      "note": "French dance instructions meaning “Glide, glide! A Basque step!” The pas de basque is a sideways crossing step.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n30",
+      "anchor": "p84",
+      "quote": "Du hast Diamanten und Perlen",
+      "placement": "inline",
+      "type": "translation",
+      "note": "German for “You have diamonds and pearls.” These are the opening words of a poem by Heinrich Heine.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n31",
+      "anchor": "p86",
+      "quote": "Du hast die schönsten Augen Mädchen, was willst du mehr?",
+      "placement": "inline",
+      "type": "translation",
+      "note": "German for “You have the loveliest eyes, girl. What more do you want?” The lines continue Heine’s poem about a woman who already possesses the treasures the singer names.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n32",
+      "anchor": "p88",
+      "quote": "Dagestan",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "A region in the north-eastern Caucasus. The line recalls Mikhail Lermontov’s poem The Dream, in which a wounded man imagines a woman’s dream of his death.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n33",
+      "anchor": "p95",
+      "quote": "vindictive",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Eager to take revenge.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "vindictive"
+    },
+    {
+      "id": "n34",
+      "anchor": "p96",
+      "quote": "convulsively",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Marked by sudden, involuntary movements.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "convulsively"
+    },
+    {
+      "id": "n35",
+      "anchor": "p103",
+      "quote": "roubles",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "The main Russian unit of currency, divided into 100 kopecks.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "roubles"
+    },
+    {
+      "id": "n36",
+      "anchor": "p104",
+      "quote": "benevolence",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "The practice of doing good or the wish to help others.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "benevolence"
+    },
+    {
+      "id": "n37",
+      "anchor": "p105",
+      "quote": "sceptical",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Inclined to question the truth of a claim.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "sceptical"
+    }
+  ],
+  "commentary": {
+    "scholarly": [
+      "Lebeziatnikov tries to explain illness through changes in the body and the power of rational persuasion. His account offers little help with the immediate emergency.",
+      "Katerina’s choice of songs is governed by what she wants the passers-by to believe about the children. French and German become evidence of an education she cannot otherwise display.",
+      "The elaborate directions for dancing draw on a world of schools and private entertainments. The street turns those accomplishments into a desperately improvised means of survival.",
+      "The line about Dagestan comes from Lermontov’s poem about a dream and a death. A literary memory breaks into the exhausted woman’s efforts to speak."
+    ]
+  }
+}

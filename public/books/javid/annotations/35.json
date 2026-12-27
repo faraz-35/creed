@@ -1,0 +1,280 @@
+{
+  "chapter": "35.json",
+  "annotations": [
+    {
+      "id": "n1",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "context",
+      "quote": "در گذشتیم از ہزاران کوی و کاخ",
+      "note": "A woman claims the authority of prophecy. The narrator introduces her through the hostile account of her opponents before she is allowed to speak.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n2",
+      "anchor": "p2",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "اندر",
+      "note": "In or within, a literary form of the preposition dar.",
+      "confidence": "certain",
+      "spoiler": false,
+      "render": "میں"
+    },
+    {
+      "id": "n3",
+      "anchor": "p3",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "معنی",
+      "note": "Meaning, the inner significance of a form or expression.",
+      "confidence": "certain",
+      "spoiler": false,
+      "render": "مطلب"
+    },
+    {
+      "id": "n4",
+      "anchor": "p3",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "جان",
+      "note": "Life, soul or the animating spirit of a person.",
+      "confidence": "certain",
+      "spoiler": false,
+      "render": "زندگی، روح"
+    },
+    {
+      "id": "n5",
+      "anchor": "p3",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "نور",
+      "note": "Light, including the illumination that makes knowledge possible.",
+      "confidence": "certain",
+      "spoiler": false,
+      "render": "روشنی"
+    },
+    {
+      "id": "n6",
+      "anchor": "p4",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "آرزو",
+      "note": "A desire for something still out of reach.",
+      "confidence": "certain",
+      "spoiler": false,
+      "render": "خواہش"
+    },
+    {
+      "id": "n7",
+      "anchor": "p4",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "سوز",
+      "note": "Burning feeling, the inward heat of grief or longing.",
+      "confidence": "certain",
+      "spoiler": false,
+      "render": "دل کی جلن"
+    },
+    {
+      "id": "n8",
+      "anchor": "p5",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "آئینہ",
+      "note": "A mirror, a surface on which something otherwise hidden can appear.",
+      "confidence": "certain",
+      "spoiler": false,
+      "render": "شیشہ جس میں عکس دکھے"
+    },
+    {
+      "id": "n9",
+      "anchor": "p5",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "سینہ",
+      "note": "Breast or chest, imagined as a vessel for secrets and feeling.",
+      "confidence": "certain",
+      "spoiler": false,
+      "render": "چھاتی"
+    },
+    {
+      "id": "n10",
+      "anchor": "p5",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "صورت",
+      "note": "Visible form or outward shape.",
+      "confidence": "certain",
+      "spoiler": false,
+      "render": "شکل"
+    },
+    {
+      "id": "n11",
+      "anchor": "p6",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "شاہین",
+      "note": "A falcon. Its flight often represents independence and daring.",
+      "confidence": "certain",
+      "spoiler": false,
+      "render": "شکاری باز"
+    },
+    {
+      "id": "n12",
+      "anchor": "p6",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "عشق",
+      "note": "Passionate love. In Iqbal it can supply the force that turns insight into an act.",
+      "confidence": "certain",
+      "spoiler": false,
+      "render": "گہری محبت"
+    },
+    {
+      "id": "n13",
+      "anchor": "p7",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "حکیم",
+      "note": "A sage or philosopher. It can also mean a physician.",
+      "confidence": "certain",
+      "spoiler": false,
+      "render": "دانا یا طبیب"
+    },
+    {
+      "id": "n14",
+      "anchor": "p7",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "نکتہ",
+      "note": "A fine point or a subtle insight.",
+      "confidence": "certain",
+      "spoiler": false,
+      "render": "باریک بات"
+    },
+    {
+      "id": "n15",
+      "anchor": "p8",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "فرنگ",
+      "note": "Europe or the European West. Originally associated with the Franks.",
+      "confidence": "certain",
+      "spoiler": false,
+      "render": "یورپ"
+    },
+    {
+      "id": "n16",
+      "anchor": "p9",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "پختہ",
+      "note": "Ripe, mature or seasoned by experience.",
+      "confidence": "certain",
+      "spoiler": false,
+      "render": "تجربہ کار"
+    },
+    {
+      "id": "n17",
+      "anchor": "p9",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "نبوت",
+      "note": "Prophethood.",
+      "confidence": "certain",
+      "spoiler": false,
+      "render": "نبی کا منصب"
+    },
+    {
+      "id": "n18",
+      "anchor": "p9",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "عالم",
+      "note": "A world or realm when read as alam. Alim means a learned person.",
+      "confidence": "certain",
+      "spoiler": false,
+      "render": "دنیا"
+    },
+    {
+      "id": "n19",
+      "anchor": "p10",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "آسمان",
+      "note": "The sky or Heaven, sometimes addressed as a person.",
+      "confidence": "certain",
+      "spoiler": false,
+      "render": "فلک"
+    },
+    {
+      "id": "n20",
+      "anchor": "p10",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "زمان",
+      "note": "Time, an era or a moment.",
+      "confidence": "certain",
+      "spoiler": false,
+      "render": "وقت"
+    },
+    {
+      "id": "n21",
+      "anchor": "p11",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "اسرار",
+      "note": "Secrets or mysteries. The plural of sirr.",
+      "confidence": "certain",
+      "spoiler": false,
+      "render": "بھید"
+    },
+    {
+      "id": "n22",
+      "anchor": "p11",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "مقام",
+      "note": "A place or rank, also a stage on a spiritual journey.",
+      "confidence": "certain",
+      "spoiler": false,
+      "render": "جگہ یا مرتبہ"
+    },
+    {
+      "id": "n23",
+      "anchor": "p12",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "تقدیر",
+      "note": "Destiny or the measure allotted to a being. The poem asks what room it leaves for initiative.",
+      "confidence": "certain",
+      "spoiler": false,
+      "render": "مقدر یا مقررہ اندازہ"
+    },
+    {
+      "id": "n24",
+      "anchor": "p12",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "زیست",
+      "note": "Life, or lived when used as a verb.",
+      "confidence": "certain",
+      "spoiler": false,
+      "render": "زندگی"
+    },
+    {
+      "id": "n25",
+      "anchor": "p12",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "چیست",
+      "note": "What is it? A contracted form of chi ast.",
+      "confidence": "certain",
+      "spoiler": false,
+      "render": "کیا ہے"
+    }
+  ],
+  "commentary": {}
+}

@@ -1,4 +1,5 @@
 import { DanteMap } from "./Dante";
+import { Journey } from "./Javid";
 import { hasGuide } from "./Guide";
 import { FaustActs } from "./Faust";
 import type { ChapterMeta, Manifest } from "./types";
@@ -57,7 +58,7 @@ export default function Home({
           {hasGuide(book) && (
             <a className="btn" href={`#/b/${book}/guide`}>How to read</a>
           )}
-          {book !== "faust" && book !== "dante" && hasSections && groups.slice(1).map((group) => (
+          {book !== "faust" && book !== "dante" && book !== "javid" && hasSections && groups.slice(1).map((group) => (
             <a key={group.title} className="btn" href={`#/b/${book}/c/${group.chapters[0].file}`}>
               {group.roman || group.title}
             </a>
@@ -65,11 +66,11 @@ export default function Home({
         </div>
 
         {book === "dante" && <DanteMap flat={flat} order={resume?.order} cover />}
+        {book === "javid" && <Journey flat={flat} order={resume?.order ?? 1} cover />}
         {book === "faust" && <FaustActs parts={manifest.parts} />}
         <div className="home-meta">
-          {flat.length} {unit}s · {b.translator} · {b.source}
-          <br />
-          {annIndex.size} {unit}{annIndex.size === 1 ? "" : "s"} annotated
+          {[flat.length + " " + unit + "s", b.translator, b.source].filter(Boolean).join(" · ")}
+          {annIndex.size > 0 && <><br />{annIndex.size} {unit}{annIndex.size === 1 ? "" : "s"} annotated</>}
         </div>
 
         <div className="home-keys">

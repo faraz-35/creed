@@ -1,0 +1,15 @@
+{
+  "id": "crime",
+  "title": "Crime and Punishment",
+  "author": "Fyodor Dostoevsky",
+  "translator": "Constance Garnett (1914)",
+  "source": "Project Gutenberg eBook #2554",
+  "edition_label": "Garnett translation · 1914 · Complete novel and translator’s preface",
+  "foreign_label": "Original term",
+  "rights": "The Constance Garnett translation is in the public domain. The annotations are CC BY 4.0.",
+  "source_path": "source/pg2554.txt",
+  "pipeline": {
+    "commentary_optional": true,
+    "strict_anchors": true
+  }
+}

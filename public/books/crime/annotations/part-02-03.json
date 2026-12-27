@@ -1,0 +1,259 @@
+{
+  "chapter": "part-02-03.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "anchor": "p1",
+      "quote": "delirious",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Confusion and agitation, often associated with fever or illness.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "delirious"
+    },
+    {
+      "id": "n02",
+      "anchor": "p8",
+      "quote": "Pashenka",
+      "placement": "inline",
+      "type": "context",
+      "note": "A diminutive of Praskovya, the landlady’s given name. Razumihin’s familiarity makes his negotiations with her less formal than Raskolnikov’s.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n03",
+      "anchor": "p11",
+      "quote": "Vrazumihin",
+      "placement": "inline",
+      "type": "context",
+      "note": "Razumihin’s joking version of his own surname. Both forms suggest the Russian word razum, “reason” or “understanding.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n04",
+      "anchor": "p18",
+      "quote": "roubles",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "The main Russian unit of currency, divided into 100 kopecks.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "roubles"
+    },
+    {
+      "id": "n05",
+      "anchor": "p45",
+      "quote": "profound",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Deep or intense.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "profound"
+    },
+    {
+      "id": "n06",
+      "anchor": "p59",
+      "quote": "repugnance",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Intense dislike or disgust.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "repugnance"
+    },
+    {
+      "id": "n07",
+      "anchor": "p62",
+      "quote": "lodgings",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Rented rooms in someone else’s house.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "lodgings"
+    },
+    {
+      "id": "n08",
+      "anchor": "p62",
+      "quote": "Five Corners",
+      "placement": "inline",
+      "type": "context",
+      "note": "A well-known Petersburg intersection where streets converge at five corners. An address by landmark was often more useful than a street number.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n09",
+      "anchor": "p67",
+      "quote": "mirth",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Amusement or merriment.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "mirth"
+    },
+    {
+      "id": "n10",
+      "anchor": "p72",
+      "quote": "unaccountable",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Difficult to explain.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "unaccountable"
+    },
+    {
+      "id": "n11",
+      "anchor": "p83",
+      "quote": "delirium",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Confusion and agitation, often associated with fever or illness.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "delirium"
+    },
+    {
+      "id": "n12",
+      "anchor": "p88",
+      "quote": "Krestovsky Island",
+      "placement": "inline",
+      "type": "context",
+      "note": "An island in the Neva delta used for summer recreation. Its name appears among the details heard during the fever.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n13",
+      "anchor": "p92",
+      "quote": "bewilderment",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Confusion or inability to understand.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "bewilderment"
+    },
+    {
+      "id": "n14",
+      "anchor": "p94",
+      "quote": "incoherent",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Confused or difficult to understand.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "incoherent"
+    },
+    {
+      "id": "n15",
+      "anchor": "p112",
+      "quote": "oppose",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Resist or disagree with.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "oppose"
+    },
+    {
+      "id": "n16",
+      "anchor": "p112",
+      "quote": "Palmerston",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Lord Palmerston, a British statesman and prime minister associated with opposition to Russia during the Crimean War. Razumihin jokingly gives his friend’s battered hat a statesman’s name.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n17",
+      "anchor": "p113",
+      "quote": "copecks",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "One hundredth of a rouble. A small-denomination Russian coin.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "copecks"
+    },
+    {
+      "id": "n18",
+      "anchor": "p114",
+      "quote": "United States of America",
+      "placement": "inline",
+      "type": "context",
+      "note": "Razumihin treats the next article of clothing as a new country in a comic tour of his purchases. The pun makes a geography lesson out of dressing a patient.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n19",
+      "anchor": "p114",
+      "quote": "breeches",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Trousers that end at or just below the knee.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "breeches"
+    },
+    {
+      "id": "n20",
+      "anchor": "p114",
+      "quote": "waistcoat",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A sleeveless garment worn over a shirt and under a coat.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "waistcoat"
+    },
+    {
+      "id": "n21",
+      "anchor": "p114",
+      "quote": "English Embassy",
+      "placement": "inline",
+      "type": "context",
+      "note": "The diplomatic mission representing Britain in St Petersburg. Razumihin claims the previous owner’s standing as a guarantee of the quality of the second-hand goods.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n22",
+      "anchor": "p116",
+      "quote": "overcoat",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A heavy outer coat worn for warmth.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "overcoat"
+    },
+    {
+      "id": "n23",
+      "anchor": "p121",
+      "quote": "sullen",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Silent and resentful.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "sullen"
+    }
+  ],
+  "commentary": {
+    "scholarly": [
+      "Razumihin builds a history of the fever out of scraps of talk, names and objects. He has more information about the patient’s movements than the patient expects.",
+      "The clothes bought at second hand are presented as a satirical tour of foreign countries. Their supposed previous owners confer a distinction on items chosen for their price.",
+      "His familiarity with the landlady reaches the point of calling her Pashenka. The informal name signals an ease Raskolnikov has lost in his own lodging.",
+      "The question of the debt has a history involving a proposed marriage. The account Razumihin obtains from the household is quite different from the one presented at the police station."
+    ]
+  }
+}

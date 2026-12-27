@@ -13,9 +13,9 @@ function indexBook(id) {
     const chapter = read(join(dir, "chapters", file));
     const path = join(dir, "annotations", file);
     const notes = existsSync(path) ? read(path).annotations : [];
-    const paragraphs = chapter.paragraphs.map(p => ({
+    const paragraphs = chapter.paragraphs.map((p, i) => ({
       id: p.id,
-      text: p.html.replace(/<br\s*\/?>/gi, "\n").replace(/<[^>]+>/g, ""),
+      text: [p.html.replace(/<br\s*\/?>/gi, "\n").replace(/<[^>]+>/g, ""), chapter.english?.[i]].filter(Boolean).join("\n"),
     }));
     const { title, roman, book_title } = chapter;
     return {

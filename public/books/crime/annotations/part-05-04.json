@@ -1,0 +1,425 @@
+{
+  "chapter": "part-05-04.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "anchor": "p1",
+      "quote": "Raskolnikov",
+      "placement": "inline",
+      "type": "context",
+      "note": "The surname’s root, raskol, means a division or schism. He is divided here between the account he wants to give and the motive he can admit.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n02",
+      "anchor": "p1",
+      "quote": "anguish",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Severe mental or physical suffering.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "anguish"
+    },
+    {
+      "id": "n03",
+      "anchor": "p1",
+      "quote": "defiant",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Openly resisting authority or opposition.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "defiant"
+    },
+    {
+      "id": "n04",
+      "anchor": "p8",
+      "quote": "reproach",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "An expression of disapproval or blame.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "reproach"
+    },
+    {
+      "id": "n05",
+      "anchor": "p29",
+      "quote": "Providence",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Divine care or guidance of events.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "Providence"
+    },
+    {
+      "id": "n06",
+      "anchor": "p41",
+      "quote": "delirium",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Confusion and agitation, often associated with fever or illness.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "delirium"
+    },
+    {
+      "id": "n07",
+      "anchor": "p58",
+      "quote": "shudder",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Tremble suddenly from fear, disgust or cold.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "shudder"
+    },
+    {
+      "id": "n08",
+      "anchor": "p73",
+      "quote": "mournful",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Full of sorrow.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "mournful"
+    },
+    {
+      "id": "n09",
+      "anchor": "p75",
+      "quote": "frenzy",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A state of uncontrollable excitement.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "frenzy"
+    },
+    {
+      "id": "n10",
+      "anchor": "p81",
+      "quote": "haughty",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Arrogant and disdainful.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "haughty"
+    },
+    {
+      "id": "n11",
+      "anchor": "p85",
+      "quote": "bewilderment",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Confusion or inability to understand.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "bewilderment"
+    },
+    {
+      "id": "n12",
+      "anchor": "p86",
+      "quote": "vexation",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Annoyance or irritation.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "vexation"
+    },
+    {
+      "id": "n13",
+      "anchor": "p94",
+      "quote": "Prospect",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A broad street or avenue in a Russian city. Elsewhere the word can also mean a future possibility.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "Prospect"
+    },
+    {
+      "id": "n14",
+      "anchor": "p113",
+      "quote": "Napoleon",
+      "placement": "inline",
+      "type": "context",
+      "note": "The French emperor serves as Raskolnikov’s imagined example of a man licensed by history to cross ordinary moral boundaries.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n15",
+      "anchor": "p120",
+      "quote": "drudge",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A person doing hard, monotonous work.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "drudge"
+    },
+    {
+      "id": "n16",
+      "anchor": "p120",
+      "quote": "governess",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A woman employed in a household to educate children.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "governess"
+    },
+    {
+      "id": "n17",
+      "anchor": "p120",
+      "quote": "roubles",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "The main Russian unit of currency, divided into 100 kopecks.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "roubles"
+    },
+    {
+      "id": "n18",
+      "anchor": "p128",
+      "quote": "delirious",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Confusion and agitation, often associated with fever or illness.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "delirious"
+    },
+    {
+      "id": "n19",
+      "anchor": "p128",
+      "quote": "wrung",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Twisted or squeezed. Wringing the hands can show distress.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "wrung"
+    },
+    {
+      "id": "n20",
+      "anchor": "p129",
+      "quote": "malicious",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A desire to harm or distress someone.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "malicious"
+    },
+    {
+      "id": "n21",
+      "anchor": "p129",
+      "quote": "vindictive",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Eager to take revenge.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "vindictive"
+    },
+    {
+      "id": "n22",
+      "anchor": "p129",
+      "quote": "rouble",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "The main Russian unit of currency, divided into 100 kopecks.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "rouble"
+    },
+    {
+      "id": "n23",
+      "anchor": "p129",
+      "quote": "garret",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A room just beneath a roof, often small and inexpensive.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "garret"
+    },
+    {
+      "id": "n24",
+      "anchor": "p130",
+      "quote": "ecstasy",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Overwhelming joy or a state of spiritual exaltation.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "ecstasy"
+    },
+    {
+      "id": "n25",
+      "anchor": "p130",
+      "quote": "creed",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A statement of religious belief or a set of principles.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "creed"
+    },
+    {
+      "id": "n26",
+      "anchor": "p135",
+      "quote": "casuistry",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Clever reasoning about moral cases, often used to justify dubious conduct.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "casuistry"
+    },
+    {
+      "id": "n27",
+      "anchor": "p135",
+      "quote": "benefactor",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Someone who provides help or a benefit to another.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "benefactor"
+    },
+    {
+      "id": "n28",
+      "anchor": "p137",
+      "quote": "retort",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A sharp or angry reply.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "retort"
+    },
+    {
+      "id": "n29",
+      "anchor": "p137",
+      "quote": "contemptuously",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Showing scorn or a belief that someone is beneath respect.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "contemptuously"
+    },
+    {
+      "id": "n30",
+      "anchor": "p143",
+      "quote": "the cross-roads",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Sonia tells Raskolnikov to bow at a crossroads and kiss the earth. The public act of repentance is meant to reverse the isolation in which he has lived.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n31",
+      "anchor": "p146",
+      "quote": "expiate",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Make amends or suffer a penalty for wrongdoing.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "expiate"
+    },
+    {
+      "id": "n32",
+      "anchor": "p149",
+      "quote": "scoundrels",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A thoroughly dishonest or contemptible person.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "scoundrels"
+    },
+    {
+      "id": "n33",
+      "anchor": "p150",
+      "quote": "supplication",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "An earnest appeal or prayer for help.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "supplication"
+    },
+    {
+      "id": "n34",
+      "anchor": "p158",
+      "quote": "dejected",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Sad or discouraged.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "dejected"
+    },
+    {
+      "id": "n35",
+      "anchor": "p158",
+      "quote": "tempest",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A violent storm.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "tempest"
+    },
+    {
+      "id": "n36",
+      "anchor": "p163",
+      "quote": "cypress wood",
+      "placement": "inline",
+      "type": "context",
+      "note": "Cypress was traditionally associated with mourning and burial. Sonia offers a wooden cross while keeping the copper one that belonged to Lizaveta.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n37",
+      "anchor": "p163",
+      "quote": "a copper one",
+      "placement": "inline",
+      "type": "context",
+      "note": "The object becomes a sign of shared suffering. Sonia gives Raskolnikov her own cross and keeps the copper cross she received from Lizaveta.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n38",
+      "anchor": "p163",
+      "quote": "little ikon",
+      "placement": "inline",
+      "type": "context",
+      "note": "A small sacred image used for prayer. Sonia exchanged hers with Lizaveta for a cross, a personal token of their friendship.",
+      "confidence": "certain",
+      "spoiler": false
+    }
+  ],
+  "commentary": {
+    "scholarly": [
+      "The reasons Raskolnikov proposes for the murder change as Sonia questions him. His account moves from the need for money to the desire to discover what kind of man he is.",
+      "Napoleon appears here as a test of personal courage. The question of what the emperor might have done in a squalid room exposes the limits of the analogy.",
+      "Sonia gives him an instruction involving the crossroads, the ground and the people around him. The action would make his acknowledgment of the crime visible to strangers.",
+      "The exchange of sacred objects links Sonia with Lizaveta. The copper cross and the small icon carry the memory of a friendship into the conversation."
+    ]
+  }
+}

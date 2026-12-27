@@ -1,0 +1,241 @@
+{
+  "chapter": "03-08-01.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "anchor": "p1",
+      "quote": "tavern",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "An establishment serving drink and often meals.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "tavern"
+    },
+    {
+      "id": "n02",
+      "anchor": "p1",
+      "quote": "lodgings",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Rented rooms in someone else’s house.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "lodgings"
+    },
+    {
+      "id": "n03",
+      "anchor": "p4",
+      "quote": "three thousand roubles",
+      "placement": "inline",
+      "type": "context",
+      "note": "The money Dmitri wants to repay Katerina. The hunt for this specific sum governs his movements throughout the night.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n04",
+      "anchor": "p7",
+      "quote": "accursed",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Under a curse or intensely disliked.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "accursed"
+    },
+    {
+      "id": "n05",
+      "anchor": "p9",
+      "quote": "scoundrel",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A thoroughly dishonest or contemptible person.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "scoundrel"
+    },
+    {
+      "id": "n06",
+      "anchor": "p11",
+      "quote": "frenzy",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A state of uncontrollable excitement.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "frenzy"
+    },
+    {
+      "id": "n07",
+      "anchor": "p13",
+      "quote": "Samsonov",
+      "placement": "inline",
+      "type": "context",
+      "note": "A wealthy merchant and Grushenka’s protector. The relationship gives him influence over both her financial affairs and the men competing for her affection.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n08",
+      "anchor": "p14",
+      "quote": "coarseness",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Rough, crude or lacking refinement.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "coarseness"
+    },
+    {
+      "id": "n09",
+      "anchor": "p17",
+      "quote": "taciturn",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Habitually quiet or reserved.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "taciturn"
+    },
+    {
+      "id": "n10",
+      "anchor": "p18",
+      "quote": "sober",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Free from drink, or serious and restrained.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "sober"
+    },
+    {
+      "id": "n11",
+      "anchor": "p19",
+      "quote": "kaftan",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A long, loose outer garment, often belted at the waist.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "kaftan"
+    },
+    {
+      "id": "n12",
+      "anchor": "p20",
+      "quote": "frock-coat",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A formal men’s coat with long skirts reaching towards the knees.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "frock-coat"
+    },
+    {
+      "id": "n13",
+      "anchor": "p20",
+      "quote": "remorseful",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Painful regret for a wrong one has done.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "remorseful"
+    },
+    {
+      "id": "n14",
+      "anchor": "p22",
+      "quote": "gesticulating",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Make expressive movements with the arms or hands while speaking.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "gesticulating"
+    },
+    {
+      "id": "n15",
+      "anchor": "p23",
+      "quote": "esteem",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Respect or high regard.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "esteem"
+    },
+    {
+      "id": "n16",
+      "anchor": "p25",
+      "quote": "roubles",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "The main Russian unit of currency, divided into 100 kopecks.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "roubles"
+    },
+    {
+      "id": "n17",
+      "anchor": "p36",
+      "quote": "peasant",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Rural cultivators. In imperial Russia the term also indicated a distinct legal estate.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "peasant"
+    },
+    {
+      "id": "n18",
+      "anchor": "p36",
+      "quote": "Lyagavy",
+      "placement": "inline",
+      "type": "context",
+      "note": "A nickname meaning “setter,” a type of hunting dog. The timber dealer’s actual name is Gorstkin.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n19",
+      "anchor": "p36",
+      "quote": "copse",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A small group of trees.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "copse"
+    },
+    {
+      "id": "n20",
+      "anchor": "p36",
+      "quote": "versts",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A Russian unit of distance, about 1.07 kilometres or two thirds of a mile.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "versts"
+    },
+    {
+      "id": "n21",
+      "anchor": "p49",
+      "quote": "spiteful",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Acting from a wish to hurt or offend.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "spiteful"
+    }
+  ],
+  "commentary": {
+    "scholarly": [
+      "The money Dmitri needs has a moral purpose in his account of himself. Returning Katerina’s money would allow him to begin a different life.",
+      "Samsonov’s position as Grushenka’s protector makes him an unlikely source of help. Dmitri nevertheless treats him as a practical businessman who can appreciate the value of an estate.",
+      "The proposed transaction depends on rights to property that Dmitri disputes with his father. He offers an asset whose value is already the subject of a quarrel.",
+      "The timber dealer’s nickname reaches Dmitri before his real name. It is one more sign of how little he knows about the man he is rushing to meet."
+    ]
+  }
+}

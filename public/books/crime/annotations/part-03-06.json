@@ -1,0 +1,499 @@
+{
+  "chapter": "part-03-06.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "anchor": "p1",
+      "quote": "perplexity",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Confusion or uncertainty.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "perplexity"
+    },
+    {
+      "id": "n02",
+      "anchor": "p1",
+      "quote": "refute",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Show that a claim is false.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "refute"
+    },
+    {
+      "id": "n03",
+      "anchor": "p2",
+      "quote": "lodgings",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Rented rooms in someone else’s house.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "lodgings"
+    },
+    {
+      "id": "n04",
+      "anchor": "p6",
+      "quote": "impudent",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Shameless disrespect or boldness.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "impudent"
+    },
+    {
+      "id": "n05",
+      "anchor": "p7",
+      "quote": "impudence",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Shameless disrespect or boldness.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "impudence"
+    },
+    {
+      "id": "n06",
+      "anchor": "p7",
+      "quote": "vexation",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Annoyance or irritation.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "vexation"
+    },
+    {
+      "id": "n07",
+      "anchor": "p8",
+      "quote": "insinuation",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Hint at something indirectly, often an accusation.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "insinuation"
+    },
+    {
+      "id": "n08",
+      "anchor": "p8",
+      "quote": "hypochondria",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Excessive anxiety about illness, historically also used for melancholy.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "hypochondria"
+    },
+    {
+      "id": "n09",
+      "anchor": "p8",
+      "quote": "delirious",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Confusion and agitation, often associated with fever or illness.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "delirious"
+    },
+    {
+      "id": "n10",
+      "anchor": "p8",
+      "quote": "insolence",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Open disrespect or insulting boldness.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "insolence"
+    },
+    {
+      "id": "n11",
+      "anchor": "p10",
+      "quote": "vexed",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Annoyance or irritation.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "vexed"
+    },
+    {
+      "id": "n12",
+      "anchor": "p10",
+      "quote": "condescended",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Treat someone as inferior or grant a favour from a position of superiority.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "condescended"
+    },
+    {
+      "id": "n13",
+      "anchor": "p16",
+      "quote": "peasants",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Rural cultivators. In imperial Russia the term also indicated a distinct legal estate.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "peasants"
+    },
+    {
+      "id": "n14",
+      "anchor": "p16",
+      "quote": "novices",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A person training for admission to a monastic community.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "novices"
+    },
+    {
+      "id": "n15",
+      "anchor": "p33",
+      "quote": "waistcoat",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A sleeveless garment worn over a shirt and under a coat.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "waistcoat"
+    },
+    {
+      "id": "n16",
+      "anchor": "p44",
+      "quote": "sinister",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Suggesting danger or evil.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "sinister"
+    },
+    {
+      "id": "n17",
+      "anchor": "p49",
+      "quote": "stricken",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Deeply affected by grief, illness or misfortune.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "stricken"
+    },
+    {
+      "id": "n18",
+      "anchor": "p51",
+      "quote": "garret",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A room just beneath a roof, often small and inexpensive.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "garret"
+    },
+    {
+      "id": "n19",
+      "anchor": "p52",
+      "quote": "tavern",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "An establishment serving drink and often meals.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "tavern"
+    },
+    {
+      "id": "n20",
+      "anchor": "p57",
+      "quote": "Toulon",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "In 1793 the young Napoleon helped recapture Toulon from royalists and their allies. His artillery command there brought him rapid promotion.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n21",
+      "anchor": "p57",
+      "quote": "a massacre in Paris",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "The suppression of the royalist uprising in Paris on 13 Vendémiaire, 5 October 1795. Napoleon used artillery to disperse the insurgents.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n22",
+      "anchor": "p57",
+      "quote": "an army in Egypt",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Napoleon abandoned his army in Egypt in 1799 to return to France. Raskolnikov’s description stresses what even a celebrated leader could leave behind.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n23",
+      "anchor": "p57",
+      "quote": "Moscow expedition",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Napoleon’s invasion of Russia in 1812. The retreat from Moscow destroyed much of the invading force through hunger, cold, disease and fighting.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n24",
+      "anchor": "p57",
+      "quote": "jest",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A joke or a playful remark.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "jest"
+    },
+    {
+      "id": "n25",
+      "anchor": "p57",
+      "quote": "Vilna",
+      "placement": "inline",
+      "type": "context",
+      "note": "Vilnius, now the capital of Lithuania. Napoleon passed through on the retreat from Russia after leaving the army to return to Paris.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n26",
+      "anchor": "p58",
+      "quote": "the pyramids",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "The Battle of the Pyramids, fought near Cairo in 1798, was a major French victory in Napoleon’s Egyptian campaign.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n27",
+      "anchor": "p58",
+      "quote": "Waterloo",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Napoleon’s final defeat in 1815 by allied forces led by Wellington and Blücher. The grand sweep of the comparison collapses into the image of looking under a bed.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n28",
+      "anchor": "p59",
+      "quote": "incoherently",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Confused or difficult to understand.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "incoherently"
+    },
+    {
+      "id": "n29",
+      "anchor": "p59",
+      "quote": "rouble",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "The main Russian unit of currency, divided into 100 kopecks.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "rouble"
+    },
+    {
+      "id": "n30",
+      "anchor": "p59",
+      "quote": "gloating",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Take obvious pleasure in someone else’s misfortune or one’s own success.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "gloating"
+    },
+    {
+      "id": "n31",
+      "anchor": "p59",
+      "quote": "vindictive",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Eager to take revenge.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "vindictive"
+    },
+    {
+      "id": "n32",
+      "anchor": "p59",
+      "quote": "benevolent",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Kindly or wishing others well.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "benevolent"
+    },
+    {
+      "id": "n33",
+      "anchor": "p59",
+      "quote": "Providence",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Divine care or guidance of events.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "Providence"
+    },
+    {
+      "id": "n34",
+      "anchor": "p59",
+      "quote": "vulgarity",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Coarse behaviour or a lack of refinement.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "vulgarity"
+    },
+    {
+      "id": "n35",
+      "anchor": "p59",
+      "quote": "prophet",
+      "placement": "inline",
+      "type": "context",
+      "note": "Muhammad, here imagined by Raskolnikov in the role of a lawgiver and military commander. The image is part of his fantasy about unquestionable authority.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n36",
+      "anchor": "p59",
+      "quote": "Allah",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "The Arabic word for God. Raskolnikov imagines the prophet Muhammad as a commanding figure whose actions seem beyond ordinary judgment.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n37",
+      "anchor": "p60",
+      "quote": "quivering",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Trembling with small rapid movements.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "quivering"
+    },
+    {
+      "id": "n38",
+      "anchor": "p61",
+      "quote": "delirium",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Confusion and agitation, often associated with fever or illness.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "delirium"
+    },
+    {
+      "id": "n39",
+      "anchor": "p62",
+      "quote": "mournful",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Full of sorrow.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "mournful"
+    },
+    {
+      "id": "n40",
+      "anchor": "p62",
+      "quote": "melancholy",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A mood of deep sadness or reflection.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "melancholy"
+    },
+    {
+      "id": "n41",
+      "anchor": "p62",
+      "quote": "parlour",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A room used for receiving visitors.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "parlour"
+    },
+    {
+      "id": "n42",
+      "anchor": "p62",
+      "quote": "plaintive",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Sounding sad or mournful.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "plaintive"
+    },
+    {
+      "id": "n43",
+      "anchor": "p62",
+      "quote": "frenzy",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A state of uncontrollable excitement.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "frenzy"
+    },
+    {
+      "id": "n44",
+      "anchor": "p62",
+      "quote": "mirth",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Amusement or merriment.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "mirth"
+    },
+    {
+      "id": "n45",
+      "anchor": "p65",
+      "quote": "perceptibly",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Noticeable or capable of being detected.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "perceptibly"
+    }
+  ],
+  "commentary": {
+    "scholarly": [
+      "The stranger’s accusation has the brevity of a verdict. Raskolnikov immediately tries to reconstruct the encounter and discover how much the man could have witnessed.",
+      "Napoleon’s career is reduced to a sequence of battles and abandoned armies. The distance between these events and the pawnbroker’s bedroom makes the comparison unbearable.",
+      "The dream recreates the room with an audience looking on. The victim’s laughter prevents the action from being completed in the way the dreamer intends.",
+      "A new visitor enters the garret while Raskolnikov is still uncertain about what he has seen. The question of whether an encounter is real will become a subject of their conversation."
+    ]
+  }
+}

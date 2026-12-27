@@ -1,0 +1,311 @@
+{
+  "chapter": "58.json",
+  "annotations": [
+    {
+      "id": "n1",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "context",
+      "quote": "شیشۂ صبر و سکونم ریز ریز",
+      "note": "The houris are companions of Paradise. They ask for a song from a visitor who is already preparing to leave a place others long to reach.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n2",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "رومی",
+      "note": "Rumi lived in Konya in Anatolia, a region Persian speakers called Rum after the Eastern Roman Empire. The geographical name became the poet’s epithet.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n3",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "خیز",
+      "note": "Rise or get up.",
+      "confidence": "certain",
+      "spoiler": false,
+      "render": "اٹھ"
+    },
+    {
+      "id": "n4",
+      "anchor": "p2",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "یقین",
+      "note": "Certainty, a conviction strong enough to act on.",
+      "confidence": "certain",
+      "spoiler": false,
+      "render": "پختہ بھروسا"
+    },
+    {
+      "id": "n5",
+      "anchor": "p2",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "کاخ",
+      "note": "A palace.",
+      "confidence": "certain",
+      "spoiler": false,
+      "render": "محل"
+    },
+    {
+      "id": "n6",
+      "anchor": "p2",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "شوق",
+      "note": "An eager longing that draws someone towards a goal.",
+      "confidence": "certain",
+      "spoiler": false,
+      "render": "لگن"
+    },
+    {
+      "id": "n7",
+      "anchor": "p3",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "خون",
+      "note": "Blood. The image can carry the cost of an action or the intensity of feeling.",
+      "confidence": "certain",
+      "spoiler": false,
+      "render": "لہو"
+    },
+    {
+      "id": "n8",
+      "anchor": "p3",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "حور",
+      "note": "A radiant companion of Paradise.",
+      "confidence": "certain",
+      "spoiler": false,
+      "render": "جنت کی رفیقہ"
+    },
+    {
+      "id": "n9",
+      "anchor": "p3",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "دل",
+      "note": "Heart, the seat of feeling and inward perception.",
+      "confidence": "certain",
+      "spoiler": false,
+      "render": "احساس کا مرکز"
+    },
+    {
+      "id": "n10",
+      "anchor": "p4",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "زندہ رود",
+      "note": "The traveller’s name means living stream. It is also a name of the river that flows through Isfahan. The name turns travelling into an image of being alive.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n11",
+      "anchor": "p4",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "سرود",
+      "note": "A song or chant.",
+      "confidence": "certain",
+      "spoiler": false,
+      "render": "گانا"
+    },
+    {
+      "id": "n12",
+      "anchor": "p4",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "سوز",
+      "note": "Burning feeling, the inward heat of grief or longing.",
+      "confidence": "certain",
+      "spoiler": false,
+      "render": "دل کی جلن"
+    },
+    {
+      "id": "n13",
+      "anchor": "p5",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "شور",
+      "note": "A tumult, an excited cry or an inner stirring.",
+      "confidence": "certain",
+      "spoiler": false,
+      "render": "ہلچل"
+    },
+    {
+      "id": "n14",
+      "anchor": "p5",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "دم",
+      "note": "A breath or the brief interval of one breath.",
+      "confidence": "certain",
+      "spoiler": false,
+      "render": "سانس یا لمحہ"
+    },
+    {
+      "id": "n15",
+      "anchor": "p6",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "زندہ",
+      "note": "Alive, living.",
+      "confidence": "certain",
+      "spoiler": false,
+      "render": "جیتا جاگتا"
+    },
+    {
+      "id": "n16",
+      "anchor": "p7",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "اسرار",
+      "note": "Secrets or mysteries. The plural of sirr.",
+      "confidence": "certain",
+      "spoiler": false,
+      "render": "بھید"
+    },
+    {
+      "id": "n17",
+      "anchor": "p7",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "منزل",
+      "note": "A stopping place on a journey or the goal ahead.",
+      "confidence": "certain",
+      "spoiler": false,
+      "render": "پڑاؤ یا مقصد"
+    },
+    {
+      "id": "n18",
+      "anchor": "p7",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "سفر",
+      "note": "Travel, including an inward journey.",
+      "confidence": "certain",
+      "spoiler": false,
+      "render": "مسافت طے کرنا"
+    },
+    {
+      "id": "n19",
+      "anchor": "p8",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "لایزال",
+      "note": "Unceasing, everlasting.",
+      "confidence": "certain",
+      "spoiler": false,
+      "render": "ہمیشہ رہنے والا"
+    },
+    {
+      "id": "n20",
+      "anchor": "p8",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "جمال",
+      "note": "Beauty, including the gracious aspect of the divine.",
+      "confidence": "certain",
+      "spoiler": false,
+      "render": "حسن"
+    },
+    {
+      "id": "n21",
+      "anchor": "p8",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "وصال",
+      "note": "Reunion with the beloved.",
+      "confidence": "certain",
+      "spoiler": false,
+      "render": "ملاپ"
+    },
+    {
+      "id": "n22",
+      "anchor": "p10",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "لامکان",
+      "note": "Beyond spatial location, literally no-place.",
+      "confidence": "certain",
+      "spoiler": false,
+      "render": "جگہ کی حد سے پرے"
+    },
+    {
+      "id": "n23",
+      "anchor": "p10",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "مکان",
+      "note": "Place or physical space.",
+      "confidence": "certain",
+      "spoiler": false,
+      "render": "جگہ"
+    },
+    {
+      "id": "n24",
+      "anchor": "p10",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "عشق",
+      "note": "Passionate love. In Iqbal it can supply the force that turns insight into an act.",
+      "confidence": "certain",
+      "spoiler": false,
+      "render": "گہری محبت"
+    },
+    {
+      "id": "n25",
+      "anchor": "p11",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "اختیار",
+      "note": "Choice, authority or power to act.",
+      "confidence": "certain",
+      "spoiler": false,
+      "render": "چننے کی آزادی"
+    },
+    {
+      "id": "n26",
+      "anchor": "p11",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "جادہ",
+      "note": "A road, track or course to follow.",
+      "confidence": "certain",
+      "spoiler": false,
+      "render": "راستہ"
+    },
+    {
+      "id": "n27",
+      "anchor": "p11",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "مقام",
+      "note": "A place or rank, also a stage on a spiritual journey.",
+      "confidence": "certain",
+      "spoiler": false,
+      "render": "جگہ یا مرتبہ"
+    },
+    {
+      "id": "n28",
+      "anchor": "p12",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "بہشت",
+      "note": "Paradise, imagined as a garden.",
+      "confidence": "certain",
+      "spoiler": false,
+      "render": "جنت"
+    }
+  ],
+  "commentary": {}
+}

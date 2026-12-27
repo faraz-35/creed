@@ -1,0 +1,358 @@
+{
+  "chapter": "epilogue-01.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "anchor": "p1",
+      "quote": "Siberia",
+      "placement": "inline",
+      "type": "context",
+      "note": "The vast region east of the Urals to which the imperial government sent many convicts and exiles. Sonia follows the prisoner voluntarily.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n02",
+      "anchor": "p1",
+      "quote": "second-class",
+      "placement": "inline",
+      "type": "context",
+      "note": "An official category of convict labour. The sentence combines a fixed term of hard labour with the conditions imposed by the penal system.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n03",
+      "anchor": "p2",
+      "quote": "Voznesensky",
+      "placement": "inline",
+      "type": "context",
+      "note": "Voznesensky Prospect, the Avenue of the Ascension, takes its name from a church dedicated to Christ’s Ascension. The hiding place is in a yard off this street.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n04",
+      "anchor": "p2",
+      "quote": "Prospect",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A broad street or avenue in a Russian city. Elsewhere the word can also mean a future possibility.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "Prospect"
+    },
+    {
+      "id": "n05",
+      "anchor": "p2",
+      "quote": "roubles",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "The main Russian unit of currency, divided into 100 kopecks.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "roubles"
+    },
+    {
+      "id": "n06",
+      "anchor": "p2",
+      "quote": "copecks",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "One hundredth of a rouble. A small-denomination Russian coin.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "copecks"
+    },
+    {
+      "id": "n07",
+      "anchor": "p3",
+      "quote": "exasperated",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Intense irritation or frustration.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "exasperated"
+    },
+    {
+      "id": "n08",
+      "anchor": "p3",
+      "quote": "repentance",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Sincere regret and a wish to change one’s conduct.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "repentance"
+    },
+    {
+      "id": "n09",
+      "anchor": "p4",
+      "quote": "remorse",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Painful regret for a wrong one has done.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "remorse"
+    },
+    {
+      "id": "n10",
+      "anchor": "p4",
+      "quote": "muddled",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A state of confusion or disorder.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "muddled"
+    },
+    {
+      "id": "n11",
+      "anchor": "p4",
+      "quote": "melancholy",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A mood of deep sadness or reflection.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "melancholy"
+    },
+    {
+      "id": "n12",
+      "anchor": "p4",
+      "quote": "consumptive",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Suffering from tuberculosis, then commonly called consumption.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "consumptive"
+    },
+    {
+      "id": "n13",
+      "anchor": "p4",
+      "quote": "decrepit",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Worn out or weakened by age.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "decrepit"
+    },
+    {
+      "id": "n14",
+      "anchor": "p5",
+      "quote": "extenuating circumstances",
+      "placement": "inline",
+      "type": "context",
+      "note": "Facts that lessen the severity of punishment. The court gives weight to the defendant’s confession and other evidence about his conduct.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n15",
+      "anchor": "p5",
+      "quote": "penal servitude",
+      "placement": "inline",
+      "type": "context",
+      "note": "The Russian punishment known as katorga, involving imprisonment and compulsory work. Dostoevsky had experienced it in Siberia after his commuted death sentence.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n16",
+      "anchor": "p5",
+      "quote": "eight years",
+      "placement": "inline",
+      "type": "context",
+      "note": "The sentence imposed on Raskolnikov. The court takes into account his voluntary confession and circumstances supporting mitigation.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n17",
+      "anchor": "p7",
+      "quote": "delirium",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Confusion and agitation, often associated with fever or illness.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "delirium"
+    },
+    {
+      "id": "n18",
+      "anchor": "p8",
+      "quote": "sinister",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Suggesting danger or evil.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "sinister"
+    },
+    {
+      "id": "n19",
+      "anchor": "p10",
+      "quote": "incessantly",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Continuing without interruption.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "incessantly"
+    },
+    {
+      "id": "n20",
+      "anchor": "p11",
+      "quote": "ardour",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Intense enthusiasm or warmth of feeling.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "ardour"
+    },
+    {
+      "id": "n21",
+      "anchor": "p12",
+      "quote": "despatched",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A written message or the act of sending someone or something away.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "despatched"
+    },
+    {
+      "id": "n22",
+      "anchor": "p12",
+      "quote": "fervent",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Strong enthusiasm or intensity of feeling.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "fervent"
+    },
+    {
+      "id": "n23",
+      "anchor": "p14",
+      "quote": "ecstasy",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Overwhelming joy or a state of spiritual exaltation.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "ecstasy"
+    },
+    {
+      "id": "n24",
+      "anchor": "p14",
+      "quote": "discourse",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A conversation, discussion or extended speech.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "discourse"
+    },
+    {
+      "id": "n25",
+      "anchor": "p14",
+      "quote": "morbid",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Unhealthily preoccupied with illness, death or suffering.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "morbid"
+    },
+    {
+      "id": "n26",
+      "anchor": "p15",
+      "quote": "delirious",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Confusion and agitation, often associated with fever or illness.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "delirious"
+    },
+    {
+      "id": "n27",
+      "anchor": "p15",
+      "quote": "fortnight",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Two weeks.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "fortnight"
+    },
+    {
+      "id": "n28",
+      "anchor": "p16",
+      "quote": "conjecture",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A guess based on incomplete evidence.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "conjecture"
+    },
+    {
+      "id": "n29",
+      "anchor": "p17",
+      "quote": "sullen",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Silent and resentful.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "sullen"
+    },
+    {
+      "id": "n30",
+      "anchor": "p17",
+      "quote": "barracks",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Buildings in which soldiers are housed.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "barracks"
+    },
+    {
+      "id": "n31",
+      "anchor": "p18",
+      "quote": "vexed",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Annoyance or irritation.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "vexed"
+    },
+    {
+      "id": "n32",
+      "anchor": "p18",
+      "quote": "Irtish",
+      "placement": "inline",
+      "type": "context",
+      "note": "The Irtysh River, a major tributary of the Ob. The unnamed Siberian setting resembles Omsk, where Dostoevsky himself served a sentence of hard labour.",
+      "confidence": "certain",
+      "spoiler": false
+    }
+  ],
+  "commentary": {
+    "scholarly": [
+      "The opening places the prisoner within a fortress on a Siberian river. The setting recalls the geography of Dostoevsky’s own imprisonment.",
+      "The legal account distinguishes the evidence about the crime from the reasons for reducing the penalty. It includes acts of generosity the reader has seen in their original circumstances.",
+      "Sonia’s letters give the family practical details about the prison. Their restrained style is a way of communicating news without claiming access to the prisoner’s thoughts.",
+      "Razumihin’s plans to move east make Siberia a possible home for the family as well as a place of punishment. The distance from Petersburg has different meanings for each of them."
+    ]
+  }
+}

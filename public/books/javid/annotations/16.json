@@ -1,0 +1,472 @@
+{
+  "chapter": "16.json",
+  "annotations": [
+    {
+      "id": "n1",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "context",
+      "quote": "سینۂ ما از محمد داغ داغ",
+      "note": "Abu Jahl was a leading Meccan opponent of Muhammad. The attack on equality comes from a man whose rank depends on distinctions of birth.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n2",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "کعبہ",
+      "note": "The sanctuary in Mecca towards which Muslims turn in prayer. A reference to its orientation can also ask what gives a life its direction.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n3",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "دم",
+      "note": "A breath or the brief interval of one breath.",
+      "confidence": "certain",
+      "spoiler": false,
+      "render": "سانس یا لمحہ"
+    },
+    {
+      "id": "n4",
+      "anchor": "p2",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "قیصر",
+      "note": "A Roman imperial title. When paired with Kisra it sets the Roman and Iranian empires side by side.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n5",
+      "anchor": "p2",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "کسری",
+      "note": "Kisra, from Khusrau, became a title for the Sasanian monarchs of Iran.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n6",
+      "anchor": "p2",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "ربود",
+      "note": "Carried off or stole away.",
+      "confidence": "certain",
+      "spoiler": false,
+      "render": "چھین لیا"
+    },
+    {
+      "id": "n7",
+      "anchor": "p3",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "لاالہ",
+      "note": "There is no god. Abu Jahl quotes the negative half of the declaration of faith. To someone defending many gods, those words sound like impiety.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n8",
+      "anchor": "p3",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "اندر",
+      "note": "In or within, a literary form of the preposition dar.",
+      "confidence": "certain",
+      "spoiler": false,
+      "render": "میں"
+    },
+    {
+      "id": "n9",
+      "anchor": "p4",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "آنچہ",
+      "note": "That which, whatever.",
+      "confidence": "certain",
+      "spoiler": false,
+      "render": "جو کچھ"
+    },
+    {
+      "id": "n10",
+      "anchor": "p5",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "لات",
+      "note": "Al-Lat and Manat were Arabian deities named with al-Uzza in Qur’an 53:19–23. Their names also serve as metaphors for new objects of worship.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n11",
+      "anchor": "p5",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "کائنات",
+      "note": "The created universe, the totality of existing things.",
+      "confidence": "certain",
+      "spoiler": false,
+      "render": "تمام موجودات"
+    },
+    {
+      "id": "n12",
+      "anchor": "p5",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "بگیر",
+      "note": "Take or grasp.",
+      "confidence": "certain",
+      "spoiler": false,
+      "render": "پکڑ"
+    },
+    {
+      "id": "n13",
+      "anchor": "p6",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "فسون",
+      "note": "A spell or enchantment.",
+      "confidence": "certain",
+      "spoiler": false,
+      "render": "جادو"
+    },
+    {
+      "id": "n14",
+      "anchor": "p6",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "گسست",
+      "note": "Broke apart or severed a bond.",
+      "confidence": "certain",
+      "spoiler": false,
+      "render": "ٹوٹ گیا"
+    },
+    {
+      "id": "n15",
+      "anchor": "p6",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "نقش",
+      "note": "A design, likeness or impression left behind.",
+      "confidence": "certain",
+      "spoiler": false,
+      "render": "چھاپ، تصویر"
+    },
+    {
+      "id": "n16",
+      "anchor": "p7",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "دیدہ",
+      "note": "An eye or the faculty of sight.",
+      "confidence": "certain",
+      "spoiler": false,
+      "render": "آنکھ"
+    },
+    {
+      "id": "n17",
+      "anchor": "p7",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "ناید",
+      "note": "Does not come. A contraction of nayayad.",
+      "confidence": "certain",
+      "spoiler": false,
+      "render": "نہیں آتا"
+    },
+    {
+      "id": "n18",
+      "anchor": "p8",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "سجدہ",
+      "note": "Prostration in worship.",
+      "confidence": "certain",
+      "spoiler": false,
+      "render": "پیشانی زمین پر رکھنا"
+    },
+    {
+      "id": "n19",
+      "anchor": "p9",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "بندہ",
+      "note": "Servant of. The small mark joins this word to the person or power served.",
+      "confidence": "certain",
+      "spoiler": false,
+      "render": "کسی کا بندہ"
+    },
+    {
+      "id": "n20",
+      "anchor": "p9",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "جہات",
+      "note": "Directions or dimensions of space.",
+      "confidence": "certain",
+      "spoiler": false,
+      "render": "سمتیں"
+    },
+    {
+      "id": "n21",
+      "anchor": "p9",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "خم",
+      "note": "A large earthen jar for wine.",
+      "confidence": "certain",
+      "spoiler": false,
+      "render": "شراب کا مٹکا"
+    },
+    {
+      "id": "n22",
+      "anchor": "p10",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "قریش",
+      "note": "Quraysh, the Meccan tribe to which both Muhammad and Abu Jahl belonged. Their quarrel splits a community from within.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n23",
+      "anchor": "p10",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "منکر",
+      "note": "A person who denies or refuses to recognise something.",
+      "confidence": "certain",
+      "spoiler": false,
+      "render": "انکار کرنے والا"
+    },
+    {
+      "id": "n24",
+      "anchor": "p11",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "نگاہ",
+      "note": "A look or a gaze, also a way of understanding.",
+      "confidence": "certain",
+      "spoiler": false,
+      "render": "نظر"
+    },
+    {
+      "id": "n25",
+      "anchor": "p11",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "غلام",
+      "note": "An enslaved person or someone bound in service.",
+      "confidence": "certain",
+      "spoiler": false,
+      "render": "محکوم"
+    },
+    {
+      "id": "n26",
+      "anchor": "p11",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "خویش",
+      "note": "One’s own, or oneself.",
+      "confidence": "certain",
+      "spoiler": false,
+      "render": "اپنا"
+    },
+    {
+      "id": "n27",
+      "anchor": "p12",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "حبش",
+      "note": "People of the region of present-day Ethiopia and Eritrea. The early Muslim community included Bilal, a formerly enslaved man of African descent.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n28",
+      "anchor": "p14",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "سلمان",
+      "note": "Salman al-Farisi, a Persian companion of Muhammad, illustrates membership in a community that crosses tribal and ethnic boundaries.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n29",
+      "anchor": "p14",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "مزدکی",
+      "note": "An allusion to Mazdak, a religious reformer in Sasanian Iran associated with sharing wealth. Abu Jahl uses the comparison to attack equality.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n30",
+      "anchor": "p15",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "ابن عبداﷲ",
+      "note": "Son of Abdullah means Muhammad. Abu Jahl calls him by his father’s name while refusing his prophetic title.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n31",
+      "anchor": "p16",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "ہاشم",
+      "note": "The Meccan ancestor of the Banu Hashim, Muhammad’s clan within Quraysh.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n32",
+      "anchor": "p16",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "نور",
+      "note": "Light, including the illumination that makes knowledge possible.",
+      "confidence": "certain",
+      "spoiler": false,
+      "render": "روشنی"
+    },
+    {
+      "id": "n33",
+      "anchor": "p17",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "عدنانی",
+      "note": "Adnan was traditionally an ancestor of the northern Arabs. Abu Jahl is asking how an outsider can claim the prestige of an Arab pedigree.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n34",
+      "anchor": "p17",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "سحبانی",
+      "note": "Sahban Wa’il was proverbial for eloquence. The speaker is measuring a foreigner’s worth by his command of Arabic.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n35",
+      "anchor": "p18",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "زھیر",
+      "note": "Zuhayr ibn Abi Sulma, a celebrated pre-Islamic Arabic poet. His name evokes the authority of eloquent verse.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n36",
+      "anchor": "p18",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "خاک",
+      "note": "Dust or earth. Often the material of Adam’s body.",
+      "confidence": "certain",
+      "spoiler": false,
+      "render": "مٹی"
+    },
+    {
+      "id": "n37",
+      "anchor": "p19",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "جبرئیل",
+      "note": "Jibril, the angel who brings revelation. The Trustworthy Spirit brings it down upon the prophet’s heart in Qur’an 26:193–94.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n38",
+      "anchor": "p20",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "اسود",
+      "note": "The stone set into the eastern corner of the Kaaba. Pilgrims begin their circuits of the sanctuary there.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n39",
+      "anchor": "p21",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "ہبل",
+      "note": "An idol associated with the pre-Islamic Kaaba. Abu Jahl appeals to a sacred order he feels is being displaced.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n40",
+      "anchor": "p21",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "بندہ",
+      "note": "A servant or subject. Its meaning depends on whom the person serves.",
+      "confidence": "certain",
+      "spoiler": false,
+      "render": "خدمت گزار"
+    },
+    {
+      "id": "n41",
+      "anchor": "p22",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "نخیل",
+      "note": "Date palms, a grove of them.",
+      "confidence": "certain",
+      "spoiler": false,
+      "render": "کھجور کے درخت"
+    },
+    {
+      "id": "n42",
+      "anchor": "p24",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "منزل",
+      "note": "A stopping place on a journey or the goal ahead.",
+      "confidence": "certain",
+      "spoiler": false,
+      "render": "پڑاؤ یا مقصد"
+    },
+    {
+      "id": "n43",
+      "anchor": "p24",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "دل",
+      "note": "Heart, the seat of feeling and inward perception.",
+      "confidence": "certain",
+      "spoiler": false,
+      "render": "احساس کا مرکز"
+    },
+    {
+      "id": "n44",
+      "anchor": "p25",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "ترا",
+      "note": "A poetic contraction of to ra, marking you as the object or recipient.",
+      "confidence": "certain",
+      "spoiler": false,
+      "render": "تجھے"
+    }
+  ],
+  "commentary": {}
+}

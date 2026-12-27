@@ -1,0 +1,399 @@
+{
+  "chapter": "02-05-04.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "anchor": "p1",
+      "quote": "penance",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "An act of repentance, sometimes imposed by a priest.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "penance"
+    },
+    {
+      "id": "n02",
+      "anchor": "p3",
+      "quote": "alms",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Money, food or goods given to the poor.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "alms"
+    },
+    {
+      "id": "n03",
+      "anchor": "p3",
+      "quote": "rapacious",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Aggressively greedy.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "rapacious"
+    },
+    {
+      "id": "n04",
+      "anchor": "p5",
+      "quote": "Turks",
+      "placement": "inline",
+      "type": "context",
+      "note": "Ivan evokes atrocities during the suppression of the Bulgarian uprising against Ottoman rule in 1876. Reports of violence against civilians circulated widely in the European press.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n05",
+      "anchor": "p5",
+      "quote": "Circassians",
+      "placement": "inline",
+      "type": "context",
+      "note": "Peoples of the north-western Caucasus. After the Russian conquest of their homeland, many were displaced into Ottoman territories, including the Balkans.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n06",
+      "anchor": "p5",
+      "quote": "bestial",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Animal-like behaviour, especially extreme brutality.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "bestial"
+    },
+    {
+      "id": "n07",
+      "anchor": "p5",
+      "quote": "zest",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Enthusiasm or enjoyment.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "zest"
+    },
+    {
+      "id": "n08",
+      "anchor": "p5",
+      "quote": "diversion",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A distraction or amusement.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "diversion"
+    },
+    {
+      "id": "n09",
+      "anchor": "p7",
+      "quote": "in his own image and likeness",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Genesis 1:26–27 describes humanity as made in God’s image. Ivan reverses the creation formula to explain the devil, and Alyosha applies the reversal to God.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n10",
+      "anchor": "p9",
+      "quote": "Polonius",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "The court counsellor in Shakespeare’s Hamlet. In Act II, scene 2 he marvels at Hamlet’s skill in turning words against him. Ivan borrows the observation for Alyosha.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n11",
+      "anchor": "p9",
+      "quote": "aristocracy",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A member of the hereditary upper class or that class as a whole.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "aristocracy"
+    },
+    {
+      "id": "n12",
+      "anchor": "p9",
+      "quote": "chattel",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "An item of personal property.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "chattel"
+    },
+    {
+      "id": "n13",
+      "anchor": "p9",
+      "quote": "Prodigal Son",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "In Luke 15:11–32 a son squanders his inheritance, herds pigs and longs to eat their food. He returns home to a father who welcomes him.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n14",
+      "anchor": "p9",
+      "quote": "expounded",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Explain in detail.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "expounded"
+    },
+    {
+      "id": "n15",
+      "anchor": "p9",
+      "quote": "exhorted",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Urge someone strongly to act.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "exhorted"
+    },
+    {
+      "id": "n16",
+      "anchor": "p9",
+      "quote": "incessantly",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Continuing without interruption.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "incessantly"
+    },
+    {
+      "id": "n17",
+      "anchor": "p9",
+      "quote": "peasant",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Rural cultivators. In imperial Russia the term also indicated a distinct legal estate.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "peasant"
+    },
+    {
+      "id": "n18",
+      "anchor": "p9",
+      "quote": "knout",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A heavy whip formerly used for corporal punishment in Russia.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "knout"
+    },
+    {
+      "id": "n19",
+      "anchor": "p9",
+      "quote": "birch",
+      "placement": "inline",
+      "type": "context",
+      "note": "A bundle of flexible birch twigs used to strike someone as punishment.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n20",
+      "anchor": "p9",
+      "quote": "unseemly",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Improper or indecent.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "unseemly"
+    },
+    {
+      "id": "n21",
+      "anchor": "p9",
+      "quote": "barrister",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A lawyer who pleads cases in court.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "barrister"
+    },
+    {
+      "id": "n22",
+      "anchor": "p9",
+      "quote": "conscience for hire",
+      "placement": "inline",
+      "type": "context",
+      "note": "A satirical description of a lawyer hired to make a persuasive case regardless of personal conviction.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n23",
+      "anchor": "p9",
+      "quote": "acquitted",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A verdict of not guilty.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "acquitted"
+    },
+    {
+      "id": "n24",
+      "anchor": "p10",
+      "quote": "vile",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Extremely unpleasant or morally repulsive.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "vile"
+    },
+    {
+      "id": "n25",
+      "anchor": "p11",
+      "quote": "privy",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A toilet, or having confidential knowledge of a matter.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "privy"
+    },
+    {
+      "id": "n26",
+      "anchor": "p11",
+      "quote": "pious",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Devotion to religious beliefs or duties.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "pious"
+    },
+    {
+      "id": "n27",
+      "anchor": "p11",
+      "quote": "novice",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A person training for admission to a monastic community.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "novice"
+    },
+    {
+      "id": "n28",
+      "anchor": "p13",
+      "quote": "serfdom",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A peasant legally bound to a landowner. Russia abolished serfdom in 1861.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "serfdom"
+    },
+    {
+      "id": "n29",
+      "anchor": "p19",
+      "quote": "delirium",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Confusion and agitation, often associated with fever or illness.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "delirium"
+    },
+    {
+      "id": "n30",
+      "anchor": "p23",
+      "quote": "stole fire from heaven",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "The Greek Titan Prometheus stole fire for humanity and was punished by Zeus. Ivan blends that story with the loss of paradise in Genesis.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n31",
+      "anchor": "p23",
+      "quote": "blaspheming",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Showing contempt for what is held sacred.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "blaspheming"
+    },
+    {
+      "id": "n32",
+      "anchor": "p23",
+      "quote": "renounce",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Give up or formally reject a claim or belief.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "renounce"
+    },
+    {
+      "id": "n33",
+      "anchor": "p23",
+      "quote": "unexpiated",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Not atoned for or made right through punishment or recompense.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "unexpiated"
+    },
+    {
+      "id": "n34",
+      "anchor": "p23",
+      "quote": "indignation",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Anger at something perceived as unjust or insulting.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "indignation"
+    },
+    {
+      "id": "n35",
+      "anchor": "p23",
+      "quote": "give back my entrance ticket",
+      "placement": "inline",
+      "type": "context",
+      "note": "Ivan imagines refusing admission to a final harmony bought at the price of an innocent child’s suffering. The ticket is a metaphor for accepting those terms.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n36",
+      "anchor": "p23",
+      "quote": "return Him the ticket",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Ivan uses the metaphor of a ticket to refuse the moral terms of admission to a future harmony.",
+      "confidence": "certain",
+      "spoiler": false
+    }
+  ],
+  "commentary": {
+    "scholarly": [
+      "Ivan’s reports from Bulgaria and Russian court cases bring contemporary news into a philosophical discussion. He wants his listener to picture particular victims.",
+      "The allusion to Prometheus puts a pagan story of rebellion beside the biblical loss of paradise. Human freedom takes on the shape of a dangerous gift.",
+      "Alyosha’s response to the general’s cruelty is immediate. Ivan has found a way to make his brother pronounce judgment before the abstract question of forgiveness arises.",
+      "The ticket makes a possible future harmony resemble a transaction. Ivan wants the question of what is owed to the suffering child settled before he will agree to the exchange."
+    ]
+  }
+}

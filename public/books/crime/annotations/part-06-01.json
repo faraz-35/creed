@@ -1,0 +1,164 @@
+{
+  "chapter": "part-06-01.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "anchor": "p1",
+      "quote": "morbid",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Unhealthily preoccupied with illness, death or suffering.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "morbid"
+    },
+    {
+      "id": "n02",
+      "anchor": "p1",
+      "quote": "apathy",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Showing little feeling or interest.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "apathy"
+    },
+    {
+      "id": "n03",
+      "anchor": "p1",
+      "quote": "irksome",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Annoying or wearisome.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "irksome"
+    },
+    {
+      "id": "n04",
+      "anchor": "p2",
+      "quote": "Svidrigaïlov",
+      "placement": "inline",
+      "type": "context",
+      "note": "Dounia’s former employer, whose presence in the room next door allowed him to overhear what Raskolnikov told Sonia.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n05",
+      "anchor": "p4",
+      "quote": "three orphans",
+      "placement": "inline",
+      "type": "context",
+      "note": "Katerina’s three children by her first husband. Svidrigaïlov’s offer to provide for them raises the question of his motives.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n06",
+      "anchor": "p4",
+      "quote": "destitute",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Without money or basic necessities.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "destitute"
+    },
+    {
+      "id": "n07",
+      "anchor": "p6",
+      "quote": "mournfully",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Full of sorrow.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "mournfully"
+    },
+    {
+      "id": "n08",
+      "anchor": "p7",
+      "quote": "repugnance",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Intense dislike or disgust.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "repugnance"
+    },
+    {
+      "id": "n09",
+      "anchor": "p8",
+      "quote": "taverns",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "An establishment serving drink and often meals.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "taverns"
+    },
+    {
+      "id": "n10",
+      "anchor": "p15",
+      "quote": "unseemly",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Improper or indecent.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "unseemly"
+    },
+    {
+      "id": "n11",
+      "anchor": "p37",
+      "quote": "political conspirator",
+      "placement": "inline",
+      "type": "context",
+      "note": "Razumihin tries to explain Raskolnikov’s secrecy through a familiar image of clandestine radical activity. His guess shows how little of the case he understands.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n12",
+      "anchor": "p56",
+      "quote": "conspirator",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A person involved in a secret plan, especially one aimed at political change.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "conspirator"
+    },
+    {
+      "id": "n13",
+      "anchor": "p56",
+      "quote": "vile",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Extremely unpleasant or morally repulsive.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "vile"
+    },
+    {
+      "id": "n14",
+      "anchor": "p68",
+      "quote": "brigand",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A robber, especially one who attacks travellers.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "brigand"
+    }
+  ],
+  "commentary": {
+    "scholarly": [
+      "The narrator recalls the period as a succession of impressions rather than a continuous account. Raskolnikov is now less able to impose a clear order on his own experience.",
+      "The arrangements for the orphans reveal how much can be accomplished through money and social connections. Their benefactor’s motives remain difficult to read.",
+      "Razumihin imagines a political conspiracy as an explanation of his friend’s secrecy. The guess belongs to a society in which clandestine activity was a familiar fear.",
+      "The account of the previous visits now has a new listener. Raskolnikov’s private relationship with Sonia can no longer be separated from the possibility of discovery."
+    ]
+  }
+}

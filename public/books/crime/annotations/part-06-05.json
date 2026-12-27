@@ -1,0 +1,328 @@
+{
+  "chapter": "part-06-05.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "anchor": "p10",
+      "quote": "mirthful",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Full of laughter or amusement.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "mirthful"
+    },
+    {
+      "id": "n02",
+      "anchor": "p12",
+      "quote": "lodgings",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Rented rooms in someone else’s house.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "lodgings"
+    },
+    {
+      "id": "n03",
+      "anchor": "p17",
+      "quote": "Expound",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Explain in detail.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "Expound"
+    },
+    {
+      "id": "n04",
+      "anchor": "p19",
+      "quote": "America",
+      "placement": "inline",
+      "type": "context",
+      "note": "Svidrigaïlov uses a journey to America as a euphemism for disappearing. The meaning of the phrase becomes clearer in the next chapter.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n05",
+      "anchor": "p25",
+      "quote": "depraved",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Morally corrupt or wicked.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "depraved"
+    },
+    {
+      "id": "n06",
+      "anchor": "p25",
+      "quote": "blackguard",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A dishonourable or contemptible person.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "blackguard"
+    },
+    {
+      "id": "n07",
+      "anchor": "p39",
+      "quote": "composure",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Calm control over one’s emotions.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "composure"
+    },
+    {
+      "id": "n08",
+      "anchor": "p46",
+      "quote": "Avdotya Romanovna",
+      "placement": "inline",
+      "type": "context",
+      "note": "Dounia’s formal name. Svidrigaïlov’s continued use of polite address contrasts with the coercion of the encounter.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n09",
+      "anchor": "p46",
+      "quote": "shuddered",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Tremble suddenly from fear, disgust or cold.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "shuddered"
+    },
+    {
+      "id": "n10",
+      "anchor": "p46",
+      "quote": "involuntary",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Done without conscious control.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "involuntary"
+    },
+    {
+      "id": "n11",
+      "anchor": "p53",
+      "quote": "pedlar",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A travelling seller of small goods.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "pedlar"
+    },
+    {
+      "id": "n12",
+      "anchor": "p58",
+      "quote": "scoundrel",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A thoroughly dishonest or contemptible person.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "scoundrel"
+    },
+    {
+      "id": "n13",
+      "anchor": "p60",
+      "quote": "overweening",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Excessively self-confident or proud.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "overweening"
+    },
+    {
+      "id": "n14",
+      "anchor": "p60",
+      "quote": "paltry",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Trifling or contemptibly small.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "paltry"
+    },
+    {
+      "id": "n15",
+      "anchor": "p60",
+      "quote": "une théorie comme une autre",
+      "placement": "inline",
+      "type": "translation",
+      "note": "French for “one theory like any other.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n16",
+      "anchor": "p61",
+      "quote": "remorse",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Painful regret for a wrong one has done.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "remorse"
+    },
+    {
+      "id": "n17",
+      "anchor": "p62",
+      "quote": "muddle",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A state of confusion or disorder.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "muddle"
+    },
+    {
+      "id": "n18",
+      "anchor": "p62",
+      "quote": "reproach",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "An expression of disapproval or blame.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "reproach"
+    },
+    {
+      "id": "n19",
+      "anchor": "p62",
+      "quote": "ill-bred",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Lacking good manners.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "ill-bred"
+    },
+    {
+      "id": "n20",
+      "anchor": "p72",
+      "quote": "atone",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Make amends for a wrong.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "atone"
+    },
+    {
+      "id": "n21",
+      "anchor": "p81",
+      "quote": "passport",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "An identity and travel document. In imperial Russia internal passports also regulated movement and residence.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "passport"
+    },
+    {
+      "id": "n22",
+      "anchor": "p81",
+      "quote": "passports",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "An identity and travel document. In imperial Russia internal passports also regulated movement and residence.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "passports"
+    },
+    {
+      "id": "n23",
+      "anchor": "p92",
+      "quote": "indignantly",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Anger at something perceived as unjust or insulting.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "indignantly"
+    },
+    {
+      "id": "n24",
+      "anchor": "p94",
+      "quote": "revolver",
+      "placement": "inline",
+      "type": "context",
+      "note": "A handgun with a rotating cylinder containing several chambers. The weapon has a history in Svidrigaïlov’s household.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n25",
+      "anchor": "p95",
+      "quote": "maliciously",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "With the intention of causing harm.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "maliciously"
+    },
+    {
+      "id": "n26",
+      "anchor": "p106",
+      "quote": "quivering",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Trembling with small rapid movements.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "quivering"
+    },
+    {
+      "id": "n27",
+      "anchor": "p106",
+      "quote": "anguish",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Severe mental or physical suffering.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "anguish"
+    },
+    {
+      "id": "n28",
+      "anchor": "p116",
+      "quote": "suppliant",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Someone begging earnestly, or the act of doing so.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "suppliant"
+    },
+    {
+      "id": "n29",
+      "anchor": "p117",
+      "quote": "implored",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Beg earnestly.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "implored"
+    }
+  ],
+  "commentary": {
+    "scholarly": [
+      "Svidrigaïlov’s knowledge of the crime comes from the room beside Sonia’s. The layout of the lodging now has consequences for someone who was never present at the confession.",
+      "Dounia’s formal name persists even when the conversation becomes coercive. The politeness of the address gives the situation a peculiarly chilling tone.",
+      "The promise of escape to America supplies a way of talking about a future beyond Petersburg. The offer depends on the control of information that could destroy her brother.",
+      "The revolver changes the practical balance of power in the room. The history of the weapon connects the present encounter with the household in which Dounia once worked."
+    ]
+  }
+}

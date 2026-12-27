@@ -1,0 +1,273 @@
+{
+  "chapter": "01-03-11.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "anchor": "p8",
+      "quote": "vile",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Extremely unpleasant or morally repulsive.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "vile"
+    },
+    {
+      "id": "n02",
+      "anchor": "p8",
+      "quote": "unseemly",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Improper or indecent.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "unseemly"
+    },
+    {
+      "id": "n03",
+      "anchor": "p15",
+      "quote": "insolent",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Open disrespect or insulting boldness.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "insolent"
+    },
+    {
+      "id": "n04",
+      "anchor": "p15",
+      "quote": "impudence",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Shameless disrespect or boldness.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "impudence"
+    },
+    {
+      "id": "n05",
+      "anchor": "p17",
+      "quote": "bewitch",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Enchant or captivate.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "bewitch"
+    },
+    {
+      "id": "n06",
+      "anchor": "p17",
+      "quote": "delusion",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Misled into believing something false.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "delusion"
+    },
+    {
+      "id": "n07",
+      "anchor": "p17",
+      "quote": "cassock",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A long garment worn by a priest or monk.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "cassock"
+    },
+    {
+      "id": "n08",
+      "anchor": "p20",
+      "quote": "scoundrel",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A thoroughly dishonest or contemptible person.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "scoundrel"
+    },
+    {
+      "id": "n09",
+      "anchor": "p26",
+      "quote": "confession",
+      "placement": "inline",
+      "type": "context",
+      "note": "In Orthodox practice, sacramental confession to a priest is private. The opponents of eldership object to informal disclosures before other people.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n10",
+      "anchor": "p26",
+      "quote": "avowed",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Openly acknowledged or declared.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "avowed"
+    },
+    {
+      "id": "n11",
+      "anchor": "p31",
+      "quote": "novice",
+      "placement": "inline",
+      "type": "context",
+      "note": "Someone undergoing a trial period of monastic life before taking vows.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n12",
+      "anchor": "p31",
+      "quote": "Father Païssy",
+      "placement": "inline",
+      "type": "context",
+      "note": "A monk close to Zossima. His title marks his religious office, and his name recalls the Orthodox monastic tradition of Paisius Velichkovsky.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n13",
+      "anchor": "p31",
+      "quote": "discourse",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A conversation, discussion or extended speech.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "discourse"
+    },
+    {
+      "id": "n14",
+      "anchor": "p31",
+      "quote": "exhorted",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Urge someone strongly to act.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "exhorted"
+    },
+    {
+      "id": "n15",
+      "anchor": "p31",
+      "quote": "penance",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "An act of repentance, sometimes imposed by a priest.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "penance"
+    },
+    {
+      "id": "n16",
+      "anchor": "p31",
+      "quote": "elders",
+      "placement": "inline",
+      "type": "context",
+      "note": "Monks who offer personal spiritual direction. Critics objected to the combination of confession and continual personal obedience.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n17",
+      "anchor": "p31",
+      "quote": "sacrament",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A sacred rite, such as baptism, confession or Communion.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "sacrament"
+    },
+    {
+      "id": "n18",
+      "anchor": "p31",
+      "quote": "sacrilege",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "An offence against something considered sacred.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "sacrilege"
+    },
+    {
+      "id": "n19",
+      "anchor": "p32",
+      "quote": "salutary",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Beneficial, especially through an unpleasant lesson.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "salutary"
+    },
+    {
+      "id": "n20",
+      "anchor": "p32",
+      "quote": "irksome",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Annoying or wearisome.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "irksome"
+    },
+    {
+      "id": "n21",
+      "anchor": "p33",
+      "quote": "frivolous",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Lacking seriousness or treating something important lightly.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "frivolous"
+    },
+    {
+      "id": "n22",
+      "anchor": "p34",
+      "quote": "ardently",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Intense enthusiasm or warmth of feeling.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "ardently"
+    },
+    {
+      "id": "n23",
+      "anchor": "p35",
+      "quote": "fervent",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Strong enthusiasm or intensity of feeling.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "fervent"
+    },
+    {
+      "id": "n24",
+      "anchor": "p35",
+      "quote": "beseech",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Beg earnestly. “Besought” is the past tense.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "beseech"
+    }
+  ],
+  "commentary": {
+    "scholarly": [
+      "The walk to the monastery takes Alyosha out of a series of rooms in which people have asked him to carry messages. A letter follows him even here.",
+      "The opponents of eldership object to confessions made before witnesses. The narrator pauses over the boundary between voluntary disclosure and a religious duty.",
+      "The novice Porfiry and Father Païssy maintain a watch over Zossima. Their practical duties give the monastery a different rhythm from the day’s urgent errands.",
+      "Lise’s letter is an intimate document delivered through other hands. Its writer worries as much about their next meeting as about what she has declared."
+    ]
+  }
+}

@@ -1,0 +1,480 @@
+{
+  "chapter": "03-07-03.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "anchor": "p1",
+      "quote": "timid",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Showing a lack of confidence or courage.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "timid"
+    },
+    {
+      "id": "n02",
+      "anchor": "p1",
+      "quote": "Agrafena Alexandrovna",
+      "placement": "inline",
+      "type": "context",
+      "note": "Grushenka’s formal name. The affectionate diminutive Grushenka can conceal the connection for an English reader.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n03",
+      "anchor": "p1",
+      "quote": "clerical",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Relating to clergy or, in office work, to clerks.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "clerical"
+    },
+    {
+      "id": "n04",
+      "anchor": "p1",
+      "quote": "deacon",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A member of the clergy who assists with worship and other church duties.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "deacon"
+    },
+    {
+      "id": "n05",
+      "anchor": "p2",
+      "quote": "pathetic",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Moving one to pity or sadness.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "pathetic"
+    },
+    {
+      "id": "n06",
+      "anchor": "p2",
+      "quote": "insolent",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Open disrespect or insulting boldness.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "insolent"
+    },
+    {
+      "id": "n07",
+      "anchor": "p2",
+      "quote": "acquisitive",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Eager to obtain possessions or money.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "acquisitive"
+    },
+    {
+      "id": "n08",
+      "anchor": "p3",
+      "quote": "fidelity",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Faithfulness or loyalty.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "fidelity"
+    },
+    {
+      "id": "n09",
+      "anchor": "p3",
+      "quote": "miserly",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Reluctant to spend money.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "miserly"
+    },
+    {
+      "id": "n10",
+      "anchor": "p4",
+      "quote": "eight thousand roubles",
+      "placement": "inline",
+      "type": "context",
+      "note": "The capital Samsonov gave Grushenka. It allows her to begin doing business on her own account.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n11",
+      "anchor": "p6",
+      "quote": "gravely",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Seriously or solemnly.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "gravely"
+    },
+    {
+      "id": "n12",
+      "anchor": "p7",
+      "quote": "scoundrel",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A thoroughly dishonest or contemptible person.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "scoundrel"
+    },
+    {
+      "id": "n13",
+      "anchor": "p8",
+      "quote": "profligate",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Reckless spending or shameless indulgence.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "profligate"
+    },
+    {
+      "id": "n14",
+      "anchor": "p9",
+      "quote": "grotesque",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Bizarre or distorted, often in a comic or disturbing way.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "grotesque"
+    },
+    {
+      "id": "n15",
+      "anchor": "p32",
+      "quote": "spiteful",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Acting from a wish to hurt or offend.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "spiteful"
+    },
+    {
+      "id": "n16",
+      "anchor": "p32",
+      "quote": "mawkish",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Excessively sentimental.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "mawkish"
+    },
+    {
+      "id": "n17",
+      "anchor": "p35",
+      "quote": "mockery",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Ridicule or scorn.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "mockery"
+    },
+    {
+      "id": "n18",
+      "anchor": "p39",
+      "quote": "pious",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Devotion to religious beliefs or duties.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "pious"
+    },
+    {
+      "id": "n19",
+      "anchor": "p42",
+      "quote": "dissipation",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Wasteful indulgence in pleasure, often drink or gambling.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "dissipation"
+    },
+    {
+      "id": "n20",
+      "anchor": "p71",
+      "quote": "devoutly",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Deeply religious or sincerely devoted.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "devoutly"
+    },
+    {
+      "id": "n21",
+      "anchor": "p73",
+      "quote": "taunt",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Provoke someone with a mocking remark.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "taunt"
+    },
+    {
+      "id": "n22",
+      "anchor": "p74",
+      "quote": "quivering",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Trembling with small rapid movements.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "quivering"
+    },
+    {
+      "id": "n23",
+      "anchor": "p75",
+      "quote": "spitefully",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Acting from a wish to hurt or offend.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "spitefully"
+    },
+    {
+      "id": "n24",
+      "anchor": "p79",
+      "quote": "an onion",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "The entire weight of the woman’s rescue rests on one small gift to a beggar. The onion breaks when she tries to keep the benefit for herself.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n25",
+      "anchor": "p81",
+      "quote": "aggrieved",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Feeling unfairly treated.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "aggrieved"
+    },
+    {
+      "id": "n26",
+      "anchor": "p82",
+      "quote": "peasant",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Rural cultivators. In imperial Russia the term also indicated a distinct legal estate.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "peasant"
+    },
+    {
+      "id": "n27",
+      "anchor": "p82",
+      "quote": "lake of fire",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Revelation 20 describes a lake of fire as the place of final punishment. Grushenka’s folktale imagines an attempt to pull someone out of it.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n28",
+      "anchor": "p82",
+      "quote": "guardian angel",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "A heavenly protector believed to accompany an individual. In the folktale the angel searches the woman’s life for a single act of mercy.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n29",
+      "anchor": "p82",
+      "quote": "roubles",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "The main Russian unit of currency, divided into 100 kopecks.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "roubles"
+    },
+    {
+      "id": "n30",
+      "anchor": "p83",
+      "quote": "rouble",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "The main Russian unit of currency, divided into 100 kopecks.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "rouble"
+    },
+    {
+      "id": "n31",
+      "anchor": "p84",
+      "quote": "disconcerted",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Thrown off balance or embarrassed.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "disconcerted"
+    },
+    {
+      "id": "n32",
+      "anchor": "p86",
+      "quote": "abashed",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Embarrassed or ashamed.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "abashed"
+    },
+    {
+      "id": "n33",
+      "anchor": "p93",
+      "quote": "footman",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A male servant who attends guests, opens doors and serves at table.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "footman"
+    },
+    {
+      "id": "n34",
+      "anchor": "p93",
+      "quote": "gloat",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Take obvious pleasure in someone else’s misfortune or one’s own success.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "gloat"
+    },
+    {
+      "id": "n35",
+      "anchor": "p93",
+      "quote": "abject",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Utterly wretched or humiliating.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "abject"
+    },
+    {
+      "id": "n36",
+      "anchor": "p93",
+      "quote": "vindictive",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Eager to take revenge.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "vindictive"
+    },
+    {
+      "id": "n37",
+      "anchor": "p93",
+      "quote": "brooding",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Dwelling gloomily on a thought.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "brooding"
+    },
+    {
+      "id": "n38",
+      "anchor": "p100",
+      "quote": "tirade",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A long, angry speech.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "tirade"
+    },
+    {
+      "id": "n39",
+      "anchor": "p110",
+      "quote": "consumptive",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Suffering from tuberculosis, then commonly called consumption.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "consumptive"
+    },
+    {
+      "id": "n40",
+      "anchor": "p110",
+      "quote": "malicious",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A desire to harm or distress someone.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "malicious"
+    },
+    {
+      "id": "n41",
+      "anchor": "p115",
+      "quote": "mournful",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Full of sorrow.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "mournful"
+    },
+    {
+      "id": "n42",
+      "anchor": "p119",
+      "quote": "frenzy",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A state of uncontrollable excitement.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "frenzy"
+    },
+    {
+      "id": "n43",
+      "anchor": "p138",
+      "quote": "Judas",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "Judas Iscariot, the disciple who betrayed Jesus. Grushenka invokes the name when the possibility of taking money for bringing Alyosha to her comes up.",
+      "confidence": "certain",
+      "spoiler": false
+    }
+  ],
+  "commentary": {
+    "scholarly": [
+      "Samsonov’s gift of capital allows Grushenka to operate as a businesswoman. The narrator sets her commercial intelligence beside the town’s judgment of her sexual conduct.",
+      "Rakitin expects a performance of seduction. Grushenka’s response to the news of Zossima’s death changes the terms of the visit immediately.",
+      "The onion tale gives a giver a single opportunity to show generosity again. The woman’s refusal to let others hold on to her gift breaks it.",
+      "Grushenka’s account of the onion she has given Alyosha turns the folktale into a description of the present evening. Each can now speak of having received something from the other."
+    ]
+  }
+}

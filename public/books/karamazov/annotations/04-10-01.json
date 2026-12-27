@@ -1,0 +1,336 @@
+{
+  "chapter": "04-10-01.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "anchor": "p1",
+      "quote": "Réaumur",
+      "placement": "inline",
+      "type": "context",
+      "note": "A temperature scale with water freezing at 0 and boiling at 80. Eleven degrees of frost on this scale is about −14°C.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n02",
+      "anchor": "p2",
+      "quote": "provincial",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Of a region outside the capital, often suggesting a small-town outlook.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "provincial"
+    },
+    {
+      "id": "n03",
+      "anchor": "p2",
+      "quote": "disposition",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A person’s usual temperament or inclination.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "disposition"
+    },
+    {
+      "id": "n04",
+      "anchor": "p2",
+      "quote": "taunt",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Provoke someone with a mocking remark.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "taunt"
+    },
+    {
+      "id": "n05",
+      "anchor": "p3",
+      "quote": "audacious",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Boldness or daring, sometimes bordering on disrespect.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "audacious"
+    },
+    {
+      "id": "n06",
+      "anchor": "p3",
+      "quote": "Dardanelov",
+      "placement": "inline",
+      "type": "context",
+      "note": "Kolya’s teacher of history, named in a way that recalls the Dardanelles, the strait near the ancient site of Troy. The name fits the schoolboy’s question about the city’s founders.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n07",
+      "anchor": "p3",
+      "quote": "supercilious",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Behaving as if others are beneath one’s notice.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "supercilious"
+    },
+    {
+      "id": "n08",
+      "anchor": "p3",
+      "quote": "conspicuous",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Easily noticed or attracting attention.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "conspicuous"
+    },
+    {
+      "id": "n09",
+      "anchor": "p3",
+      "quote": "despotic",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Absolute or oppressive exercise of power.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "despotic"
+    },
+    {
+      "id": "n10",
+      "anchor": "p3",
+      "quote": "reproach",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "An expression of disapproval or blame.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "reproach"
+    },
+    {
+      "id": "n11",
+      "anchor": "p3",
+      "quote": "sheepish",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Embarrassed or self-conscious.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "sheepish"
+    },
+    {
+      "id": "n12",
+      "anchor": "p6",
+      "quote": "railway",
+      "placement": "inline",
+      "type": "context",
+      "note": "Russia’s expanding railway network was a conspicuous sign of modernization in the 1860s. Kolya treats the train as an opportunity to demonstrate his nerve.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n13",
+      "anchor": "p6",
+      "quote": "bravado",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A show of courage or confidence.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "bravado"
+    },
+    {
+      "id": "n14",
+      "anchor": "p6",
+      "quote": "roubles",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "The main Russian unit of currency, divided into 100 kopecks.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "roubles"
+    },
+    {
+      "id": "n15",
+      "anchor": "p6",
+      "quote": "preliminary",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Taking place before a main event, such as a trial.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "preliminary"
+    },
+    {
+      "id": "n16",
+      "anchor": "p6",
+      "quote": "braggart",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Someone who boasts about himself.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "braggart"
+    },
+    {
+      "id": "n17",
+      "anchor": "p6",
+      "quote": "piqued",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Annoyed or offended, especially in one’s pride.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "piqued"
+    },
+    {
+      "id": "n18",
+      "anchor": "p6",
+      "quote": "superciliously",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Behaving as if others are beneath one’s notice.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "superciliously"
+    },
+    {
+      "id": "n19",
+      "anchor": "p7",
+      "quote": "remorse",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Painful regret for a wrong one has done.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "remorse"
+    },
+    {
+      "id": "n20",
+      "anchor": "p8",
+      "quote": "entreat",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "An earnest plea or request.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "entreat"
+    },
+    {
+      "id": "n21",
+      "anchor": "p9",
+      "quote": "aversion",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A strong dislike or reluctance.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "aversion"
+    },
+    {
+      "id": "n22",
+      "anchor": "p9",
+      "quote": "intercession",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Prayer or pleading on someone else’s behalf.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "intercession"
+    },
+    {
+      "id": "n23",
+      "anchor": "p9",
+      "quote": "Troy",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "The legendary city besieged by the Greeks in Homer’s Iliad. The question of its foundation becomes a schoolroom contest over who can find obscure information.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n24",
+      "anchor": "p9",
+      "quote": "frivolous",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Lacking seriousness or treating something important lightly.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "frivolous"
+    },
+    {
+      "id": "n25",
+      "anchor": "p10",
+      "quote": "holy image",
+      "placement": "inline",
+      "type": "context",
+      "note": "An Orthodox icon. Kolya’s oath before it gives religious force to a promise made to his mother.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n26",
+      "anchor": "p11",
+      "quote": "Justice of the Peace",
+      "placement": "inline",
+      "type": "context",
+      "note": "A local judge dealing with relatively minor offences and civil disputes under the Russian judicial reforms of the 1860s.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n27",
+      "anchor": "p11",
+      "quote": "profoundly",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Deeply or intensely.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "profoundly"
+    },
+    {
+      "id": "n28",
+      "anchor": "p11",
+      "quote": "tactless",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Lacking sensitivity in dealing with others.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "tactless"
+    },
+    {
+      "id": "n29",
+      "anchor": "p11",
+      "quote": "Perezvon",
+      "placement": "inline",
+      "type": "context",
+      "note": "A Russian word for a peal or chime of bells. Kolya gives the dog a striking new name.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n30",
+      "anchor": "p11",
+      "quote": "zeal",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Fervent enthusiasm or devotion.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "zeal"
+    }
+  ],
+  "commentary": {
+    "scholarly": [
+      "The Réaumur thermometer locates the opening in a familiar nineteenth-century scale. The first sign of the new season is the severity of the frost.",
+      "Kolya’s inherited books supply him with a private source of knowledge. His question about Troy shows how he can turn that advantage into a classroom challenge.",
+      "The railway dare gives the older boys an audience for courage. Kolya knows that the consequences of losing face would reach him even if the train passed safely.",
+      "The account of Mrs Krassotkin’s alarm changes the meaning of the exploit. The heroic anecdote has an immediate domestic cost."
+    ]
+  }
+}

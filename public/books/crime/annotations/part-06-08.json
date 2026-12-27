@@ -1,0 +1,347 @@
+{
+  "chapter": "part-06-08.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "anchor": "p1",
+      "quote": "fellowship",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Companionship or shared membership in a group.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "fellowship"
+    },
+    {
+      "id": "n02",
+      "anchor": "p1",
+      "quote": "reverence",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Deep respect or awe.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "reverence"
+    },
+    {
+      "id": "n03",
+      "anchor": "p4",
+      "quote": "dejection",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Sad or discouraged.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "dejection"
+    },
+    {
+      "id": "n04",
+      "anchor": "p8",
+      "quote": "brutish",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Rough, savage or lacking compassion.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "brutish"
+    },
+    {
+      "id": "n05",
+      "anchor": "p9",
+      "quote": "incoherently",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Confused or difficult to understand.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "incoherently"
+    },
+    {
+      "id": "n06",
+      "anchor": "p11",
+      "quote": "peasant",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Rural cultivators. In imperial Russia the term also indicated a distinct legal estate.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "peasant"
+    },
+    {
+      "id": "n07",
+      "anchor": "p11",
+      "quote": "ikon",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A sacred image used in Orthodox prayer, often painted on wood.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "ikon"
+    },
+    {
+      "id": "n08",
+      "anchor": "p13",
+      "quote": "timid",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Showing a lack of confidence or courage.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "timid"
+    },
+    {
+      "id": "n09",
+      "anchor": "p16",
+      "quote": "drap de dames",
+      "placement": "inline",
+      "type": "translation",
+      "note": "French for “ladies’ cloth,” the fine woollen fabric associated with Sonia’s clothing in Marmeladov’s story.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n10",
+      "anchor": "p16",
+      "quote": "the family shawl",
+      "placement": "inline",
+      "type": "context",
+      "note": "The green shawl that Marmeladov first described in the tavern. It sheltered Sonia on the night she first earned money through prostitution.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n11",
+      "anchor": "p17",
+      "quote": "vexation",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Annoyance or irritation.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "vexation"
+    },
+    {
+      "id": "n12",
+      "anchor": "p21",
+      "quote": "contemptible",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Deserving contempt.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "contemptible"
+    },
+    {
+      "id": "n13",
+      "anchor": "p23",
+      "quote": "copeck",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "One hundredth of a rouble. A small-denomination Russian coin.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "copeck"
+    },
+    {
+      "id": "n14",
+      "anchor": "p27",
+      "quote": "rapture",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Intense delight or spiritual joy.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "rapture"
+    },
+    {
+      "id": "n15",
+      "anchor": "p30",
+      "quote": "Jerusalem",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "A destination of Christian pilgrimage. The bystander turns Raskolnikov’s bow to the earth into a joke about a pilgrim setting out for the Holy Land.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n16",
+      "anchor": "p32",
+      "quote": "soberly",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Seriously or without the influence of alcohol.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "soberly"
+    },
+    {
+      "id": "n17",
+      "anchor": "p34",
+      "quote": "wrung",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Twisted or squeezed. Wringing the hands can show distress.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "wrung"
+    },
+    {
+      "id": "n18",
+      "anchor": "p36",
+      "quote": "lodgings",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Rented rooms in someone else’s house.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "lodgings"
+    },
+    {
+      "id": "n19",
+      "anchor": "p41",
+      "quote": "shuddered",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Tremble suddenly from fear, disgust or cold.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "shuddered"
+    },
+    {
+      "id": "n20",
+      "anchor": "p43",
+      "quote": "after sunset",
+      "placement": "inline",
+      "type": "context",
+      "note": "Garnett’s note draws attention to an inconsistency in the time of the visit to the police office. On his earlier visit Raskolnikov was reprimanded for arriving at two in the afternoon.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n21",
+      "anchor": "p49",
+      "quote": "Bigotry",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Intolerance of people with different beliefs or backgrounds.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "Bigotry"
+    },
+    {
+      "id": "n22",
+      "anchor": "p49",
+      "quote": "indignation",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Anger at something perceived as unjust or insulting.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "indignation"
+    },
+    {
+      "id": "n23",
+      "anchor": "p51",
+      "quote": "nihil est",
+      "placement": "inline",
+      "type": "translation",
+      "note": "Latin for “there is nothing” or “it is nothing.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n24",
+      "anchor": "p51",
+      "quote": "ascetic",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A person or practice associated with self-denial, often for religious reasons.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "ascetic"
+    },
+    {
+      "id": "n25",
+      "anchor": "p51",
+      "quote": "hermit",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A person who lives in seclusion, often for religious reasons.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "hermit"
+    },
+    {
+      "id": "n26",
+      "anchor": "p51",
+      "quote": "Livingstone’s Travels",
+      "placement": "inline",
+      "type": "allusion",
+      "note": "David Livingstone’s Missionary Travels and Researches in South Africa, published in 1857. Ilya Petrovitch uses a fashionable travel book to make conversation about his own habits of reading.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n27",
+      "anchor": "p53",
+      "quote": "Nihilists",
+      "placement": "inline",
+      "type": "context",
+      "note": "A term popularized by Turgenev’s Fathers and Sons for young people who rejected traditional authorities. Officials increasingly used it as a broad label for radicals.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n28",
+      "anchor": "p57",
+      "quote": "zeal",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Fervent enthusiasm or devotion.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "zeal"
+    },
+    {
+      "id": "n29",
+      "anchor": "p57",
+      "quote": "scoundrel",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A thoroughly dishonest or contemptible person.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "scoundrel"
+    },
+    {
+      "id": "n30",
+      "anchor": "p64",
+      "quote": "governess",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A woman employed in a household to educate children.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "governess"
+    },
+    {
+      "id": "n31",
+      "anchor": "p78",
+      "quote": "incoherent",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Confused or difficult to understand.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "incoherent"
+    }
+  ],
+  "commentary": {
+    "scholarly": [
+      "The crosses return as objects that can actually be worn. The act of putting one on is accompanied by a joke about taking up the cross, a familiar Christian image of discipleship.",
+      "The green shawl reaches back to Marmeladov’s first account of Sonia’s sacrifice. The garment makes one evening in the family’s history present at another.",
+      "The public gesture at the crossroads is interpreted by strangers as a comic departure for Jerusalem. The response illustrates the difficulty of making a private act of repentance intelligible to others.",
+      "The police official’s conversation about explorers and nihilists delays the disclosure. The final statement has the simplicity of a fact after so many competing explanations of motive."
+    ]
+  }
+}

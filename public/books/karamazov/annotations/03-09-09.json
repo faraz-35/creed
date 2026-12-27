@@ -1,0 +1,163 @@
+{
+  "chapter": "03-09-09.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "anchor": "p1",
+      "quote": "protocol",
+      "placement": "inline",
+      "type": "context",
+      "note": "The official written record of an interrogation or proceeding.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n02",
+      "anchor": "p1",
+      "quote": "Committal",
+      "placement": "inline",
+      "type": "context",
+      "note": "A formal order placing the accused in custody pending the next stage of the case.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n03",
+      "anchor": "p1",
+      "quote": "pleading",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Formal statements of a case in court.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "pleading"
+    },
+    {
+      "id": "n04",
+      "anchor": "p1",
+      "quote": "Statute Book",
+      "placement": "inline",
+      "type": "context",
+      "note": "The official collection of laws. The repeated “such-and-such” replaces the actual article numbers in the narrator’s report.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n05",
+      "anchor": "p6",
+      "quote": "vexed",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Annoyance or irritation.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "vexed"
+    },
+    {
+      "id": "n06",
+      "anchor": "p8",
+      "quote": "preliminary inquiry",
+      "placement": "inline",
+      "type": "context",
+      "note": "The investigation before trial. A decision to detain the accused does not settle the question of guilt.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n07",
+      "anchor": "p18",
+      "quote": "tavern",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "An establishment serving drink and often meals.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "tavern"
+    },
+    {
+      "id": "n08",
+      "anchor": "p18",
+      "quote": "peasants",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Rural cultivators. In imperial Russia the term also indicated a distinct legal estate.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "peasants"
+    },
+    {
+      "id": "n09",
+      "anchor": "p22",
+      "quote": "peasant",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Rural cultivators. In imperial Russia the term also indicated a distinct legal estate.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "peasant"
+    },
+    {
+      "id": "n10",
+      "anchor": "p22",
+      "quote": "smock",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A loose outer garment worn to protect clothing.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "smock"
+    },
+    {
+      "id": "n11",
+      "anchor": "p22",
+      "quote": "besought",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Beg earnestly. “Besought” is the past tense.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "besought"
+    },
+    {
+      "id": "n12",
+      "anchor": "p23",
+      "quote": "copecks",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "One hundredth of a rouble. A small-denomination Russian coin.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "copecks"
+    },
+    {
+      "id": "n13",
+      "anchor": "p25",
+      "quote": "wrath",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Intense anger.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "wrath"
+    },
+    {
+      "id": "n14",
+      "anchor": "p36",
+      "quote": "despondency",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A loss of hope or courage.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "despondency"
+    }
+  ],
+  "commentary": {
+    "scholarly": [
+      "The protocol fixes the inquiries in writing. The formal order read out afterwards transforms the evening’s questions into a legal decision about custody.",
+      "The narrator substitutes “such-and-such” for statutory details. The impersonal form of the order matters more to the prisoner than the number of its articles.",
+      "Dmitri’s speech to the officials takes up the elder’s language of shared responsibility. He has just seen the suffering of the mothers and babies in his dream.",
+      "The final parting is short enough to disappoint the magistrate. Even an official who has witnessed the questioning wants a more complete account of the lovers."
+    ]
+  }
+}

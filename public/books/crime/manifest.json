@@ -1,0 +1,360 @@
+{
+  "book": {
+    "title": "Crime and Punishment",
+    "author": "Fyodor Dostoevsky",
+    "translator": "Constance Garnett (1914)",
+    "source": "Project Gutenberg eBook #2554",
+    "edition_label": "Garnett translation · 1914 · Complete novel and translator’s preface",
+    "foreign_label": "Original term"
+  },
+  "parts": [
+    {
+      "n": 1,
+      "roman": "I",
+      "books": [
+        {
+          "roman": "",
+          "title": "Translator’s Preface",
+          "chapters": [
+            {
+              "file": "preface.json",
+              "order": 1,
+              "n": 1,
+              "roman": "",
+              "title": "Translator’s Preface"
+            }
+          ]
+        },
+        {
+          "roman": "",
+          "title": "Part I",
+          "chapters": [
+            {
+              "file": "part-01-01.json",
+              "order": 2,
+              "n": 1,
+              "roman": "",
+              "title": "Chapter I"
+            },
+            {
+              "file": "part-01-02.json",
+              "order": 3,
+              "n": 2,
+              "roman": "",
+              "title": "Chapter II"
+            },
+            {
+              "file": "part-01-03.json",
+              "order": 4,
+              "n": 3,
+              "roman": "",
+              "title": "Chapter III"
+            },
+            {
+              "file": "part-01-04.json",
+              "order": 5,
+              "n": 4,
+              "roman": "",
+              "title": "Chapter IV"
+            },
+            {
+              "file": "part-01-05.json",
+              "order": 6,
+              "n": 5,
+              "roman": "",
+              "title": "Chapter V"
+            },
+            {
+              "file": "part-01-06.json",
+              "order": 7,
+              "n": 6,
+              "roman": "",
+              "title": "Chapter VI"
+            },
+            {
+              "file": "part-01-07.json",
+              "order": 8,
+              "n": 7,
+              "roman": "",
+              "title": "Chapter VII"
+            }
+          ]
+        },
+        {
+          "roman": "",
+          "title": "Part Ii",
+          "chapters": [
+            {
+              "file": "part-02-01.json",
+              "order": 9,
+              "n": 1,
+              "roman": "",
+              "title": "Chapter I"
+            },
+            {
+              "file": "part-02-02.json",
+              "order": 10,
+              "n": 2,
+              "roman": "",
+              "title": "Chapter II"
+            },
+            {
+              "file": "part-02-03.json",
+              "order": 11,
+              "n": 3,
+              "roman": "",
+              "title": "Chapter III"
+            },
+            {
+              "file": "part-02-04.json",
+              "order": 12,
+              "n": 4,
+              "roman": "",
+              "title": "Chapter IV"
+            },
+            {
+              "file": "part-02-05.json",
+              "order": 13,
+              "n": 5,
+              "roman": "",
+              "title": "Chapter V"
+            },
+            {
+              "file": "part-02-06.json",
+              "order": 14,
+              "n": 6,
+              "roman": "",
+              "title": "Chapter VI"
+            },
+            {
+              "file": "part-02-07.json",
+              "order": 15,
+              "n": 7,
+              "roman": "",
+              "title": "Chapter VII"
+            }
+          ]
+        },
+        {
+          "roman": "",
+          "title": "Part Iii",
+          "chapters": [
+            {
+              "file": "part-03-01.json",
+              "order": 16,
+              "n": 1,
+              "roman": "",
+              "title": "Chapter I"
+            },
+            {
+              "file": "part-03-02.json",
+              "order": 17,
+              "n": 2,
+              "roman": "",
+              "title": "Chapter II"
+            },
+            {
+              "file": "part-03-03.json",
+              "order": 18,
+              "n": 3,
+              "roman": "",
+              "title": "Chapter III"
+            },
+            {
+              "file": "part-03-04.json",
+              "order": 19,
+              "n": 4,
+              "roman": "",
+              "title": "Chapter IV"
+            },
+            {
+              "file": "part-03-05.json",
+              "order": 20,
+              "n": 5,
+              "roman": "",
+              "title": "Chapter V"
+            },
+            {
+              "file": "part-03-06.json",
+              "order": 21,
+              "n": 6,
+              "roman": "",
+              "title": "Chapter VI"
+            }
+          ]
+        },
+        {
+          "roman": "",
+          "title": "Part Iv",
+          "chapters": [
+            {
+              "file": "part-04-01.json",
+              "order": 22,
+              "n": 1,
+              "roman": "",
+              "title": "Chapter I"
+            },
+            {
+              "file": "part-04-02.json",
+              "order": 23,
+              "n": 2,
+              "roman": "",
+              "title": "Chapter II"
+            },
+            {
+              "file": "part-04-03.json",
+              "order": 24,
+              "n": 3,
+              "roman": "",
+              "title": "Chapter III"
+            },
+            {
+              "file": "part-04-04.json",
+              "order": 25,
+              "n": 4,
+              "roman": "",
+              "title": "Chapter IV"
+            },
+            {
+              "file": "part-04-05.json",
+              "order": 26,
+              "n": 5,
+              "roman": "",
+              "title": "Chapter V"
+            },
+            {
+              "file": "part-04-06.json",
+              "order": 27,
+              "n": 6,
+              "roman": "",
+              "title": "Chapter VI"
+            }
+          ]
+        },
+        {
+          "roman": "",
+          "title": "Part V",
+          "chapters": [
+            {
+              "file": "part-05-01.json",
+              "order": 28,
+              "n": 1,
+              "roman": "",
+              "title": "Chapter I"
+            },
+            {
+              "file": "part-05-02.json",
+              "order": 29,
+              "n": 2,
+              "roman": "",
+              "title": "Chapter II"
+            },
+            {
+              "file": "part-05-03.json",
+              "order": 30,
+              "n": 3,
+              "roman": "",
+              "title": "Chapter III"
+            },
+            {
+              "file": "part-05-04.json",
+              "order": 31,
+              "n": 4,
+              "roman": "",
+              "title": "Chapter IV"
+            },
+            {
+              "file": "part-05-05.json",
+              "order": 32,
+              "n": 5,
+              "roman": "",
+              "title": "Chapter V"
+            }
+          ]
+        },
+        {
+          "roman": "",
+          "title": "Part Vi",
+          "chapters": [
+            {
+              "file": "part-06-01.json",
+              "order": 33,
+              "n": 1,
+              "roman": "",
+              "title": "Chapter I"
+            },
+            {
+              "file": "part-06-02.json",
+              "order": 34,
+              "n": 2,
+              "roman": "",
+              "title": "Chapter II"
+            },
+            {
+              "file": "part-06-03.json",
+              "order": 35,
+              "n": 3,
+              "roman": "",
+              "title": "Chapter III"
+            },
+            {
+              "file": "part-06-04.json",
+              "order": 36,
+              "n": 4,
+              "roman": "",
+              "title": "Chapter IV"
+            },
+            {
+              "file": "part-06-05.json",
+              "order": 37,
+              "n": 5,
+              "roman": "",
+              "title": "Chapter V"
+            },
+            {
+              "file": "part-06-06.json",
+              "order": 38,
+              "n": 6,
+              "roman": "",
+              "title": "Chapter VI"
+            },
+            {
+              "file": "part-06-07.json",
+              "order": 39,
+              "n": 7,
+              "roman": "",
+              "title": "Chapter VII"
+            },
+            {
+              "file": "part-06-08.json",
+              "order": 40,
+              "n": 8,
+              "roman": "",
+              "title": "Chapter VIII"
+            }
+          ]
+        },
+        {
+          "roman": "",
+          "title": "Epilogue",
+          "chapters": [
+            {
+              "file": "epilogue-01.json",
+              "order": 41,
+              "n": 1,
+              "roman": "",
+              "title": "Epilogue I"
+            },
+            {
+              "file": "epilogue-02.json",
+              "order": 42,
+              "n": 2,
+              "roman": "",
+              "title": "Epilogue II"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

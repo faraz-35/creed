@@ -1,0 +1,242 @@
+{
+  "chapter": "02-05-07.json",
+  "annotations": [
+    {
+      "id": "n01",
+      "anchor": "p1",
+      "quote": "frenzy",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A state of uncontrollable excitement.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "frenzy"
+    },
+    {
+      "id": "n02",
+      "anchor": "p1",
+      "quote": "amiable",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Friendly and pleasant in manner.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "amiable"
+    },
+    {
+      "id": "n03",
+      "anchor": "p3",
+      "quote": "valet",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A personal male servant who attends to clothing and daily needs.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "valet"
+    },
+    {
+      "id": "n04",
+      "anchor": "p4",
+      "quote": "samovar",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A metal urn for heating water for tea, traditionally with a central charcoal burner.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "samovar"
+    },
+    {
+      "id": "n05",
+      "anchor": "p6",
+      "quote": "inclination",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A tendency or desire.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "inclination"
+    },
+    {
+      "id": "n06",
+      "anchor": "p6",
+      "quote": "gravely",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Seriously or solemnly.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "gravely"
+    },
+    {
+      "id": "n07",
+      "anchor": "p6",
+      "quote": "giddy",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Dizzy or easily excited.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "giddy"
+    },
+    {
+      "id": "n08",
+      "anchor": "p8",
+      "quote": "affably",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Friendly and easy to talk to.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "affably"
+    },
+    {
+      "id": "n09",
+      "anchor": "p9",
+      "quote": "Tchermashnya",
+      "placement": "inline",
+      "type": "context",
+      "note": "An estate associated with Fyodor’s business affairs. Suggesting Ivan go there would keep him near the town, unlike a trip to Moscow.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n10",
+      "anchor": "p9",
+      "quote": "versts",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A Russian unit of distance, about 1.07 kilometres or two thirds of a mile.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "versts"
+    },
+    {
+      "id": "n11",
+      "anchor": "p11",
+      "quote": "copse",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A small group of trees.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "copse"
+    },
+    {
+      "id": "n12",
+      "anchor": "p13",
+      "quote": "peasant",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Rural cultivators. In imperial Russia the term also indicated a distinct legal estate.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "peasant"
+    },
+    {
+      "id": "n13",
+      "anchor": "p13",
+      "quote": "kaftan",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A long, loose outer garment, often belted at the waist.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "kaftan"
+    },
+    {
+      "id": "n14",
+      "anchor": "p27",
+      "quote": "roubles",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "The main Russian unit of currency, divided into 100 kopecks.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "roubles"
+    },
+    {
+      "id": "n15",
+      "anchor": "p39",
+      "quote": "anguish",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Severe mental or physical suffering.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "anguish"
+    },
+    {
+      "id": "n16",
+      "anchor": "p40",
+      "quote": "scoundrel",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "A thoroughly dishonest or contemptible person.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "scoundrel"
+    },
+    {
+      "id": "n17",
+      "anchor": "p41",
+      "quote": "equanimity",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Calmness under pressure.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "equanimity"
+    },
+    {
+      "id": "n18",
+      "anchor": "p41",
+      "quote": "epileptic",
+      "placement": "inline",
+      "type": "context",
+      "note": "A condition involving recurrent seizures. The possibility of an attack becomes central to the conversation about who will guard Fyodor.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n19",
+      "anchor": "p41",
+      "quote": "conscientious",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Careful to do what one believes is right.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "conscientious"
+    },
+    {
+      "id": "n20",
+      "anchor": "p42",
+      "quote": "reproaches",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "An expression of disapproval or blame.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "reproaches"
+    },
+    {
+      "id": "n21",
+      "anchor": "p42",
+      "quote": "incorrigible",
+      "placement": "inline",
+      "type": "vocab",
+      "note": "Impossible to reform or correct.",
+      "confidence": "certain",
+      "spoiler": false,
+      "label": "incorrigible"
+    }
+  ],
+  "commentary": {
+    "scholarly": [
+      "Smerdyakov combines household gossip with an account of an expected seizure. Ivan has to decide how much of the forecast is a warning and how much is a proposal.",
+      "Tchermashnya is close enough to allow an urgent return. Moscow is far enough to make intervention difficult. The geographical choice acquires a moral significance.",
+      "The speaker who knows the signals controls a crucial piece of household knowledge. His ability to disclose it to Dmitri matters as much as his own access to the rooms.",
+      "Ivan’s words on departure leave room for interpretation. The next chapters suspend the immediate consequence of that conversation to turn to the dying elder."
+    ]
+  }
+}
