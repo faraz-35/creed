@@ -1,0 +1,977 @@
+{
+  "book": {
+    "id": "will",
+    "title": "The World as Will and Representation",
+    "author": "Arthur Schopenhauer",
+    "translator": "R. B. Haldane and J. Kemp",
+    "source": "The World as Will and Idea · Project Gutenberg #38427, #40097, #40868",
+    "edition_label": "R. B. Haldane and J. Kemp",
+    "pipeline": {
+      "strict_anchors": true,
+      "commentary_optional": true
+    }
+  },
+  "parts": [
+    {
+      "n": 1,
+      "roman": "",
+      "books": [
+        {
+          "roman": "",
+          "title": "Volume I · Prefaces",
+          "chapters": [
+            {
+              "file": "01.json",
+              "order": 1,
+              "n": 1,
+              "roman": "",
+              "title": "Translators' Preface"
+            },
+            {
+              "file": "02.json",
+              "order": 2,
+              "n": 2,
+              "roman": "",
+              "title": "Preface To The First Edition"
+            },
+            {
+              "file": "03.json",
+              "order": 3,
+              "n": 3,
+              "roman": "",
+              "title": "Preface To The Second Edition"
+            }
+          ]
+        },
+        {
+          "roman": "",
+          "title": "Volume I · First Book. The World As Idea",
+          "chapters": [
+            {
+              "file": "04.json",
+              "order": 4,
+              "n": 1,
+              "roman": "",
+              "title": "§ 1"
+            },
+            {
+              "file": "05.json",
+              "order": 5,
+              "n": 2,
+              "roman": "",
+              "title": "§ 2"
+            },
+            {
+              "file": "06.json",
+              "order": 6,
+              "n": 3,
+              "roman": "",
+              "title": "§ 3"
+            },
+            {
+              "file": "07.json",
+              "order": 7,
+              "n": 4,
+              "roman": "",
+              "title": "§ 4"
+            },
+            {
+              "file": "08.json",
+              "order": 8,
+              "n": 5,
+              "roman": "",
+              "title": "§ 5"
+            },
+            {
+              "file": "09.json",
+              "order": 9,
+              "n": 6,
+              "roman": "",
+              "title": "§ 6"
+            },
+            {
+              "file": "10.json",
+              "order": 10,
+              "n": 7,
+              "roman": "",
+              "title": "§ 7"
+            },
+            {
+              "file": "11.json",
+              "order": 11,
+              "n": 8,
+              "roman": "",
+              "title": "§ 8"
+            },
+            {
+              "file": "12.json",
+              "order": 12,
+              "n": 9,
+              "roman": "",
+              "title": "§ 9"
+            },
+            {
+              "file": "13.json",
+              "order": 13,
+              "n": 10,
+              "roman": "",
+              "title": "§ 10"
+            },
+            {
+              "file": "14.json",
+              "order": 14,
+              "n": 11,
+              "roman": "",
+              "title": "§ 11"
+            },
+            {
+              "file": "15.json",
+              "order": 15,
+              "n": 12,
+              "roman": "",
+              "title": "§ 12"
+            },
+            {
+              "file": "16.json",
+              "order": 16,
+              "n": 13,
+              "roman": "",
+              "title": "§ 13"
+            },
+            {
+              "file": "17.json",
+              "order": 17,
+              "n": 14,
+              "roman": "",
+              "title": "§ 14"
+            },
+            {
+              "file": "18.json",
+              "order": 18,
+              "n": 15,
+              "roman": "",
+              "title": "§ 15"
+            },
+            {
+              "file": "19.json",
+              "order": 19,
+              "n": 16,
+              "roman": "",
+              "title": "§ 16"
+            }
+          ]
+        },
+        {
+          "roman": "",
+          "title": "Volume I · Second Book. The World As Will",
+          "chapters": [
+            {
+              "file": "20.json",
+              "order": 20,
+              "n": 1,
+              "roman": "",
+              "title": "§ 17"
+            },
+            {
+              "file": "21.json",
+              "order": 21,
+              "n": 2,
+              "roman": "",
+              "title": "§ 18"
+            },
+            {
+              "file": "22.json",
+              "order": 22,
+              "n": 3,
+              "roman": "",
+              "title": "§ 19"
+            },
+            {
+              "file": "23.json",
+              "order": 23,
+              "n": 4,
+              "roman": "",
+              "title": "§ 20"
+            },
+            {
+              "file": "24.json",
+              "order": 24,
+              "n": 5,
+              "roman": "",
+              "title": "§ 21"
+            },
+            {
+              "file": "25.json",
+              "order": 25,
+              "n": 6,
+              "roman": "",
+              "title": "§ 22"
+            },
+            {
+              "file": "26.json",
+              "order": 26,
+              "n": 7,
+              "roman": "",
+              "title": "§ 23"
+            },
+            {
+              "file": "27.json",
+              "order": 27,
+              "n": 8,
+              "roman": "",
+              "title": "§ 24"
+            },
+            {
+              "file": "28.json",
+              "order": 28,
+              "n": 9,
+              "roman": "",
+              "title": "§ 25"
+            },
+            {
+              "file": "29.json",
+              "order": 29,
+              "n": 10,
+              "roman": "",
+              "title": "§ 26"
+            },
+            {
+              "file": "30.json",
+              "order": 30,
+              "n": 11,
+              "roman": "",
+              "title": "§ 27"
+            },
+            {
+              "file": "31.json",
+              "order": 31,
+              "n": 12,
+              "roman": "",
+              "title": "§ 28"
+            },
+            {
+              "file": "32.json",
+              "order": 32,
+              "n": 13,
+              "roman": "",
+              "title": "§ 29"
+            }
+          ]
+        },
+        {
+          "roman": "",
+          "title": "Volume I · Third Book. The World As Idea",
+          "chapters": [
+            {
+              "file": "33.json",
+              "order": 33,
+              "n": 1,
+              "roman": "",
+              "title": "§ 30"
+            },
+            {
+              "file": "34.json",
+              "order": 34,
+              "n": 2,
+              "roman": "",
+              "title": "§ 31"
+            },
+            {
+              "file": "35.json",
+              "order": 35,
+              "n": 3,
+              "roman": "",
+              "title": "§ 32"
+            },
+            {
+              "file": "36.json",
+              "order": 36,
+              "n": 4,
+              "roman": "",
+              "title": "§ 33"
+            },
+            {
+              "file": "37.json",
+              "order": 37,
+              "n": 5,
+              "roman": "",
+              "title": "§ 34"
+            },
+            {
+              "file": "38.json",
+              "order": 38,
+              "n": 6,
+              "roman": "",
+              "title": "§ 35"
+            },
+            {
+              "file": "39.json",
+              "order": 39,
+              "n": 7,
+              "roman": "",
+              "title": "§ 36"
+            },
+            {
+              "file": "40.json",
+              "order": 40,
+              "n": 8,
+              "roman": "",
+              "title": "§ 37"
+            },
+            {
+              "file": "41.json",
+              "order": 41,
+              "n": 9,
+              "roman": "",
+              "title": "§ 38"
+            },
+            {
+              "file": "42.json",
+              "order": 42,
+              "n": 10,
+              "roman": "",
+              "title": "§ 39"
+            },
+            {
+              "file": "43.json",
+              "order": 43,
+              "n": 11,
+              "roman": "",
+              "title": "§ 40"
+            },
+            {
+              "file": "44.json",
+              "order": 44,
+              "n": 12,
+              "roman": "",
+              "title": "§ 41"
+            },
+            {
+              "file": "45.json",
+              "order": 45,
+              "n": 13,
+              "roman": "",
+              "title": "§ 42"
+            },
+            {
+              "file": "46.json",
+              "order": 46,
+              "n": 14,
+              "roman": "",
+              "title": "§ 43"
+            },
+            {
+              "file": "47.json",
+              "order": 47,
+              "n": 15,
+              "roman": "",
+              "title": "§ 44"
+            },
+            {
+              "file": "48.json",
+              "order": 48,
+              "n": 16,
+              "roman": "",
+              "title": "§ 45"
+            },
+            {
+              "file": "49.json",
+              "order": 49,
+              "n": 17,
+              "roman": "",
+              "title": "§ 46"
+            },
+            {
+              "file": "50.json",
+              "order": 50,
+              "n": 18,
+              "roman": "",
+              "title": "§ 47"
+            },
+            {
+              "file": "51.json",
+              "order": 51,
+              "n": 19,
+              "roman": "",
+              "title": "§ 48"
+            },
+            {
+              "file": "52.json",
+              "order": 52,
+              "n": 20,
+              "roman": "",
+              "title": "§ 49"
+            },
+            {
+              "file": "53.json",
+              "order": 53,
+              "n": 21,
+              "roman": "",
+              "title": "§ 50"
+            },
+            {
+              "file": "54.json",
+              "order": 54,
+              "n": 22,
+              "roman": "",
+              "title": "§ 51"
+            },
+            {
+              "file": "55.json",
+              "order": 55,
+              "n": 23,
+              "roman": "",
+              "title": "§ 52"
+            }
+          ]
+        },
+        {
+          "roman": "",
+          "title": "Volume I · Fourth Book. The World As Will",
+          "chapters": [
+            {
+              "file": "56.json",
+              "order": 56,
+              "n": 1,
+              "roman": "",
+              "title": "§ 53"
+            },
+            {
+              "file": "57.json",
+              "order": 57,
+              "n": 2,
+              "roman": "",
+              "title": "§ 54"
+            },
+            {
+              "file": "58.json",
+              "order": 58,
+              "n": 3,
+              "roman": "",
+              "title": "§ 55"
+            },
+            {
+              "file": "59.json",
+              "order": 59,
+              "n": 4,
+              "roman": "",
+              "title": "§ 56"
+            },
+            {
+              "file": "60.json",
+              "order": 60,
+              "n": 5,
+              "roman": "",
+              "title": "§ 57"
+            },
+            {
+              "file": "61.json",
+              "order": 61,
+              "n": 6,
+              "roman": "",
+              "title": "§ 58"
+            },
+            {
+              "file": "62.json",
+              "order": 62,
+              "n": 7,
+              "roman": "",
+              "title": "§ 59"
+            },
+            {
+              "file": "63.json",
+              "order": 63,
+              "n": 8,
+              "roman": "",
+              "title": "§ 60"
+            },
+            {
+              "file": "64.json",
+              "order": 64,
+              "n": 9,
+              "roman": "",
+              "title": "§ 61"
+            },
+            {
+              "file": "65.json",
+              "order": 65,
+              "n": 10,
+              "roman": "",
+              "title": "§ 62"
+            },
+            {
+              "file": "66.json",
+              "order": 66,
+              "n": 11,
+              "roman": "",
+              "title": "§ 63"
+            },
+            {
+              "file": "67.json",
+              "order": 67,
+              "n": 12,
+              "roman": "",
+              "title": "§ 64"
+            },
+            {
+              "file": "68.json",
+              "order": 68,
+              "n": 13,
+              "roman": "",
+              "title": "§ 65"
+            },
+            {
+              "file": "69.json",
+              "order": 69,
+              "n": 14,
+              "roman": "",
+              "title": "§ 66"
+            },
+            {
+              "file": "70.json",
+              "order": 70,
+              "n": 15,
+              "roman": "",
+              "title": "§ 67"
+            },
+            {
+              "file": "71.json",
+              "order": 71,
+              "n": 16,
+              "roman": "",
+              "title": "§ 68"
+            },
+            {
+              "file": "72.json",
+              "order": 72,
+              "n": 17,
+              "roman": "",
+              "title": "§ 69"
+            },
+            {
+              "file": "73.json",
+              "order": 73,
+              "n": 18,
+              "roman": "",
+              "title": "§ 70"
+            },
+            {
+              "file": "74.json",
+              "order": 74,
+              "n": 19,
+              "roman": "",
+              "title": "§ 71"
+            }
+          ]
+        },
+        {
+          "roman": "",
+          "title": "Volume II · Appendix",
+          "chapters": [
+            {
+              "file": "75.json",
+              "order": 75,
+              "n": 1,
+              "roman": "",
+              "title": "Appendix: Criticism of the Kantian Philosophy"
+            }
+          ]
+        },
+        {
+          "roman": "",
+          "title": "Volume II · Supplements to the First Book",
+          "chapters": [
+            {
+              "file": "76.json",
+              "order": 76,
+              "n": 1,
+              "roman": "",
+              "title": "Chapter I. The Standpoint of Idealism"
+            },
+            {
+              "file": "77.json",
+              "order": 77,
+              "n": 2,
+              "roman": "",
+              "title": "Chapter II. The Doctrine of Perception or Knowledge Of The Understanding"
+            },
+            {
+              "file": "78.json",
+              "order": 78,
+              "n": 3,
+              "roman": "",
+              "title": "Chapter III. On The Senses"
+            },
+            {
+              "file": "79.json",
+              "order": 79,
+              "n": 4,
+              "roman": "",
+              "title": "Chapter IV. On Knowledge A Priori"
+            },
+            {
+              "file": "80.json",
+              "order": 80,
+              "n": 5,
+              "roman": "",
+              "title": "Chapter V. On The Irrational Intellect"
+            },
+            {
+              "file": "81.json",
+              "order": 81,
+              "n": 6,
+              "roman": "",
+              "title": "Chapter VI. On The Doctrine of Abstract or Rational Knowledge"
+            },
+            {
+              "file": "82.json",
+              "order": 82,
+              "n": 7,
+              "roman": "",
+              "title": "Chapter VII. On The Relation of the Concrete Knowledge of Perception to Abstract Knowledge"
+            },
+            {
+              "file": "83.json",
+              "order": 83,
+              "n": 8,
+              "roman": "",
+              "title": "Chapter VIII. On The Theory Of The Ludicrous"
+            },
+            {
+              "file": "84.json",
+              "order": 84,
+              "n": 9,
+              "roman": "",
+              "title": "Chapter IX. On Logic In General"
+            },
+            {
+              "file": "85.json",
+              "order": 85,
+              "n": 10,
+              "roman": "",
+              "title": "Chapter X. On The Syllogism"
+            },
+            {
+              "file": "86.json",
+              "order": 86,
+              "n": 11,
+              "roman": "",
+              "title": "Chapter XI. On Rhetoric"
+            },
+            {
+              "file": "87.json",
+              "order": 87,
+              "n": 12,
+              "roman": "",
+              "title": "Chapter XII. On The Doctrine Of Science"
+            },
+            {
+              "file": "88.json",
+              "order": 88,
+              "n": 13,
+              "roman": "",
+              "title": "Chapter XIII. On The Methods Of Mathematics"
+            },
+            {
+              "file": "89.json",
+              "order": 89,
+              "n": 14,
+              "roman": "",
+              "title": "Chapter XIV. On The Association Of Ideas"
+            },
+            {
+              "file": "90.json",
+              "order": 90,
+              "n": 15,
+              "roman": "",
+              "title": "Chapter XV. On The Essential Imperfections Of The Intellect"
+            },
+            {
+              "file": "91.json",
+              "order": 91,
+              "n": 16,
+              "roman": "",
+              "title": "Chapter XVI. On The Practical Use Of Reason And On Stoicism"
+            },
+            {
+              "file": "92.json",
+              "order": 92,
+              "n": 17,
+              "roman": "",
+              "title": "Chapter XVII. On Man's Need Of Metaphysics"
+            }
+          ]
+        },
+        {
+          "roman": "",
+          "title": "Volume II · Supplements to the Second Book",
+          "chapters": [
+            {
+              "file": "93.json",
+              "order": 93,
+              "n": 1,
+              "roman": "",
+              "title": "Chapter XVIII. On The Possibility Of Knowing The Thing In Itself"
+            },
+            {
+              "file": "94.json",
+              "order": 94,
+              "n": 2,
+              "roman": "",
+              "title": "Chapter XIX. On The Primacy Of The Will In Self-Consciousness"
+            },
+            {
+              "file": "95.json",
+              "order": 95,
+              "n": 3,
+              "roman": "",
+              "title": "Chapter XX. Objectification Of The Will In The Animal Organism"
+            },
+            {
+              "file": "96.json",
+              "order": 96,
+              "n": 4,
+              "roman": "",
+              "title": "Note On What Has Been Said About Bichat"
+            }
+          ]
+        },
+        {
+          "roman": "",
+          "title": "Volume III · Supplements To The Second Book",
+          "chapters": [
+            {
+              "file": "97.json",
+              "order": 97,
+              "n": 1,
+              "roman": "",
+              "title": "Chapter XXI. Retrospect and More General View"
+            },
+            {
+              "file": "98.json",
+              "order": 98,
+              "n": 2,
+              "roman": "",
+              "title": "Chapter XXII. Objective View of the Intellect"
+            },
+            {
+              "file": "99.json",
+              "order": 99,
+              "n": 3,
+              "roman": "",
+              "title": "Chapter XXIII. On The Objectification Of The Will In Unconscious Nature"
+            },
+            {
+              "file": "100.json",
+              "order": 100,
+              "n": 4,
+              "roman": "",
+              "title": "Chapter XXIV. On Matter"
+            },
+            {
+              "file": "101.json",
+              "order": 101,
+              "n": 5,
+              "roman": "",
+              "title": "Chapter XXV. Transcendent Considerations Concerning The Will As Thing In Itself"
+            },
+            {
+              "file": "102.json",
+              "order": 102,
+              "n": 6,
+              "roman": "",
+              "title": "Chapter XXVI. On Teleology"
+            },
+            {
+              "file": "103.json",
+              "order": 103,
+              "n": 7,
+              "roman": "",
+              "title": "Chapter XXVII. On Instinct And Mechanical Tendency"
+            },
+            {
+              "file": "104.json",
+              "order": 104,
+              "n": 8,
+              "roman": "",
+              "title": "Chapter XXVIII. Characterisation Of The Will To Live"
+            }
+          ]
+        },
+        {
+          "roman": "",
+          "title": "Volume III · Supplements to the Third Book",
+          "chapters": [
+            {
+              "file": "105.json",
+              "order": 105,
+              "n": 1,
+              "roman": "",
+              "title": "Chapter XXIX. On The Knowledge Of The Ideas"
+            },
+            {
+              "file": "106.json",
+              "order": 106,
+              "n": 2,
+              "roman": "",
+              "title": "Chapter XXX. On The Pure Subject Of Knowledge"
+            },
+            {
+              "file": "107.json",
+              "order": 107,
+              "n": 3,
+              "roman": "",
+              "title": "Chapter XXXI. On Genius"
+            },
+            {
+              "file": "108.json",
+              "order": 108,
+              "n": 4,
+              "roman": "",
+              "title": "Chapter XXXII. On Madness"
+            },
+            {
+              "file": "109.json",
+              "order": 109,
+              "n": 5,
+              "roman": "",
+              "title": "Chapter XXXIII. Isolated Remarks On Natural Beauty"
+            },
+            {
+              "file": "110.json",
+              "order": 110,
+              "n": 6,
+              "roman": "",
+              "title": "Chapter XXXIV. On The Inner Nature Of Art"
+            },
+            {
+              "file": "111.json",
+              "order": 111,
+              "n": 7,
+              "roman": "",
+              "title": "Chapter XXXV. On The Æsthetics Of Architecture"
+            },
+            {
+              "file": "112.json",
+              "order": 112,
+              "n": 8,
+              "roman": "",
+              "title": "Chapter XXXVI. Isolated Remarks On The Æsthetics Of The Plastic And Pictorial Arts"
+            },
+            {
+              "file": "113.json",
+              "order": 113,
+              "n": 9,
+              "roman": "",
+              "title": "Chapter XXXVII. On The Æsthetics Of Poetry"
+            },
+            {
+              "file": "114.json",
+              "order": 114,
+              "n": 10,
+              "roman": "",
+              "title": "Chapter XXXVIII. On History"
+            },
+            {
+              "file": "115.json",
+              "order": 115,
+              "n": 11,
+              "roman": "",
+              "title": "Chapter XXXIX. On The Metaphysics Of Music"
+            }
+          ]
+        },
+        {
+          "roman": "",
+          "title": "Volume III · Supplements to the Fourth Book",
+          "chapters": [
+            {
+              "file": "116.json",
+              "order": 116,
+              "n": 1,
+              "roman": "",
+              "title": "Chapter XL. Preface"
+            },
+            {
+              "file": "117.json",
+              "order": 117,
+              "n": 2,
+              "roman": "",
+              "title": "Chapter XLI. On Death And Its Relation To The Indestructibility Of Our True Nature"
+            },
+            {
+              "file": "118.json",
+              "order": 118,
+              "n": 3,
+              "roman": "",
+              "title": "Chapter XLII. The Life Of The Species"
+            },
+            {
+              "file": "119.json",
+              "order": 119,
+              "n": 4,
+              "roman": "",
+              "title": "Chapter XLIII. On Heredity"
+            },
+            {
+              "file": "120.json",
+              "order": 120,
+              "n": 5,
+              "roman": "",
+              "title": "Chapter XLIV. The Metaphysics Of The Love Of The Sexes"
+            },
+            {
+              "file": "121.json",
+              "order": 121,
+              "n": 6,
+              "roman": "",
+              "title": "Chapter XLV. On The Assertion Of The Will To Live"
+            },
+            {
+              "file": "122.json",
+              "order": 122,
+              "n": 7,
+              "roman": "",
+              "title": "Chapter XLVI. On The Vanity And Suffering Of Life"
+            },
+            {
+              "file": "123.json",
+              "order": 123,
+              "n": 8,
+              "roman": "",
+              "title": "Chapter XLVII. On Ethics"
+            },
+            {
+              "file": "124.json",
+              "order": 124,
+              "n": 9,
+              "roman": "",
+              "title": "Chapter XLVIII. On The Doctrine Of The Denial Of The Will To Live"
+            },
+            {
+              "file": "125.json",
+              "order": 125,
+              "n": 10,
+              "roman": "",
+              "title": "Chapter XLIX. The Way Of Salvation"
+            },
+            {
+              "file": "126.json",
+              "order": 126,
+              "n": 11,
+              "roman": "",
+              "title": "Chapter L. Epiphilosophy"
+            },
+            {
+              "file": "127.json",
+              "order": 127,
+              "n": 12,
+              "roman": "",
+              "title": "Appendix · Abstract of the Fourfold Root of the Principle of Sufficient Reason"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
