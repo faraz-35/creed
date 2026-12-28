@@ -22,7 +22,7 @@ export default function Home({
   const b = manifest.book;
   const groups = manifest.parts.flatMap((part) => part.books);
   const hasSections = groups.some((group) => group.roman === "Preface" || !group.roman);
-  const unit = book === "dante" ? "canto" : hasSections ? "section" : "chapter";
+  const unit = book === "paradise" ? "book" : book === "dante" ? "canto" : hasSections ? "section" : "chapter";
 
   return (
     <div className="home" data-book={book}>

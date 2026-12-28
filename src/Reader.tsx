@@ -410,6 +410,7 @@ export default function Reader({
                   <p
                     className={p.speaker ? "reply" : p.epigraph ? "opening-quote" : i === 0 || body[i - 1]?.epigraph ? "first" : undefined}
                     data-pid={p.id}
+                    data-line={book === "paradise" ? i * 8 + 1 : undefined}
                     dangerouslySetInnerHTML={{ __html: p.html }}
                   />
                   {!clean &&

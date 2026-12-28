@@ -1,0 +1,1696 @@
+{
+  "chapter": "05.json",
+  "annotations": [
+    {
+      "id": "n1",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "orient",
+      "note": "The east, where the sun rises. As an adjective it can mean shining like a pearl.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n2",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "aery",
+      "note": "Airy, light or made of air. Aery threats are as insubstantial as air.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n3",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "rills",
+      "note": "Little streams.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n4",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Aurora",
+      "note": "The Roman dawn goddess. Her appearance supplies a classical beginning to a morning on which the couple will sing a biblical hymn.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n5",
+      "anchor": "p2",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "beheld",
+      "note": "Saw, looked upon.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n6",
+      "anchor": "p2",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Zephyrus",
+      "note": "The west wind, husband of Flora in Ovid’s Fasti. The garden seems to act out a love story while Adam watches Eve sleep.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n7",
+      "anchor": "p2",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Flora",
+      "note": "Roman goddess of blossoms. The disturbed flowers are the setting for the first signs of a disturbed sleep.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n8",
+      "anchor": "p4",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "spake",
+      "note": "Spoke.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n9",
+      "anchor": "p4",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "Thy",
+      "note": "Your, addressed to one person.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n10",
+      "anchor": "p4",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "oft",
+      "note": "Often.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n11",
+      "anchor": "p4",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "wont",
+      "note": "Accustomed. A person’s wont is their usual practice.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n12",
+      "anchor": "p5",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Methought",
+      "note": "It seemed to me. The construction marks Eve’s report as an experience that came upon her in sleep.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n13",
+      "anchor": "p5",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "thine",
+      "note": "Yours, or your before a vowel.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n14",
+      "anchor": "p6",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "behold",
+      "note": "Look at, see.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n15",
+      "anchor": "p8",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "surcharged",
+      "note": "Filled beyond capacity.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n16",
+      "anchor": "p9",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "cropt",
+      "note": "Cropped, cut or plucked.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n17",
+      "anchor": "p10",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "thou",
+      "note": "You, speaking to one person. Thee is the object form, as in I see thee.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n18",
+      "anchor": "p10",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "mayest",
+      "note": "May, addressed to one person.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n19",
+      "anchor": "p10",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "canst",
+      "note": "Can, with thou.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n20",
+      "anchor": "p10",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "henceforth",
+      "note": "From now on.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n21",
+      "anchor": "p11",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "nigh",
+      "note": "Near, or almost.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n22",
+      "anchor": "p11",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "Forthwith",
+      "note": "Immediately.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n23",
+      "anchor": "p13",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "uncouth dream",
+      "note": "A strange, unfamiliar dream. Adam has to explain how a mind without experience of wrongdoing could imagine it.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n24",
+      "anchor": "p13",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "whence",
+      "note": "From where, or from which source.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n25",
+      "anchor": "p13",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Fancy",
+      "note": "The faculty that forms images from what the senses supply. In Adam’s account it can recombine these pictures while judgment sleeps.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n26",
+      "anchor": "p14",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "joining or disjoining",
+      "note": "The language of logic. Reason combines or separates the images supplied by imagination when it makes a judgment.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n27",
+      "anchor": "p15",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "methinks",
+      "note": "It seems to me.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n28",
+      "anchor": "p15",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "unapproved",
+      "note": "Without assent. Adam distinguishes having an unwelcome thought from choosing to act upon it.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n29",
+      "anchor": "p15",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "didst",
+      "note": "Did, with thou.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n30",
+      "anchor": "p16",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "wilt",
+      "note": "Will, with thou.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n31",
+      "anchor": "p18",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "arborous",
+      "note": "Wooded, full of trees.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n32",
+      "anchor": "p18",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "o’er",
+      "note": "Over, compressed into one syllable for the metre.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n33",
+      "anchor": "p18",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "landskip",
+      "note": "Landscape.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n34",
+      "anchor": "p19",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "orisons",
+      "note": "Prayers. Adam and Eve sing without a prescribed text, calling on other parts of creation to praise their maker.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n35",
+      "anchor": "p19",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "eloquence",
+      "note": "Skill in persuasive speech.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n36",
+      "anchor": "p21",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "ye",
+      "note": "You, usually addressing more than one person.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n37",
+      "anchor": "p21",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Fairest of stars",
+      "note": "The morning star, Venus. The same planet appears in the evening under the name Hesperus.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n38",
+      "anchor": "p22",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "hast",
+      "note": "Have, with thou.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n39",
+      "anchor": "p22",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "orb",
+      "note": "A sphere or globe, sometimes the circular path of a heavenly body.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n40",
+      "anchor": "p23",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Elements",
+      "note": "The traditional four are earth, water, air and fire. The hymn’s invitation to the whole creation recalls Psalm 148 and the Song of the Three Children.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n41",
+      "anchor": "p27",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "wonted",
+      "note": "Customary, usual.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n42",
+      "anchor": "p28",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Raphael",
+      "note": "His name means God heals. In the Book of Tobit he is a travelling companion and healer. Here he comes to teach Adam about choice before the trial.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n43",
+      "anchor": "p28",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "deigned",
+      "note": "Consent to do something considered beneath one’s dignity.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n44",
+      "anchor": "p28",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Tobias",
+      "note": "The young man Raphael protects from Asmodeus in Tobit 6–8. Book IV has already compared the demon’s flight with Satan’s arrival.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n45",
+      "anchor": "p29",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "darksome",
+      "note": "Dark or gloomy.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n46",
+      "anchor": "p29",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "gulf",
+      "note": "A vast chasm or expanse.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n47",
+      "anchor": "p30",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "withal",
+      "note": "As well, or at the same time.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n48",
+      "anchor": "p31",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "bliss",
+      "note": "Perfect happiness.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n49",
+      "anchor": "p31",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "Lest",
+      "note": "For fear that something might happen.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n50",
+      "anchor": "p32",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "celestial",
+      "note": "Belonging to heaven or the sky.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n51",
+      "anchor": "p32",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "empyreal",
+      "note": "Belonging to the highest heaven, traditionally a realm of pure fire or light.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n52",
+      "anchor": "p32",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "sovran",
+      "note": "Sovereign, supreme in authority.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n53",
+      "anchor": "p33",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "hence",
+      "note": "From here, or from this cause.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n54",
+      "anchor": "p33",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Galileo",
+      "note": "The Italian astronomer published telescopic observations of the moon in 1610. Raphael can see Earth more distinctly than an observer can see the lunar surface.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n55",
+      "anchor": "p33",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "amidst",
+      "note": "In the middle of.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n56",
+      "anchor": "p33",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Cyclades",
+      "note": "Islands of the Aegean clustered around Delos. The distant Earth resembles the first faint patch of an island seen from a ship.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n57",
+      "anchor": "p34",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Delos or Samos",
+      "note": "Two Aegean islands. Delos is sacred to Apollo and Artemis. The comparison is about the pilot’s uncertainty as land first appears.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n58",
+      "anchor": "p34",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "thither",
+      "note": "To that place.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n59",
+      "anchor": "p34",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "ethereal",
+      "note": "Made of the pure, fine substance once thought to fill the heavens.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n60",
+      "anchor": "p34",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "phoenix",
+      "note": "A unique bird said to renew its life and carry its predecessor’s remains to the sanctuary of the sun. Milton locates the flight at Egyptian Thebes.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n61",
+      "anchor": "p35",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "reliques",
+      "note": "Remains or relics.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n62",
+      "anchor": "p35",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Six wings",
+      "note": "In Isaiah 6:2 each seraph has six wings. Two cover the face, two the feet, and two are used to fly.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n63",
+      "anchor": "p35",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "clad",
+      "note": "Dressed or covered.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n64",
+      "anchor": "p36",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "Girt",
+      "note": "Encircled or fastened around the waist.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n65",
+      "anchor": "p36",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "mail",
+      "note": "Armour made of interlocking metal rings.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n66",
+      "anchor": "p36",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Maia’s son",
+      "note": "Mercury or Hermes, messenger of the gods. Raphael’s arrival recalls the movement of a classical messenger between heaven and earth.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n67",
+      "anchor": "p38",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "discerned",
+      "note": "Make out or tell apart.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n68",
+      "anchor": "p39",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "nectarous",
+      "note": "Sweet as nectar, the drink of the gods.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n69",
+      "anchor": "p39",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "hither",
+      "note": "To this place, towards the speaker.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n70",
+      "anchor": "p39",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "behest",
+      "note": "A command.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n71",
+      "anchor": "p39",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "vouchsafe",
+      "note": "Grant as a favour, or consent to do something for someone of lower rank.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n72",
+      "anchor": "p42",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "dispatchful",
+      "note": "Quick and efficient in action.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n73",
+      "anchor": "p43",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Pontus",
+      "note": "A fruit-growing region on the southern shore of the Black Sea.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n74",
+      "anchor": "p43",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Punick",
+      "note": "Punic, belonging to Carthage on the North African coast.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n75",
+      "anchor": "p43",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Alcinous",
+      "note": "In Odyssey VII the Phaeacian king’s orchard bears different fruits all year. Eve can choose from an equally inexhaustible supply.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n76",
+      "anchor": "p44",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "meaths",
+      "note": "Sweet drinks made with honey.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n77",
+      "anchor": "p45",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "solemn",
+      "note": "Grave, formal or ceremonial.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n78",
+      "anchor": "p45",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "besmeared",
+      "note": "Smeared or stained all over.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n79",
+      "anchor": "p45",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "meek",
+      "note": "Gentle and humble.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n80",
+      "anchor": "p46",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "yonder",
+      "note": "Over there, within sight.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n81",
+      "anchor": "p47",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "meridian",
+      "note": "The line through the sky crossed by the sun at local noon, hence also midday.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n82",
+      "anchor": "p47",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "art thou",
+      "note": "Are you.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n83",
+      "anchor": "p48",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Pomona",
+      "note": "Roman guardian of orchards and fruit trees, famous for her cultivated garden in Ovid’s Metamorphoses XIV.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n84",
+      "anchor": "p48",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "arbour",
+      "note": "A shady retreat formed by trees or climbing plants.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n85",
+      "anchor": "p48",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "feigned",
+      "note": "Pretended or deliberately made to seem real.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n86",
+      "anchor": "p48",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "strove",
+      "note": "Struggled or made a great effort.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n87",
+      "anchor": "p49",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "blest Mary",
+      "note": "Gabriel’s greeting to Mary in Luke 1:28 supplies a future echo for Raphael’s greeting to Eve. The Christian comparison pairs the two mothers as Adam and Christ are paired.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n88",
+      "anchor": "p52",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "doth",
+      "note": "Does.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n89",
+      "anchor": "p53",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "alimental",
+      "note": "Nourishment, or supplying nourishment.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n90",
+      "anchor": "p54",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "ambrosial",
+      "note": "Divinely sweet or fragrant, like ambrosia, the food of the gods.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n91",
+      "anchor": "p54",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "bounty",
+      "note": "Generosity, or a generous gift.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n92",
+      "anchor": "p55",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "viands",
+      "note": "Provisions or dishes of food.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n93",
+      "anchor": "p55",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "concoctive",
+      "note": "Capable of digesting or transforming matter by heat.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n94",
+      "anchor": "p55",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "redounds",
+      "note": "Flow back upon someone as a consequence, often to their credit or disgrace.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n95",
+      "anchor": "p55",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "empirick",
+      "note": "Someone who works by trial and observation. The word could also suggest a quack.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n96",
+      "anchor": "p56",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "drossiest",
+      "note": "Impurities separated from molten metal. Drossiest means least pure.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n97",
+      "anchor": "p56",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "sons of God",
+      "note": "Genesis 6:1–4 describes sons of God drawn to the daughters of men. Interpreters disputed whether these were angels or human descendants of Seth.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n98",
+      "anchor": "p58",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "effulgence",
+      "note": "Radiance pouring out from a source.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n99",
+      "anchor": "p59",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "couldst",
+      "note": "Could, with thou.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n100",
+      "anchor": "p59",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "one first matter",
+      "note": "Raphael describes one underlying substance capable of different degrees of refinement. This explains why an angel can eat fruit at a human table.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n101",
+      "anchor": "p60",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "Endued",
+      "note": "Supply or invest with a power or quality.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n102",
+      "anchor": "p60",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "spheres",
+      "note": "Concentric shells imagined to carry the heavenly bodies around the sky, or the globes themselves.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n103",
+      "anchor": "p60",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "thence",
+      "note": "From there, or as a result of that.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n104",
+      "anchor": "p61",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Discursive",
+      "note": "Moving step by step from one thought to another. Raphael contrasts this human process with the more immediate understanding of angels.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n105",
+      "anchor": "p61",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "intuitive",
+      "note": "Knowing by direct apprehension. Raphael allows a difference of degree between the two kinds of reasoning.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n106",
+      "anchor": "p64",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "whereon",
+      "note": "On which.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n107",
+      "anchor": "p66",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "therein",
+      "note": "In that place or thing.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n108",
+      "anchor": "p66",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "ordained",
+      "note": "Appoint or determine by authority.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n109",
+      "anchor": "p67",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "host",
+      "note": "Often an army or vast multitude, especially of angels.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n110",
+      "anchor": "p68",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "woe",
+      "note": "Deep misery or its cause.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n111",
+      "anchor": "p74",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "Innumerable",
+      "note": "Too many to count.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n112",
+      "anchor": "p74",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "ensigns",
+      "note": "A military standard or banner, sometimes the person carrying it.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n113",
+      "anchor": "p74",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "gonfalons",
+      "note": "A large banner hanging from a crossbar.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n114",
+      "anchor": "p75",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "zeal",
+      "note": "Intense devotion to a cause.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n115",
+      "anchor": "p75",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "imbosomed",
+      "note": "Held close or surrounded on all sides.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n116",
+      "anchor": "p76",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Thrones, Dominations",
+      "note": "Names of angelic orders drawn in part from Colossians 1:16 and Ephesians 1:21. Their titles become a political issue in the debate that follows.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n117",
+      "anchor": "p76",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "decree",
+      "note": "An authoritative decision, or to issue one.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n118",
+      "anchor": "p76",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "This day I have begot",
+      "note": "Psalm 2:7 is a royal proclamation. The Son already exists in Raphael’s narrative, which makes the public declaration of his rank particularly important.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n119",
+      "anchor": "p77",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "abide",
+      "note": "Remain, endure, or wait for something.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n120",
+      "anchor": "p77",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "redemption",
+      "note": "Release from captivity or sin at a cost.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n121",
+      "anchor": "p78",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "intervolved",
+      "note": "Twisted or folded into one another.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n122",
+      "anchor": "p81",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "copious",
+      "note": "Abundant.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n123",
+      "anchor": "p82",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "globous",
+      "note": "Round like a globe.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n124",
+      "anchor": "p82",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "reared",
+      "note": "Raised up or built.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n125",
+      "anchor": "p83",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Messiah",
+      "note": "The Hebrew title means anointed one. Kings were marked out for office by anointing with oil.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n126",
+      "anchor": "p84",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "malice",
+      "note": "A wish to harm.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n127",
+      "anchor": "p84",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "disdain",
+      "note": "Contempt for someone or something judged beneath one.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n128",
+      "anchor": "p84",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "legions",
+      "note": "Large divisions of an army, named after the Roman military unit.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n129",
+      "anchor": "p85",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "Wast",
+      "note": "Were, as in you were.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n130",
+      "anchor": "p85",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "seest",
+      "note": "You see.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n131",
+      "anchor": "p86",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "myriads",
+      "note": "Literally ten thousand, often a countless multitude.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n132",
+      "anchor": "p86",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "ere",
+      "note": "Before.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n133",
+      "anchor": "p87",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "quarters of the north",
+      "note": "Isaiah 14:13 imagines a throne set on the mount of assembly in the far north. Satan will imitate the gathering he has just witnessed.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n134",
+      "anchor": "p88",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "disincumbered",
+      "note": "Freed of a weight or obstacle.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n135",
+      "anchor": "p91",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "foe",
+      "note": "An enemy or enemies.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n136",
+      "anchor": "p92",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "unawares",
+      "note": "Without warning or without being aware of it.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n137",
+      "anchor": "p94",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "Potentates",
+      "note": "Rulers holding great power.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n138",
+      "anchor": "p94",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "dominion",
+      "note": "Authority to rule, or territory under that authority. In Heaven also a rank of angels.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n139",
+      "anchor": "p95",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Lucifer",
+      "note": "Latin for light bearer, a name of the morning star. A traditional reading of Isaiah 14:12 applied the fallen star to Satan.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n140",
+      "anchor": "p96",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Mountain of the Congregation",
+      "note": "The mountain of assembly in Isaiah 14. Satan copies the setting of the decree he contests.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n141",
+      "anchor": "p97",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "calumnious",
+      "note": "Making false and damaging accusations.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n142",
+      "anchor": "p99",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "yoke",
+      "note": "A bar joining working animals, hence the burden of subjection.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n143",
+      "anchor": "p100",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "edict",
+      "note": "An official command proclaimed by a ruler.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n144",
+      "anchor": "p101",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Abdiel",
+      "note": "The Hebrew name means servant of God. His lone objection forces a debate over whether obedience can express freedom.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n145",
+      "anchor": "p102",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "impious",
+      "note": "Showing contempt for what is sacred.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n146",
+      "anchor": "p102",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "obloquy",
+      "note": "Public abuse or disgrace.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n147",
+      "anchor": "p102",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "scepter",
+      "note": "The staff carried by a sovereign as a sign of rule.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n148",
+      "anchor": "p103",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "Shalt",
+      "note": "Shall or will, addressed to one person.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n149",
+      "anchor": "p105",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "dost",
+      "note": "Do, with thou.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n150",
+      "anchor": "p105",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "begotten",
+      "note": "Fathered, brought into being.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n151",
+      "anchor": "p106",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "pardon",
+      "note": "Forgiveness or release from a penalty.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n152",
+      "anchor": "p106",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "besought",
+      "note": "Beg urgently. Besought is the past tense.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n153",
+      "anchor": "p107",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "rash",
+      "note": "Acting without considering danger.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n154",
+      "anchor": "p107",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "Apostate",
+      "note": "Someone who has abandoned a faith or allegiance.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n155",
+      "anchor": "p107",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "haughty",
+      "note": "Arrogantly proud.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n156",
+      "anchor": "p108",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "self-begot",
+      "note": "Satan argues that since no angel remembers being created, the angels brought themselves into existence. Compare Adam’s reasoning about his own origin in Book VIII.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n157",
+      "anchor": "p108",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "puissance",
+      "note": "Power or strength.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n158",
+      "anchor": "p109",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "supplication",
+      "note": "An earnest, humble request or prayer.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n159",
+      "anchor": "p109",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "begirt",
+      "note": "Surrounded or encircled.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n160",
+      "anchor": "p110",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "Forsaken",
+      "note": "Left behind, deserted.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n161",
+      "anchor": "p110",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "hapless",
+      "note": "Unfortunate, unlucky.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n162",
+      "anchor": "p110",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "fraud",
+      "note": "Deceit or trickery.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n163",
+      "anchor": "p112",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "wrath",
+      "note": "Fierce anger, especially anger that brings punishment.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n164",
+      "anchor": "p112",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "uncreate",
+      "note": "Never created, existing eternally.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n165",
+      "anchor": "p112",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "faithful found",
+      "note": "The repetition of faithful and faithless isolates Abdiel grammatically as the only dissenter in an entire host.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n166",
+      "anchor": "p113",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "unmoved",
+      "note": "Abdiel has physically walked away from the assembly. The steadiness being praised is his judgment.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n167",
+      "anchor": "p113",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "wrought",
+      "note": "Made, accomplished or brought about.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n168",
+      "anchor": "p113",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "scorn",
+      "note": "Contempt, or to treat with contempt.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n169",
+      "anchor": "p114",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "aught",
+      "note": "Anything at all.",
+      "confidence": "certain",
+      "spoiler": false
+    }
+  ],
+  "commentary": {}
+}

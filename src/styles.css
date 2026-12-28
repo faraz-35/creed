@@ -942,6 +942,21 @@ button {
 
 /* ── responsive ────────────────────────────────────── */
 
+.reader[data-book="paradise"] .chapter-body {
+  margin-left: 22px;
+}
+.reader[data-book="paradise"] p[data-line]::before {
+  content: attr(data-line);
+  position: absolute;
+  right: calc(100% + 10px);
+  top: 0.65em;
+  font: 12px/1.4 system-ui, sans-serif;
+  font-variant-numeric: tabular-nums;
+  color: var(--text-dim);
+  text-indent: 0;
+  pointer-events: none;
+}
+
 @media (max-width: 900px) {
   .chapter-body p {
     font-size: 18px;
@@ -1094,7 +1109,7 @@ button {
 
 @media (max-width: 900px) {
   .reader:is([data-book="science"], [data-book="apology"], [data-book="crito"], [data-book="phaedo"],
-    [data-book="karamazov"], [data-book="crime"]) :is(.ann-pop, .vw-pop) {
+    [data-book="karamazov"], [data-book="crime"], [data-book="paradise"]) :is(.ann-pop, .vw-pop) {
     position: fixed;
     inset: auto 0 16px;
     margin: auto;

@@ -1,0 +1,3176 @@
+{
+  "chapter": "01.json",
+  "annotations": [
+    {
+      "id": "n1",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "first disobedience",
+      "note": "Genesis 3. The ban concerns one tree. The noun disobedience comes before either actor is named, so the first question the poem raises is what it means to obey.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n2",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "fruit",
+      "note": "Both the thing eaten and the consequences it brings. Genesis never names the species of fruit.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n3",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "mortal taste",
+      "note": "A taste that brings death. Mortal can describe something that kills as well as something destined to die.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n4",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "woe",
+      "note": "Deep misery or its cause.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n5",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "one greater Man",
+      "note": "Christ as the second Adam. In Romans 5:19 one man’s obedience reverses the consequences of another’s disobedience.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n6",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Sing, Heavenly Muse",
+      "note": "The verb governing the opening sentence arrives six lines in. Homer asks a goddess to sing of a hero. Milton asks for the inspiration that taught Moses.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n7",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Oreb",
+      "note": "Horeb, the mountain where Moses meets God in the burning bush in Exodus 3. Sinai is the mountain of the giving of the law. Biblical traditions use both names.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n8",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "didst",
+      "note": "Did, with thou.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n9",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "That shepherd",
+      "note": "Moses was tending his father-in-law’s flock when called. Milton follows the tradition that credits him with the creation account in Genesis.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n10",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "chosen seed",
+      "note": "The descendants of Israel. Seed is a collective noun for a line of descendants.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n11",
+      "anchor": "p2",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "In the beginning",
+      "note": "The opening words of Genesis and of John’s Gospel. The latter places the divine Word at creation.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n12",
+      "anchor": "p2",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Chaos",
+      "note": "The unformed region between Heaven, Hell and the created universe. Later the word also names its ruler. Keep the territory and the speaking character in view.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n13",
+      "anchor": "p2",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Sion hill",
+      "note": "Zion in Jerusalem. The scene moves from the mountain of Moses to the city of David and the Temple.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n14",
+      "anchor": "p2",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Siloa’s brook",
+      "note": "Siloam, associated with the waters of Jerusalem. Isaiah 8:6 contrasts the gently flowing waters of Shiloah with an invading flood.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n15",
+      "anchor": "p2",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "oracle of God",
+      "note": "The sanctuary in the Jerusalem Temple from which God’s answer was sought.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n16",
+      "anchor": "p2",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "thence",
+      "note": "From there, or as a result of that.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n17",
+      "anchor": "p2",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "thy",
+      "note": "Your, addressed to one person.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n18",
+      "anchor": "p2",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Aonian mount",
+      "note": "Mount Helicon in Boeotia, home of the Greek Muses. The poet measures his intended flight against classical poetry.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n19",
+      "anchor": "p2",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Things unattempted",
+      "note": "An echo of the opening of Ariosto’s Orlando Furioso, which promises a subject never before told in prose or verse. The boast of originality itself has a history.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n20",
+      "anchor": "p3",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "thou",
+      "note": "You, speaking to one person. Thee is the object form, as in I see thee.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n21",
+      "anchor": "p3",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "O Spirit",
+      "note": "The appeal turns directly to the divine Spirit moving over the waters in Genesis 1:2.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n22",
+      "anchor": "p3",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "dost",
+      "note": "Do, with thou.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n23",
+      "anchor": "p3",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "upright heart and pure",
+      "note": "Compare Psalm 51:17 and Isaiah 66:1–2. A receptive human heart can be a place of worship.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n24",
+      "anchor": "p3",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "know’st",
+      "note": "You know.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n25",
+      "anchor": "p3",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "Wast",
+      "note": "Were, as in you were.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n26",
+      "anchor": "p3",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Dove-like",
+      "note": "The Spirit descends like a dove at Christ’s baptism in Matthew 3:16. Milton carries that later image back into Genesis.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n27",
+      "anchor": "p3",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "brooding",
+      "note": "Like a bird warming its eggs. The movement of the Spirit becomes an image of life taking shape.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n28",
+      "anchor": "p3",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "Abyss",
+      "note": "A depth with no visible bottom.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n29",
+      "anchor": "p3",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "Illumine",
+      "note": "Light up, also make clear to the understanding.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n30",
+      "anchor": "p3",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "great argument",
+      "note": "Argument means the subject of a poem. Milton also undertakes to reason about the justice of God’s government.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n31",
+      "anchor": "p4",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "Providence",
+      "note": "The care and foresight by which God directs events.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n32",
+      "anchor": "p4",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "justify the ways",
+      "note": "To show how divine government can be just in a world that includes suffering and wrongdoing. The rest of the poem has to meet this opening promise.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n33",
+      "anchor": "p4",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "transgress",
+      "note": "Cross a forbidden boundary or break a command.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n34",
+      "anchor": "p5",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "seduced",
+      "note": "Lead away from the right path by persuasion.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n35",
+      "anchor": "p5",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "revolt",
+      "note": "Rebellion against authority.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n36",
+      "anchor": "p5",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "infernal Serpent",
+      "note": "Genesis 3 introduces a serpent. Revelation 12:9 identifies the ancient serpent with the Devil and Satan. Milton joins these accounts.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n37",
+      "anchor": "p5",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "guile",
+      "note": "Cunning used to deceive.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n38",
+      "anchor": "p5",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "host",
+      "note": "Often an army or vast multitude, especially of angels.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n39",
+      "anchor": "p5",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "equalled",
+      "note": "To have made himself equal. The ambition ascribed to Satan echoes the ascent imagined in Isaiah 14:13–14.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n40",
+      "anchor": "p5",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Most High",
+      "note": "A biblical title for God. The title makes height signify authority in a story about ascent and falling.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n41",
+      "anchor": "p6",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "impious",
+      "note": "Showing contempt for what is sacred.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n42",
+      "anchor": "p6",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "headlong flaming",
+      "note": "Compare Luke 10:18, where Satan falls like lightning, and Revelation 12:7–9, where Michael casts down the dragon.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n43",
+      "anchor": "p6",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "ethereal",
+      "note": "Made of the pure, fine substance once thought to fill the heavens.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n44",
+      "anchor": "p6",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "perdition",
+      "note": "Utter ruin, especially eternal damnation.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n45",
+      "anchor": "p6",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "adamantine chains",
+      "note": "Bonds of an imagined unbreakable material. Compare the fallen angels held in chains in Jude 6.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n46",
+      "anchor": "p7",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "durst",
+      "note": "Dared.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n47",
+      "anchor": "p7",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Nine times",
+      "note": "Hesiod’s Theogony measures the depth of Tartarus by the nine days an anvil would take to fall there. Milton measures time by days on an Earth still to be made.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n48",
+      "anchor": "p7",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "gulf",
+      "note": "A vast chasm or expanse.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n49",
+      "anchor": "p7",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "Confounded",
+      "note": "Thrown into confusion or brought to ruin.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n50",
+      "anchor": "p7",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "doom",
+      "note": "A sentence or judgment, or the fate it determines.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n51",
+      "anchor": "p7",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "wrath",
+      "note": "Fierce anger, especially anger that brings punishment.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n52",
+      "anchor": "p7",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "baleful",
+      "note": "Threatening harm or destruction.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n53",
+      "anchor": "p8",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "dismay",
+      "note": "Alarm that weakens courage.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n54",
+      "anchor": "p8",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "obdurate",
+      "note": "Hardened against persuasion or repentance.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n55",
+      "anchor": "p8",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "ken",
+      "note": "Range of sight or understanding. As a verb, to discern.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n56",
+      "anchor": "p8",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "dismal",
+      "note": "Gloomy or foreboding evil.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n57",
+      "anchor": "p8",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "darkness visible",
+      "note": "The flames make suffering perceptible while withholding the ordinary comfort of light. Read the following verb, Discover, as reveal.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n58",
+      "anchor": "p9",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "doleful",
+      "note": "Full of grief or causing grief.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n59",
+      "anchor": "p9",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "hope never comes",
+      "note": "Recall the inscription above the gate of Dante’s Inferno, canto III, where those entering must leave hope behind.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n60",
+      "anchor": "p9",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "ordained",
+      "note": "Appoint or determine by authority.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n61",
+      "anchor": "p10",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "thrice to th’ utmost pole",
+      "note": "The extent of the familiar universe supplies a measuring rod for the enormous separation between Heaven and Hell.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n62",
+      "anchor": "p10",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "whence",
+      "note": "From where, or from which source.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n63",
+      "anchor": "p10",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "weltering",
+      "note": "Rolling or tossing about in a liquid.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n64",
+      "anchor": "p11",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Beelzebub",
+      "note": "A name related to Baal-zebub, god of Ekron in 2 Kings 1. In Matthew 12:24 it is a title for the ruler of demons. Milton makes him Satan’s closest lieutenant.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n65",
+      "anchor": "p11",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Satan",
+      "note": "The Hebrew word means adversary or accuser. The narrator gives him the name by which fallen humanity will know him.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n66",
+      "anchor": "p11",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "If thou beest he",
+      "note": "If you really are the one I knew. Satan recognises his companion by trying to reconcile the face before him with a memory of glory.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n67",
+      "anchor": "p11",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "Myriads",
+      "note": "Literally ten thousand, often a countless multitude.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n68",
+      "anchor": "p12",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "seest",
+      "note": "You see.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n69",
+      "anchor": "p12",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "till then",
+      "note": "Up to that moment.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n70",
+      "anchor": "p12",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "dire",
+      "note": "Terrible, threatening disaster.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n71",
+      "anchor": "p12",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "potent",
+      "note": "Powerful, effective.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n72",
+      "anchor": "p13",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "lustre",
+      "note": "Brightness or sheen.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n73",
+      "anchor": "p13",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "disdain",
+      "note": "Contempt for someone or something judged beneath one.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n74",
+      "anchor": "p13",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "Innumerable",
+      "note": "Too many to count.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n75",
+      "anchor": "p14",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "What though the field be lost",
+      "note": "What follows is a list of things Satan claims defeat cannot take from him. The battlefield has given way to a contest over the meaning of defeat.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n76",
+      "anchor": "p14",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "unconquerable will",
+      "note": "A will that can still refuse. The other possessions Satan goes on to list include revenge and hatred.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n77",
+      "anchor": "p14",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "suppliant",
+      "note": "One who asks humbly for help or mercy.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n78",
+      "anchor": "p15",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "ignominy",
+      "note": "Disgrace, especially the public humiliation of kneeling to a victor.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n79",
+      "anchor": "p15",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "empyreal",
+      "note": "Belonging to the highest heaven, traditionally a realm of pure fire or light.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n80",
+      "anchor": "p16",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "Foe",
+      "note": "An enemy or enemies.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n81",
+      "anchor": "p16",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "spake",
+      "note": "Spoke.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n82",
+      "anchor": "p16",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "apostate",
+      "note": "Someone who has abandoned a faith or allegiance.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n83",
+      "anchor": "p16",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "Vaunting",
+      "note": "Boast or make a proud display.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n84",
+      "anchor": "p16",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "compeer",
+      "note": "An equal in rank or standing.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n85",
+      "anchor": "p17",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Seraphim",
+      "note": "The burning heavenly beings in Isaiah 6 have six wings. Milton gives fallen spirits the titles they held before their revolt.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n86",
+      "anchor": "p20",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "Whereto",
+      "note": "To which.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n87",
+      "anchor": "p20",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "Fiend",
+      "note": "An evil spirit or enemy.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n88",
+      "anchor": "p20",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Cherub",
+      "note": "A guardian spirit. The cherubim guard Eden in Genesis 3:24 and flank the mercy seat in Exodus 25.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n89",
+      "anchor": "p20",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "do aught good",
+      "note": "To do any good at all. Satan now sets out a policy that defines his choices by their opposition to God.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n90",
+      "anchor": "p21",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "ofttimes",
+      "note": "Many times.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n91",
+      "anchor": "p22",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "sulphurous",
+      "note": "Full of burning sulphur and its choking fumes.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n92",
+      "anchor": "p23",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "scorn",
+      "note": "Contempt, or to treat with contempt.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n93",
+      "anchor": "p23",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "yon",
+      "note": "That one over there.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n94",
+      "anchor": "p23",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "forlorn",
+      "note": "Abandoned, with little hope left.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n95",
+      "anchor": "p23",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "Thither",
+      "note": "To that place.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n96",
+      "anchor": "p24",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "henceforth",
+      "note": "From now on.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n97",
+      "anchor": "p25",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "rood",
+      "note": "A measure of land, usually a quarter of an acre. The prone figure stretches over an area that would normally be surveyed.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n98",
+      "anchor": "p25",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Titanian",
+      "note": "The Titans were the older generation of Greek gods overthrown by Zeus and his allies. The comparison supplies an earlier story of war in heaven.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n99",
+      "anchor": "p25",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Earth-born",
+      "note": "The Giants, children of Earth, who attacked the Olympian gods. Classical accounts distinguish them from the Titans.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n100",
+      "anchor": "p25",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Jove",
+      "note": "Jupiter, the Roman counterpart of Zeus, king of the Olympian gods.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n101",
+      "anchor": "p25",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Briareos",
+      "note": "One of the hundred-handed giants. Some ancient accounts put him on Zeus’s side, so the comparison works most securely as a measure of size.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n102",
+      "anchor": "p25",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Typhon",
+      "note": "A monstrous challenger of Zeus. Ancient tradition associated his imprisonment with volcanic eruptions.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n103",
+      "anchor": "p25",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Tarsus",
+      "note": "A city in Cilicia, in modern Turkey. The nearby Corycian cave was associated with the story of Typhon.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n104",
+      "anchor": "p26",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Leviathan",
+      "note": "The enormous sea creature of Job 41. The following story of a sailor mistaking an animal for land also belongs to medieval voyage literature.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n105",
+      "anchor": "p26",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "haply",
+      "note": "Perhaps, by chance.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n106",
+      "anchor": "p26",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Norway foam",
+      "note": "The northern seas associated with stories of immense whales. Foam means the sea itself.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n107",
+      "anchor": "p26",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "night-foundered",
+      "note": "Overtaken by night and unable to find the way. The pilot’s mistake gives the reader an unreliable measure of Satan’s size.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n108",
+      "anchor": "p26",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "oft",
+      "note": "Often.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n109",
+      "anchor": "p28",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "malice",
+      "note": "A wish to harm.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n110",
+      "anchor": "p28",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "Forthwith",
+      "note": "Immediately.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n111",
+      "anchor": "p28",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "stature",
+      "note": "Height or physical size.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n112",
+      "anchor": "p29",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "incumbent",
+      "note": "Resting or pressing down on something.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n113",
+      "anchor": "p29",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Pelorus",
+      "note": "The northeastern headland of Sicily, near the Strait of Messina. Milton brings it together with Etna in a volcanic landscape.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n114",
+      "anchor": "p30",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Etna",
+      "note": "The active Sicilian volcano. Its eruptions offer an earthly likeness for a ground that burns even where it looks solid.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n115",
+      "anchor": "p30",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Stygian",
+      "note": "Of the Styx, a river of the classical underworld. Its name becomes an adjective for the landscape of Hell.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n116",
+      "anchor": "p31",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "supernal",
+      "note": "From above, heavenly.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n117",
+      "anchor": "p31",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "celestial",
+      "note": "Belonging to heaven or the sky.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n118",
+      "anchor": "p32",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "Infernal",
+      "note": "Belonging to Hell.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n119",
+      "anchor": "p32",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "mind is its own place",
+      "note": "Satan claims that judgment can determine the character of a place. Listen again when he speaks alone in Book IV.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n120",
+      "anchor": "p33",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "hence",
+      "note": "From here, or from this cause.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n121",
+      "anchor": "p33",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Better to reign",
+      "note": "Satan puts political rank ahead of location or happiness. He has begun speaking of his own reign while appealing to the freedom of his followers.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n122",
+      "anchor": "p33",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "wherefore",
+      "note": "For what reason, or for that reason.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n123",
+      "anchor": "p36",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "erewhile",
+      "note": "A little while ago, formerly.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n124",
+      "anchor": "p36",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "amazed",
+      "note": "In Milton often stunned or bewildered.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n125",
+      "anchor": "p36",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "ponderous",
+      "note": "Very heavy or massive.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n126",
+      "anchor": "p36",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "orb",
+      "note": "A sphere or globe, sometimes the circular path of a heavenly body.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n127",
+      "anchor": "p36",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "optic glass",
+      "note": "A telescope. The small disc in a distant observer’s lens and Satan’s gigantic shield occupy the same comparison.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n128",
+      "anchor": "p36",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Tuscan artist",
+      "note": "Galileo Galilei. Artist here includes a skilled investigator of nature. In Areopagitica Milton recalls visiting Galileo in Italy.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n129",
+      "anchor": "p37",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Fesole",
+      "note": "Fiesole, on a hill above Florence. The observer looks from the neighbourhood of Galileo’s city.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n130",
+      "anchor": "p37",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Valdarno",
+      "note": "The valley of the River Arno in Tuscany. The name supplies a second possible location for the telescope.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n131",
+      "anchor": "p37",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "descry",
+      "note": "Make out something in the distance.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n132",
+      "anchor": "p37",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "ammiral",
+      "note": "An admiral’s flagship. The tallest pine fit to be its mast would look like a little stick beside Satan’s spear.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n133",
+      "anchor": "p37",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "marl",
+      "note": "Clay-rich earth, usually mixed with lime.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n134",
+      "anchor": "p38",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "torrid",
+      "note": "Scorchingly hot.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n135",
+      "anchor": "p38",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "Smote",
+      "note": "Struck a forceful blow.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n136",
+      "anchor": "p38",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "vaulted",
+      "note": "Arched overhead.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n137",
+      "anchor": "p38",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "Nathless",
+      "note": "Nevertheless, in spite of that.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n138",
+      "anchor": "p38",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "legions",
+      "note": "Large divisions of an army, named after the Roman military unit.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n139",
+      "anchor": "p38",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Vallombrosa",
+      "note": "A wooded valley east of Florence. The leaves recall the multitudes of the dead in Virgil’s Aeneid VI and Dante’s Inferno III.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n140",
+      "anchor": "p38",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Etrurian",
+      "note": "Tuscan. The ancient name Etruria connects a place Milton had visited with the landscape of classical poetry.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n141",
+      "anchor": "p38",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "embower",
+      "note": "Enclose in sheltering foliage.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n142",
+      "anchor": "p39",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Orion",
+      "note": "A hunter placed among the stars. Ancient sailors associated the rising and setting of his constellation with storms.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n143",
+      "anchor": "p39",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Busiris",
+      "note": "A legendary Egyptian king who killed strangers. Milton gives his name to the Pharaoh whose army is overwhelmed in Exodus 14.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n144",
+      "anchor": "p39",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Memphian chivalry",
+      "note": "The mounted forces of Egypt, named for its ancient capital Memphis. Chivalry here means cavalry.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n145",
+      "anchor": "p39",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Goshen",
+      "note": "The region of Egypt where the Israelites settled according to Genesis 47. Its population now watches the destruction of the pursuing army.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n146",
+      "anchor": "p39",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "beheld",
+      "note": "Saw, looked upon.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n147",
+      "anchor": "p39",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "bestrown",
+      "note": "Scattered or covered over.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n148",
+      "anchor": "p39",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "Abject",
+      "note": "Brought very low, degraded.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n149",
+      "anchor": "p40",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "Potentates",
+      "note": "Rulers holding great power.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n150",
+      "anchor": "p40",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "ye",
+      "note": "You, usually addressing more than one person.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n151",
+      "anchor": "p41",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "anon",
+      "note": "Soon, or a moment later.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n152",
+      "anchor": "p41",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "discern",
+      "note": "Make out or tell apart.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n153",
+      "anchor": "p42",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "wont",
+      "note": "Accustomed. A person’s wont is their usual practice.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n154",
+      "anchor": "p42",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "dread",
+      "note": "Intense fear or awe. As an adjective, inspiring it.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n155",
+      "anchor": "p42",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "plight",
+      "note": "Condition, often a difficult one. As a verb, to pledge.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n156",
+      "anchor": "p43",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Amram’s son",
+      "note": "Moses. In Exodus 10:12–15 he stretches out his staff and an east wind brings a plague of locusts.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n157",
+      "anchor": "p43",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "o’er",
+      "note": "Over, compressed into one syllable for the metre.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n158",
+      "anchor": "p44",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "nether",
+      "note": "Lower, lying beneath.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n159",
+      "anchor": "p44",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Sultan",
+      "note": "A sovereign. Here the locusts darken the land ruled by Pharaoh. The military language makes the insects look like an invading army.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n160",
+      "anchor": "p44",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "brimstone",
+      "note": "Sulphur, which burns with a sharp smell.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n161",
+      "anchor": "p44",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "populous North",
+      "note": "A traditional account of the migrations of northern peoples into the Roman Empire. The next rivers mark its European frontiers.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n162",
+      "anchor": "p45",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Danaw",
+      "note": "The Danube. Together with the Rhine it marks the territory crossed by the invading hordes.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n163",
+      "anchor": "p45",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Gibraltar",
+      "note": "The strait separating Spain from North Africa. The comparison follows invaders from northern Europe into Africa.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n164",
+      "anchor": "p45",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "squadron",
+      "note": "Bodies of troops drawn up together.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n165",
+      "anchor": "p45",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "erst",
+      "note": "Formerly, at an earlier time.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n166",
+      "anchor": "p46",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "rased",
+      "note": "Erased or levelled to the ground.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n167",
+      "anchor": "p46",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Books of Life",
+      "note": "A heavenly register of those belonging to God. Compare Exodus 32:32–33 and Revelation 20:12. The rebels have lost even their original names.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n168",
+      "anchor": "p46",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "new names",
+      "note": "The following catalogue calls the angels by names they will acquire as gods worshipped on Earth. These events lie in the future of the present scene.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n169",
+      "anchor": "p46",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "forsake",
+      "note": "Abandon, leave behind.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n170",
+      "anchor": "p48",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "promiscuous",
+      "note": "Mixed together without distinction.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n171",
+      "anchor": "p49",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "abide",
+      "note": "Remain, endure, or wait for something.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n172",
+      "anchor": "p49",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "yea",
+      "note": "Yes, indeed.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n173",
+      "anchor": "p49",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "solemn",
+      "note": "Grave, formal or ceremonial.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n174",
+      "anchor": "p49",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Moloch",
+      "note": "A biblical name associated with sacrificing children by fire. See Leviticus 18:21 and 2 Kings 23:10. His first speech in Book II calls for more bloodshed.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n175",
+      "anchor": "p49",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "besmeared",
+      "note": "Smeared or stained all over.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n176",
+      "anchor": "p50",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "timbrels",
+      "note": "Small hand drums resembling tambourines.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n177",
+      "anchor": "p50",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Ammonite",
+      "note": "A member of the people of Ammon east of the Jordan. First Kings 11:7 associates their worship with a shrine built by Solomon.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n178",
+      "anchor": "p50",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Rabba",
+      "note": "Rabbah, the chief city of Ammon, on the site of modern Amman.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n179",
+      "anchor": "p50",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Argob",
+      "note": "A district of Bashan east of the Jordan, famous in Deuteronomy 3 for its fortified towns.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n180",
+      "anchor": "p50",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Basan",
+      "note": "Bashan, a fertile plateau east of the Sea of Galilee, traditionally associated with King Og.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n181",
+      "anchor": "p50",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Arnon",
+      "note": "A river running into the Dead Sea from the east. It marked a boundary of Moab.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n182",
+      "anchor": "p51",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Solomon",
+      "note": "The king renowned for wisdom builds shrines to other gods in 1 Kings 11. His example shows that wisdom need not prevent a fall.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n183",
+      "anchor": "p51",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "fraud",
+      "note": "Deceit or trickery.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n184",
+      "anchor": "p51",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "opprobrious",
+      "note": "Bringing disgrace or heaping abuse on someone.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n185",
+      "anchor": "p51",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Hinnom",
+      "note": "The valley outside Jerusalem associated with child sacrifice. Its Hebrew name lies behind the later word Gehenna.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n186",
+      "anchor": "p51",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Tophet",
+      "note": "The site in the valley of Hinnom that Josiah desecrated to stop sacrifices of children. See 2 Kings 23:10.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n187",
+      "anchor": "p51",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Gehenna",
+      "note": "A name derived from the valley of Hinnom and used in the New Testament for a place of punishment.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n188",
+      "anchor": "p51",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Chemos",
+      "note": "Chemosh, the national god of Moab. Milton identifies him with Peor in order to link two biblical accounts of idolatry.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n189",
+      "anchor": "p51",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Aroar",
+      "note": "Aroer, a settlement on the rim of the Arnon gorge. The catalogue traces the extent of Moabite worship.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n190",
+      "anchor": "p51",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Nebo",
+      "note": "The mountain from which Moses sees the promised land before his death in Deuteronomy 34.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n191",
+      "anchor": "p51",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Abarim",
+      "note": "The high country east of the Dead Sea that includes Mount Nebo.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n192",
+      "anchor": "p51",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Hesebon",
+      "note": "Heshbon, capital of Sihon, the Amorite ruler defeated by Israel in Numbers 21.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n193",
+      "anchor": "p52",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Horonaim",
+      "note": "A Moabite town included in the lament over Moab in Isaiah 15.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n194",
+      "anchor": "p52",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Seon’s realm",
+      "note": "The territory of Sihon, king of the Amorites. His land had earlier belonged to Moab.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n195",
+      "anchor": "p52",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Sibma",
+      "note": "Sibmah, whose vineyards appear in the lament of Isaiah 16:8–9.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n196",
+      "anchor": "p52",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "clad",
+      "note": "Dressed or covered.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n197",
+      "anchor": "p52",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Eleale",
+      "note": "Elealeh, a town near Heshbon. Their cries are heard together in Isaiah 15:4.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n198",
+      "anchor": "p52",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Asphaltic Pool",
+      "note": "The Dead Sea, known in antiquity for the bitumen or natural asphalt found there.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n199",
+      "anchor": "p52",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Peor",
+      "note": "Baal of Peor. In Numbers 25 Israelites join the worship of a local deity and a plague follows.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n200",
+      "anchor": "p52",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Sittim",
+      "note": "Shittim, the Israelite camp in the plains of Moab where the events of Numbers 25 take place.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n201",
+      "anchor": "p52",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "wanton",
+      "note": "Unrestrained, ranging from playful exuberance to sexual licence.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n202",
+      "anchor": "p53",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Josiah",
+      "note": "The king of Judah who destroys shrines to foreign gods in 2 Kings 23. The verbs here telescope centuries into a single movement.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n203",
+      "anchor": "p53",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Baalim",
+      "note": "Plural of Baal, meaning lord. The title was applied to local gods of several Near Eastern communities.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n204",
+      "anchor": "p53",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Ashtaroth",
+      "note": "A plural form associated with Ashtoreth. Judges 2:13 pairs these female divinities with the Baals.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n205",
+      "anchor": "p53",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "either sex assume",
+      "note": "Milton’s angels can choose how they appear. The list of male and female deities therefore need not divide the spirits into two fixed groups.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n206",
+      "anchor": "p54",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "cumbrous",
+      "note": "Heavy and awkward to carry or move.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n207",
+      "anchor": "p54",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "enmity",
+      "note": "Hostility, the state of being enemies.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n208",
+      "anchor": "p55",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "righteous",
+      "note": "Morally just or upright.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n209",
+      "anchor": "p55",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Astoreth",
+      "note": "Ashtoreth or Astarte, a goddess worshipped in the eastern Mediterranean. The crescent is part of Milton’s identification of her with the moon.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n210",
+      "anchor": "p56",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Sidonian",
+      "note": "From Sidon, a Phoenician city on the coast of present-day Lebanon.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n211",
+      "anchor": "p56",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "uxorious king",
+      "note": "Solomon. Uxorious means excessively devoted to a wife. First Kings 11 attributes his turn to foreign gods to his marriages.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n212",
+      "anchor": "p56",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "Beguiled",
+      "note": "Deceiving or charming someone into error.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n213",
+      "anchor": "p56",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Thammuz",
+      "note": "Tammuz, a deity mourned by women at the Temple in Ezekiel 8:14. Milton fuses the rite with the Greek story of Adonis.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n214",
+      "anchor": "p57",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Adonis",
+      "note": "A young hunter loved by Venus and killed by a boar. The river in Lebanon was said to redden every year with his blood.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n215",
+      "anchor": "p57",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "sacred porch",
+      "note": "Ezekiel 8 describes successive visions of worship within the Temple. The women mourning Tammuz are seen at its northern gate.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n216",
+      "anchor": "p58",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "lopt",
+      "note": "Cut off, as branches from a tree.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n217",
+      "anchor": "p58",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "grunsel",
+      "note": "The sill at the foot of a doorway.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n218",
+      "anchor": "p58",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Dagon",
+      "note": "The Philistine god whose statue falls before the captured Ark in 1 Samuel 5. The fish body reflects a traditional interpretation of his name.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n219",
+      "anchor": "p58",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "Reared",
+      "note": "Raised up or built.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n220",
+      "anchor": "p58",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Azotus",
+      "note": "The Greek name for Ashdod, where the Philistines bring the Ark into Dagon’s temple.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n221",
+      "anchor": "p59",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Gath and Ascalon",
+      "note": "Gath and Ashkelon. Together with Ashdod, Ekron and Gaza these make up the five principal Philistine cities.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n222",
+      "anchor": "p59",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Accaron",
+      "note": "Ekron, the last city to receive the captured Ark before the Philistines decide to send it back.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n223",
+      "anchor": "p59",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Rimmon",
+      "note": "A deity worshipped in Damascus. Compare Naaman’s request concerning his duties in Rimmon’s temple in 2 Kings 5:18.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n224",
+      "anchor": "p59",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Abbana and Pharphar",
+      "note": "Rivers of Damascus. Naaman asks why washing in the Jordan should cure him when he has these rivers at home.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n225",
+      "anchor": "p59",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "A leper once he lost",
+      "note": "Naaman acknowledges the God of Israel after his cure in 2 Kings 5. Rimmon’s loss is balanced by a later royal convert.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n226",
+      "anchor": "p59",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Ahaz",
+      "note": "In 2 Kings 16 the king of Judah has an altar copied from one he sees in Damascus. His new altar displaces the existing one.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n227",
+      "anchor": "p59",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "sottish",
+      "note": "Foolish or stupefied.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n228",
+      "anchor": "p60",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "whereon",
+      "note": "On which.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n229",
+      "anchor": "p60",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Osiris, Isis, Orus",
+      "note": "The Egyptian family of Osiris, Isis and their son Horus. Milton folds their cults into his Christian account of the fallen angels.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n230",
+      "anchor": "p61",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "calf in Oreb",
+      "note": "The golden calf made while Moses is on the mountain in Exodus 32. Psalm 106:19 locates the incident at Horeb.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n231",
+      "anchor": "p61",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "rebel king",
+      "note": "Jeroboam establishes golden calves at Bethel and Dan in 1 Kings 12 to keep his subjects from travelling to Jerusalem.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n232",
+      "anchor": "p62",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Belial",
+      "note": "A biblical expression for worthlessness becomes a personal name. This spirit flourishes when people abuse a position of trust.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n233",
+      "anchor": "p62",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Eli’s sons",
+      "note": "In 1 Samuel 2 the priests Hophni and Phinehas take sacrificial meat by force and abuse their position at the sanctuary.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n234",
+      "anchor": "p63",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Sodom",
+      "note": "Genesis 19 describes a mob threatening visitors under Lot’s protection. The next example repeats the violation of hospitality.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n235",
+      "anchor": "p63",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Gibeah",
+      "note": "In Judges 19 a woman is abandoned to a mob and dies. The crime leads to a civil war among the tribes of Israel.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n236",
+      "anchor": "p64",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Javan",
+      "note": "A son of Japheth in Genesis 10. Early biblical geographers connected his descendants with the Ionians or Greeks.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n237",
+      "anchor": "p64",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Titan, Heaven’s first-born",
+      "note": "In the succession story Milton follows, Titan gives up his claim to Saturn. Greek and Roman traditions offer several rival family trees.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n238",
+      "anchor": "p64",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Saturn",
+      "note": "Roman name for Cronus, who displaced his father and was then deposed by his son Jupiter.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n239",
+      "anchor": "p65",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Rhea",
+      "note": "Mother of Zeus. She conceals the infant from Cronus, who has been swallowing his children to prevent a successor.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n240",
+      "anchor": "p65",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Ida",
+      "note": "Mount Ida in Crete, one of the traditional hiding places of the infant Zeus.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n241",
+      "anchor": "p65",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Olympus",
+      "note": "The mountain in northern Greece imagined as the home of the Olympian gods.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n242",
+      "anchor": "p65",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Delphian",
+      "note": "Of Delphi, where Apollo’s oracle gave answers through a priestess.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n243",
+      "anchor": "p65",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Dodona",
+      "note": "An oracle of Zeus in Epirus. The sound of an oak’s leaves was associated with divine answers.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n244",
+      "anchor": "p65",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Adria",
+      "note": "The Adriatic Sea. The movement west takes the gods from Greece towards Italy.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n245",
+      "anchor": "p65",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Hesperian",
+      "note": "Western. Greek writers could call Italy Hesperia, the land towards the evening star.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n246",
+      "anchor": "p66",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "wherein",
+      "note": "In which.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n247",
+      "anchor": "p66",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "wonted",
+      "note": "Customary, usual.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n248",
+      "anchor": "p67",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "clarions",
+      "note": "A high, clear-sounding trumpet.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n249",
+      "anchor": "p67",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Azazel",
+      "note": "A name associated with the scapegoat sent into the wilderness in Leviticus 16 and a rebel angel in 1 Enoch. Milton gives him the army’s standard.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n250",
+      "anchor": "p67",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "ensign",
+      "note": "A military standard or banner, sometimes the person carrying it.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n251",
+      "anchor": "p69",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "orient",
+      "note": "The east, where the sun rises. As an adjective it can mean shining like a pearl.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n252",
+      "anchor": "p69",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "serried",
+      "note": "Packed shoulder to shoulder in close ranks.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n253",
+      "anchor": "p69",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "phalanx",
+      "note": "A tightly drawn formation of soldiers.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n254",
+      "anchor": "p69",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Dorian",
+      "note": "An ancient Greek musical mode associated with gravity and self-command. The march restores discipline to a frightened multitude.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n255",
+      "anchor": "p70",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "valour",
+      "note": "Courage in danger.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n256",
+      "anchor": "p70",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "swage",
+      "note": "Short for assuage, to soothe or lessen.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n257",
+      "anchor": "p70",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "Anguish",
+      "note": "Severe pain of body or mind.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n258",
+      "anchor": "p72",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Warred on by cranes",
+      "note": "The tiny warriors are the Pygmies. Homer opens Iliad III with cranes flying to fight them. The greatest human armies look that small beside the fallen host.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n259",
+      "anchor": "p73",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Phlegra",
+      "note": "The traditional battlefield where the Olympians fought the Giants.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n260",
+      "anchor": "p73",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Thebes and Ilium",
+      "note": "The Seven against Thebes and the Trojan War. Ilium is Troy. The catalogue moves from ancient epic to medieval romance.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n261",
+      "anchor": "p73",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "auxiliar",
+      "note": "Giving help, especially as reinforcements.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n262",
+      "anchor": "p73",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Uther’s son",
+      "note": "King Arthur, traditionally the son of Uther Pendragon.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n263",
+      "anchor": "p73",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "Begirt",
+      "note": "Surrounded or encircled.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n264",
+      "anchor": "p73",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Armoric",
+      "note": "From Armorica in northwestern France, especially Brittany, a second home of Arthurian stories.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n265",
+      "anchor": "p73",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Aspramont",
+      "note": "The mountain battlefield in the medieval Song of Aspremont, one of the romances of Charlemagne’s knights.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n266",
+      "anchor": "p73",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Montalban",
+      "note": "The castle associated with the knight Renaud or Rinaldo in French and Italian romances.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n267",
+      "anchor": "p73",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Damasco",
+      "note": "Damascus. The tournament catalogue ranges from Syria through Morocco to Trebizond on the Black Sea.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n268",
+      "anchor": "p74",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Biserta",
+      "note": "Bizerte in North Africa. In romances of Charlemagne it is associated with the forces that invade Europe.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n269",
+      "anchor": "p74",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Charlemain",
+      "note": "Charlemagne. Milton compresses the story of the rout of his rear guard at Roncesvalles. The historical emperor survived the defeat.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n270",
+      "anchor": "p74",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Fontarabbia",
+      "note": "A town near the western Pyrenees. Milton locates the legendary disaster of Roland and his companions in its vicinity.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n271",
+      "anchor": "p74",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "prowess",
+      "note": "Skill and courage in action.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n272",
+      "anchor": "p76",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "intrenched",
+      "note": "Cut deeply into, as a trench is cut.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n273",
+      "anchor": "p76",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "behold",
+      "note": "Look at, see.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n274",
+      "anchor": "p76",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "bliss",
+      "note": "Perfect happiness.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n275",
+      "anchor": "p77",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "amerced",
+      "note": "Made to pay a penalty or deprived of something as punishment.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n276",
+      "anchor": "p79",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "puissant",
+      "note": "Powerful, mighty.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n277",
+      "anchor": "p81",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "wrought",
+      "note": "Made, accomplished or brought about.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n278",
+      "anchor": "p82",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "whereof",
+      "note": "Of which.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n279",
+      "anchor": "p82",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "ere long",
+      "note": "Before much time has passed.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n280",
+      "anchor": "p82",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "therein",
+      "note": "In that place or thing.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n281",
+      "anchor": "p83",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "bondage",
+      "note": "Enslavement or captivity.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n282",
+      "anchor": "p83",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "counsel",
+      "note": "Advice, deliberation or a plan. A council is the group that meets.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n283",
+      "anchor": "p84",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "scurf",
+      "note": "A flaky crust on a surface.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n284",
+      "anchor": "p85",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Mammon",
+      "note": "Wealth personified. In Matthew 6:24 serving Mammon competes with serving God. Even in Heaven this angel studied the pavement.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n285",
+      "anchor": "p86",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "trodden",
+      "note": "Walked on or pressed underfoot.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n286",
+      "anchor": "p86",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "aught",
+      "note": "Anything at all.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n287",
+      "anchor": "p87",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Babel",
+      "note": "In Genesis 11 people build a tower to make themselves a name. The builders of Hell’s capital share that ambition.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n288",
+      "anchor": "p88",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "Nigh",
+      "note": "Near, or almost.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n289",
+      "anchor": "p88",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "dross",
+      "note": "Impurities separated from molten metal. Drossiest means least pure.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n290",
+      "anchor": "p89",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "fabric",
+      "note": "A constructed framework, especially a building or the structure of the cosmos.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n291",
+      "anchor": "p90",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "architrave",
+      "note": "The horizontal beam resting directly on the tops of columns.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n292",
+      "anchor": "p90",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "Cornice",
+      "note": "The projecting moulding crowning a wall or building.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n293",
+      "anchor": "p90",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "bossy",
+      "note": "Covered with rounded projections or raised ornaments.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n294",
+      "anchor": "p90",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "fretted",
+      "note": "Decorated with an intricate pattern of carved or raised work.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n295",
+      "anchor": "p90",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Alcairo",
+      "note": "Cairo. The Egyptian monuments nearby supply a human comparison for the scale of the palace.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n296",
+      "anchor": "p90",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Belus",
+      "note": "A Greek form of the name Bel, a title of a Babylonian god. The temple at Babylon was renowned for its size.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n297",
+      "anchor": "p90",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Serapis",
+      "note": "A god worshipped in Hellenistic and Roman Egypt. His great sanctuary at Alexandria was famous for its magnificence.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n298",
+      "anchor": "p91",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "strove",
+      "note": "Struggled or made a great effort.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n299",
+      "anchor": "p91",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "subtle",
+      "note": "Fine or hard to detect, hence also cunning.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n300",
+      "anchor": "p91",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "cressets",
+      "note": "Open metal containers holding burning fuel for light.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n301",
+      "anchor": "p93",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Ausonian",
+      "note": "Italian. The Latin name introduces the Roman version of the divine craftsman.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n302",
+      "anchor": "p93",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Mulciber",
+      "note": "Vulcan, the Roman counterpart of Hephaestus. The architect of Hell had once built in Heaven.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n303",
+      "anchor": "p94",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "zenith",
+      "note": "The point in the sky directly overhead.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n304",
+      "anchor": "p94",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Lemnos",
+      "note": "In Iliad I Hephaestus recalls falling for a whole day after Zeus hurled him from Olympus. He landed on this Aegean island.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n305",
+      "anchor": "p94",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "rout",
+      "note": "A disorderly defeat or a disorderly crowd.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n306",
+      "anchor": "p95",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Pandemonium",
+      "note": "Milton’s name for the capital of Hell combines Greek roots for all and demons. The modern sense of noisy confusion came later.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n307",
+      "anchor": "p96",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Soldan",
+      "note": "Sultan, a title of Muslim sovereigns. The setting evokes the formal combat of medieval romances.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n308",
+      "anchor": "p96",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Paynim",
+      "note": "A medieval Christian term for a non-Christian, especially a Muslim in stories of the Crusades.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n309",
+      "anchor": "p96",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "chivalry",
+      "note": "Knights or mounted warriors collectively, also their code of honour.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n310",
+      "anchor": "p97",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Taurus",
+      "note": "The Bull. The sun’s passage through Taurus marks the spring season when bees gather in swarms.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n311",
+      "anchor": "p97",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "expatiate",
+      "note": "Range freely over a wide space or subject.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n312",
+      "anchor": "p98",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "pygmean",
+      "note": "Tiny as the legendary Pygmies. The spirits shrink to get inside a building they have just spent immense effort making enormous.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n313",
+      "anchor": "p98",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "belated",
+      "note": "Overtaken by nightfall.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n314",
+      "anchor": "p99",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "arbitress",
+      "note": "A woman with power to decide a contest or dispute.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n315",
+      "anchor": "p99",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "jocund",
+      "note": "Cheerful, light-hearted.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n316",
+      "anchor": "p99",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "amidst",
+      "note": "In the middle of.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n317",
+      "anchor": "p100",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "conclave",
+      "note": "A private assembly or council.",
+      "confidence": "certain",
+      "spoiler": false
+    }
+  ],
+  "commentary": {}
+}

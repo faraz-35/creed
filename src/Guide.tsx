@@ -5,6 +5,20 @@ import "./guide.css";
 
 type Link = (file: string, label: string) => ReactNode;
 const guides: Record<string, (link: Link) => ReactNode> = {
+  paradise: (link) => <>
+    <p>Milton starts with Satan waking up in Hell. The war is already over. You’ll hear how it began much later, when an angel sits down to a meal with Adam and Eve.</p>
+    <h2>Follow the sentence</h2>
+    <p>In the first line, “Of Man’s first disobedience” tells you the subject of the song. The verb comes five lines later. “Sing, Heavenly Muse” is the request that holds the whole opening together. Read the first sixteen lines aloud, letting the punctuation guide your pauses. {link("01", "Book I")}</p>
+    <p>Milton writes in blank verse, usually five beats to a line, without end rhyme. The numbers in the margin mark the first verse of each group of eight. A long verse may wrap on a phone. Tap a marked word or phrase for its meaning or the story behind it.</p>
+    <h2>Where the story goes</h2>
+    <p>Satan rallies the fallen angels in Hell, then sets out alone across Chaos. In Heaven the Father and Son discuss the fate of humanity. In Eden we finally meet the couple whose choices will decide it. {link("01", "I · Hell")} · {link("02", "II · The council")} · {link("03", "III · Heaven")} · {link("04", "IV · Eden")}</p>
+    <p>Raphael’s visit carries us back to the rebellion and the creation of the world. Adam then tells Raphael what he remembers of his own first day. {link("05", "V · The visitor")} · {link("06", "VI · The war")} · {link("07", "VII · Creation")} · {link("08", "VIII · Adam’s story")}</p>
+    <p>Listen for the moment Eve and Adam begin arguing about whether to work apart. After the fall, Michael shows Adam what will happen to their descendants. The last lines return to the two of them walking together. {link("09", "IX · The fruit")} · {link("10", "X · Judgment")} · {link("11", "XI · The visions")} · {link("12", "XII · The departure")}</p>
+    <h2>Three encounters with Satan</h2>
+    <p>Milton gives Satan the first long speech. Dante’s Lucifer is trapped in ice, chewing in silence. Iqbal gives the adversary a voice again, this time to lament his role. <a href="#/b/dante/c/inferno-34.json">Inferno XXXIV</a> · <a href="#/b/javid/c/43.json">Satan’s lament in Javid Nama</a></p>
+    <h2>Text</h2>
+    <p>Creed uses the twelve-book text from Project Gutenberg, with transcription corrections and line counts checked against two other editions. <a href="https://www.gutenberg.org/ebooks/26">Gutenberg</a> · <a href="https://milton.host.dartmouth.edu/reading_room/pl/book_1/text.shtml">Milton Reading Room</a> · <a href="https://www.jacklynch.net/Texts/pl.html">Jack Lynch’s edition</a></p>
+  </>,
   javid: (link) => <>
     <p>In the {link("01", "opening prayer")}, a man looks at a sky crowded with stars and thinks how lonely each one must be. He wants someone who can answer him. By the last page he has become the one speaking to a younger listener, {link("61", "his son Javid")}.</p>
     <h2>Read a couplet at a time</h2>
