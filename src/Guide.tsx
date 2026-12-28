@@ -58,6 +58,18 @@ const guides: Record<string, (link: Link) => ReactNode> = {
     <h2>Text</h2>
     <p>Creed uses the twelve-book text from Project Gutenberg, with transcription corrections and line counts checked against two other editions. <a href="https://www.gutenberg.org/ebooks/26">Gutenberg</a> · <a href="https://milton.host.dartmouth.edu/reading_room/pl/book_1/text.shtml">Milton Reading Room</a> · <a href="https://www.jacklynch.net/Texts/pl.html">Jack Lynch’s edition</a></p>
   </>,
+  asrar: (link) => <>
+    <p>In the {link("02", "opening lines")}, an old man goes through the city with a lamp, looking for a human being. Someone tells him they have already looked everywhere. That is exactly the person he wants to find. Iqbal borrows this exchange from Rumi. The rest of the poem asks what it would take to become that person.</p>
+    <h2>Read a couplet at a time</h2>
+    <p>Each pair of Persian lines rhymes, then the next pair takes a new rhyme. This is a masnavi. Tap a marked word for an English note. Turn the Urdu pages independently or tap the page to enlarge it. Sections often share a printed page. Persian + English puts the translation directly below each pair.</p>
+    <h2>Who holds the reins?</h2>
+    <p><i>Khudi</i> means the self capable of choosing, promising and acting. Vanity can make you dependent on everyone else’s opinion. By Iqbal’s measure that would make you less yourself. In {link("11", "the three stages")}, follow the camel. First learn its obedience, then take the reins yourself. Only then does Iqbal ask what you might be trusted to govern as God’s deputy.</p>
+    <h2>Three ways into the argument</h2>
+    <p>Read {link("08", "the sheep’s sermon")} next to {link("13", "the young man from Merv")}. Both offer advice to someone in danger. Who benefits if the listener follows it? Then try {link("15", "the diamond and the coal")}. What can one piece of carbon say to another about the life each has made of itself?</p>
+    <p>In {link("19", "Time is a sword")}, watch the bird and the cage exchange places. The last word belongs to {link("20", "a prayer")}. For the translator’s account of his conversations and correspondence with Iqbal, return to the English {link("01", "Introduction")}.</p>
+    <h2>Texts and differences</h2>
+    <p>The Persian follows <a href="https://ganjoor.net/iqbal/asrar-khodi">Ganjoor</a> with short section titles. The Urdu pages are <a href="https://iqbalcyberlibrary.net/ur/Urdu-Tarjuma-Asrar-e-Khudi.html">Syed Hamid Hussain’s translation</a>. R. A. Nicholson’s <a href="https://www.gutenberg.org/ebooks/57317">English translation</a> follows the second edition. Creed supplies the opening lines by Rumi and Naziri in English and the eighteen couplets beginning “Let me tell you something clear as a pearl” in the chapter on time. In the section on poetry, Nicholson has two extra lines about music and a pen. They follow the tulips.</p>
+  </>,
   javid: (link) => <>
     <p>In the {link("01", "opening prayer")}, a man looks at a sky crowded with stars and thinks how lonely each one must be. He wants someone who can answer him. By the last page he has become the one speaking to a younger listener, {link("61", "his son Javid")}.</p>
     <h2>Read a couplet at a time</h2>
@@ -250,7 +262,7 @@ export function Guide({ book, title, flat }: {
       <article>{guides[book](link)}</article>
       <footer>
         {resume && <a className="btn primary" href={`${home}/c/${resume.file}`}>Continue — {resume.title}</a>}
-        <a className={resume ? "btn" : "btn primary"} href={`${home}/c/${flat[0].file}`}>Begin reading</a>
+        <a className={resume ? "btn" : "btn primary"} href={`${home}/c/${flat[book === "asrar" ? 1 : 0].file}`}>Begin reading</a>
         <a className="btn" href={home}>Back to book</a>
       </footer>
     </main>

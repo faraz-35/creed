@@ -1,0 +1,496 @@
+{
+  "chapter": "01.json",
+  "annotations": [
+    {
+      "id": "n1",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "context",
+      "quote": "Asrár-i Khudí",
+      "note": "The secrets of selfhood. The short i joins the Persian words the way “of” does in English. Nicholson is speaking in his own voice here.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n2",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "context",
+      "quote": "Lahore",
+      "note": "A major centre of publishing in Punjab, then in British India and now in Pakistan.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n3",
+      "anchor": "p2",
+      "placement": "inline",
+      "type": "context",
+      "quote": "Munich",
+      "note": "Iqbal earned his doctorate there with a study of the development of metaphysics in Persia.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n4",
+      "anchor": "p2",
+      "placement": "inline",
+      "type": "context",
+      "quote": "Moslem",
+      "note": "An older English spelling of Muslim.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n5",
+      "anchor": "p2",
+      "placement": "inline",
+      "type": "context",
+      "quote": "Hindustani",
+      "note": "North Indian speech shared across the literary traditions of Hindi and Urdu.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n6",
+      "anchor": "p2",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "metaphysics",
+      "note": "Inquiry into what exists and what it means for something to be real.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n7",
+      "anchor": "p6",
+      "placement": "inline",
+      "type": "context",
+      "quote": "Saki",
+      "note": "The cupbearer in Persian verse. The wine can convey inspiration or divine love.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n8",
+      "anchor": "p11",
+      "placement": "inline",
+      "type": "context",
+      "quote": "Nietzsche",
+      "note": "The German philosopher of Thus Spoke Zarathustra. Both writers ask how a person grows beyond inherited habits. Iqbal makes obedience to God part of the answer.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n9",
+      "anchor": "p11",
+      "placement": "inline",
+      "type": "context",
+      "quote": "Bergson",
+      "note": "Henri Bergson distinguishes the flow of lived time from static units marked on a clock. This matters especially in Time is a Sword.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n10",
+      "anchor": "p11",
+      "placement": "inline",
+      "type": "context",
+      "quote": "Shelley",
+      "note": "Percy Bysshe Shelley, the English Romantic poet who imagined poetry as an agent of social change.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n11",
+      "anchor": "p11",
+      "placement": "inline",
+      "type": "context",
+      "quote": "Machiavelli",
+      "note": "Florentine author of The Prince, often invoked when political success is weighed against moral limits.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n12",
+      "anchor": "p11",
+      "placement": "inline",
+      "type": "context",
+      "quote": "Utopian",
+      "note": "Describing an imagined ideal society. The name comes from Thomas More’s fictional island.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n13",
+      "anchor": "p11",
+      "placement": "inline",
+      "type": "context",
+      "quote": "Mecca",
+      "note": "The Arabian city containing the Kaaba and the destination of the hajj.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n14",
+      "anchor": "p11",
+      "placement": "inline",
+      "type": "context",
+      "quote": "Jihád",
+      "note": "Striving or struggle in God’s cause. The surrounding argument addresses armed conflict and the motives for it.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n15",
+      "anchor": "p11",
+      "placement": "inline",
+      "type": "context",
+      "quote": "Ka´ba",
+      "note": "The sanctuary in Mecca towards which Muslims face during prayer.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n16",
+      "anchor": "p11",
+      "placement": "inline",
+      "type": "context",
+      "quote": "Rumúz-i Békhudí",
+      "note": "Iqbal’s companion poem on the life of a community. The title is often rendered The Mysteries of Selflessness.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n17",
+      "anchor": "p12",
+      "placement": "inline",
+      "type": "context",
+      "quote": "Koran",
+      "note": "An older English spelling of Qur’an, the scripture of Islam.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n18",
+      "anchor": "p12",
+      "placement": "inline",
+      "type": "context",
+      "quote": "Hafiz",
+      "note": "The fourteenth-century lyric poet of Shiraz. Iqbal’s criticism of his literary influence caused controversy after the first edition.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n19",
+      "anchor": "p12",
+      "placement": "inline",
+      "type": "context",
+      "quote": "Jalálu´ddín Rúmí",
+      "note": "Thirteenth-century poet and Sufi teacher whose narrative verse provides Iqbal with both a model and a guide.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n20",
+      "anchor": "p12",
+      "placement": "inline",
+      "type": "context",
+      "quote": "Platonic",
+      "note": "Here connected with the view that the changing things we perceive are less real than intelligible forms.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n21",
+      "anchor": "p12",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "pantheism",
+      "note": "The doctrine that God and the whole of reality are identical.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n22",
+      "anchor": "p12",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "individuality",
+      "note": "The distinct character that makes someone a particular person.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n23",
+      "anchor": "p12",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "personality",
+      "note": "Here the organised life of a self, including its capacity to act and endure.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n24",
+      "anchor": "p12",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "moral",
+      "note": "Concerning the value of conduct and character.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n25",
+      "anchor": "p13",
+      "placement": "inline",
+      "type": "context",
+      "quote": "Masnaví",
+      "note": "A long poem in separately rhymed couplets. As a title it usually refers to Rumi’s great work of Sufi teaching.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n26",
+      "anchor": "p13",
+      "placement": "inline",
+      "type": "context",
+      "quote": "Virgil",
+      "note": "Roman author of the Aeneid. He guides Dante through Hell and most of Purgatory, a precedent for Rumi’s role in Iqbal.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n27",
+      "anchor": "p13",
+      "placement": "inline",
+      "type": "context",
+      "quote": "Dante",
+      "note": "Florentine poet whose Divine Comedy stages a journey through the afterlife.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n28",
+      "anchor": "p13",
+      "placement": "inline",
+      "type": "context",
+      "quote": "Súfism",
+      "note": "The diverse traditions of spiritual discipline and inward experience in Islam. Iqbal disputes particular accounts of the fate of the self.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n29",
+      "anchor": "p14",
+      "placement": "inline",
+      "type": "context",
+      "quote": "Muhammad Shafi",
+      "note": "The scholar whom Nicholson credits for assistance with the Persian text.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n30",
+      "anchor": "p16",
+      "placement": "inline",
+      "type": "context",
+      "quote": "Bradley",
+      "note": "F. H. Bradley, British idealist philosopher. The difficulty is why there are distinct centres of experience at all if reality is ultimately one.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n31",
+      "anchor": "p16",
+      "placement": "inline",
+      "type": "context",
+      "quote": "Absolute",
+      "note": "The all-inclusive reality of idealist philosophy. Iqbal is concerned about whether a finite person can keep a distinct existence within it.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n32",
+      "anchor": "p16",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "finite",
+      "note": "Limited or bounded. A finite centre is one particular subject of experience.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n33",
+      "anchor": "p16",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "this-ness",
+      "note": "What makes a particular thing this individual rather than another instance of its kind.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n34",
+      "anchor": "p16",
+      "placement": "inline",
+      "type": "context",
+      "quote": "McTaggart",
+      "note": "J. M. E. McTaggart, Cambridge idealist philosopher who argued for the reality of individual selves and the unreality of time.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n35",
+      "anchor": "p17",
+      "placement": "inline",
+      "type": "context",
+      "quote": "Neo-Hegelians",
+      "note": "Thinkers who reworked the German philosopher Hegel’s account of how the parts of reality belong to a whole.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n36",
+      "anchor": "p17",
+      "placement": "inline",
+      "type": "context",
+      "quote": "Ego",
+      "note": "The self that experiences, chooses and acts. The everyday sense of conceit can mislead here.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n37",
+      "anchor": "p17",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "intellect",
+      "note": "The faculty of reasoning and forming concepts.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n38",
+      "anchor": "p20",
+      "placement": "inline",
+      "type": "context",
+      "quote": "Plato",
+      "note": "Athenian philosopher whose account of the Forms Iqbal associates with devaluing physical existence.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n39",
+      "anchor": "p21",
+      "placement": "inline",
+      "type": "context",
+      "quote": "Buddhism",
+      "note": "Nicholson and Iqbal use a broad comparison here. Buddhist teachings on non-self distinguish enduring substance from the changing processes that constitute a person.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n40",
+      "anchor": "p21",
+      "placement": "inline",
+      "type": "context",
+      "quote": "Resurrection",
+      "note": "The raising of the dead for judgment. The question here is what makes someone capable of surviving death.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n41",
+      "anchor": "p21",
+      "placement": "inline",
+      "type": "context",
+      "quote": "Wildon Carr",
+      "note": "H. Wildon Carr was a British philosopher and interpreter of Henri Bergson.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n42",
+      "anchor": "p21",
+      "placement": "inline",
+      "type": "context",
+      "quote": "Spatialised",
+      "note": "Treated as though spread out in space, like a row of equal marks on a ruler.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n43",
+      "anchor": "p21",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "immortality",
+      "note": "Survival beyond bodily death.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n44",
+      "anchor": "p21",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "connexion",
+      "note": "Older spelling of connection.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n45",
+      "anchor": "p21",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "infinite",
+      "note": "Without a limiting boundary.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n46",
+      "anchor": "p23",
+      "placement": "inline",
+      "type": "context",
+      "quote": "Mohammedan",
+      "note": "A historical English term for Muslim, now generally avoided. Muslims worship God and regard Muhammad as his messenger.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n47",
+      "anchor": "p26",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "consciousness",
+      "note": "Awareness of experience and of oneself.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n48",
+      "anchor": "p27",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "vicegerency",
+      "note": "The office of acting with authority delegated by someone else. Here it means human responsibility as God’s representative.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n49",
+      "anchor": "p30",
+      "placement": "inline",
+      "type": "context",
+      "quote": "Messiah",
+      "note": "The expected deliverer. In Islamic tradition the title al-Masih belongs to Jesus.",
+      "confidence": "certain",
+      "spoiler": false
+    }
+  ],
+  "commentary": {}
+}

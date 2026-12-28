@@ -73,7 +73,7 @@
 .journey nav p { font-size: 16px; margin: 8px 0 15px; color: var(--text-dim); }
 .journey nav a { display: block; padding: 7px 0; font-size: 16px; border-top: 1px solid var(--hairline); }
 .journey nav a[aria-current], .journey nav a:hover { color: var(--accent); }
-.reader[data-book=javid] .chapter-head { margin-bottom: 18px; }
+.reader:is([data-book=javid], [data-book=asrar]) .chapter-head { margin-bottom: 18px; }
 .javid-heading, .persian {
   font: 400 clamp(20px, 2.1vw, 25px)/2.45 "Noto Nastaliq Urdu", serif;
   text-align: center;

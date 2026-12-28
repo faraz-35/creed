@@ -266,7 +266,7 @@ export default function Reader({
       if (a.placement === "page") {
         setOpenPage(a);
       } else {
-        if (book === "javid") {
+        if (book === "javid" || book === "asrar") {
           container.querySelectorAll(".persian .open").forEach(other => {
             if (other !== t) other.classList.remove("open");
           });
@@ -360,9 +360,9 @@ export default function Reader({
               ) : doc.title}
             </h1>
             {book === "dante" && <DanteMap flat={flat} order={doc.order} />}
-            {book === "javid" && <>
+            {(book === "javid" || book === "asrar") && doc.persianTitle && <>
               <div lang="fa" dir="rtl" className="javid-heading">{doc.persianTitle}</div>
-              <Journey flat={flat} order={doc.order} />
+              {book === "javid" && <Journey flat={flat} order={doc.order} />}
             </>}
             {ann && (
               <button className="pill reading-mode" onClick={() => setClean((v) => !v)}>
@@ -391,7 +391,7 @@ export default function Reader({
             <Narration file={file} paragraphs={doc.paragraphs} reader={bodyRef} clean={clean} />
           )}
           <div className={"chapter-body" + (clean ? " clean" : "") + (verse ? " verse" : "")}>
-            {book === "javid" ? <JavidText doc={doc} /> : book === "dante" ? <DanteVerse lines={body} /> : book === "faust" ? <FaustText paragraphs={body} /> : body.map((p, i) => {
+            {(book === "javid" || book === "asrar") && doc.urduPages ? <JavidText book={book} doc={doc} /> : book === "dante" ? <DanteVerse lines={body} /> : book === "faust" ? <FaustText paragraphs={body} /> : body.map((p, i) => {
               const notes = byAnchor.get(p.id) ?? [];
               const before = notes.filter((a) => a.placement === "before");
               const after = notes.filter((a) => a.placement === "after");

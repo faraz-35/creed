@@ -18,7 +18,7 @@ export default function Home({
 }) {
   const saved = loadProgress(book);
   const resume = saved ? flat.find((c) => c.file === saved.file) : null;
-  const begin = flat[0];
+  const begin = book === "asrar" ? flat[1] : flat[0];
   const b = manifest.book;
   const groups = manifest.parts.flatMap((part) => part.books);
   const hasSections = groups.some((group) => group.roman === "Preface" || !group.roman);
@@ -52,7 +52,7 @@ export default function Home({
               className={"btn" + (resume ? "" : " primary")}
               href={`#/b/${book}/c/${begin.file}`}
             >
-              Begin reading
+              {book === "asrar" ? "Begin poem" : "Begin reading"}
             </a>
           )}
           {hasGuide(book) && (

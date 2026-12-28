@@ -55,9 +55,9 @@ const Couplet = memo(function Couplet({ html, id }: { html: string; id: string }
     dangerouslySetInnerHTML={{ __html: html }} />;
 });
 
-export function JavidText({ doc }: { doc: ChapterDoc }) {
+export function JavidText({ doc, book }: { doc: ChapterDoc; book: "javid" | "asrar" }) {
   const [first, last] = doc.urduPages!;
-  const pageKey = "creed.javid.urdu." + doc.file;
+  const pageKey = "creed." + book + ".urdu." + doc.file;
   const [page, setPage] = useState(() => {
     const saved = Number(localStorage.getItem(pageKey));
     return saved >= first && saved <= last ? saved : first;
@@ -67,7 +67,7 @@ export function JavidText({ doc }: { doc: ChapterDoc }) {
     localStorage.setItem(pageKey, String(next));
   }
   const [mode, setMode] = useState(() => {
-    const saved = localStorage.getItem("creed.javid.mode");
+    const saved = localStorage.getItem("creed." + book + ".mode");
     if (location.hash.includes("at=")) return location.hash.includes("note=") ? 0 : 1;
     return Math.max(0, modes.indexOf(saved ?? ""));
   });
@@ -77,7 +77,7 @@ export function JavidText({ doc }: { doc: ChapterDoc }) {
         {modes.map((name, i) => (
           <button key={name} aria-pressed={i === mode} onClick={() => {
             setMode(i);
-            localStorage.setItem("creed.javid.mode", name);
+            localStorage.setItem("creed." + book + ".mode", name);
           }}>{name}</button>
         ))}
       </div>
@@ -93,15 +93,15 @@ export function JavidText({ doc }: { doc: ChapterDoc }) {
           ))}
         </div>
         {(mode === 0 || mode === 2) && (
-          <aside className="urdu-folio" aria-label="Urdu verse translation">
+          <aside className="urdu-folio" aria-label="Urdu translation">
             <div className="folio-controls">
               <button disabled={page === first} onClick={() => turnPage(page - 1)} aria-label="Previous Urdu page">←</button>
               <span aria-live="polite">Urdu · {page} / {last}</span>
               <button disabled={page === last} onClick={() => turnPage(page + 1)} aria-label="Next Urdu page">→</button>
             </div>
-            <a key={page} href={"books/javid/urdu/" + page + ".jpg"} target="_blank" rel="noreferrer">
-              <img src={"books/javid/urdu/" + page + ".jpg"}
-                alt={"Abdul Aleem Siddiqui’s Urdu translation, page " + page + ". Open full size."} />
+            <a key={page} href={"books/" + book + "/urdu/" + page + ".jpg"} target="_blank" rel="noreferrer">
+              <img src={"books/" + book + "/urdu/" + page + ".jpg"}
+                alt={(book === "javid" ? "Abdul Aleem Siddiqui" : "Syed Hamid Hussain") + "’s Urdu translation, page " + page + ". Open full size."} />
             </a>
           </aside>
         )}
