@@ -5,6 +5,31 @@ import "./guide.css";
 
 type Link = (file: string, label: string) => ReactNode;
 const guides: Record<string, (link: Link) => ReactNode> = {
+  fathers: (link) => <>
+    <p>A father waits at a posting station for his son to come home from university. He keeps asking whether the carriage is in sight. When it arrives, Arkady has brought a friend, and Nikolai has to discover how to speak to his son in front of someone whose approval suddenly matters very much.</p>
+    <h2>Three names to keep straight</h2>
+    <p>Nikolai Petrovitch and Pavel Petrovitch are brothers. Petrovitch means “son of Pyotr.” Arkady Nikolaevitch is Nikolai’s son, also called Arkasha at home. His friend Bazarov is Yevgeny Vassilyitch. When the book gets to {link("20", "Bazarov’s parents")}, listen for what they call him.</p>
+    <h2>Start with the date</h2>
+    <p>It’s {link("01", "May 1859")}. Russian serfdom will be abolished in 1861. On the opening page Nikolai begins to measure his estate in acres where he once counted “souls.” On {link("03", "the drive home")}, Arkady sees the state of the fields and cottages. The family’s arguments about progress have a cost somebody has to pay.</p>
+    <h2>Who gets to define a nihilist?</h2>
+    <p>In {link("05", "Chapter V")}, Arkady explains the word to his father and uncle. Each man hears something different. By {link("10", "Chapter X")}, even the choice of a book for Nikolai to read has become a quarrel over who gets to teach whom.</p>
+    <p>Then {link("14", "Anna Odintsov enters the story")}. The French phrases, formal introductions and choice of a dance partner can carry as much weight as the arguments. Tap the phrases for translations.</p>
+    <h2>Edition</h2>
+    <p>Creed uses the familiar title <em>Fathers and Sons</em>. Constance Garnett called her translation <em>Fathers and Children</em>, a close rendering of the Russian title. All 28 chapters are here. <a href="https://www.gutenberg.org/ebooks/30723">Source edition</a></p>
+  </>,
+  tragic: (link) => <>
+    <p>Suppose somebody could promise you that your work will last, your children will remember you and humanity will go on for ever. Would that satisfy your wish to live? Unamuno keeps pressing on the one word those promises leave out. Will <em>I</em> still be there?</p>
+    <h2>Where to start</h2>
+    <p>Go straight to {link("03", "I · The Man of Flesh and Bone")} to hear Unamuno’s voice. The long {link("01", "introductory essay")} is Salvador de Madariaga’s portrait of him. It reads well after a few chapters. Unamuno’s own {link("02", "preface to the English edition")} is much shorter.</p>
+    <h2>Follow the changes of speaker</h2>
+    <p>A paragraph may begin with a philosopher’s argument and end with Unamuno asking what that philosopher wanted for himself. With Kant, for instance, he moves from the limits of proof to the hopes of a particular man living in Königsberg. The shift can happen in the middle of a sentence.</p>
+    <p>In {link("05", "III · The Hunger of Immortality")}, Unamuno lays out what he wants. Read {link("06", "IV · The Essence of Catholicism")} and {link("07", "V · The Rationalist Dissolution")} together. One gives the hope a bodily form. The other asks what survives a demand for proof. {link("08", "VI · In the Depths of the Abyss")} begins where both arguments have spent their force.</p>
+    <h2>What follows from uncertainty?</h2>
+    <p>The later essays turn to love, suffering and the kind of God a person could address. In {link("12", "Chapter X")}, the long word <em>apocatastasis</em> means the restoration of all things. If everyone were finally united with God, would anyone still be distinct enough to recognise a friend?</p>
+    <p>For the question of how to act while doubt persists, read {link("13", "The Practical Problem")} and the {link("14", "conclusion on Don Quixote")}. You can also follow Unamuno back to <a href="#/b/phaedo">Plato’s Phaedo</a>, where Socrates faces his last day.</p>
+    <h2>Edition</h2>
+    <p>J. E. Crawford Flitch translated this edition. Tap a bracketed number for the printed footnote. The other marked phrases explain terms, quotations and references. <a href="https://www.gutenberg.org/ebooks/14636">Source edition</a></p>
+  </>,
   hero: (link) => <>
     <p>By the time Pechorin speaks for himself, you’ve already heard a long story about him, seen him through a stranger’s eyes and watched him keep an old friend waiting. Each account gives you a different reason to trust the person telling it.</p>
     <h2>Keep track of who says “I”</h2>

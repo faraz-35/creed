@@ -1,0 +1,476 @@
+{
+  "chapter": "27.json",
+  "annotations": [
+    {
+      "id": "n1",
+      "anchor": "p4",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "superfluous",
+      "note": "More than is needed.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n2",
+      "anchor": "p4",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "reticule",
+      "note": "A small handbag, often closed by a drawstring.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n3",
+      "anchor": "p4",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "drawing-room",
+      "note": "The room in which a household receives guests.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n4",
+      "anchor": "p4",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "circumspect",
+      "note": "Careful to consider risks before acting.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n5",
+      "anchor": "p4",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "vexation",
+      "note": "Irritation or annoyance.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n6",
+      "anchor": "p4",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "à propos",
+      "note": "French for “in connection with” or “on the subject of.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n7",
+      "anchor": "p5",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "bantering",
+      "note": "Exchanging playful teasing remarks.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n8",
+      "anchor": "p7",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "mir",
+      "note": "The peasant village community. Bazarov tries out the public language of political reform on someone who actually belongs to one.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n9",
+      "anchor": "p8",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "wherefore",
+      "note": "For what reason, or the purpose something serves.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n10",
+      "anchor": "p9",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "contemptuously",
+      "note": "With scorn.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n11",
+      "anchor": "p10",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "surly",
+      "note": "Bad-tempered and unfriendly.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n12",
+      "anchor": "p10",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "Arrears",
+      "note": "Money still owed after the date it was due.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n13",
+      "anchor": "p11",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "scornful",
+      "note": "Showing contempt.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n14",
+      "anchor": "p12",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "buffooning",
+      "note": "Clowning to entertain others.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n15",
+      "anchor": "p13",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "sallies",
+      "note": "Sudden witty remarks.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n16",
+      "anchor": "p13",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "matins",
+      "note": "A Christian service traditionally associated with the early morning.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n17",
+      "anchor": "p13",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Goulard’s extract",
+      "note": "A lead-based preparation formerly applied to inflamed skin. The name comes from the French surgeon Thomas Goulard.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n18",
+      "anchor": "p13",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "bosom",
+      "note": "The chest, or figuratively the seat of private feelings.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n19",
+      "anchor": "p16",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "typhus",
+      "note": "A fever disease feared for its outbreaks. Nineteenth-century diagnostic labels could cover several infections, so the word alone cannot settle a modern diagnosis.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n20",
+      "anchor": "p17",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "caustic",
+      "note": "Sharply cutting or sarcastic.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n21",
+      "anchor": "p23",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "open the body",
+      "note": "Perform a post-mortem examination to investigate the cause of death.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n22",
+      "anchor": "p39",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "stealthily",
+      "note": "Secretly, taking care to avoid notice.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n23",
+      "anchor": "p51",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "decoction",
+      "note": "A liquid made by boiling plant material in water.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n24",
+      "anchor": "p52",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "torpor",
+      "note": "A state of sluggish inactivity.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n25",
+      "anchor": "p52",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "consolation",
+      "note": "Something that makes grief or disappointment easier to bear.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n26",
+      "anchor": "p52",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "menacingly",
+      "note": "In a threatening way.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n27",
+      "anchor": "p56",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "faltered",
+      "note": "Hesitated or spoke in a voice that lost its steadiness.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n28",
+      "anchor": "p57",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "interposed",
+      "note": "Broke into the conversation with a comment or objection.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n29",
+      "anchor": "p66",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "resignation",
+      "note": "Acceptance of something painful or unavoidable.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n30",
+      "anchor": "p70",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "delirium",
+      "note": "Severe confusion during illness.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n31",
+      "anchor": "p78",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Elysium",
+      "note": "The peaceful dwelling of the blessed dead in classical mythology. To set out for it is to die.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n32",
+      "anchor": "p78",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Stoic",
+      "note": "A follower of the ancient school that located freedom in control of one’s judgments and response to events.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n33",
+      "anchor": "p80",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "emetic",
+      "note": "A substance intended to induce vomiting.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n34",
+      "anchor": "p80",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "entreated",
+      "note": "Begged earnestly.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n35",
+      "anchor": "p93",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "oblivion",
+      "note": "The state of being forgotten or of having lost awareness.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n36",
+      "anchor": "p102",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "livery",
+      "note": "A servant’s distinctive uniform, often bearing the colours or insignia of a household.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n37",
+      "anchor": "p104",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "physiognomy",
+      "note": "The features and expression of a face, sometimes assumed to reveal character.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n38",
+      "anchor": "p107",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Wo ist der Kranke",
+      "note": "German for “Where is the patient?”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n39",
+      "anchor": "p115",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "jam moritur",
+      "note": "Latin for “he is dying already.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n40",
+      "anchor": "p116",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Der Herr scheint",
+      "note": "“The gentleman appears to know German.” The doctor changes language again upon realising he may be understood.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n41",
+      "anchor": "p116",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Æsculapius",
+      "note": "The Roman name for Asclepius, Greek god of healing. A mock-grand way to address a doctor.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n42",
+      "anchor": "p117",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Ich",
+      "note": "German for “I.” His next fragment, gabe, breaks off as he decides Russian will be easier.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n43",
+      "anchor": "p120",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "fastened",
+      "note": "Secured or fixed in place.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n44",
+      "anchor": "p133",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "timorously",
+      "note": "In a hesitant or fearful way.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n45",
+      "anchor": "p142",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "last unction",
+      "note": "Anointing with holy oil and prayers for the sick. The English expression here describes an Orthodox rite.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n46",
+      "anchor": "p142",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "vestments",
+      "note": "Ceremonial garments worn by clergy during worship.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n47",
+      "anchor": "p142",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "censers",
+      "note": "Containers in which incense burns, often swung from chains.",
+      "confidence": "certain",
+      "spoiler": false
+    }
+  ],
+  "commentary": {}
+}

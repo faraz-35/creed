@@ -1,0 +1,956 @@
+{
+  "chapter": "03.json",
+  "annotations": [
+    {
+      "id": "n1",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Homo sum",
+      "note": "The Roman playwright Terence gives a neighbour this defence of taking an interest in others. “I am human, and I consider nothing human foreign to me.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n2",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Nullum hominem",
+      "note": "“I consider no person a stranger to me.” Unamuno moves from what is human in general to each individual human being.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n3",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "abstract",
+      "note": "Considered apart from the particular people or things in which a quality occurs.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n4",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "substantive",
+      "note": "In grammar, a noun or an expression functioning as a noun. Unamuno exploits its connection with the philosophical idea of substance.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n5",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "humanitas",
+      "note": "Latin for humanity. The abstract noun drops the particular face, history and mortality that interest Unamuno.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n6",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "substantivized",
+      "note": "Turned into a noun, as when the adjective human becomes the human.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n7",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "concrete",
+      "note": "An actual individual or situation with particular features, as distinct from a general category obtained by ignoring those features.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n8",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "flesh and bone",
+      "note": "A close rendering of Spanish carne y hueso, the equivalent of English flesh and blood. It singles out the living, vulnerable individual.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n9",
+      "anchor": "p2",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "zôon politikhon",
+      "note": "Aristotle’s political animal, a creature whose life naturally takes shape in a community.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n10",
+      "anchor": "p2",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Aristotle",
+      "note": "The Greek philosopher who studied living things, reasoning and the good life. His account of the soul as the form of a living body raised difficult questions about survival after death.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n11",
+      "anchor": "p2",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Rousseau",
+      "note": "Jean-Jacques Rousseau, author of the Confessions and Émile. His writing brings personal feeling into arguments about morality and belief.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n12",
+      "anchor": "p2",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "homo economicus",
+      "note": "Economic man, a model of human behaviour that isolates calculation of interest from other motives.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n13",
+      "anchor": "p2",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "homo sapiens",
+      "note": "The scientific name of our species, literally wise or knowing human. Unamuno asks what such definitions leave out.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n14",
+      "anchor": "p2",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Linnæus",
+      "note": "Carl Linnaeus organised living things into named species. A classification can identify someone’s species while saying little about that person.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n15",
+      "anchor": "p3",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "yonder",
+      "note": "Over there, within sight.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n16",
+      "anchor": "p7",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "wherefore",
+      "note": "For what reason, or the purpose something serves.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n17",
+      "anchor": "p8",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "affective",
+      "note": "Belonging to feeling, desire or emotion.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n18",
+      "anchor": "p9",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "pessimism",
+      "note": "The expectation of a bad outcome, or the philosophical judgment that suffering outweighs the good in existence.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n19",
+      "anchor": "p12",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Kant",
+      "note": "Immanuel Kant distinguishes what theoretical reason can establish from what moral action leads people to assume. Unamuno searches for the human desire behind that distinction.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n20",
+      "anchor": "p12",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Königsberg",
+      "note": "Kant’s home in East Prussia, now Kaliningrad. Unamuno insists on locating even the most abstract philosopher in a particular life.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n21",
+      "anchor": "p12",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Kierkegaard",
+      "note": "Søren Kierkegaard, Danish writer who asks how an existing individual can commit to faith amid uncertainty.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n22",
+      "anchor": "p12",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Critique of Pure Reason",
+      "note": "Kant examines the limits of theoretical knowledge. He argues that speculative reason cannot prove the immortality of the soul.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n23",
+      "anchor": "p12",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Critique of Practical Reason",
+      "note": "Kant returns to immortality and God as postulates of moral reason. Unamuno reads a personal longing in the change of approach.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n24",
+      "anchor": "p13",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "infinite",
+      "note": "Without a limit. Applied to time, space and perfection in different senses.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n25",
+      "anchor": "p13",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "volition",
+      "note": "An act of willing or choosing. Volitional means arising from the will.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n26",
+      "anchor": "p14",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "vital",
+      "note": "In this argument often means belonging to life and its needs. A vital reason can be a motive for living even when it supplies no logical proof.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n27",
+      "anchor": "p14",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "immortality",
+      "note": "Here the continued life of this particular conscious person. A surviving reputation or the endurance of the species leaves open the question “Will I still be there?”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n28",
+      "anchor": "p14",
+      "placement": "inline",
+      "type": "context",
+      "quote": "[5]",
+      "note": "Original footnote 5. \"Salto inmortal.\" There is a play here upon the term salto mortal, used to denote the dangerous aerial somersault of the acrobat, which cannot be rendered in English.—J.E.C.F.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n29",
+      "anchor": "p15",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "Whosoever",
+      "note": "Whoever, anyone who.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n30",
+      "anchor": "p15",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "deduced",
+      "note": "Arrived at a conclusion by reasoning from accepted premises.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n31",
+      "anchor": "p15",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "categorical imperative",
+      "note": "Kant’s unconditional moral demand. One formulation asks whether the rule of your action could be a law for everyone.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n32",
+      "anchor": "p15",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "postulate",
+      "note": "An assumption accepted as the starting point or requirement of a line of thought.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n33",
+      "anchor": "p15",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "teleological",
+      "note": "An explanation in terms of ends or purposes. It asks what something is for.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n34",
+      "anchor": "p16",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "eschatology",
+      "note": "Teaching about the last things, including death, judgment, resurrection and the ultimate destiny of creation.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n35",
+      "anchor": "p16",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "inverted",
+      "note": "Turned upside down or placed in reverse order.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n36",
+      "anchor": "p17",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "William James",
+      "note": "American philosopher and psychologist whose work on religious experience takes seriously the difference a belief makes in a person’s life.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n37",
+      "anchor": "p18",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "peasant",
+      "note": "A member of the rural farming population. In imperial Russia the word also described a legal social estate with particular obligations.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n38",
+      "anchor": "p18",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "Consciousness",
+      "note": "Awareness of oneself and one’s experience. The Spanish conciencia can also mean conscience, the inner awareness of moral responsibility.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n39",
+      "anchor": "p18",
+      "placement": "inline",
+      "type": "context",
+      "quote": "[6]",
+      "note": "Original footnote 6. \"Conciencia.\" The same word is used in Spanish to denote both consciousness and conscience. If the latter is specifically intended, the qualifying adjective \"moral\" or \"religiosa\" is commonly added.—J.E.C.F.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n40",
+      "anchor": "p19",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Hegel",
+      "note": "German idealist whose claim about the rational and the actual Unamuno challenges with the stubborn fact of an individual’s wish to live.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n41",
+      "anchor": "p19",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "irrational",
+      "note": "Sometimes contrary to reason, sometimes arising from a source such as hunger or love that comes before reasoning.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n42",
+      "anchor": "p20",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Joseph Butler",
+      "note": "Anglican bishop whose Analogy of Religion argues that the order of nature can help answer objections to revealed religion, including a future life.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n43",
+      "anchor": "p20",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Newman",
+      "note": "John Henry Newman, Anglican thinker who became a Catholic cardinal. He studied how actual people come to assent to religious claims.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n44",
+      "anchor": "p20",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "Analogy",
+      "note": "A comparison that uses a known relation in one case to illuminate another. The question is how far the similarity extends.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n45",
+      "anchor": "p20",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "atheism",
+      "note": "Denial of, or lack of belief in, the existence of God.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n46",
+      "anchor": "p22",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Spinoza",
+      "note": "The Ethics treats the human being as part of nature. Unamuno seizes on the impulse to persist that Spinoza finds in every individual thing.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n47",
+      "anchor": "p22",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Ethic",
+      "note": "Spinoza’s Ethics proceeds by definitions, axioms and numbered propositions. The Latin quotations below come from its argument about the persistence of each thing.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n48",
+      "anchor": "p22",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "unaquoeque res",
+      "note": "“Each thing, so far as lies in it, strives to persevere in its being.” Spinoza, Ethics III, proposition 6.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n49",
+      "anchor": "p22",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "substance",
+      "note": "The underlying reality as distinct from an appearance. In traditional metaphysics, something that exists in its own right and bears properties that may change.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n50",
+      "anchor": "p22",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "id quod in se est",
+      "note": "“That which is in itself and conceived through itself.” Spinoza’s definition of substance in Ethics I.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n51",
+      "anchor": "p22",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "per se",
+      "note": "Latin for in itself, considered apart from other things.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n52",
+      "anchor": "p22",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "conatus, quo",
+      "note": "In Ethics III, propositions 7 and 8, the striving to persist is the actual essence of a thing and involves no fixed time limit.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n53",
+      "anchor": "p22",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "essence",
+      "note": "What makes something the kind of thing it is. The question of its essence can be distinguished from whether it exists.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n54",
+      "anchor": "p22",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "indefinite",
+      "note": "Without a specified limit. Something can have no end in sight without being demonstrably infinite.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n55",
+      "anchor": "p22",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "consolation",
+      "note": "Something that makes grief or disappointment easier to bear.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n56",
+      "anchor": "p22",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "God-ache",
+      "note": "An English compound for the pain of longing for God. It treats an apparently abstract religious question as something felt almost physically.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n57",
+      "anchor": "p23",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "doctrine",
+      "note": "A teaching or organised set of beliefs.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n58",
+      "anchor": "p23",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "Positivism",
+      "note": "A programme that restricts knowledge to observable phenomena and their regular relations, setting questions about ultimate causes aside.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n59",
+      "anchor": "p23",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "scholastics",
+      "note": "The medieval school tradition of examining questions through definitions, objections, authorities and reasoned replies.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n60",
+      "anchor": "p24",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Fichte",
+      "note": "Johann Gottlieb Fichte, German idealist for whom the activity of the self is a starting point of philosophy.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n61",
+      "anchor": "p25",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "continuity",
+      "note": "The connection through memory and experience that lets someone recognise the child of years ago as the same person speaking now.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n62",
+      "anchor": "p26",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "personality",
+      "note": "Often the quality of being a distinct, conscious self with a history of one’s own. It can carry more weight here than temperament or charm.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n63",
+      "anchor": "p28",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "nothingness",
+      "note": "The absence of being. Imagining oneself observing darkness still leaves an observer in the picture.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n64",
+      "anchor": "p28",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "ascetics",
+      "note": "Discipline through renunciation of ordinary pleasures, often for a spiritual purpose.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n65",
+      "anchor": "p28",
+      "placement": "inline",
+      "type": "context",
+      "quote": "[7]",
+      "note": "Original footnote 7. San Juan de los Angeles.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n66",
+      "anchor": "p30",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "substratum",
+      "note": "The supposed underlying bearer of qualities or experiences that change over time.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n67",
+      "anchor": "p30",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "organism",
+      "note": "A living whole whose parts depend on one another.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n68",
+      "anchor": "p34",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Obermann",
+      "note": "The solitary letter writer of Sénancour’s novel. His defiance in the face of possible extinction becomes an ethical model for Unamuno.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n69",
+      "anchor": "p39",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "transitory",
+      "note": "Lasting for only a short time.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n70",
+      "anchor": "p39",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "ebullition",
+      "note": "A sudden outburst, literally a boiling over.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n71",
+      "anchor": "p41",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "finality",
+      "note": "In philosophical usage here, a purpose towards which things are directed. Spanish finalidad means aim or end.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n72",
+      "anchor": "p44",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "contradiction",
+      "note": "Two claims that cannot both be true in the same sense at the same time.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n73",
+      "anchor": "p44",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "thou",
+      "note": "You, addressed to one person.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n74",
+      "anchor": "p45",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "avail",
+      "note": "Help or usefulness. Of no avail means ineffective.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n75",
+      "anchor": "p45",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "impertinence",
+      "note": "Rude disregard for what is proper.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n76",
+      "anchor": "p45",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "axiom",
+      "note": "A basic proposition accepted as a starting point for reasoning.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n77",
+      "anchor": "p46",
+      "placement": "inline",
+      "type": "context",
+      "quote": "[8]",
+      "note": "Original footnote 8. To be lacking in everything but intelligence is the necessary qualification for thinking like you.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n78",
+      "anchor": "p49",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "pedant",
+      "note": "Someone who makes a display of learning or insists excessively on technical correctness.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n79",
+      "anchor": "p49",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "philology",
+      "note": "Historical study of language through written texts, including the development and relationships of words.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n80",
+      "anchor": "p49",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "synthesis",
+      "note": "A bringing together of different or opposed elements into a whole.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n81",
+      "anchor": "p49",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "erudition",
+      "note": "Extensive learning.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n82",
+      "anchor": "p50",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "the will",
+      "note": "When used as a philosophical noun, the power or impulse to desire, choose and act.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n83",
+      "anchor": "p56",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Solon",
+      "note": "Athenian lawgiver. In Herodotus he cautions wealthy Croesus that the happiness of a life can be judged only when it is over.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n84",
+      "anchor": "p56",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "impertinent",
+      "note": "Rudely intrusive.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n85",
+      "anchor": "p56",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "miserere",
+      "note": "Latin for “have mercy,” the opening plea of Psalm 51, numbered 50 in the Vulgate.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n86",
+      "anchor": "p57",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "tragic sense",
+      "note": "The felt conflict between wanting to live forever as oneself and being unable to establish by reason that this will happen.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n87",
+      "anchor": "p58",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Marcus Aurelius",
+      "note": "Roman emperor and Stoic author of the Meditations, private exercises in accepting change and death.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n88",
+      "anchor": "p58",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Augustine",
+      "note": "Augustine of Hippo, North African bishop whose Confessions turn memory and the restless heart into ways of seeking God.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n89",
+      "anchor": "p58",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Pascal",
+      "note": "Blaise Pascal, mathematician and Christian writer. His Pensées contrast the limits of demonstration with the urgency of deciding how to live.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n90",
+      "anchor": "p58",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "René, Obermann",
+      "note": "Two early nineteenth-century literary figures of lonely spiritual unrest, created by Chateaubriand and Sénancour respectively.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n91",
+      "anchor": "p58",
+      "placement": "inline",
+      "type": "context",
+      "quote": "[9]",
+      "note": "Original footnote 9. James Thomson, author of The City of Dreadful Night.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n92",
+      "anchor": "p58",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Leopardi",
+      "note": "Giacomo Leopardi, Italian poet who writes about the disproportion between unbounded human longing and what the world can supply.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n93",
+      "anchor": "p58",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Vigny",
+      "note": "Alfred de Vigny, French Romantic poet whose work explores a dignified response to suffering and divine silence.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n94",
+      "anchor": "p58",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Amiel",
+      "note": "Henri-Frédéric Amiel, Swiss writer whose Journal intime records years of searching self-examination and religious doubt.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n95",
+      "anchor": "p58",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Quental",
+      "note": "Antero de Quental, Portuguese poet and thinker whose sonnets give philosophical doubt an intensely personal voice.",
+      "confidence": "certain",
+      "spoiler": false
+    }
+  ],
+  "commentary": {}
+}

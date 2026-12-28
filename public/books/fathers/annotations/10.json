@@ -1,0 +1,466 @@
+{
+  "chapter": "10.json",
+  "annotations": [
+    {
+      "id": "n1",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "fortnight",
+      "note": "Two weeks.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n2",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "impudent",
+      "note": "Boldly rude.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n3",
+      "anchor": "p2",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "surly",
+      "note": "Bad-tempered and unfriendly.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n4",
+      "anchor": "p2",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "aristocrat",
+      "note": "A member of the hereditary upper class.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n5",
+      "anchor": "p12",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Büchner",
+      "note": "Ludwig Büchner, a German physician who argued that thought depends on physical matter. Arkady offers his popular science as a replacement for poetry.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n6",
+      "anchor": "p12",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Stoff und Kraft",
+      "note": "“Matter and Force.” The translation reverses the order of the published German title, Kraft und Stoff, first issued in 1855.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n7",
+      "anchor": "p18",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "Radical",
+      "note": "Seeking change at the root of a system. In political disputes here it can imply sweeping social reform.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n8",
+      "anchor": "p20",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "The Gipsies",
+      "note": "Pushkin’s narrative poem about Aleko, an outsider who wants freedom for himself and cannot bear another person exercising it.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n9",
+      "anchor": "p23",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "treatise",
+      "note": "A sustained written examination of a single subject.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n10",
+      "anchor": "p28",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "queried",
+      "note": "Asked a question or expressed doubt.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n11",
+      "anchor": "p33",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "bigwig",
+      "note": "An important official, said with a touch of mockery.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n12",
+      "anchor": "p36",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Mathieu",
+      "note": "The French form of Matvey. It is a familiar reference to the Kirsanovs’ relative in government service.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n13",
+      "anchor": "p39",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "drawing-room",
+      "note": "The room in which a household receives guests.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n14",
+      "anchor": "p43",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "aristocracy",
+      "note": "The hereditary nobility as a social or governing class.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n15",
+      "anchor": "p43",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "abate",
+      "note": "Lessen in force.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n16",
+      "anchor": "p45",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Alexander",
+      "note": "Alexander I, emperor from 1801 to 1825. Pavel has preserved the pronunciation of the fashionable men of an earlier reign.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n17",
+      "anchor": "p45",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "exquisites",
+      "note": "Men who devote exceptional care to fashionable clothes and manners.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n18",
+      "anchor": "p45",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "bien public",
+      "note": "French for the public good or common welfare.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n19",
+      "anchor": "p49",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "Liberalism",
+      "note": "A political outlook favouring civil freedoms and reform of existing institutions. Its meaning varies with the speaker.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n20",
+      "anchor": "p61",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "composure",
+      "note": "Outward calm and control over one’s feelings.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n21",
+      "anchor": "p65",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "egoism",
+      "note": "Excessive concern with oneself.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n22",
+      "anchor": "p75",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "haughty",
+      "note": "Behaving as if superior to others.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n23",
+      "anchor": "p82",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "doctrine",
+      "note": "A teaching or organised set of beliefs.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n24",
+      "anchor": "p87",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "pedantry",
+      "note": "An excessive concern with displaying technical learning or enforcing minor rules.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n25",
+      "anchor": "p87",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "emancipation",
+      "note": "The reform being prepared under Alexander II would free privately owned serfs in 1861. The size, price and terms of their land allotments were bitterly contested.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n26",
+      "anchor": "p88",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "interposed",
+      "note": "Broke into the conversation with a comment or objection.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n27",
+      "anchor": "p89",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "vexed",
+      "note": "Annoyed or troubled.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n28",
+      "anchor": "p92",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "nihilism",
+      "note": "In nineteenth-century Russia, a challenge to inherited authority and convention, often accompanied by enthusiasm for science.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n29",
+      "anchor": "p94",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "puckered",
+      "note": "Drawn together in little wrinkles.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n30",
+      "anchor": "p94",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "woes",
+      "note": "Deep misery or its cause.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n31",
+      "anchor": "p102",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "demeanour",
+      "note": "Outward behaviour or manner.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n32",
+      "anchor": "p102",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Kalmuck",
+      "note": "An older spelling of Kalmyk, a Mongolic people of the lower Volga. Pavel uses an ethnic stereotype to contrast physical force with his idea of civilisation.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n33",
+      "anchor": "p102",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "dauber",
+      "note": "A contemptuous term for an unskilled painter.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n34",
+      "anchor": "p102",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "un barbouilleur",
+      "note": "French for a dauber, a contemptuous name for a bad painter.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n35",
+      "anchor": "p102",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "hovel",
+      "note": "A small, poorly built dwelling.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n36",
+      "anchor": "p105",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "farthing",
+      "note": "A British coin worth a quarter of a penny. In translation it stands for a sum too small to matter.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n37",
+      "anchor": "p106",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Vatican",
+      "note": "The papal collections in Rome include rooms frescoed by Raphael. Visiting them was part of a traditional artist’s education.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n38",
+      "anchor": "p106",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Raphael",
+      "note": "The Italian Renaissance painter Raffaello Sanzio. Bazarov picks a nearly undisputed master to make his refusal of inherited standards unmistakable.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n39",
+      "anchor": "p110",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Mir",
+      "note": "The Russian peasant village commune. It could allocate land and share responsibility for taxes among households. Pavel and Bazarov disagree about the value of that collective responsibility.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n40",
+      "anchor": "p111",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "common guarantee",
+      "note": "Members of the village commune could be held collectively liable for unpaid obligations. Bazarov points to the pressure that mutual responsibility can put on each household.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n41",
+      "anchor": "p115",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "dissecting",
+      "note": "Cut open a specimen to examine its internal structure.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n42",
+      "anchor": "p118",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "stealthily",
+      "note": "Secretly, taking care to avoid notice.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n43",
+      "anchor": "p119",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "vieilli",
+      "note": "French for grown old, dated or out of fashion.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n44",
+      "anchor": "p119",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "insolent",
+      "note": "Rudely disrespectful.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n45",
+      "anchor": "p121",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "samovar",
+      "note": "A Russian metal urn that heats water for tea.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n46",
+      "anchor": "p121",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "bon soir",
+      "note": "French for good evening, also used when parting at night.",
+      "confidence": "certain",
+      "spoiler": false
+    }
+  ],
+  "commentary": {}
+}

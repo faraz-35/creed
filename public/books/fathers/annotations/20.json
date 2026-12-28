@@ -1,0 +1,416 @@
+{
+  "chapter": "20.json",
+  "annotations": [
+    {
+      "id": "n1",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "manor-house",
+      "note": "The principal residence on a landed estate.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n2",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "dishevelled",
+      "note": "Untidy, especially of hair.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n3",
+      "anchor": "p4",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Enyusha",
+      "note": "An affectionate family name for Yevgeny. His parents use it for the man his fellow students call Bazarov.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n4",
+      "anchor": "p17",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "ommfay",
+      "note": "A comic approximation of French homme fait, a grown man.",
+      "confidence": "likely",
+      "spoiler": false
+    },
+    {
+      "id": "n5",
+      "anchor": "p18",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "samovar",
+      "note": "A Russian metal urn that heats water for tea.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n6",
+      "anchor": "p21",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "sabre",
+      "note": "A sword with a curved blade, especially a cavalry weapon.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n7",
+      "anchor": "p21",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Hoffland",
+      "note": "Christoph Wilhelm Hufeland, a German physician and author of a widely read work on prolonging life. His portrait belongs to an older generation of medical enthusiasm.",
+      "confidence": "likely",
+      "spoiler": false
+    },
+    {
+      "id": "n8",
+      "anchor": "p21",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "phials",
+      "note": "Small bottles used for medicines.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n9",
+      "anchor": "p22",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "bivouacking",
+      "note": "Camping temporarily with little shelter, as troops on the march might do.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n10",
+      "anchor": "p23",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Croesuses",
+      "note": "Croesus, king of Lydia in antiquity, was proverbial for extraordinary wealth. The plural means fabulously rich people.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n11",
+      "anchor": "p27",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Suum cuique",
+      "note": "Latin for “to each his own” or “to each what is due.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n12",
+      "anchor": "p30",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "humbug",
+      "note": "Someone putting on a false show of feeling or principle, or the pretence itself.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n13",
+      "anchor": "p33",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "serfs",
+      "note": "Peasants legally bound to an estate or owner, owing labour or payments and lacking freedom to leave at will.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n14",
+      "anchor": "p42",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "proprietors",
+      "note": "An owner, here often the owner of a landed estate.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n15",
+      "anchor": "p43",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "The Friend of Health",
+      "note": "A Russian medical periodical. Bazarov’s father cites his reading to show that rural retirement has not cut him off from developments in medicine.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n16",
+      "anchor": "p44",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "phrenology",
+      "note": "A discredited attempt to infer mental abilities and character from the shape of the skull.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n17",
+      "anchor": "p44",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Schenlein",
+      "note": "Johann Lukas Schönlein, a German physician associated with clinical observation and the classification of diseases.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n18",
+      "anchor": "p44",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Rademacher",
+      "note": "Johann Gottfried Rademacher, a German physician who built a system around remedies thought to act on particular organs.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n19",
+      "anchor": "p46",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Humouralist",
+      "note": "A follower of the old medical theory that health depended on the balance of bodily fluids or humours.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n20",
+      "anchor": "p46",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Brown",
+      "note": "John Brown, the Scottish physician who explained disease in terms of too much or too little stimulation.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n21",
+      "anchor": "p47",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "consolation",
+      "note": "Something that makes grief or disappointment easier to bear.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n22",
+      "anchor": "p50",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "volla-too",
+      "note": "A Russian ear’s rendering of voilà tout, French for “that’s all.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n23",
+      "anchor": "p50",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Wittgenstein",
+      "note": "Count Peter Wittgenstein, a Russian commander in the wars against Napoleon. The old doctor is listing distinguished patients.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n24",
+      "anchor": "p50",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Zhukovsky",
+      "note": "Vasily Zhukovsky, Russian Romantic poet and tutor to the future Alexander II.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n25",
+      "anchor": "p54",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Paracelsus",
+      "note": "A sixteenth-century physician and alchemist who challenged university medicine and used mineral as well as plant remedies.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n26",
+      "anchor": "p54",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "in herbis verbis et lapidibus",
+      "note": "Latin for “in herbs, words and stones.” The familiar saying attributes healing power to all three.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n27",
+      "anchor": "p54",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "recourse",
+      "note": "Help or a way out to which someone turns when in difficulty.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n28",
+      "anchor": "p56",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "ad patres",
+      "note": "Latin for “to the fathers.” To go to one’s ancestors is to die.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n29",
+      "anchor": "p57",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "anteroom",
+      "note": "A room in which visitors wait before being admitted.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n30",
+      "anchor": "p58",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "magnanimous",
+      "note": "Generous towards an opponent when one has power over them.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n31",
+      "anchor": "p59",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "countenance",
+      "note": "Facial expression or appearance.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n32",
+      "anchor": "p60",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "cracknels",
+      "note": "Thin, crisp biscuits or small hard rolls.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n33",
+      "anchor": "p61",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Horace",
+      "note": "The Roman poet often celebrates modest rural pleasures on his Sabine farm. Bazarov’s father gives his own garden a classical pedigree.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n34",
+      "anchor": "p68",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Easter Sunday",
+      "note": "The celebration of Christ’s resurrection is the central feast of the Orthodox year. Arina mixes the church calendar with household omens.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n35",
+      "anchor": "p68",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "vespers",
+      "note": "The evening service in the Orthodox Church.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n36",
+      "anchor": "p68",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "John the Baptist",
+      "note": "According to Mark 6, John’s severed head was brought in on a platter. The shape of a cut melon calls up that image for Arina.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n37",
+      "anchor": "p68",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Alexis or the Cottage in the Forest",
+      "note": "A sentimental tale named as the whole of Arina’s secular reading. Alexis is the French form of Alexey.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n38",
+      "anchor": "p68",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "repugnance",
+      "note": "Strong dislike or revulsion.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n39",
+      "anchor": "p68",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "servility",
+      "note": "Excessive submission to someone considered powerful.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n40",
+      "anchor": "p68",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "prostrations",
+      "note": "Acts of bowing or lying face down in reverence.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n41",
+      "anchor": "p68",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "clavichord",
+      "note": "A quiet keyboard instrument in which small metal blades touch and sound the strings.",
+      "confidence": "certain",
+      "spoiler": false
+    }
+  ],
+  "commentary": {}
+}

@@ -1,0 +1,12 @@
+{
+  "id": "fathers",
+  "title": "Fathers and Sons",
+  "author": "Ivan Turgenev",
+  "translator": "Constance Garnett",
+  "source": "Project Gutenberg #30723",
+  "edition_label": "Constance Garnett",
+  "pipeline": {
+    "strict_anchors": true,
+    "commentary_optional": true
+  }
+}

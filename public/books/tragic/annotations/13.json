@@ -1,0 +1,1086 @@
+{
+  "chapter": "13.json",
+  "annotations": [
+    {
+      "id": "n1",
+      "anchor": "p2",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "dogmatism",
+      "note": "Treating a proposition as settled and beyond challenge.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n2",
+      "anchor": "p5",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "justification",
+      "note": "In Christian theology, being made or declared right with God. Elsewhere it can mean giving adequate reasons.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n3",
+      "anchor": "p5",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "a posteriori",
+      "note": "Reached by reasoning from observed facts or experience.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n4",
+      "anchor": "p6",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Fouillée",
+      "note": "Alfred Fouillée’s idea-forces are thoughts that already contain an impulse towards action.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n5",
+      "anchor": "p11",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "doctrine",
+      "note": "A teaching or organised set of beliefs.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n6",
+      "anchor": "p11",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "the will",
+      "note": "When used as a philosophical noun, the power or impulse to desire, choose and act.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n7",
+      "anchor": "p11",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Pascal",
+      "note": "Blaise Pascal, mathematician and Christian writer. His Pensées contrast the limits of demonstration with the urgency of deciding how to live.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n8",
+      "anchor": "p12",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "anti-rational",
+      "note": "Actively opposed to the conclusions or demands of reason.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n9",
+      "anchor": "p12",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "immortality",
+      "note": "Here the continued life of this particular conscious person. A surviving reputation or the endurance of the species leaves open the question “Will I still be there?”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n10",
+      "anchor": "p12",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "consciousness",
+      "note": "Awareness of oneself and one’s experience. The Spanish conciencia can also mean conscience, the inner awareness of moral responsibility.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n11",
+      "anchor": "p12",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "eternity",
+      "note": "Can mean endless duration or a mode of being outside time altogether. The difference matters to someone who wants to keep living through experiences.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n12",
+      "anchor": "p13",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Sénancour",
+      "note": "Étienne Pivert de Senancour, French author of Obermann. His solitary correspondent struggles to find a purpose adequate to human longing.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n13",
+      "anchor": "p13",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Rousseau",
+      "note": "Jean-Jacques Rousseau, author of the Confessions and Émile. His writing brings personal feeling into arguments about morality and belief.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n14",
+      "anchor": "p14",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Mephistopheles",
+      "note": "The spirit who denies in Goethe’s Faust. His mockery helps keep Faust moving from one pursuit to the next.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n15",
+      "anchor": "p14",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "annihilation",
+      "note": "Complete extinction of the self. Literally a reduction to nothing.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n16",
+      "anchor": "p14",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "exalted",
+      "note": "Raised high in status or carried away by intense feeling.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n17",
+      "anchor": "p15",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "essence",
+      "note": "What makes something the kind of thing it is. The question of its essence can be distinguished from whether it exists.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n18",
+      "anchor": "p16",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "superfluous",
+      "note": "More than is needed.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n19",
+      "anchor": "p17",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "monument more lasting than brass",
+      "note": "An echo of Horace’s Odes III.30. The poet says that his verse has raised a monument more enduring than bronze.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n20",
+      "anchor": "p17",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "sophistry",
+      "note": "Reasoning that looks persuasive while concealing a logical flaw.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n21",
+      "anchor": "p17",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "substance",
+      "note": "The underlying reality as distinct from an appearance. In traditional metaphysics, something that exists in its own right and bears properties that may change.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n22",
+      "anchor": "p18",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "eudemonistic",
+      "note": "Treating happiness as the goal or standard of human action.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n23",
+      "anchor": "p19",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Wells",
+      "note": "H. G. Wells, English novelist and social critic. Anticipations is his 1901 attempt to imagine the world being made by science and technology.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n24",
+      "anchor": "p19",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "imbued",
+      "note": "Filled with a feeling or quality.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n25",
+      "anchor": "p20",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "in sæcula sæculorum",
+      "note": "“For ever and ever,” literally “into ages of ages.” A familiar ending to Latin prayers.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n26",
+      "anchor": "p20",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Hypostatic Union",
+      "note": "The Christian teaching that Christ’s human and divine natures belong to one person.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n27",
+      "anchor": "p21",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Wir sind nicht",
+      "note": "“We are not in the world to be happy, but to do our duty.” The German maxim sets obligation above personal happiness.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n28",
+      "anchor": "p21",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "whence",
+      "note": "From where, or from which source.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n29",
+      "anchor": "p22",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "dilettante",
+      "note": "Interest in a subject pursued for pleasure, often implying superficial knowledge.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n30",
+      "anchor": "p22",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "synthesis",
+      "note": "A bringing together of different or opposed elements into a whole.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n31",
+      "anchor": "p22",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "resignation",
+      "note": "Acceptance of something painful or unavoidable.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n32",
+      "anchor": "p22",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "Pedant",
+      "note": "Someone who makes a display of learning or insists excessively on technical correctness.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n33",
+      "anchor": "p23",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "whosoever",
+      "note": "Whoever, anyone who.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n34",
+      "anchor": "p23",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "deprived",
+      "note": "Kept from having something important.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n35",
+      "anchor": "p25",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "La Vida es Sueño",
+      "note": "Life Is a Dream, Calderón’s play. Segismundo resolves to do good even if he can never settle whether he is awake.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n36",
+      "anchor": "p26",
+      "placement": "inline",
+      "type": "context",
+      "quote": "[54]",
+      "note": "Original footnote 54. Act II., Scene 4: \"I am dreaming and I wish to act rightly, for good deeds are not lost, though they be wrought in dreams.\"",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n37",
+      "anchor": "p27",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Calderón",
+      "note": "Pedro Calderón de la Barca, Spanish dramatist. His play Life Is a Dream asks whether uncertainty about reality can excuse a person from acting well.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n38",
+      "anchor": "p28",
+      "placement": "inline",
+      "type": "context",
+      "quote": "[55]",
+      "note": "Original footnote 55. Act III., Scene 10: \"Let us aim at the eternal, the glory that does not wane, where bliss slumbers not and where greatness does not repose.\"",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n39",
+      "anchor": "p34",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "tirade",
+      "note": "A long, heated speech.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n40",
+      "anchor": "p36",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "propitiatory",
+      "note": "Intended to appease or regain favour, often through sacrifice.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n41",
+      "anchor": "p37",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "officium",
+      "note": "Latin for duty or service. Its relation to office lets Unamuno ask what a person owes others through everyday work.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n42",
+      "anchor": "p37",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "Providence",
+      "note": "The guidance and care by which God is believed to direct events.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n43",
+      "anchor": "p38",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "monastic",
+      "note": "Relating to monks, nuns or life in a religious community.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n44",
+      "anchor": "p38",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "cloister",
+      "note": "A covered walkway in a monastery, or monastic life itself.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n45",
+      "anchor": "p40",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "thy",
+      "note": "Your, addressed to one person.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n46",
+      "anchor": "p41",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "par excellence",
+      "note": "French for “above all others,” the outstanding example of its kind.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n47",
+      "anchor": "p41",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "perchance",
+      "note": "Perhaps, by chance.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n48",
+      "anchor": "p45",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "pretext",
+      "note": "A reason given to conceal the real motive.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n49",
+      "anchor": "p47",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "para cumplir",
+      "note": "Spanish for “to fulfil an obligation.” It can also imply doing just enough to be seen to comply.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n50",
+      "anchor": "p48",
+      "placement": "inline",
+      "type": "context",
+      "quote": "[56]",
+      "note": "Original footnote 56. \"Se les muera,\" y no sólo \"se muera.\"",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n51",
+      "anchor": "p51",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "charity",
+      "note": "In the Christian triad of faith, hope and charity, the word means a love that seeks another’s good. Giving alms is one expression of it.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n52",
+      "anchor": "p51",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "eternalization",
+      "note": "Making something endure for ever or raising it beyond the limits of time.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n53",
+      "anchor": "p53",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "shalt",
+      "note": "Shall or will, addressed to one person.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n54",
+      "anchor": "p53",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "thou",
+      "note": "You, addressed to one person.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n55",
+      "anchor": "p53",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "esthetic",
+      "note": "Concerned with beauty, art or the experience of perception.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n56",
+      "anchor": "p54",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "consolation",
+      "note": "Something that makes grief or disappointment easier to bear.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n57",
+      "anchor": "p56",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "Wherein",
+      "note": "In which or in what respect.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n58",
+      "anchor": "p57",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "perpetuate",
+      "note": "Cause something to continue beyond the present.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n59",
+      "anchor": "p57",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "imperishable",
+      "note": "Incapable of being destroyed or passing away.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n60",
+      "anchor": "p61",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "indulgence",
+      "note": "Leniency towards a weakness or willingness to gratify a desire.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n61",
+      "anchor": "p61",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "indifference",
+      "note": "Lack of interest or concern.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n62",
+      "anchor": "p62",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Cain",
+      "note": "In Genesis 4 the elder brother kills Abel after God favours Abel’s offering. Unamuno repeatedly treats envy as a struggle for recognition.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n63",
+      "anchor": "p63",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "contemplation",
+      "note": "Sustained attention to a truth or object, especially as an alternative to practical action.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n64",
+      "anchor": "p63",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Plato",
+      "note": "The Athenian philosopher whose dialogues often let Socrates tell a myth at the point where an argument about the soul reaches its limits.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n65",
+      "anchor": "p65",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "avarice",
+      "note": "An excessive desire to possess or accumulate wealth.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n66",
+      "anchor": "p66",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "perpetuation",
+      "note": "Making something continue into the future, for instance through offspring, memory or personal survival.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n67",
+      "anchor": "p66",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "sloth",
+      "note": "Spiritual or moral laziness, traditionally counted among the seven deadly sins.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n68",
+      "anchor": "p67",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "vices",
+      "note": "Faults of character or conduct.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n69",
+      "anchor": "p68",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "avaricious",
+      "note": "Greedy to acquire or keep more than one needs.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n70",
+      "anchor": "p69",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "ye",
+      "note": "You, usually addressing more than one person.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n71",
+      "anchor": "p69",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "infinite",
+      "note": "Without a limit. Applied to time, space and perfection in different senses.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n72",
+      "anchor": "p72",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "precipice",
+      "note": "A dangerously steep cliff.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n73",
+      "anchor": "p72",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "thee",
+      "note": "You, as the object of a verb or preposition.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n74",
+      "anchor": "p72",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "ardent",
+      "note": "Intensely eager or devoted.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n75",
+      "anchor": "p72",
+      "placement": "inline",
+      "type": "context",
+      "quote": "[57]",
+      "note": "Original footnote 57. Trabalhos de Jesus, part i.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n76",
+      "anchor": "p72",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "naught",
+      "note": "Nothing.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n77",
+      "anchor": "p78",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "talons",
+      "note": "The curved claws of a bird of prey.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n78",
+      "anchor": "p80",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "doth",
+      "note": "Does.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n79",
+      "anchor": "p82",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "egoistical",
+      "note": "Excessively self-centred.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n80",
+      "anchor": "p82",
+      "placement": "inline",
+      "type": "context",
+      "quote": "[58]",
+      "note": "Original footnote 58. De Musset.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n81",
+      "anchor": "p84",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "avail",
+      "note": "Help or usefulness. Of no avail means ineffective.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n82",
+      "anchor": "p85",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "egotism",
+      "note": "Absorption in one’s own importance.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n83",
+      "anchor": "p85",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "egoism",
+      "note": "Making one’s own interests the centre or ultimate motive of action.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n84",
+      "anchor": "p86",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Albigensian",
+      "note": "A name associated with the Cathars of southern France, targeted by a medieval crusade and the Inquisition.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n85",
+      "anchor": "p88",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "pedantry",
+      "note": "An excessive concern with displaying technical learning or enforcing minor rules.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n86",
+      "anchor": "p92",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "conviction",
+      "note": "A firmly held belief.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n87",
+      "anchor": "p92",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "vacuity",
+      "note": "Emptiness, sometimes a lack of thought or purpose.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n88",
+      "anchor": "p93",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Eckhart",
+      "note": "Meister Eckhart, medieval Dominican preacher whose sermons explore detachment and the birth of the divine Word in the soul.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n89",
+      "anchor": "p93",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Seuse",
+      "note": "Heinrich Seuse, also called Henry Suso, a German Dominican mystic associated with Eckhart.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n90",
+      "anchor": "p93",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Tauler",
+      "note": "Johannes Tauler, fourteenth-century Dominican preacher who taught inward transformation amid ordinary responsibilities.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n91",
+      "anchor": "p93",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Ruysbroek",
+      "note": "Jan van Ruusbroec, Flemish mystic who connects contemplation with a return to active love of others.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n92",
+      "anchor": "p93",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Juan de la Cruz",
+      "note": "John of the Cross, Spanish Carmelite poet and mystic who describes a dark night of purification on the way to divine union.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n93",
+      "anchor": "p94",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Predicadores",
+      "note": "Spanish for preachers. The Order of Preachers, founded by Domingo de Guzmán, is better known as the Dominicans.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n94",
+      "anchor": "p94",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "heresy",
+      "note": "A belief rejected by a religious authority as contrary to its established doctrine.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n95",
+      "anchor": "p94",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Company of Jesus",
+      "note": "The Society of Jesus, or Jesuits, founded by Ignatius of Loyola and companions. Its members undertook teaching and missionary work alongside spiritual discipline.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n96",
+      "anchor": "p99",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "amiability",
+      "note": "Pleasantness and friendliness.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n97",
+      "anchor": "p99",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "perilous",
+      "note": "Dangerous.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n98",
+      "anchor": "p99",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Besant",
+      "note": "Annie Besant, British secularist and social reformer who later became a leading figure in the Theosophical Society.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n99",
+      "anchor": "p101",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Socrates",
+      "note": "The Athenian philosopher sentenced to death in 399 BCE. In Plato’s Phaedo his last discussion concerns the fate of the soul.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n100",
+      "anchor": "p104",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "sophistical",
+      "note": "Cleverly argued in a way that conceals a mistake.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n101",
+      "anchor": "p107",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "Physiology",
+      "note": "The study of how living bodies and their organs function.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n102",
+      "anchor": "p110",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "categorical imperative",
+      "note": "Kant’s unconditional moral demand. One formulation asks whether the rule of your action could be a law for everyone.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n103",
+      "anchor": "p112",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Krausism",
+      "note": "A movement inspired by German philosopher Karl Christian Friedrich Krause. In Spain it fostered independent education and moral reform.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n104",
+      "anchor": "p112",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "mysticism",
+      "note": "The pursuit or experience of immediate contact or union with divine reality.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n105",
+      "anchor": "p114",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "tragic sense",
+      "note": "The felt conflict between wanting to live forever as oneself and being unable to establish by reason that this will happen.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n106",
+      "anchor": "p114",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Dante",
+      "note": "Dante Alighieri stages a journey through Hell, Purgatory and Paradise in which individual souls retain recognisable histories after death.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n107",
+      "anchor": "p116",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "Countenance",
+      "note": "Facial expression or appearance.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n108",
+      "anchor": "p116",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "resurrection",
+      "note": "Rising from the dead. In the Christian creed the hope includes embodied life, raising questions about what makes a person the same after death.",
+      "confidence": "certain",
+      "spoiler": false
+    }
+  ],
+  "commentary": {}
+}

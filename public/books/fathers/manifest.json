@@ -1,0 +1,224 @@
+{
+  "book": {
+    "id": "fathers",
+    "title": "Fathers and Sons",
+    "author": "Ivan Turgenev",
+    "translator": "Constance Garnett",
+    "source": "Project Gutenberg #30723",
+    "edition_label": "Constance Garnett",
+    "pipeline": {
+      "strict_anchors": true,
+      "commentary_optional": true
+    }
+  },
+  "parts": [
+    {
+      "n": 1,
+      "roman": "",
+      "books": [
+        {
+          "roman": "",
+          "title": "Fathers and Sons",
+          "chapters": [
+            {
+              "file": "01.json",
+              "order": 1,
+              "n": 1,
+              "roman": "",
+              "title": "Chapter I"
+            },
+            {
+              "file": "02.json",
+              "order": 2,
+              "n": 2,
+              "roman": "",
+              "title": "Chapter II"
+            },
+            {
+              "file": "03.json",
+              "order": 3,
+              "n": 3,
+              "roman": "",
+              "title": "Chapter III"
+            },
+            {
+              "file": "04.json",
+              "order": 4,
+              "n": 4,
+              "roman": "",
+              "title": "Chapter IV"
+            },
+            {
+              "file": "05.json",
+              "order": 5,
+              "n": 5,
+              "roman": "",
+              "title": "Chapter V"
+            },
+            {
+              "file": "06.json",
+              "order": 6,
+              "n": 6,
+              "roman": "",
+              "title": "Chapter VI"
+            },
+            {
+              "file": "07.json",
+              "order": 7,
+              "n": 7,
+              "roman": "",
+              "title": "Chapter VII"
+            },
+            {
+              "file": "08.json",
+              "order": 8,
+              "n": 8,
+              "roman": "",
+              "title": "Chapter VIII"
+            },
+            {
+              "file": "09.json",
+              "order": 9,
+              "n": 9,
+              "roman": "",
+              "title": "Chapter IX"
+            },
+            {
+              "file": "10.json",
+              "order": 10,
+              "n": 10,
+              "roman": "",
+              "title": "Chapter X"
+            },
+            {
+              "file": "11.json",
+              "order": 11,
+              "n": 11,
+              "roman": "",
+              "title": "Chapter XI"
+            },
+            {
+              "file": "12.json",
+              "order": 12,
+              "n": 12,
+              "roman": "",
+              "title": "Chapter XII"
+            },
+            {
+              "file": "13.json",
+              "order": 13,
+              "n": 13,
+              "roman": "",
+              "title": "Chapter XIII"
+            },
+            {
+              "file": "14.json",
+              "order": 14,
+              "n": 14,
+              "roman": "",
+              "title": "Chapter XIV"
+            },
+            {
+              "file": "15.json",
+              "order": 15,
+              "n": 15,
+              "roman": "",
+              "title": "Chapter XV"
+            },
+            {
+              "file": "16.json",
+              "order": 16,
+              "n": 16,
+              "roman": "",
+              "title": "Chapter XVI"
+            },
+            {
+              "file": "17.json",
+              "order": 17,
+              "n": 17,
+              "roman": "",
+              "title": "Chapter XVII"
+            },
+            {
+              "file": "18.json",
+              "order": 18,
+              "n": 18,
+              "roman": "",
+              "title": "Chapter XVIII"
+            },
+            {
+              "file": "19.json",
+              "order": 19,
+              "n": 19,
+              "roman": "",
+              "title": "Chapter XIX"
+            },
+            {
+              "file": "20.json",
+              "order": 20,
+              "n": 20,
+              "roman": "",
+              "title": "Chapter XX"
+            },
+            {
+              "file": "21.json",
+              "order": 21,
+              "n": 21,
+              "roman": "",
+              "title": "Chapter XXI"
+            },
+            {
+              "file": "22.json",
+              "order": 22,
+              "n": 22,
+              "roman": "",
+              "title": "Chapter XXII"
+            },
+            {
+              "file": "23.json",
+              "order": 23,
+              "n": 23,
+              "roman": "",
+              "title": "Chapter XXIII"
+            },
+            {
+              "file": "24.json",
+              "order": 24,
+              "n": 24,
+              "roman": "",
+              "title": "Chapter XXIV"
+            },
+            {
+              "file": "25.json",
+              "order": 25,
+              "n": 25,
+              "roman": "",
+              "title": "Chapter XXV"
+            },
+            {
+              "file": "26.json",
+              "order": 26,
+              "n": 26,
+              "roman": "",
+              "title": "Chapter XXVI"
+            },
+            {
+              "file": "27.json",
+              "order": 27,
+              "n": 27,
+              "roman": "",
+              "title": "Chapter XXVII"
+            },
+            {
+              "file": "28.json",
+              "order": 28,
+              "n": 28,
+              "roman": "",
+              "title": "Chapter XXVIII"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

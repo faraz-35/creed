@@ -1,0 +1,946 @@
+{
+  "chapter": "10.json",
+  "annotations": [
+    {
+      "id": "n1",
+      "anchor": "p2",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "deduced",
+      "note": "Arrived at a conclusion by reasoning from accepted premises.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n2",
+      "anchor": "p3",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "tragic sense",
+      "note": "The felt conflict between wanting to live forever as oneself and being unable to establish by reason that this will happen.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n3",
+      "anchor": "p3",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "timor fecit deos",
+      "note": "“Fear made the gods.” The ancient explanation takes fear as a human source of religion.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n4",
+      "anchor": "p5",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "personality",
+      "note": "Often the quality of being a distinct, conscious self with a history of one’s own. It can carry more weight here than temperament or charm.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n5",
+      "anchor": "p6",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "polytheistic",
+      "note": "Involving belief in many gods.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n6",
+      "anchor": "p6",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "pantheism",
+      "note": "The view that God and the whole of reality are one. Unamuno asks whether a distinct self could survive that identification.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n7",
+      "anchor": "p6",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "divinization",
+      "note": "Making divine or admitting someone to a share in divine life.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n8",
+      "anchor": "p6",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "fetichism",
+      "note": "Older spelling of fetishism, attributing special power to physical objects.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n9",
+      "anchor": "p8",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "monotheism",
+      "note": "Belief in one God.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n10",
+      "anchor": "p8",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "Hence",
+      "note": "From here, or as a result.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n11",
+      "anchor": "p9",
+      "placement": "inline",
+      "type": "context",
+      "quote": "[38]",
+      "note": "Original footnote 38. Lecture I., p. 36. London, 1895, Black.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n12",
+      "anchor": "p11",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "abstraction",
+      "note": "An idea formed by considering a common feature apart from the individual things that possess it.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n13",
+      "anchor": "p11",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "incommensurable",
+      "note": "Having no common measure by which the two things can be compared.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n14",
+      "anchor": "p11",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "irrational",
+      "note": "Sometimes contrary to reason, sometimes arising from a source such as hunger or love that comes before reasoning.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n15",
+      "anchor": "p12",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "ens summum",
+      "note": "Latin for the highest being. The abstract definition raises the question of whether a person could address such a being in prayer.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n16",
+      "anchor": "p12",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "primum movens",
+      "note": "The first mover, Aristotle’s explanation of motion through an ultimate source that does not itself need to be moved.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n17",
+      "anchor": "p12",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "viæ negationis",
+      "note": "The ways of negation, eminence and causality. One denies limits of God, ascribes perfections in a higher degree and reasons back from effects to their cause.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n18",
+      "anchor": "p13",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Erigena",
+      "note": "John Scottus Eriugena, medieval Irish philosopher. Calling God nothing here can mean beyond all finite things and categories.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n19",
+      "anchor": "p13",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Deus propter excellentiam",
+      "note": "“God, on account of his excellence, is rightly called nothing.” The denial places God beyond the class of things we ordinarily describe.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n20",
+      "anchor": "p13",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Areopagite",
+      "note": "The author known as Pseudo-Dionysius wrote under the name of Paul’s Athenian convert. His mystical theology approaches God by denying inadequate descriptions.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n21",
+      "anchor": "p13",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "anthropomorphic",
+      "note": "Attributing human features, motives or feelings to something outside humanity, especially to God.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n22",
+      "anchor": "p13",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "temporal",
+      "note": "Belonging to time or to worldly life, in contrast with what is eternal.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n23",
+      "anchor": "p13",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "deism",
+      "note": "Belief in a creator known through reason and nature, usually with little role for miracles or special revelation.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n24",
+      "anchor": "p15",
+      "placement": "inline",
+      "type": "context",
+      "quote": "[39]",
+      "note": "Original footnote 39. No quiero acordarme, a phrase that is always associated in Spanish literature with the opening sentence of Don Quijote: En an lugar de la Mancha de cuyo nombre no quiero acordarme.—J.E.C.F.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n25",
+      "anchor": "p15",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "superfluous",
+      "note": "More than is needed.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n26",
+      "anchor": "p15",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "finality",
+      "note": "In philosophical usage here, a purpose towards which things are directed. Spanish finalidad means aim or end.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n27",
+      "anchor": "p18",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "analogy",
+      "note": "A comparison that uses a known relation in one case to illuminate another. The question is how far the similarity extends.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n28",
+      "anchor": "p18",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "recourse",
+      "note": "Help or a way out to which someone turns when in difficulty.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n29",
+      "anchor": "p19",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "Philology",
+      "note": "Historical study of language through written texts, including the development and relationships of words.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n30",
+      "anchor": "p20",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "contradiction",
+      "note": "Two claims that cannot both be true in the same sense at the same time.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n31",
+      "anchor": "p20",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "capricious",
+      "note": "Given to abrupt changes of feeling or intention.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n32",
+      "anchor": "p20",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "avail",
+      "note": "Help or usefulness. Of no avail means ineffective.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n33",
+      "anchor": "p21",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "scholastic",
+      "note": "The medieval school tradition of examining questions through definitions, objections, authorities and reasoned replies.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n34",
+      "anchor": "p21",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "contingent",
+      "note": "Something that could have been otherwise, or that depends on something else for its existence.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n35",
+      "anchor": "p21",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "arbitrary",
+      "note": "Determined by individual will or whim without a consistent rule.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n36",
+      "anchor": "p22",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "rationalism",
+      "note": "An approach that gives reason authority to decide which claims can be accepted. Unamuno often asks what remains when this test is applied to religious hope.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n37",
+      "anchor": "p22",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "beatific vision",
+      "note": "The direct vision of God traditionally understood as the highest happiness of heaven.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n38",
+      "anchor": "p22",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "felicity",
+      "note": "Happiness or blessedness.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n39",
+      "anchor": "p22",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "quietist",
+      "note": "A mystical tendency towards complete inward surrender and stillness of the will.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n40",
+      "anchor": "p23",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "vox populi",
+      "note": "“The voice of the people is the voice of God.” A formula for finding divine authority in common assent.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n41",
+      "anchor": "p24",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "ardent",
+      "note": "Intensely eager or devoted.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n42",
+      "anchor": "p24",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "aut omnibus",
+      "note": "“Either everyone must be believed or no one.” The argument concerns how much weight to place on common human testimony.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n43",
+      "anchor": "p24",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Cicero",
+      "note": "Roman writer who presented rival philosophical positions through dialogues, including debates about the gods and the soul’s survival.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n44",
+      "anchor": "p25",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "dogma",
+      "note": "A teaching formally held to be authoritative by a religious community.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n45",
+      "anchor": "p25",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "doxa",
+      "note": "Greek for opinion or belief, often distinguished in philosophy from established knowledge.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n46",
+      "anchor": "p25",
+      "placement": "inline",
+      "type": "context",
+      "quote": "[40]",
+      "note": "Original footnote 40. W. Hermann, Christlich systematische Dogmatik, in the volume entitled Systematische christliche Religion. Die Kultur der Gegenwart series, published by P. Hinneberg.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n47",
+      "anchor": "p26",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "pious",
+      "note": "Devout or showing religious reverence.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n48",
+      "anchor": "p27",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "abstract",
+      "note": "Considered apart from the particular people or things in which a quality occurs.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n49",
+      "anchor": "p27",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "impassible",
+      "note": "Incapable of suffering or being affected by another. A traditional attribute of God.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n50",
+      "anchor": "p27",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "concrete",
+      "note": "An actual individual or situation with particular features, as distinct from a general category obtained by ignoring those features.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n51",
+      "anchor": "p27",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "revelation",
+      "note": "Knowledge understood as disclosed by God, through events, prophets or sacred texts.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n52",
+      "anchor": "p28",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "continuity",
+      "note": "The connection through memory and experience that lets someone recognise the child of years ago as the same person speaking now.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n53",
+      "anchor": "p29",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Ritschl",
+      "note": "Albrecht Ritschl, German Protestant theologian who emphasised the religious value of Christ’s work and the ethical life of the Christian community.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n54",
+      "anchor": "p29",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "wrath",
+      "note": "Fierce anger, especially anger that brings punishment.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n55",
+      "anchor": "p30",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "metaphysical",
+      "note": "Concerned with the basic nature of existence and reality.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n56",
+      "anchor": "p30",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "atheist",
+      "note": "Denial of, or lack of belief in, the existence of God.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n57",
+      "anchor": "p32",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "theodicy",
+      "note": "An attempt to reconcile suffering and evil with the goodness and power of God.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n58",
+      "anchor": "p35",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "scepticism",
+      "note": "Withholding assent because the evidence or argument seems insufficient. It can leave both affirmation and denial in doubt.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n59",
+      "anchor": "p36",
+      "placement": "inline",
+      "type": "context",
+      "quote": "[41]",
+      "note": "Original footnote 41. Dieu a fait l'homme à son image, mais l'homme le lui a bien rendu, Voltaire.—J.E.C.F.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n60",
+      "anchor": "p36",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "collectivity",
+      "note": "A group considered as one body.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n61",
+      "anchor": "p37",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "zeal",
+      "note": "Intense devotion to a cause.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n62",
+      "anchor": "p39",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "individuality",
+      "note": "What marks one being off from others. Unamuno sometimes contrasts the boundary of an individual with the relations that enrich a personality.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n63",
+      "anchor": "p39",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "Trinity",
+      "note": "The Christian doctrine of one God in three persons, Father, Son and Holy Spirit.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n64",
+      "anchor": "p40",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Virgin",
+      "note": "Mary, mother of Jesus. Unamuno considers how a believer’s desire for maternal sympathy finds a place within Christian devotion.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n65",
+      "anchor": "p41",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Mariolatry",
+      "note": "A controversial term for devotion to Mary regarded by critics as worship. Catholic teaching distinguishes veneration from worship of God.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n66",
+      "anchor": "p41",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "deification",
+      "note": "Becoming divine or participating in divine life.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n67",
+      "anchor": "p41",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "piety",
+      "note": "Devotion to God or dutiful loyalty to family.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n68",
+      "anchor": "p42",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Quaternity",
+      "note": "A group of four. Unamuno is testing the emotional place of Mary alongside the three persons of the Christian Trinity.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n69",
+      "anchor": "p42",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "fervent",
+      "note": "Intensely felt.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n70",
+      "anchor": "p42",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Annunciation",
+      "note": "In Luke 1 the angel Gabriel tells Mary she will bear Jesus. Her response is the traditional model of consent to a divine call.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n71",
+      "anchor": "p46",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "polytheism",
+      "note": "Belief in many gods.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n72",
+      "anchor": "p46",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "substantive",
+      "note": "In grammar, a noun or an expression functioning as a noun. Unamuno exploits its connection with the philosophical idea of substance.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n73",
+      "anchor": "p46",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "substantivized",
+      "note": "Turned into a noun, as when the adjective human becomes the human.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n74",
+      "anchor": "p47",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Homer",
+      "note": "The poet traditionally credited with the Iliad and Odyssey. The shades in the Odyssey preserve a diminished existence in the underworld.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n75",
+      "anchor": "p47",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Ju-piter",
+      "note": "The Roman divine name preserves an ancient connection between the sky god and the word father. Compare Greek Zeus patēr.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n76",
+      "anchor": "p48",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "endeavoured",
+      "note": "Tried or made an effort.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n77",
+      "anchor": "p50",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "vitalism",
+      "note": "Here often the insistence that living needs have claims of their own against abstract reason. In biology vitalism posited a special principle of life.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n78",
+      "anchor": "p51",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "ens realissimum",
+      "note": "The most real being, conceived as possessing all positive reality. A term in the philosophical proof of God examined by Kant.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n79",
+      "anchor": "p51",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "constancy",
+      "note": "Faithfulness, especially in love.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n80",
+      "anchor": "p51",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "teleological",
+      "note": "An explanation in terms of ends or purposes. It asks what something is for.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n81",
+      "anchor": "p55",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "nihilist",
+      "note": "In nineteenth-century Russia, a challenge to inherited authority and convention, often accompanied by enthusiasm for science.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n82",
+      "anchor": "p55",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "Vanity",
+      "note": "Excessive concern with how others admire or value one.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n83",
+      "anchor": "p56",
+      "placement": "inline",
+      "type": "context",
+      "quote": "[42]",
+      "note": "Original footnote 42. Vivir un mundo.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n84",
+      "anchor": "p57",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Pater Noster",
+      "note": "“Our Father,” the opening words of the Lord’s Prayer. The address already assumes a personal relation.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n85",
+      "anchor": "p57",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "beseech",
+      "note": "Ask with great urgency.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n86",
+      "anchor": "p59",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "thy",
+      "note": "Your, addressed to one person.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n87",
+      "anchor": "p59",
+      "placement": "inline",
+      "type": "context",
+      "quote": "[43]",
+      "note": "Original footnote 43. Sermons, by the Rev. Frederick W. Robertson. First series, sermon iii., \"Jacob's Wrestling.\" Kegan Paul, Trench, Trübuer and Co., London, 1898.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n88",
+      "anchor": "p60",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Christmas Eve and Easter Day",
+      "note": "Two linked poems by Robert Browning exploring experiences of belief, worship, doubt and judgment.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n89",
+      "anchor": "p67",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "signification",
+      "note": "Meaning or significance.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n90",
+      "anchor": "p68",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "resignation",
+      "note": "Acceptance of something painful or unavoidable.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n91",
+      "anchor": "p68",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "bequeathing",
+      "note": "Leaving property or something of value to others at death.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n92",
+      "anchor": "p70",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "transitory",
+      "note": "Lasting for only a short time.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n93",
+      "anchor": "p72",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "deprived",
+      "note": "Kept from having something important.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n94",
+      "anchor": "p76",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "begets",
+      "note": "Gives rise to.",
+      "confidence": "certain",
+      "spoiler": false
+    }
+  ],
+  "commentary": {}
+}

@@ -1,0 +1,316 @@
+{
+  "chapter": "13.json",
+  "annotations": [
+    {
+      "id": "n1",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "askew",
+      "note": "Crooked, tilted to one side.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n2",
+      "anchor": "p4",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "coachman",
+      "note": "A person employed to drive a horse-drawn carriage.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n3",
+      "anchor": "p5",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Entrez",
+      "note": "French for “Come in.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n4",
+      "anchor": "p6",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "drawing-room",
+      "note": "The room in which a household receives guests.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n5",
+      "anchor": "p6",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "uncut",
+      "note": "Publishers sold books and journals in folded sheets. Pages still joined along the edges show that nobody has read those parts.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n6",
+      "anchor": "p6",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "dishevelled",
+      "note": "Untidy, especially of hair.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n7",
+      "anchor": "p9",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "repulsive",
+      "note": "Arousing disgust or a wish to pull away.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n8",
+      "anchor": "p16",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "retorted",
+      "note": "Answered sharply, usually by turning a criticism back on the speaker.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n9",
+      "anchor": "p19",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Moscow Gazette",
+      "note": "Moskovskie Vedomosti, a Moscow newspaper. The reference to women’s work places the conversation in contemporary debates over education and employment.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n10",
+      "anchor": "p24",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "George Sand",
+      "note": "The pen name of French novelist Aurore Dupin. Her books and her independent public life made her a touchstone in debates over women’s freedom.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n11",
+      "anchor": "p24",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Emerson",
+      "note": "Ralph Waldo Emerson, American essayist associated with individual judgment and self-reliance.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n12",
+      "anchor": "p24",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "physiology",
+      "note": "The study of how living bodies and their organs function.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n13",
+      "anchor": "p26",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "bailiff",
+      "note": "An agent managing a landowner’s estate and overseeing work and payments.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n14",
+      "anchor": "p26",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Cooper’s Pathfinder",
+      "note": "The frontier scout Natty Bumppo in James Fenimore Cooper’s The Pathfinder. Kukshin finds an American wilderness hero on her own estate.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n15",
+      "anchor": "p29",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "queried",
+      "note": "Asked a question or expressed doubt.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n16",
+      "anchor": "p30",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Heidelberg",
+      "note": "The German university town attracted Russian students to its scientific laboratories. Kukshin can give the name of a laboratory she wants to study in.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n17",
+      "anchor": "p32",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Bunsen",
+      "note": "Robert Bunsen, the chemist whose laboratory at Heidelberg attracted students from abroad. The burner bearing his name was developed for laboratory work.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n18",
+      "anchor": "p38",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "escort",
+      "note": "An armed guard accompanying travellers.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n19",
+      "anchor": "p43",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Mon amie",
+      "note": "French for “my friend,” addressed to a woman.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n20",
+      "anchor": "p44",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "especial",
+      "note": "Particular or exceptional.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n21",
+      "anchor": "p48",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Proudhon",
+      "note": "Pierre-Joseph Proudhon, French critic of property and state authority. His radical politics coexisted with sharply restrictive views of women’s roles.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n22",
+      "anchor": "p49",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "haughtily",
+      "note": "In a proudly superior manner.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n23",
+      "anchor": "p51",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Macaulay",
+      "note": "Thomas Babington Macaulay, British historian and essayist associated with a liberal account of constitutional progress.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n24",
+      "anchor": "p61",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Michelet",
+      "note": "Jules Michelet, French historian and author of L’Amour, a widely read account of relations between the sexes.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n25",
+      "anchor": "p61",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "De l’amour",
+      "note": "French for “On love.” The speaker has just named Michelet, whose book was titled L’Amour.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n26",
+      "anchor": "p63",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Et toc",
+      "note": "A rhythmic French refrain imitating taps and ringing sounds, roughly “tap, tap, ting-a-ling.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n27",
+      "anchor": "p65",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "prejudice",
+      "note": "A judgment formed in advance of adequate evidence.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n28",
+      "anchor": "p65",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "discordant",
+      "note": "Harsh or clashing in sound.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n29",
+      "anchor": "p66",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "thy",
+      "note": "Your, addressed to one person.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n30",
+      "anchor": "p68",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "obsequiously",
+      "note": "With excessive eagerness to please or obey.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n31",
+      "anchor": "p69",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "ginshop",
+      "note": "A shop or tavern selling strong liquor.",
+      "confidence": "certain",
+      "spoiler": false
+    }
+  ],
+  "commentary": {}
+}

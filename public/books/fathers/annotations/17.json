@@ -1,0 +1,286 @@
+{
+  "chapter": "17.json",
+  "annotations": [
+    {
+      "id": "n1",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "fortnight",
+      "note": "Two weeks.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n2",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "bailiff",
+      "note": "An agent managing a landowner’s estate and overseeing work and payments.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n3",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "livery",
+      "note": "A servant’s distinctive uniform, often bearing the colours or insignia of a household.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n4",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "decorous",
+      "note": "Proper according to social convention.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n5",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "ennui",
+      "note": "French for boredom, especially a weary loss of interest in everything around one.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n6",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "melancholy",
+      "note": "A deep or lingering sadness.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n7",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "magnanimous",
+      "note": "Generous towards an opponent when one has power over them.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n8",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "consolation",
+      "note": "Something that makes grief or disappointment easier to bear.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n9",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "condescendingly",
+      "note": "In the manner of someone who believes they are speaking to an inferior.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n10",
+      "anchor": "p3",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "scornful",
+      "note": "Showing contempt.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n11",
+      "anchor": "p3",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Toggenburg",
+      "note": "The knight in Schiller’s ballad Ritter Toggenburg spends years watching for the woman he loves at a convent window.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n12",
+      "anchor": "p3",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "minnesingers",
+      "note": "Medieval German poets who sang of courtly love, often devoted service to an inaccessible lady.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n13",
+      "anchor": "p3",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "troubadours",
+      "note": "Poet-musicians of southern France who developed an elaborate language of courtly love.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n14",
+      "anchor": "p3",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "indignation",
+      "note": "Anger at an insult or apparent injustice.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n15",
+      "anchor": "p3",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "obstinately",
+      "note": "Stubbornly.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n16",
+      "anchor": "p5",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "surly",
+      "note": "Bad-tempered and unfriendly.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n17",
+      "anchor": "p5",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "astuteness",
+      "note": "Skill in quickly understanding a situation and using it to advantage.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n18",
+      "anchor": "p19",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "clambered",
+      "note": "Climbing awkwardly, using hands as well as feet.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n19",
+      "anchor": "p19",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "droshky",
+      "note": "A low, light Russian carriage, often open.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n20",
+      "anchor": "p24",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Pelouse",
+      "note": "The translation’s spelling of Pelouze, a French chemist and co-author of the textbook. French was a practical language for advanced scientific reading here.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n21",
+      "anchor": "p24",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Notions générales de Chimie",
+      "note": "“General Principles of Chemistry,” a French scientific manual by Théophile-Jules Pelouze and Edmond Frémy.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n22",
+      "anchor": "p53",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "aristocrat",
+      "note": "A member of the hereditary upper class.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n23",
+      "anchor": "p58",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "interposed",
+      "note": "Broke into the conversation with a comment or objection.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n24",
+      "anchor": "p75",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "contradiction",
+      "note": "Two claims that cannot both be true in the same sense at the same time.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n25",
+      "anchor": "p77",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "inevitable",
+      "note": "Certain to happen, impossible to avoid.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n26",
+      "anchor": "p78",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "queried",
+      "note": "Asked a question or expressed doubt.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n27",
+      "anchor": "p90",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "thine",
+      "note": "Yours, or your before a vowel.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n28",
+      "anchor": "p107",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "dishevelled",
+      "note": "Untidy, especially of hair.",
+      "confidence": "certain",
+      "spoiler": false
+    }
+  ],
+  "commentary": {}
+}

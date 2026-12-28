@@ -1,0 +1,12 @@
+{
+  "id": "tragic",
+  "title": "The Tragic Sense of Life",
+  "author": "Miguel de Unamuno",
+  "translator": "J. E. Crawford Flitch",
+  "source": "Project Gutenberg #14636",
+  "edition_label": "J. E. Crawford Flitch",
+  "pipeline": {
+    "strict_anchors": true,
+    "commentary_optional": true
+  }
+}

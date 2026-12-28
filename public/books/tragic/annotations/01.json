@@ -1,0 +1,976 @@
+{
+  "chapter": "01.json",
+  "annotations": [
+    {
+      "id": "n1",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Eisteddfod",
+      "note": "A Welsh festival of poetry and music. The crowning of a bard makes public honour for a poet the essay’s opening image.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n2",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "equilibrium",
+      "note": "Balance. The little crown is precariously poised on the poet’s head.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n3",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "epigrams",
+      "note": "Short witty sayings with a pointed ending.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n4",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "divine",
+      "note": "Here a clergyman or theologian. The older poet has exchanged journalism for the pulpit.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n5",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "thereof",
+      "note": "Of it or of them.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n6",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Unamuno",
+      "note": "Miguel de Unamuno, Spanish philosopher, novelist and poet. His essays repeatedly return to the question of what death means for the particular person asking about it.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n7",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Basque",
+      "note": "The Basque country straddles the western Pyrenees. Unamuno was born in Bilbao in 1864 and wrote chiefly in Spanish.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n8",
+      "anchor": "p2",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "frivolity",
+      "note": "Lack of seriousness about something that may deserve it.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n9",
+      "anchor": "p2",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "vanity",
+      "note": "Excessive concern with how others admire or value one.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n10",
+      "anchor": "p3",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "superfluous",
+      "note": "More than is needed.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n11",
+      "anchor": "p3",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Salamanca",
+      "note": "A university city in western Spain. Unamuno taught Greek there and served as rector of its university.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n12",
+      "anchor": "p4",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "the will",
+      "note": "When used as a philosophical noun, the power or impulse to desire, choose and act.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n13",
+      "anchor": "p4",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Rural Rides",
+      "note": "William Cobbett’s account of travelling through the English countryside and observing the lives and politics of its inhabitants.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n14",
+      "anchor": "p4",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Castile",
+      "note": "The central Spanish region whose language, Castilian, became the principal language of Spain. The essay distinguishes cultural allegiance from birthplace.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n15",
+      "anchor": "p4",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "personality",
+      "note": "Often the quality of being a distinct, conscious self with a history of one’s own. It can carry more weight here than temperament or charm.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n16",
+      "anchor": "p4",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Goya",
+      "note": "Francisco de Goya, Spanish painter and printmaker whose work ranges from royal portraits to disturbing visions of violence.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n17",
+      "anchor": "p5",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "substance",
+      "note": "Here, solidity or weight of character. Madariaga pairs it with strength and concentration.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n18",
+      "anchor": "p5",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "innate",
+      "note": "Present from birth.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n19",
+      "anchor": "p5",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "mountaineers",
+      "note": "People who live in the mountains.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n20",
+      "anchor": "p5",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Fray Luis",
+      "note": "Luis de León, sixteenth-century Spanish poet, Augustinian friar and scholar associated with Salamanca.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n21",
+      "anchor": "p5",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Teresa",
+      "note": "Teresa of Ávila, Spanish Carmelite mystic whose Interior Castle describes prayer as a journey through the rooms of a soul.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n22",
+      "anchor": "p6",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "nay",
+      "note": "No, or a way of introducing a stronger statement.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n23",
+      "anchor": "p6",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Loyola",
+      "note": "Ignatius of Loyola, the Basque founder of the Society of Jesus and author of the Spiritual Exercises.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n24",
+      "anchor": "p6",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "tragic sense",
+      "note": "The felt conflict between wanting to live forever as oneself and being unable to establish by reason that this will happen.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n25",
+      "anchor": "p6",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "subterfuge",
+      "note": "An indirect device for evading a difficulty or concealing a motive.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n26",
+      "anchor": "p6",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "immortality",
+      "note": "Here the continued life of this particular conscious person. A surviving reputation or the endurance of the species leaves open the question “Will I still be there?”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n27",
+      "anchor": "p7",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "cant",
+      "note": "Stock phrases used to sound virtuous or to signal membership of a group.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n28",
+      "anchor": "p7",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "abstract",
+      "note": "Considered apart from the particular people or things in which a quality occurs.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n29",
+      "anchor": "p7",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "transcendental",
+      "note": "In Kant, concerned with what makes experience or knowledge possible in the first place.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n30",
+      "anchor": "p7",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "eternity",
+      "note": "Can mean endless duration or a mode of being outside time altogether. The difference matters to someone who wants to keep living through experiences.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n31",
+      "anchor": "p7",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "Hence",
+      "note": "From here, or as a result.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n32",
+      "anchor": "p7",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "inevitable",
+      "note": "Certain to happen, impossible to avoid.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n33",
+      "anchor": "p8",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "concrete",
+      "note": "An actual individual or situation with particular features, as distinct from a general category obtained by ignoring those features.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n34",
+      "anchor": "p8",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "gozarse",
+      "note": "A Spanish reflexive verb meaning to take delight or luxuriate in something.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n35",
+      "anchor": "p8",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "la carne del alma",
+      "note": "Spanish for “the flesh of the soul.” The image gives a bodily substance to inward life.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n36",
+      "anchor": "p9",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "egotistical",
+      "note": "Excessively concerned with one’s own importance.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n37",
+      "anchor": "p10",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "raison d’être",
+      "note": "French for a reason for being, the purpose that justifies something’s existence.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n38",
+      "anchor": "p10",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "doctrines",
+      "note": "A teaching or organised set of beliefs.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n39",
+      "anchor": "p10",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "vital",
+      "note": "In this argument often means belonging to life and its needs. A vital reason can be a motive for living even when it supplies no logical proof.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n40",
+      "anchor": "p10",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "mystic",
+      "note": "The pursuit or experience of immediate contact or union with divine reality.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n41",
+      "anchor": "p10",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Tertullian",
+      "note": "Early Christian author from Carthage who insisted on the reality of Christ’s flesh and used paradox to defend the resurrection.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n42",
+      "anchor": "p10",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Credo quia absurdum",
+      "note": "“I believe because it is absurd.” A traditional paraphrase of Tertullian’s paradox about Christ’s death and resurrection.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n43",
+      "anchor": "p10",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "scepticism",
+      "note": "Withholding assent because the evidence or argument seems insufficient. It can leave both affirmation and denial in doubt.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n44",
+      "anchor": "p10",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "anti-rational",
+      "note": "Actively opposed to the conclusions or demands of reason.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n45",
+      "anchor": "p10",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "incommunicable",
+      "note": "Unable to be conveyed to or shared with another person.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n46",
+      "anchor": "p10",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "abyss",
+      "note": "A depth with no visible bottom.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n47",
+      "anchor": "p10",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "contradiction",
+      "note": "Two claims that cannot both be true in the same sense at the same time.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n48",
+      "anchor": "p11",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "pessimism",
+      "note": "The expectation of a bad outcome, or the philosophical judgment that suffering outweighs the good in existence.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n49",
+      "anchor": "p11",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Don Quixote",
+      "note": "Cervantes’s reader of chivalric romances decides to live as a knight. Unamuno treats the decision to act in spite of ridicule as a philosophical position.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n50",
+      "anchor": "p11",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "idealism",
+      "note": "In metaphysics, a view that gives mind or ideas a fundamental role in reality or our knowledge of it.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n51",
+      "anchor": "p12",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Carlyle",
+      "note": "Thomas Carlyle, Scottish writer who presented history through forceful personalities in On Heroes and Hero-Worship.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n52",
+      "anchor": "p12",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "peasant",
+      "note": "A member of the rural farming population. In imperial Russia the word also described a legal social estate with particular obligations.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n53",
+      "anchor": "p13",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Wordsworth",
+      "note": "William Wordsworth, English Romantic poet for whom ordinary encounters and remembered landscapes could carry spiritual weight.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n54",
+      "anchor": "p13",
+      "placement": "inline",
+      "type": "context",
+      "quote": "[1]",
+      "note": "Original footnote 1. In what follows, I confess to refer not so much to the generally admitted opinion on Wordsworth as to my own views on him and his poetry, which I tried to explain in my essay: \"The Case of Wordsworth\" (Shelley and Calderón, and other Essays, Constable and Co., 1920).",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n55",
+      "anchor": "p13",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "utilitarianism",
+      "note": "An ethical theory that assesses conduct by its consequences for welfare or happiness.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n56",
+      "anchor": "p16",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "synthesis",
+      "note": "A bringing together of different or opposed elements into a whole.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n57",
+      "anchor": "p18",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "El Cristo de Velázquez",
+      "note": "Unamuno’s long poem on Velázquez’s painting of the crucified Christ in Madrid’s Prado. The Spanish and English verses below are a sample.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n58",
+      "anchor": "p18",
+      "placement": "inline",
+      "type": "context",
+      "quote": "[2]",
+      "note": "Original footnote 2. Vida de Don Quijote y Sancho, explicada y comentada, por M. de Unamuno: Madrid, Fernando Fé, 1905.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n59",
+      "anchor": "p19",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "NUBE NEGRA",
+      "note": "“Black Cloud.” The English rendering follows the Spanish poem. The cloud becomes Christ’s dark hair and then the shadow of an angel’s wing.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n60",
+      "anchor": "p20",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Luzbel",
+      "note": "A Spanish name for Lucifer, the fallen angel. Its association with light makes the image of his dark wings especially pointed.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n61",
+      "anchor": "p22",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "languid",
+      "note": "Lacking energy, weak or listless.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n62",
+      "anchor": "p22",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "nothingness",
+      "note": "The absence of being. Imagining oneself observing darkness still leaves an observer in the picture.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n63",
+      "anchor": "p22",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "Thy",
+      "note": "Your, addressed to one person.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n64",
+      "anchor": "p22",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "Thee",
+      "note": "You, as the object of a verb or preposition.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n65",
+      "anchor": "p23",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Paradise Lost",
+      "note": "Milton’s epic of rebellion, creation and humanity’s fall, invoked as a model for a poem that can sustain a theological argument.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n66",
+      "anchor": "p23",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "The Excursion",
+      "note": "Wordsworth’s long philosophical poem in which a group of speakers debate loss, faith and consolation as they walk.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n67",
+      "anchor": "p23",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "grandiloquence",
+      "note": "An inflated, overly imposing manner of speaking.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n68",
+      "anchor": "p24",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "scanty",
+      "note": "Barely sufficient, meagre.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n69",
+      "anchor": "p24",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "prosaic",
+      "note": "Ordinary and unromantic.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n70",
+      "anchor": "p24",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Ozymandias",
+      "note": "Shelley’s sonnet about a ruined statue in the desert. A ruler’s boast survives as a fragment amid the disappearance of his empire.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n71",
+      "anchor": "p24",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Nihil Novum sub Sole",
+      "note": "Latin for “nothing new under the sun,” from Ecclesiastes 1:9.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n72",
+      "anchor": "p25",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Baudelaire",
+      "note": "Charles Baudelaire, French poet of The Flowers of Evil, in which modern urban experience meets religious imagery and spiritual longing.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n73",
+      "anchor": "p25",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Verlaine",
+      "note": "Paul Verlaine, French lyric poet celebrated for musical suggestion and shifts of mood.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n74",
+      "anchor": "p25",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "fastidious",
+      "note": "Difficult to please because of very particular tastes.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n75",
+      "anchor": "p25",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "esthetic",
+      "note": "Concerned with beauty, art or the experience of perception.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n76",
+      "anchor": "p26",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "infinite",
+      "note": "Without a limit. Applied to time, space and perfection in different senses.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n77",
+      "anchor": "p27",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Niebla",
+      "note": "Mist, Unamuno’s novel in which a fictional character disputes his author’s right to end his life.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n78",
+      "anchor": "p28",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Galdós",
+      "note": "Benito Pérez Galdós, novelist of Spanish society and the historical upheavals of nineteenth-century Spain.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n79",
+      "anchor": "p28",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Abel Sánchez",
+      "note": "Unamuno retells the biblical rivalry of Cain and Abel as a modern story of envy between two friends.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n80",
+      "anchor": "p28",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "personification",
+      "note": "Imagining an impersonal force or thing as a person capable of feeling or intention.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n81",
+      "anchor": "p28",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Dos Madres",
+      "note": "Two Mothers. An intense desire for motherhood drives the struggle over a family in this novella.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n82",
+      "anchor": "p28",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "El Marqués de Lumbría",
+      "note": "The Marquis of Lumbría, a novella about inheritance, family honour and the desire for a child.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n83",
+      "anchor": "p28",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Nada Menos que Todo un Hombre",
+      "note": "An emphatic Spanish title meaning “Nothing Less Than a Whole Man.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n84",
+      "anchor": "p28",
+      "placement": "inline",
+      "type": "context",
+      "quote": "[3]",
+      "note": "Original footnote 3. These three novels appeared together as Tres Novelas y un Prólogo Calpe, Madrid, 1921.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n85",
+      "anchor": "p28",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Cain",
+      "note": "In Genesis 4 the elder brother kills Abel after God favours Abel’s offering. Unamuno repeatedly treats envy as a struggle for recognition.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n86",
+      "anchor": "p28",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "corruptible",
+      "note": "Subject to physical decay or destruction.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n87",
+      "anchor": "p28",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "organism",
+      "note": "A living whole whose parts depend on one another.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n88",
+      "anchor": "p33",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Baroja",
+      "note": "Pío Baroja, a Spanish novelist of Basque origin. Madariaga compares Unamuno’s intense concentration on a few problems with Baroja’s range of outward observation.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n89",
+      "anchor": "p33",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Azorín",
+      "note": "The pen name of José Martínez Ruiz, a contemporary of Unamuno known for meditations on landscape, memory and time.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n90",
+      "anchor": "p33",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Ortega",
+      "note": "José Ortega y Gasset, Spanish philosopher who looked to European intellectual life for resources to renew Spain.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n91",
+      "anchor": "p33",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Valle Inclán",
+      "note": "Ramón del Valle-Inclán, Spanish novelist and dramatist whose highly stylised language offers a foil to Unamuno’s manner.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n92",
+      "anchor": "p33",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Blasco",
+      "note": "Vicente Blasco Ibáñez, Valencian novelist and author of The Four Horsemen of the Apocalypse.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n93",
+      "anchor": "p33",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Dulcinea",
+      "note": "Don Quixote’s ideal lady. He gives the name to a village woman and dedicates his exploits to the person he imagines her to be.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n94",
+      "anchor": "p33",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Dostoievsky",
+      "note": "Fyodor Dostoevsky, Russian novelist who makes faith, guilt and immortality matters of personal crisis in works such as The Brothers Karamazov.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n95",
+      "anchor": "p33",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Tolstoy",
+      "note": "Leo Tolstoy. His autobiographical A Confession describes a crisis in which the prospect of death seems to empty achievement of meaning.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n96",
+      "anchor": "p33",
+      "placement": "inline",
+      "type": "context",
+      "quote": "[4]",
+      "note": "Original footnote 4. \"Me va interesando ese Dean Inge,\" he wrote to me last year.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n97",
+      "anchor": "p34",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "MADARIAGA",
+      "note": "Salvador de Madariaga, the Spanish writer and diplomat who wrote this introductory essay. The next preface is Unamuno’s own.",
+      "confidence": "certain",
+      "spoiler": false
+    }
+  ],
+  "commentary": {}
+}

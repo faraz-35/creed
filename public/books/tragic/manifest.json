@@ -1,0 +1,126 @@
+{
+  "book": {
+    "id": "tragic",
+    "title": "The Tragic Sense of Life",
+    "author": "Miguel de Unamuno",
+    "translator": "J. E. Crawford Flitch",
+    "source": "Project Gutenberg #14636",
+    "edition_label": "J. E. Crawford Flitch",
+    "pipeline": {
+      "strict_anchors": true,
+      "commentary_optional": true
+    }
+  },
+  "parts": [
+    {
+      "n": 1,
+      "roman": "",
+      "books": [
+        {
+          "roman": "",
+          "title": "The Tragic Sense of Life",
+          "chapters": [
+            {
+              "file": "01.json",
+              "order": 1,
+              "n": 1,
+              "roman": "",
+              "title": "Introductory Essay"
+            },
+            {
+              "file": "02.json",
+              "order": 2,
+              "n": 2,
+              "roman": "",
+              "title": "Author’s Preface"
+            },
+            {
+              "file": "03.json",
+              "order": 3,
+              "n": 3,
+              "roman": "",
+              "title": "I · The Man of Flesh and Bone"
+            },
+            {
+              "file": "04.json",
+              "order": 4,
+              "n": 4,
+              "roman": "",
+              "title": "II · The Starting-Point"
+            },
+            {
+              "file": "05.json",
+              "order": 5,
+              "n": 5,
+              "roman": "",
+              "title": "III · The Hunger of Immortality"
+            },
+            {
+              "file": "06.json",
+              "order": 6,
+              "n": 6,
+              "roman": "",
+              "title": "IV · The Essence of Catholicism"
+            },
+            {
+              "file": "07.json",
+              "order": 7,
+              "n": 7,
+              "roman": "",
+              "title": "V · The Rationalist Dissolution"
+            },
+            {
+              "file": "08.json",
+              "order": 8,
+              "n": 8,
+              "roman": "",
+              "title": "VI · In the Depths of the Abyss"
+            },
+            {
+              "file": "09.json",
+              "order": 9,
+              "n": 9,
+              "roman": "",
+              "title": "VII · Love, Suffering, Pity, and Personality"
+            },
+            {
+              "file": "10.json",
+              "order": 10,
+              "n": 10,
+              "roman": "",
+              "title": "VIII · From God to God"
+            },
+            {
+              "file": "11.json",
+              "order": 11,
+              "n": 11,
+              "roman": "",
+              "title": "IX · Faith, Hope, and Charity"
+            },
+            {
+              "file": "12.json",
+              "order": 12,
+              "n": 12,
+              "roman": "",
+              "title": "X · Religion, the Mythology of the Beyond and the Apocatastasis"
+            },
+            {
+              "file": "13.json",
+              "order": 13,
+              "n": 13,
+              "roman": "",
+              "title": "XI · The Practical Problem"
+            },
+            {
+              "file": "14.json",
+              "order": 14,
+              "n": 14,
+              "roman": "",
+              "title": "Conclusion · Don Quixote in the Contemporary European Tragi-Comedy"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,706 @@
+{
+  "chapter": "11.json",
+  "annotations": [
+    {
+      "id": "n1",
+      "anchor": "p2",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "conviction",
+      "note": "A firmly held belief.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n2",
+      "anchor": "p4",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "Doctrine",
+      "note": "A teaching or organised set of beliefs.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n3",
+      "anchor": "p6",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Paul",
+      "note": "The apostle whose letters connect Christ’s resurrection to the future resurrection of believers, especially in 1 Corinthians 15.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n4",
+      "anchor": "p6",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "substance",
+      "note": "The underlying reality as distinct from an appearance. In traditional metaphysics, something that exists in its own right and bears properties that may change.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n5",
+      "anchor": "p6",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "elpizomevôn",
+      "note": "Hebrews 11:1 describes faith through what is hoped for and what remains unseen. The Greek wording raises the question of how hope can give something present substance.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n6",
+      "anchor": "p7",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "eternity",
+      "note": "Can mean endless duration or a mode of being outside time altogether. The difference matters to someone who wants to keep living through experiences.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n7",
+      "anchor": "p7",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "consciousness",
+      "note": "Awareness of oneself and one’s experience. The Spanish conciencia can also mean conscience, the inner awareness of moral responsibility.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n8",
+      "anchor": "p8",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "affective",
+      "note": "Belonging to feeling, desire or emotion.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n9",
+      "anchor": "p9",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "vital",
+      "note": "In this argument often means belonging to life and its needs. A vital reason can be a motive for living even when it supplies no logical proof.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n10",
+      "anchor": "p9",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "assent",
+      "note": "Agreement.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n11",
+      "anchor": "p10",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "personalization",
+      "note": "Giving something the qualities of a person, especially awareness and purpose.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n12",
+      "anchor": "p11",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "essence",
+      "note": "What makes something the kind of thing it is. The question of its essence can be distinguished from whether it exists.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n13",
+      "anchor": "p11",
+      "placement": "inline",
+      "type": "context",
+      "quote": "[44]",
+      "note": "Original footnote 44. Reinold Seeberg, Christliche-protestantische Ethik in Systematische christliche Religion, in Die Kultur der Gegenwart series.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n14",
+      "anchor": "p12",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "pistis",
+      "note": "The Greek word for faith, trust or confidence. The surrounding family of words lets Unamuno move between belief and trusting a person.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n15",
+      "anchor": "p12",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "fidare",
+      "note": "The Latin family of words behind trusting and having faith. Fides can mean trust, loyalty or the assurance one gives another.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n16",
+      "anchor": "p12",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "whence",
+      "note": "From where, or from which source.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n17",
+      "anchor": "p12",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "the will",
+      "note": "When used as a philosophical noun, the power or impulse to desire, choose and act.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n18",
+      "anchor": "p12",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "Providence",
+      "note": "The guidance and care by which God is believed to direct events.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n19",
+      "anchor": "p13",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "abode",
+      "note": "A dwelling place.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n20",
+      "anchor": "p14",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "mystic",
+      "note": "The pursuit or experience of immediate contact or union with divine reality.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n21",
+      "anchor": "p15",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "infinite",
+      "note": "Without a limit. Applied to time, space and perfection in different senses.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n22",
+      "anchor": "p15",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "intelligible",
+      "note": "Accessible to understanding. In some philosophies it describes what intellect alone can grasp.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n23",
+      "anchor": "p17",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "resurrection",
+      "note": "Rising from the dead. In the Christian creed the hope includes embodied life, raising questions about what makes a person the same after death.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n24",
+      "anchor": "p17",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "grace of Christ",
+      "note": "In theology, freely given divine help or favour.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n25",
+      "anchor": "p19",
+      "placement": "inline",
+      "type": "context",
+      "quote": "[45]",
+      "note": "Original footnote 45. Cf. St. Thomas Aquinas, Summa, secunda secundæ, quæstio iv., art. 2.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n26",
+      "anchor": "p20",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "affliction",
+      "note": "A cause of lasting pain or distress.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n27",
+      "anchor": "p21",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "volition",
+      "note": "An act of willing or choosing. Volitional means arising from the will.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n28",
+      "anchor": "p22",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Augustine",
+      "note": "Augustine of Hippo, North African bishop whose Confessions turn memory and the restless heart into ways of seeking God.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n29",
+      "anchor": "p22",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "Thee",
+      "note": "You, as the object of a verb or preposition.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n30",
+      "anchor": "p22",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "Thou",
+      "note": "You, addressed to one person.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n31",
+      "anchor": "p22",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Confessions",
+      "note": "Augustine’s autobiographical prayer, written as an address to God. The form makes an account of the self into an act of faith.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n32",
+      "anchor": "p24",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "consolation",
+      "note": "Something that makes grief or disappointment easier to bear.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n33",
+      "anchor": "p24",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Vanni Fucci",
+      "note": "The thief in Inferno XXIV–XXV who responds to exposure with defiance and an obscene gesture towards God.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n34",
+      "anchor": "p30",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "abyss",
+      "note": "A depth with no visible bottom.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n35",
+      "anchor": "p30",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "wayfarer",
+      "note": "A traveller, especially on foot.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n36",
+      "anchor": "p31",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "environs",
+      "note": "The surrounding district.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n37",
+      "anchor": "p38",
+      "placement": "inline",
+      "type": "context",
+      "quote": "[46]",
+      "note": "Original footnote 46. \"Qué es Verdad?\" (\"What is truth?\"), published in La España Moderna, March, 1906, vol. 207 (reprinted in the edition of collected Ensayos, vol. vi., Madrid, 1918).",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n38",
+      "anchor": "p40",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "esthetic",
+      "note": "Concerned with beauty, art or the experience of perception.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n39",
+      "anchor": "p40",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "verisimilitude",
+      "note": "The appearance of being true or lifelike.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n40",
+      "anchor": "p41",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "salida",
+      "note": "Spanish for an exit, a way out, or an expedition, as in the departures of Don Quixote.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n41",
+      "anchor": "p44",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "wherein",
+      "note": "In which or in what respect.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n42",
+      "anchor": "p45",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "perpetuation",
+      "note": "Making something continue into the future, for instance through offspring, memory or personal survival.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n43",
+      "anchor": "p52",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "eternalization",
+      "note": "Making something endure for ever or raising it beyond the limits of time.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n44",
+      "anchor": "p52",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "contemplation",
+      "note": "Sustained attention to a truth or object, especially as an alternative to practical action.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n45",
+      "anchor": "p52",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "therein",
+      "note": "In that place, thing or argument.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n46",
+      "anchor": "p57",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "supersensible",
+      "note": "Beyond what the bodily senses can register.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n47",
+      "anchor": "p59",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "charity",
+      "note": "In the Christian triad of faith, hope and charity, the word means a love that seeks another’s good. Giving alms is one expression of it.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n48",
+      "anchor": "p61",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Stoics",
+      "note": "Ancient philosophers who placed moral freedom in our judgments and choices and urged acceptance of events beyond our control.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n49",
+      "anchor": "p62",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "Whosoever",
+      "note": "Whoever, anyone who.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n50",
+      "anchor": "p65",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "bosom",
+      "note": "The chest, or figuratively the seat of private feelings.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n51",
+      "anchor": "p67",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "annihilation",
+      "note": "Complete extinction of the self. Literally a reduction to nothing.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n52",
+      "anchor": "p70",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "shalt",
+      "note": "Shall or will, addressed to one person.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n53",
+      "anchor": "p70",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "aught",
+      "note": "Anything at all.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n54",
+      "anchor": "p74",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Spinoza",
+      "note": "Baruch Spinoza identifies God with the one infinite reality of nature. The disputed question here is how much of an individual remains in eternity.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n55",
+      "anchor": "p74",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "universalize",
+      "note": "Extend a claim or quality to everyone or everything.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n56",
+      "anchor": "p74",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "perpetuate",
+      "note": "Cause something to continue beyond the present.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n57",
+      "anchor": "p76",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Plotinus",
+      "note": "Third-century philosopher of the Enneads. His account of ascent to the One raises the question of what becomes of individual awareness in union.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n58",
+      "anchor": "p76",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Second Ennead",
+      "note": "The second of the six groups of treatises in which Porphyry arranged the writings of Plotinus.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n59",
+      "anchor": "p80",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "woes",
+      "note": "Deep misery or its cause.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n60",
+      "anchor": "p81",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Teresa",
+      "note": "Teresa of Ávila, Spanish Carmelite mystic whose Interior Castle describes prayer as a journey through the rooms of a soul.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n61",
+      "anchor": "p81",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "dolor sabroso",
+      "note": "Spanish for “savoury pain” or “sweet suffering.” A paradox of mystical writing in which longing hurts and is cherished.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n62",
+      "anchor": "p88",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "deference",
+      "note": "Respectful yielding to another person’s wishes or judgment.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n63",
+      "anchor": "p90",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "dissolution",
+      "note": "Breaking up into parts or losing coherence. In the argument about reason, the gradual dismantling of beliefs.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n64",
+      "anchor": "p92",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "sloth",
+      "note": "Spiritual or moral laziness, traditionally counted among the seven deadly sins.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n65",
+      "anchor": "p92",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "vices",
+      "note": "Faults of character or conduct.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n66",
+      "anchor": "p92",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "immortality",
+      "note": "Here the continued life of this particular conscious person. A surviving reputation or the endurance of the species leaves open the question “Will I still be there?”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n67",
+      "anchor": "p94",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "instinct of perpetuation",
+      "note": "The drive to carry life beyond one individual, first through reproduction and then through wider forms of continuity.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n68",
+      "anchor": "p94",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "immortalization",
+      "note": "Making something live on, either literally or in memory.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n69",
+      "anchor": "p100",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "justification",
+      "note": "In Christian theology, being made or declared right with God. Elsewhere it can mean giving adequate reasons.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n70",
+      "anchor": "p101",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "treatise",
+      "note": "A sustained written examination of a single subject.",
+      "confidence": "certain",
+      "spoiler": false
+    }
+  ],
+  "commentary": {}
+}

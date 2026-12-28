@@ -55,6 +55,15 @@
       "unit": "cantos"
     },
     {
+      "id": "fathers",
+      "title": "Fathers and Sons",
+      "author": "Ivan Turgenev",
+      "translator": "Constance Garnett",
+      "chapters": 28,
+      "annotated": 28,
+      "unit": "sections"
+    },
+    {
       "id": "faust",
       "title": "Faust",
       "author": "Johann Wolfgang von Goethe",
@@ -123,6 +132,15 @@
       "translator": "Thomas Common · Poetry by Paul V. Cohn and Maude D. Petre (1910)",
       "chapters": 465,
       "annotated": 465,
+      "unit": "sections"
+    },
+    {
+      "id": "tragic",
+      "title": "The Tragic Sense of Life",
+      "author": "Miguel de Unamuno",
+      "translator": "J. E. Crawford Flitch",
+      "chapters": 14,
+      "annotated": 14,
       "unit": "sections"
     },
     {

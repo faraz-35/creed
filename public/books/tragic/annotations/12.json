@@ -1,0 +1,1606 @@
+{
+  "chapter": "12.json",
+  "annotations": [
+    {
+      "id": "n1",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Kai gar isôs",
+      "note": "In Plato’s Phaedo, Socrates says it is especially fitting for someone about to depart to consider and tell stories about the journey ahead.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n2",
+      "anchor": "p2",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "piety",
+      "note": "Devotion to God or dutiful loyalty to family.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n3",
+      "anchor": "p2",
+      "placement": "inline",
+      "type": "context",
+      "quote": "[47]",
+      "note": "Original footnote 47. De natura deorum, lib. i., cap. 41.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n4",
+      "anchor": "p2",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "est enim pietas",
+      "note": "“Piety is justice towards the gods.” This definition treats religious observance as a matter of giving what is due.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n5",
+      "anchor": "p5",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Schleiermacher",
+      "note": "Friedrich Schleiermacher located religious experience in a feeling of absolute dependence, prior to its formulation as doctrine.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n6",
+      "anchor": "p5",
+      "placement": "inline",
+      "type": "context",
+      "quote": "[48]",
+      "note": "Original footnote 48. Op. cit.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n7",
+      "anchor": "p5",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Cournot",
+      "note": "Antoine-Augustin Cournot, French mathematician and philosopher who studied the relation between scientific explanation, chance and historical events.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n8",
+      "anchor": "p5",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "intimation",
+      "note": "An indirect indication, hint or suggestion.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n9",
+      "anchor": "p5",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "finality",
+      "note": "In philosophical usage here, a purpose towards which things are directed. Spanish finalidad means aim or end.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n10",
+      "anchor": "p6",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "transcendent",
+      "note": "Existence or reach beyond a given limit, especially beyond the world of ordinary experience.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n11",
+      "anchor": "p7",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Goethe",
+      "note": "Johann Wolfgang von Goethe, German poet and author of Faust. His hero’s restless striving supplies a recurrent comparison for Unamuno’s hunger for life.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n12",
+      "anchor": "p7",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "paganism",
+      "note": "A broad historical Christian label for religions outside the biblical tradition, especially those of Greece and Rome.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n13",
+      "anchor": "p8",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "Nirvana",
+      "note": "A Buddhist term for liberation from craving and the cycle of rebirth. European writers often debated its relation to extinction.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n14",
+      "anchor": "p9",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Guía Espiritual",
+      "note": "The Spiritual Guide of Miguel de Molinos, whose teaching on inner stillness was condemned in the controversy over Quietism.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n15",
+      "anchor": "p9",
+      "placement": "inline",
+      "type": "context",
+      "quote": "[49]",
+      "note": "Original footnote 49. Guía Espiritual que desembaraza al alma y la conduce por el interior camino para alcanzar la perfecta contemplación y el rico tesoro de la paz interior, book iii., chap. xviii., § 185.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n16",
+      "anchor": "p9",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "temporal",
+      "note": "Belonging to time or to worldly life, in contrast with what is eternal.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n17",
+      "anchor": "p9",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "paradoxical",
+      "note": "Apparently contradicting itself.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n18",
+      "anchor": "p9",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "nihilism",
+      "note": "In nineteenth-century Russia, a challenge to inherited authority and convention, often accompanied by enthusiasm for science.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n19",
+      "anchor": "p9",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "nay",
+      "note": "No, or a way of introducing a stronger statement.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n20",
+      "anchor": "p9",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "Nothingness",
+      "note": "The absence of being. Imagining oneself observing darkness still leaves an observer in the picture.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n21",
+      "anchor": "p10",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "concrete",
+      "note": "An actual individual or situation with particular features, as distinct from a general category obtained by ignoring those features.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n22",
+      "anchor": "p10",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "thither",
+      "note": "Towards that place.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n23",
+      "anchor": "p10",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Cervantes",
+      "note": "Miguel de Cervantes published the two parts of Don Quixote in 1605 and 1615. Unamuno sometimes defends the knight even against his creator.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n24",
+      "anchor": "p10",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Don Quixote",
+      "note": "Cervantes’s reader of chivalric romances decides to live as a knight. Unamuno treats the decision to act in spite of ridicule as a philosophical position.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n25",
+      "anchor": "p13",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "rationalize",
+      "note": "Make something fit an account acceptable to reason.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n26",
+      "anchor": "p14",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "erudite",
+      "note": "Learned, informed by extensive reading.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n27",
+      "anchor": "p14",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "abnegation",
+      "note": "The deliberate surrender of one’s own interests or desires.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n28",
+      "anchor": "p15",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "consummation",
+      "note": "Completion or fulfilment, the point at which a process reaches its end.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n29",
+      "anchor": "p15",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "agnostic",
+      "note": "Someone who regards the question of divine existence as unresolved or beyond knowledge.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n30",
+      "anchor": "p16",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "pious",
+      "note": "Devout or showing religious reverence.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n31",
+      "anchor": "p16",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Luther",
+      "note": "Martin Luther, Protestant reformer who placed justification by faith at the centre of his challenge to late medieval Catholic teaching.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n32",
+      "anchor": "p16",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Kant",
+      "note": "Immanuel Kant distinguishes what theoretical reason can establish from what moral action leads people to assume. Unamuno searches for the human desire behind that distinction.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n33",
+      "anchor": "p17",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "endeavouring",
+      "note": "Tried or made an effort.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n34",
+      "anchor": "p18",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "metempsychosis",
+      "note": "A Greek-derived term for the passage of a soul into a new body.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n35",
+      "anchor": "p18",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "transmigration",
+      "note": "The passage of a soul from one body into another after death.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n36",
+      "anchor": "p18",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "supine",
+      "note": "Lying face upwards, or figuratively passive and unwilling to act.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n37",
+      "anchor": "p19",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "organism",
+      "note": "A living whole whose parts depend on one another.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n38",
+      "anchor": "p19",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Descartes",
+      "note": "René Descartes makes the certainty of his own thinking a starting point for philosophy. Unamuno keeps returning to the living person who carries out that experiment.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n39",
+      "anchor": "p19",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "dualism",
+      "note": "A theory with two fundamentally different kinds of reality, usually mind and matter.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n40",
+      "anchor": "p19",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "dogma",
+      "note": "A teaching formally held to be authoritative by a religious community.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n41",
+      "anchor": "p19",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "metaphysics",
+      "note": "Inquiry into the basic nature of reality, including what it means to exist and whether the mind can exist apart from a body.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n42",
+      "anchor": "p20",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Télémaque",
+      "note": "Fénelon’s Adventures of Telemachus follows the son of Odysseus in search of his father. The journey also teaches a future ruler how to govern.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n43",
+      "anchor": "p22",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "transitory",
+      "note": "Lasting for only a short time.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n44",
+      "anchor": "p23",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "personality",
+      "note": "Often the quality of being a distinct, conscious self with a history of one’s own. It can carry more weight here than temperament or charm.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n45",
+      "anchor": "p23",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "individuality",
+      "note": "What marks one being off from others. Unamuno sometimes contrasts the boundary of an individual with the relations that enrich a personality.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n46",
+      "anchor": "p25",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "felicity",
+      "note": "Happiness or blessedness.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n47",
+      "anchor": "p25",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "beatific vision",
+      "note": "The direct vision of God traditionally understood as the highest happiness of heaven.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n48",
+      "anchor": "p26",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "perforce",
+      "note": "Out of necessity.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n49",
+      "anchor": "p26",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "ecstasy",
+      "note": "A state in which ordinary awareness of oneself seems suspended or carried beyond itself.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n50",
+      "anchor": "p26",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "ekstasis",
+      "note": "Greek for standing outside oneself. Mystical ecstasy threatens a paradox for someone who longs to remain this very self.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n51",
+      "anchor": "p27",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "whither",
+      "note": "To what place.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n52",
+      "anchor": "p27",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Böhme",
+      "note": "Jakob Böhme, German Christian mystic who described divine life through tensions such as darkness and light.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n53",
+      "anchor": "p27",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Moradas",
+      "note": "The dwelling places in Teresa of Ávila’s Interior Castle. The seventh represents the deepest union of the soul with God.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n54",
+      "anchor": "p27",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Amiel",
+      "note": "Henri-Frédéric Amiel, Swiss writer whose Journal intime records years of searching self-examination and religious doubt.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n55",
+      "anchor": "p27",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "nada",
+      "note": "Spanish for nothing. In mystical language the loss of possessions or of self can be a condition of union with God.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n56",
+      "anchor": "p28",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "hence",
+      "note": "From here, or as a result.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n57",
+      "anchor": "p29",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Lessing",
+      "note": "Gotthold Ephraim Lessing famously imagined choosing the continuing search for truth over possession of finished truth.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n58",
+      "anchor": "p29",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Balboa",
+      "note": "Vasco Núñez de Balboa crossed the Isthmus of Panama in 1513 and saw the Pacific from the American mainland.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n59",
+      "anchor": "p29",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "didst",
+      "note": "Did, with thou.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n60",
+      "anchor": "p32",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "continuity",
+      "note": "The connection through memory and experience that lets someone recognise the child of years ago as the same person speaking now.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n61",
+      "anchor": "p32",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "wherefore",
+      "note": "For what reason, or the purpose something serves.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n62",
+      "anchor": "p33",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "contradiction",
+      "note": "Two claims that cannot both be true in the same sense at the same time.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n63",
+      "anchor": "p33",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "thyself",
+      "note": "Yourself, addressed to one person.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n64",
+      "anchor": "p33",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "thine",
+      "note": "Yours, or your before a vowel.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n65",
+      "anchor": "p33",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "wilt",
+      "note": "Will, with thou.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n66",
+      "anchor": "p33",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "canst",
+      "note": "Can, with thou.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n67",
+      "anchor": "p36",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Seneca",
+      "note": "Roman Stoic philosopher from Córdoba. His letters and consolations train their readers to face loss and mortality.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n68",
+      "anchor": "p36",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Consolatio ad Marciam",
+      "note": "Seneca’s consolation to Marcia after her son’s death. It asks her to change the perspective from which she views his short life.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n69",
+      "anchor": "p36",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Job",
+      "note": "The biblical sufferer who disputes his friends’ claim that misfortune must be deserved. His questions take the form of an argument with God.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n70",
+      "anchor": "p36",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "eternal recurrence",
+      "note": "Nietzsche’s thought of living this same life again in every detail. Unamuno asks what recurrence would mean without memory connecting one life to another.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n71",
+      "anchor": "p36",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Nietzsche",
+      "note": "Friedrich Nietzsche challenged Christian otherworldliness and asked whether one could affirm life so completely as to will its endless repetition.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n72",
+      "anchor": "p37",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Teiresias",
+      "note": "The dead seer whom Odysseus consults in the Odyssey. The encounter requires a ritual that lets the shades speak.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n73",
+      "anchor": "p39",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Aristotle",
+      "note": "The Greek philosopher who studied living things, reasoning and the good life. His account of the soul as the form of a living body raised difficult questions about survival after death.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n74",
+      "anchor": "p39",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "bios theôrêtikos",
+      "note": "Greek for the contemplative life. Aristotle identifies contemplation as the highest form of human activity.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n75",
+      "anchor": "p39",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "rationalism",
+      "note": "An approach that gives reason authority to decide which claims can be accepted. Unamuno often asks what remains when this test is applied to religious hope.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n76",
+      "anchor": "p40",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Aquinas",
+      "note": "Thomas Aquinas, medieval Dominican theologian who drew on Aristotle to explain how soul and body form a single human being.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n77",
+      "anchor": "p40",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "requiescere",
+      "note": "Latin for resting or coming to rest. The question is what an everlasting state of rest would be like to experience.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n78",
+      "anchor": "p40",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "delectation",
+      "note": "Delight or enjoyment.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n79",
+      "anchor": "p42",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Cotal son",
+      "note": "The closing canto of Dante’s Paradiso. The vision fades like melting snow while the sweetness it produced remains in the heart.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n80",
+      "anchor": "p45",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "irrational",
+      "note": "Sometimes contrary to reason, sometimes arising from a source such as hunger or love that comes before reasoning.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n81",
+      "anchor": "p45",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "corporeal",
+      "note": "Of the body, having material existence.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n82",
+      "anchor": "p46",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "beatitude",
+      "note": "Perfect blessedness, especially the happiness of the saved.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n83",
+      "anchor": "p46",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "selfsame",
+      "note": "Exactly the same.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n84",
+      "anchor": "p47",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "inmost",
+      "note": "Deepest and most private.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n85",
+      "anchor": "p49",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Brunhes",
+      "note": "Bernard Brunhes, French physicist whose book on energy degradation discusses the implications of thermodynamics for the fate of the universe.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n86",
+      "anchor": "p49",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Cauchy",
+      "note": "Augustin-Louis Cauchy, French mathematician and devout Catholic. The anecdote turns on whether even a heavenly explanation could improve a mathematical account of light.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n87",
+      "anchor": "p49",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "mechanistic",
+      "note": "Explaining events by the interaction of parts under laws, without having to attribute purposes to those parts.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n88",
+      "anchor": "p49",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "phenomenon",
+      "note": "Something as it appears or is experienced. Phenomena is the plural.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n89",
+      "anchor": "p51",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "homogeneity",
+      "note": "Uniformity throughout. In the argument about energy, the loss of differences that could drive change.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n90",
+      "anchor": "p51",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "vide",
+      "note": "Latin for see or consult, directing the reader to another passage.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n91",
+      "anchor": "p51",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "op. cit",
+      "note": "Short for opere citato, “in the work already cited.” It points back to the earlier bibliographical reference.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n92",
+      "anchor": "p52",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "apocatastasis",
+      "note": "Greek for restoration. In Christian theology the hope that all creation, even those now estranged from God, might ultimately be restored.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n93",
+      "anchor": "p53",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "monism",
+      "note": "A theory that explains all reality through one underlying kind of being.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n94",
+      "anchor": "p53",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "a priori",
+      "note": "Knowable independently of particular observations, or assumed in advance of them.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n95",
+      "anchor": "p53",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "affirmation",
+      "note": "A positive assertion or an act of saying yes to something.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n96",
+      "anchor": "p54",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "atheology",
+      "note": "A deliberately inverted theology, reasoning directed against belief in God.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n97",
+      "anchor": "p55",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Spencer",
+      "note": "Herbert Spencer, Victorian philosopher who used evolution to explain changes in nature and society while treating ultimate reality as unknowable.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n98",
+      "anchor": "p55",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "agnosticism",
+      "note": "The position that a question, especially God’s existence, is unknown or cannot be settled by human knowledge.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n99",
+      "anchor": "p55",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "heterogeneity",
+      "note": "The presence of distinct, unlike elements within a whole.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n100",
+      "anchor": "p56",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "positivist",
+      "note": "A programme that restricts knowledge to observable phenomena and their regular relations, setting questions about ultimate causes aside.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n101",
+      "anchor": "p56",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "supposition",
+      "note": "A belief adopted provisionally without firm proof.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n102",
+      "anchor": "p58",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "contraposition",
+      "note": "Setting two things in opposition. In logic it can mean restating an implication by reversing and negating its terms.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n103",
+      "anchor": "p60",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Leopardi",
+      "note": "Giacomo Leopardi, Italian poet who writes about the disproportion between unbounded human longing and what the world can supply.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n104",
+      "anchor": "p60",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "atheist",
+      "note": "Denial of, or lack of belief in, the existence of God.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n105",
+      "anchor": "p60",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "profound",
+      "note": "Very deep or far-reaching.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n106",
+      "anchor": "p60",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "La Ginestra",
+      "note": "Leopardi’s poem The Broom, named for a plant growing on the slopes of Vesuvius. Shared vulnerability to nature becomes a reason for solidarity.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n107",
+      "anchor": "p60",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "impious",
+      "note": "Showing contempt for what is sacred.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n108",
+      "anchor": "p61",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "Redemption",
+      "note": "Release from the power of sin or death. The older image is buying back someone held captive.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n109",
+      "anchor": "p61",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "limbo",
+      "note": "A proposed condition at the edge of hell. One disputed use concerns the fate of infants who die before baptism.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n110",
+      "anchor": "p64",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Oh tierras",
+      "note": "Machado addresses the lands of Alvargonzález in the heart of Spain, so poor and sad that their sadness seems to give them a soul.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n111",
+      "anchor": "p65",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Campos de Castilla",
+      "note": "Antonio Machado’s Fields of Castile, a collection of poems about Spain’s landscape, people and history.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n112",
+      "anchor": "p65",
+      "placement": "inline",
+      "type": "context",
+      "quote": "[50]",
+      "note": "Original footnote 50. O land of Alvargonzález, In the heart of Spain, Sad land, poor land, So sad that it has a soul!",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n113",
+      "anchor": "p67",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Aquí, para vivir",
+      "note": "“To live here in holy calm, either there is too much matter or there is too much soul.” The two excesses name opposing explanations for discontent.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n114",
+      "anchor": "p67",
+      "placement": "inline",
+      "type": "context",
+      "quote": "[51]",
+      "note": "Original footnote 51. To living a life of blessed quiet here on earth, Either matter or soul is a hindrance.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n115",
+      "anchor": "p70",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "panta en pasin",
+      "note": "“All in all.” In 1 Corinthians 15:28 Paul imagines a culmination when God will be all in all.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n116",
+      "anchor": "p71",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "communion of saints",
+      "note": "The fellowship of believers extending across the boundary between the living and the dead.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n117",
+      "anchor": "p71",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "anakephalaiôsthai",
+      "note": "From Ephesians 1:10, the gathering of all things together in Christ.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n118",
+      "anchor": "p71",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "recapitulation",
+      "note": "Summing up or gathering many separate elements into a single whole.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n119",
+      "anchor": "p71",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "anakephalaiôsis",
+      "note": "Recapitulation, the gathering of all things under one head in Christ. Compare Ephesians 1:10.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n120",
+      "anchor": "p71",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "anacefaleosis",
+      "note": "A Spanish rendering of the Greek term for gathering all things together under one head.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n121",
+      "anchor": "p71",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "divinization",
+      "note": "Making divine or admitting someone to a share in divine life.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n122",
+      "anchor": "p71",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "scholastic",
+      "note": "The medieval school tradition of examining questions through definitions, objections, authorities and reasoned replies.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n123",
+      "anchor": "p71",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "principium individuationis",
+      "note": "Latin for the principle of individuation. What makes this particular person distinct from everyone else, and could that distinction survive union with God?",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n124",
+      "anchor": "p74",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "pantheist",
+      "note": "The view that God and the whole of reality are one. Unamuno asks whether a distinct self could survive that identification.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n125",
+      "anchor": "p77",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "infinitude",
+      "note": "Limitlessness or an immeasurably vast extent.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n126",
+      "anchor": "p77",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "apotheosis",
+      "note": "Elevation to divine status or to the highest point of development.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n127",
+      "anchor": "p81",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Judas",
+      "note": "Judas Iscariot, who betrayed Jesus. The hardest test of universal restoration is whether it can include those treated as the clearest examples of condemnation.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n128",
+      "anchor": "p81",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Origen",
+      "note": "Early Christian theologian of Alexandria associated with the hope of a final restoration of rational creatures to God.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n129",
+      "anchor": "p82",
+      "placement": "inline",
+      "type": "context",
+      "quote": "[52]",
+      "note": "Original footnote 52. Eso que llaman derecho penal, y que es todo menos derecho.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n130",
+      "anchor": "p86",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Eumenides",
+      "note": "The Kindly Ones, the final tragedy of Aeschylus’s Oresteia. The Furies who pursue Orestes are given a new place in the community.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n131",
+      "anchor": "p86",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Orestes",
+      "note": "In Greek tragedy he kills his mother to avenge his father. The Furies pursue him until a court is established to judge his case.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n132",
+      "anchor": "p86",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "impassioned",
+      "note": "Full of strong emotion.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n133",
+      "anchor": "p89",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "metaphysical",
+      "note": "Concerned with the basic nature of existence and reality.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n134",
+      "anchor": "p89",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Leibnitz",
+      "note": "Gottfried Wilhelm Leibniz, German philosopher who understood reality as a multiplicity of individual centres of activity called monads.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n135",
+      "anchor": "p89",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "pessimism",
+      "note": "The expectation of a bad outcome, or the philosophical judgment that suffering outweighs the good in existence.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n136",
+      "anchor": "p90",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "teleological",
+      "note": "An explanation in terms of ends or purposes. It asks what something is for.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n137",
+      "anchor": "p92",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "malice",
+      "note": "A wish to harm.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n138",
+      "anchor": "p95",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Browning",
+      "note": "Robert Browning, English poet who often lets a speaker argue a case in a dramatic monologue. A character’s reasoning can reveal more than the speaker intends.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n139",
+      "anchor": "p96",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Epicureans",
+      "note": "Followers of Epicurus, who argued that death cannot be experienced by the person who dies because sensation ends at death.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n140",
+      "anchor": "p97",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Virgil",
+      "note": "The Roman poet of the Aeneid, whose sixth book sends Aeneas among the dead. He later becomes Dante’s guide through Hell and Purgatory.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n141",
+      "anchor": "p97",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "plaintive",
+      "note": "Sounding mournful.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n142",
+      "anchor": "p98",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Infantumque animæ",
+      "note": "In Aeneid VI, Aeneas hears the cries of infants at the entrance to the underworld. Their deaths raise the problem of suffering before moral responsibility.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n143",
+      "anchor": "p103",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "solidary",
+      "note": "Bound together by shared interests, responsibility or fate.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n144",
+      "anchor": "p103",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "collectivity",
+      "note": "A group considered as one body.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n145",
+      "anchor": "p104",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "purgatory",
+      "note": "In Catholic teaching, a process of purification after death for those destined for heaven.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n146",
+      "anchor": "p106",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "recourse",
+      "note": "Help or a way out to which someone turns when in difficulty.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n147",
+      "anchor": "p108",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Oetinger",
+      "note": "Friedrich Christoph Oetinger, German Pietist theologian who placed particular importance on embodiment in the life to come.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n148",
+      "anchor": "p108",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "atonement",
+      "note": "The restoration of the relationship between humanity and God through Christ’s work.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n149",
+      "anchor": "p108",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Spener",
+      "note": "Philipp Jakob Spener, a founder of Lutheran Pietism, which emphasised lived devotion and spiritual renewal.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n150",
+      "anchor": "p113",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "The Flight of the Duchess",
+      "note": "A poem by Robert Browning in which a young duchess escapes a stifling court. The poem imagines another kind of life beyond confinement.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n151",
+      "anchor": "p116",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "flesh and bone",
+      "note": "A close rendering of Spanish carne y hueso, the equivalent of English flesh and blood. It singles out the living, vulnerable individual.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n152",
+      "anchor": "p117",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "solidarization",
+      "note": "Becoming united through a common interest or shared suffering.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n153",
+      "anchor": "p117",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "accident",
+      "note": "In scholastic philosophy, a feature a thing may gain or lose while remaining the same thing. In ordinary speech, a chance event.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n154",
+      "anchor": "p122",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "quietude",
+      "note": "Calm and stillness.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n155",
+      "anchor": "p122",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Lasciate ogni speranza",
+      "note": "“Abandon all hope.” The inscription above Hell in Inferno III directly challenges a hope of universal restoration.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n156",
+      "anchor": "p122",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "begets",
+      "note": "Gives rise to.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n157",
+      "anchor": "p123",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "substratum",
+      "note": "The supposed underlying bearer of qualities or experiences that change over time.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n158",
+      "anchor": "p128",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Kierkegaard",
+      "note": "Søren Kierkegaard, Danish religious thinker concerned with what it costs an individual to live by a belief that cannot be guaranteed objectively.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n159",
+      "anchor": "p129",
+      "placement": "inline",
+      "type": "context",
+      "quote": "[53]",
+      "note": "Original footnote 53. The Autocrat of the Breakfast-table.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n160",
+      "anchor": "p133",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Obermann",
+      "note": "The solitary letter writer of Sénancour’s novel. His defiance in the face of possible extinction becomes an ethical model for Unamuno.",
+      "confidence": "certain",
+      "spoiler": false
+    }
+  ],
+  "commentary": {}
+}

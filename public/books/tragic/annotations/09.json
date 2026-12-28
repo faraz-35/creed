@@ -1,0 +1,936 @@
+{
+  "chapter": "09.json",
+  "annotations": [
+    {
+      "id": "n1",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "immortality",
+      "note": "Here the continued life of this particular conscious person. A surviving reputation or the endurance of the species leaves open the question “Will I still be there?”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n2",
+      "anchor": "p2",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "Thou",
+      "note": "You, addressed to one person.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n3",
+      "anchor": "p2",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "didst",
+      "note": "Did, with thou.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n4",
+      "anchor": "p2",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "thee",
+      "note": "You, as the object of a verb or preposition.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n5",
+      "anchor": "p5",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Cain",
+      "note": "In Genesis 4 the elder brother kills Abel after God favours Abel’s offering. Unamuno repeatedly treats envy as a struggle for recognition.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n6",
+      "anchor": "p6",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "consolation",
+      "note": "Something that makes grief or disappointment easier to bear.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n7",
+      "anchor": "p7",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Fratelli, a un tempo",
+      "note": "Love and Death, a poem by Leopardi. Fortune brings love and death into being together as siblings.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n8",
+      "anchor": "p10",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "perpetuation",
+      "note": "Making something continue into the future, for instance through offspring, memory or personal survival.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n9",
+      "anchor": "p10",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "volitional",
+      "note": "An act of willing or choosing. Volitional means arising from the will.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n10",
+      "anchor": "p10",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "essence",
+      "note": "What makes something the kind of thing it is. The question of its essence can be distinguished from whether it exists.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n11",
+      "anchor": "p11",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "perpetuate",
+      "note": "Cause something to continue beyond the present.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n12",
+      "anchor": "p12",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "resurrection",
+      "note": "Rising from the dead. In the Christian creed the hope includes embodied life, raising questions about what makes a person the same after death.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n13",
+      "anchor": "p15",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "exalted",
+      "note": "Raised high in status or carried away by intense feeling.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n14",
+      "anchor": "p15",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "Avarice",
+      "note": "An excessive desire to possess or accumulate wealth.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n15",
+      "anchor": "p18",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "intuition",
+      "note": "A direct apprehension of something without a chain of inference. Its precise sense varies with the philosopher being discussed.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n16",
+      "anchor": "p20",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "charity",
+      "note": "In the Christian triad of faith, hope and charity, the word means a love that seeks another’s good. Giving alms is one expression of it.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n17",
+      "anchor": "p20",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "apparentiality",
+      "note": "A quality of existing as an appearance, or of being present only as something perceived.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n18",
+      "anchor": "p20",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "nothingness",
+      "note": "The absence of being. Imagining oneself observing darkness still leaves an observer in the picture.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n19",
+      "anchor": "p21",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "woes",
+      "note": "Deep misery or its cause.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n20",
+      "anchor": "p22",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Lorenzo",
+      "note": "The murdered lover of Isabella in a story from Boccaccio’s Decameron, later retold in Keats’s Isabella, or the Pot of Basil.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n21",
+      "anchor": "p22",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Romeo",
+      "note": "Shakespeare’s lovers Romeo and Juliet join the other couples in this list because the suffering of one awakens the other’s tenderness.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n22",
+      "anchor": "p22",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Francesca",
+      "note": "Francesca da Rimini tells Dante how she and Paolo fell in love reading the story of Lancelot and Guinevere.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n23",
+      "anchor": "p22",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "shalt",
+      "note": "Shall or will, addressed to one person.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n24",
+      "anchor": "p25",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "eternity",
+      "note": "Can mean endless duration or a mode of being outside time altogether. The difference matters to someone who wants to keep living through experiences.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n25",
+      "anchor": "p25",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "delectation",
+      "note": "Delight or enjoyment.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n26",
+      "anchor": "p26",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "egotism",
+      "note": "Absorption in one’s own importance.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n27",
+      "anchor": "p26",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "egoism",
+      "note": "Making one’s own interests the centre or ultimate motive of action.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n28",
+      "anchor": "p26",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "consciousness",
+      "note": "Awareness of oneself and one’s experience. The Spanish conciencia can also mean conscience, the inner awareness of moral responsibility.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n29",
+      "anchor": "p26",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "infinite",
+      "note": "Without a limit. Applied to time, space and perfection in different senses.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n30",
+      "anchor": "p30",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "conscientia",
+      "note": "Latin for shared knowledge or inward awareness. Its descendants include both consciousness and conscience.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n31",
+      "anchor": "p30",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "vital",
+      "note": "In this argument often means belonging to life and its needs. A vital reason can be a motive for living even when it supplies no logical proof.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n32",
+      "anchor": "p30",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "bosom",
+      "note": "The chest, or figuratively the seat of private feelings.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n33",
+      "anchor": "p31",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "personalization",
+      "note": "Giving something the qualities of a person, especially awareness and purpose.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n34",
+      "anchor": "p32",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "self-consciousness",
+      "note": "Awareness that I am the one having an experience. In philosophy it need imply no social embarrassment.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n35",
+      "anchor": "p34",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Nessun maggior",
+      "note": "“There is no greater sorrow than remembering happiness in misery.” Francesca recalls her love for Paolo in Dante’s Inferno V.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n36",
+      "anchor": "p35",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Dante",
+      "note": "Dante Alighieri stages a journey through Hell, Purgatory and Paradise in which individual souls retain recognisable histories after death.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n37",
+      "anchor": "p36",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "contemplation",
+      "note": "Sustained attention to a truth or object, especially as an alternative to practical action.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n38",
+      "anchor": "p41",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "profound",
+      "note": "Very deep or far-reaching.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n39",
+      "anchor": "p41",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "paganism",
+      "note": "A broad historical Christian label for religions outside the biblical tradition, especially those of Greece and Rome.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n40",
+      "anchor": "p41",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Scienza Nuova",
+      "note": "Giambattista Vico’s New Science, which treats poetry and myth as early ways peoples made their world intelligible.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n41",
+      "anchor": "p41",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "innate",
+      "note": "Present from birth.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n42",
+      "anchor": "p41",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Tacitus",
+      "note": "Roman historian whose descriptions of Jews and early Christians give an outsider’s view of faiths later central to European thought.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n43",
+      "anchor": "p41",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "fingunt simul creduntque",
+      "note": "Latin for “they invent and at the same time believe.” The phrase raises the possibility of sincere belief in one’s own creations.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n44",
+      "anchor": "p43",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Comte",
+      "note": "Auguste Comte, founder of positivism. His later Religion of Humanity offered collective remembrance as one form of survival.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n45",
+      "anchor": "p43",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "metaphysics",
+      "note": "Inquiry into the basic nature of reality, including what it means to exist and whether the mind can exist apart from a body.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n46",
+      "anchor": "p43",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "positivism",
+      "note": "A programme that restricts knowledge to observable phenomena and their regular relations, setting questions about ultimate causes aside.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n47",
+      "anchor": "p44",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Thales",
+      "note": "The early Greek thinker associated with the claim that water is the origin of all things. The passage contrasts a physical principle with a divine genealogy.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n48",
+      "anchor": "p44",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Socrates",
+      "note": "The Athenian philosopher sentenced to death in 399 BCE. In Plato’s Phaedo his last discussion concerns the fate of the soul.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n49",
+      "anchor": "p44",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Anaxagoras",
+      "note": "Greek philosopher who offered physical explanations of celestial phenomena and gave mind a role in ordering the cosmos.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n50",
+      "anchor": "p44",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Hippocrates",
+      "note": "The Greek medical tradition bearing his name sought natural explanations of disease, including illnesses called sacred.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n51",
+      "anchor": "p44",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Plato",
+      "note": "The Athenian philosopher whose dialogues often let Socrates tell a myth at the point where an argument about the soul reaches its limits.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n52",
+      "anchor": "p44",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "blasphemy",
+      "note": "Speech regarded as showing contempt for God or what is sacred.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n53",
+      "anchor": "p44",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "rationalize",
+      "note": "Make something fit an account acceptable to reason.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n54",
+      "anchor": "p45",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "substance",
+      "note": "The underlying reality as distinct from an appearance. In traditional metaphysics, something that exists in its own right and bears properties that may change.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n55",
+      "anchor": "p45",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "materialism",
+      "note": "The view that physical reality is fundamental and mental life depends on it.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n56",
+      "anchor": "p45",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "mechanism",
+      "note": "Explaining events by the interaction of parts under laws, without having to attribute purposes to those parts.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n57",
+      "anchor": "p45",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "pragmatism",
+      "note": "A philosophical approach that asks what practical difference accepting an idea makes to experience and conduct.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n58",
+      "anchor": "p45",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Bergson",
+      "note": "Henri Bergson, French philosopher who distinguished time as lived from time measured as a series of equal units.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n59",
+      "anchor": "p46",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Avenarius",
+      "note": "Richard Avenarius, philosopher of pure experience who tried to describe experience without adding metaphysical assumptions.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n60",
+      "anchor": "p48",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "personification",
+      "note": "Imagining an impersonal force or thing as a person capable of feeling or intention.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n61",
+      "anchor": "p48",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Strepsiades",
+      "note": "The debt-ridden father in Aristophanes’ comedy The Clouds who hopes that clever argument will let him escape his creditors.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n62",
+      "anchor": "p49",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "phenomenon",
+      "note": "Something as it appears or is experienced. Phenomena is the plural.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n63",
+      "anchor": "p50",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "vacillating",
+      "note": "Moving repeatedly between alternatives without settling on one.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n64",
+      "anchor": "p50",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "idealism",
+      "note": "In metaphysics, a view that gives mind or ideas a fundamental role in reality or our knowledge of it.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n65",
+      "anchor": "p50",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "substratum",
+      "note": "The supposed underlying bearer of qualities or experiences that change over time.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n66",
+      "anchor": "p50",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "supposition",
+      "note": "A belief adopted provisionally without firm proof.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n67",
+      "anchor": "p50",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "doctrine",
+      "note": "A teaching or organised set of beliefs.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n68",
+      "anchor": "p50",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Schopenhauer",
+      "note": "Arthur Schopenhauer describes the world as the expression of a ceaseless striving he calls Will. The suffering it generates gives compassion a central ethical role.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n69",
+      "anchor": "p50",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Hartmann",
+      "note": "Eduard von Hartmann, German author of Philosophy of the Unconscious. He gave unconscious activity a role throughout nature.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n70",
+      "anchor": "p50",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "operari sequitur esse",
+      "note": "“Action follows being.” What a thing does is understood to follow from what it is.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n71",
+      "anchor": "p51",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "insensible to",
+      "note": "Unable to perceive or respond to.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n72",
+      "anchor": "p52",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "voluntarist",
+      "note": "A view that gives the will or desire priority in explaining action, knowledge or reality.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n73",
+      "anchor": "p53",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "aversion",
+      "note": "A strong dislike or impulse to turn away.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n74",
+      "anchor": "p53",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "empirical",
+      "note": "Based on what can be observed or experienced.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n75",
+      "anchor": "p53",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "transformist",
+      "note": "In older scientific writing, someone who accepts that species change over time.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n76",
+      "anchor": "p53",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Lamarck",
+      "note": "French naturalist associated with the historical theory that organisms pass acquired characteristics to their descendants.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n77",
+      "anchor": "p53",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "empiricism",
+      "note": "The view that knowledge depends principally on experience.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n78",
+      "anchor": "p54",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "organism",
+      "note": "A living whole whose parts depend on one another.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n79",
+      "anchor": "p54",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "solidary",
+      "note": "Bound together by shared interests, responsibility or fate.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n80",
+      "anchor": "p54",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "limbo",
+      "note": "A proposed condition at the edge of hell. One disputed use concerns the fate of infants who die before baptism.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n81",
+      "anchor": "p58",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "rejoined",
+      "note": "Answered, often promptly.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n82",
+      "anchor": "p60",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "ad extra",
+      "note": "Latin for “outwards,” referring to action directed beyond the acting being itself.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n83",
+      "anchor": "p63",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "instinct of perpetuation",
+      "note": "The drive to carry life beyond one individual, first through reproduction and then through wider forms of continuity.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n84",
+      "anchor": "p64",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "inanimate",
+      "note": "Without life.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n85",
+      "anchor": "p64",
+      "placement": "inline",
+      "type": "context",
+      "quote": "[36]",
+      "note": "Original footnote 36. Todo lo humaniza, y aun lo humana.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n86",
+      "anchor": "p68",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "self-preservation",
+      "note": "The impulse to remain alive as this individual.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n87",
+      "anchor": "p69",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "nutriment",
+      "note": "Nourishment.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n88",
+      "anchor": "p74",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "affirmation",
+      "note": "A positive assertion or an act of saying yes to something.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n89",
+      "anchor": "p74",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Swedenborg",
+      "note": "Emanuel Swedenborg, Swedish visionary who described heaven and hell as communities whose inhabitants retain individual interests and attachments.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n90",
+      "anchor": "p74",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "doth",
+      "note": "Does.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n91",
+      "anchor": "p76",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "mystic",
+      "note": "The pursuit or experience of immediate contact or union with divine reality.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n92",
+      "anchor": "p77",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "theist",
+      "note": "Belief in a divine being, often understood here as a personal God who can enter into relations with people.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n93",
+      "anchor": "p77",
+      "placement": "inline",
+      "type": "context",
+      "quote": "[37]",
+      "note": "Original footnote 37. In the translation it is impossible to retain the play upon the verbs crear, to create, and creer, to believe: \"Porque creer en Dios es en cierto modo crearle, aunque El nos cree antes.\"—J.E.C.F.",
+      "confidence": "certain",
+      "spoiler": false
+    }
+  ],
+  "commentary": {}
+}

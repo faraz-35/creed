@@ -1,0 +1,596 @@
+{
+  "chapter": "21.json",
+  "annotations": [
+    {
+      "id": "n1",
+      "anchor": "p3",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Cincinnatus",
+      "note": "A Roman recalled from his plough to command in an emergency. After victory he returned to farming. The retired doctor gives his turnips a heroic setting.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n2",
+      "anchor": "p3",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Jean Jacques Rousseau",
+      "note": "The Genevan writer who questioned whether refinement and civilisation necessarily make people happier or better.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n3",
+      "anchor": "p3",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "peasant",
+      "note": "A member of the rural farming population. In imperial Russia the word also described a legal social estate with particular obligations.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n4",
+      "anchor": "p3",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "anæsthetic",
+      "note": "A substance used to prevent sensation or pain.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n5",
+      "anchor": "p3",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "en amateur",
+      "note": "French for “as an amateur,” doing something for love of it. Anamatyer is his first attempt at pronouncing the phrase.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n6",
+      "anchor": "p3",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "plebeian",
+      "note": "Of ordinary birth, outside the hereditary aristocracy.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n7",
+      "anchor": "p3",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "homo novus",
+      "note": "Latin for “new man.” In Rome it described the first man of a family to reach high office, here a man without inherited standing.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n8",
+      "anchor": "p5",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "disdain",
+      "note": "A feeling that something is beneath one’s dignity.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n9",
+      "anchor": "p7",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "rejoined",
+      "note": "Answered, often promptly.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n10",
+      "anchor": "p7",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "simper",
+      "note": "A self-conscious, affected smile.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n11",
+      "anchor": "p7",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "physiognomist",
+      "note": "Someone who claims to read character from physical features.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n12",
+      "anchor": "p11",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "suffused",
+      "note": "Spread through or over, especially with light or colour.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n13",
+      "anchor": "p17",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "mazurka",
+      "note": "A Polish dance in triple time. The figures of a ballroom mazurka could give partners long intervals to talk.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n14",
+      "anchor": "p18",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "farthing",
+      "note": "A British coin worth a quarter of a penny. In translation it stands for a sum too small to matter.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n15",
+      "anchor": "p19",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "disinterested",
+      "note": "Free of a personal stake in the outcome.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n16",
+      "anchor": "p20",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "divining",
+      "note": "Guessing something hidden from slight indications.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n17",
+      "anchor": "p26",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "reverie",
+      "note": "A state of dreamy thought.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n18",
+      "anchor": "p32",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "amice",
+      "note": "Latin for “my friend,” in direct address.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n19",
+      "anchor": "p34",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "icterus",
+      "note": "A medical name for jaundice, visible as yellowing of the skin or whites of the eyes.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n20",
+      "anchor": "p36",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "chronic",
+      "note": "Lasting or recurring over a long period.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n21",
+      "anchor": "p36",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "obstinate",
+      "note": "Stubborn.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n22",
+      "anchor": "p36",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "centaury",
+      "note": "A bitter flowering herb once used in medicinal preparations.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n23",
+      "anchor": "p37",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Robert le Diable",
+      "note": "Robert the Devil, an opera by Giacomo Meyerbeer. The tune makes a small domestic performance out of a grand stage work.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n24",
+      "anchor": "p40",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "ennui",
+      "note": "French for boredom, especially a weary loss of interest in everything around one.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n25",
+      "anchor": "p40",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "incessant",
+      "note": "Continuing without interruption.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n26",
+      "anchor": "p40",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "plaintive",
+      "note": "Sounding mournful.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n27",
+      "anchor": "p47",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "second-major",
+      "note": "A former junior grade of major in the Russian army. The old title helps date the family anecdote.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n28",
+      "anchor": "p47",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Suvorov",
+      "note": "Alexander Suvorov led Russian forces across the Swiss Alps in 1799 during the war against revolutionary France.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n29",
+      "anchor": "p48",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "drawing-room",
+      "note": "The room in which a household receives guests.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n30",
+      "anchor": "p78",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "melancholy",
+      "note": "A deep or lingering sadness.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n31",
+      "anchor": "p85",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "mawkish",
+      "note": "Excessively sentimental, to the point of becoming unpleasant.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n32",
+      "anchor": "p87",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "bailiff",
+      "note": "An agent managing a landowner’s estate and overseeing work and payments.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n33",
+      "anchor": "p88",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "reproach",
+      "note": "Blame or a sign of disappointment in someone.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n34",
+      "anchor": "p100",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "calumny",
+      "note": "A false accusation intended to damage someone’s reputation.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n35",
+      "anchor": "p102",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "vexation",
+      "note": "Irritation or annoyance.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n36",
+      "anchor": "p113",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "obstinately",
+      "note": "Stubbornly.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n37",
+      "anchor": "p113",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "prejudice",
+      "note": "A judgment formed in advance of adequate evidence.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n38",
+      "anchor": "p114",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "retorted",
+      "note": "Answered sharply, usually by turning a criticism back on the speaker.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n39",
+      "anchor": "p115",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "exalted",
+      "note": "Raised high in status or carried away by intense feeling.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n40",
+      "anchor": "p120",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "jest",
+      "note": "A joke or something said playfully.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n41",
+      "anchor": "p120",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "vindictive",
+      "note": "Eager to take revenge.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n42",
+      "anchor": "p124",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Castor and Pollux",
+      "note": "The inseparable twins of Greek myth, also called the Dioscuri. They became a proverbial pair of loyal companions.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n43",
+      "anchor": "p126",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Dioscuri",
+      "note": "Greek for the sons of Zeus, a collective name for Castor and Pollux. It repeats the compliment about the two friends in a learned form.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n44",
+      "anchor": "p128",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Te Deum",
+      "note": "From Latin “We praise thee, O God.” Here a church service of thanksgiving for a safe return.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n45",
+      "anchor": "p128",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Father Alexey",
+      "note": "The local Orthodox priest. Father is his ecclesiastical title. Orthodox parish clergy could marry before ordination.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n46",
+      "anchor": "p131",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "queried",
+      "note": "Asked a question or expressed doubt.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n47",
+      "anchor": "p139",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "bygones",
+      "note": "Past events, often old grievances.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n48",
+      "anchor": "p141",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Bessarabia",
+      "note": "A region between the Prut and Dniester rivers, largely in today’s Moldova and southwestern Ukraine.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n49",
+      "anchor": "p144",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "cassock",
+      "note": "A long close-fitting garment worn by clergy.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n50",
+      "anchor": "p144",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "roubles",
+      "note": "Units of Russian currency. A rouble was divided into one hundred kopecks.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n51",
+      "anchor": "p144",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "turbot",
+      "note": "A broad flatfish prized as food.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n52",
+      "anchor": "p144",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "gremille",
+      "note": "A small freshwater fish also called the ruffe.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n53",
+      "anchor": "p150",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "St. Helena",
+      "note": "The remote Atlantic island where Napoleon lived in exile after Waterloo and died in 1821.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n54",
+      "anchor": "p150",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "trumped the ace",
+      "note": "In a trick-taking card game a card of the designated trump suit can defeat even an ace of a different suit.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n55",
+      "anchor": "p164",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "fortnight",
+      "note": "Two weeks.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n56",
+      "anchor": "p165",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "cognisant",
+      "note": "Aware of something.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n57",
+      "anchor": "p166",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "feigned",
+      "note": "Pretended.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n58",
+      "anchor": "p172",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "faltered",
+      "note": "Hesitated or spoke in a voice that lost its steadiness.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n59",
+      "anchor": "p183",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "dejection",
+      "note": "Low spirits or discouragement.",
+      "confidence": "certain",
+      "spoiler": false
+    }
+  ],
+  "commentary": {}
+}

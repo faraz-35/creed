@@ -1,0 +1,1276 @@
+{
+  "chapter": "06.json",
+  "annotations": [
+    {
+      "id": "n1",
+      "anchor": "p3",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "chiliasm",
+      "note": "Belief in a thousand-year reign of Christ, drawn from Revelation 20.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n2",
+      "anchor": "p3",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "supposition",
+      "note": "A belief adopted provisionally without firm proof.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n3",
+      "anchor": "p3",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "second coming",
+      "note": "The expected return of Christ to bring history to judgment and fulfilment. The timing of that hope matters to the first Christian generations.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n4",
+      "anchor": "p3",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Gehenna",
+      "note": "A valley outside Jerusalem whose name became an image of judgment and punishment.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n5",
+      "anchor": "p4",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Harnack",
+      "note": "Adolf von Harnack, German Protestant historian who traced the development of Christian dogma through its encounter with Greek philosophy.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n6",
+      "anchor": "p4",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "Dogmengeschichte",
+      "note": "The history of how religious doctrines took shape.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n7",
+      "anchor": "p4",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "Prolegomena",
+      "note": "Preliminary observations needed before approaching a subject.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n8",
+      "anchor": "p6",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "monotheism",
+      "note": "Belief in one God.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n9",
+      "anchor": "p6",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "metaphysical",
+      "note": "Inquiry into the basic nature of reality, including what it means to exist and whether the mind can exist apart from a body.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n10",
+      "anchor": "p7",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "redemption",
+      "note": "Release from the power of sin or death. The older image is buying back someone held captive.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n11",
+      "anchor": "p7",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Eleusinian",
+      "note": "The ancient Greek initiation rites at Eleusis associated with Demeter and Persephone offered initiates hope concerning death.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n12",
+      "anchor": "p7",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Delphic",
+      "note": "Associated with Apollo’s sanctuary at Delphi, where the injunction “Know yourself” was traditionally displayed.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n13",
+      "anchor": "p7",
+      "placement": "inline",
+      "type": "context",
+      "quote": "[13]",
+      "note": "Original footnote 13. Erwin Rohde, Psyche, \"Seelencult und Unsterblichkeitsglaube der Griechen.\" Tübingen, 1907. Up to the present this is the leading work dealing with the belief of the Greeks in the immortality of the soul.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n14",
+      "anchor": "p7",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Dionysiac",
+      "note": "In Nietzsche, the impulse associated with Dionysus, intoxication and the breaking down of the boundaries between individuals.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n15",
+      "anchor": "p7",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "hylozoistic",
+      "note": "Treating matter itself as alive.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n16",
+      "anchor": "p7",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "axiom",
+      "note": "A basic proposition accepted as a starting point for reasoning.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n17",
+      "anchor": "p7",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "contradiction",
+      "note": "Two claims that cannot both be true in the same sense at the same time.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n18",
+      "anchor": "p7",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Apollonian",
+      "note": "In Nietzsche’s Birth of Tragedy Apollo represents dream, form and distinct individuality. Dionysus represents ecstatic dissolution of those boundaries.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n19",
+      "anchor": "p7",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "dogma",
+      "note": "A teaching formally held to be authoritative by a religious community.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n20",
+      "anchor": "p7",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "imperishable",
+      "note": "Incapable of being destroyed or passing away.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n21",
+      "anchor": "p7",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "op. cit",
+      "note": "Short for opere citato, “in the work already cited.” It points back to the earlier bibliographical reference.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n22",
+      "anchor": "p8",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "pessimism",
+      "note": "The expectation of a bad outcome, or the philosophical judgment that suffering outweighs the good in existence.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n23",
+      "anchor": "p8",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "Nirvana",
+      "note": "A Buddhist term for liberation from craving and the cycle of rebirth. European writers often debated its relation to extinction.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n24",
+      "anchor": "p9",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "tragic sense",
+      "note": "The felt conflict between wanting to live forever as oneself and being unable to establish by reason that this will happen.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n25",
+      "anchor": "p9",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "revelation",
+      "note": "Knowledge understood as disclosed by God, through events, prophets or sacred texts.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n26",
+      "anchor": "p10",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "hence",
+      "note": "From here, or as a result.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n27",
+      "anchor": "p10",
+      "placement": "inline",
+      "type": "context",
+      "quote": "[14]",
+      "note": "Original footnote 14. Gal. ii. 20.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n28",
+      "anchor": "p12",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Christology",
+      "note": "Theological inquiry into who Christ is and how his humanity and divinity are related.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n29",
+      "anchor": "p12",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "anthropomorphic",
+      "note": "Attributing human features, motives or feelings to something outside humanity, especially to God.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n30",
+      "anchor": "p13",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Athanasius",
+      "note": "Bishop of Alexandria who defended the full divinity of the Son. Unamuno asks what hope of immortality was at stake in a dispute about substance.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n31",
+      "anchor": "p13",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Arianism",
+      "note": "The teaching associated with Arius that the Son had a beginning and was subordinate to the Father. Its opponents argued that only God could give divine life.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n32",
+      "anchor": "p13",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "theopoiêsê",
+      "note": "A Greek verb meaning “might make divine.” Athanasius links God becoming human with humanity sharing divine life.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n33",
+      "anchor": "p13",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Logos",
+      "note": "Greek for word or reason. John 1 presents the Word as divine and says that the Word became flesh.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n34",
+      "anchor": "p13",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "cosmological",
+      "note": "Concerning the universe as a whole. A cosmological argument starts with the existence or dependence of the world and reasons towards a first cause.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n35",
+      "anchor": "p13",
+      "placement": "inline",
+      "type": "context",
+      "quote": "[15]",
+      "note": "Original footnote 15. On all relating to this question see, among others, Harnack, Dogmengeschichte, ii., Teil i., Buch vii., cap. i.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n36",
+      "anchor": "p13",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Nicene",
+      "note": "Relating to the creed first formulated at Nicaea in 325. Its crucial claim here concerns the Son’s full divinity.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n37",
+      "anchor": "p13",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "docetic",
+      "note": "Connected with Docetism, the belief that Christ only appeared to have a material body or to suffer physically.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n38",
+      "anchor": "p13",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "apparential",
+      "note": "A quality of existing as an appearance, or of being present only as something perceived.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n39",
+      "anchor": "p13",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "divinization",
+      "note": "Making divine or admitting someone to a share in divine life.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n40",
+      "anchor": "p13",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "eschatology",
+      "note": "Teaching about the last things, including death, judgment, resurrection and the ultimate destiny of creation.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n41",
+      "anchor": "p13",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "exegesis",
+      "note": "Detailed interpretation of a text, especially Scripture.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n42",
+      "anchor": "p15",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "audacity",
+      "note": "Boldness that risks giving offence.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n43",
+      "anchor": "p15",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "homoousios",
+      "note": "Greek for “of the same substance.” The Nicene formula declares that the Son shares the Father’s divine being.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n44",
+      "anchor": "p15",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "habituated",
+      "note": "Accustomed through repetition.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n45",
+      "anchor": "p15",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "anti-rational",
+      "note": "Actively opposed to the conclusions or demands of reason.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n46",
+      "anchor": "p17",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Quid ad æternitatem",
+      "note": "“What does this matter in relation to eternity?” A test of the lasting significance of a present concern.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n47",
+      "anchor": "p17",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "resurrectionem mortuorum",
+      "note": "“The resurrection of the dead and the life of the world to come.” The closing hope of the Nicene Creed.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n48",
+      "anchor": "p18",
+      "placement": "inline",
+      "type": "context",
+      "quote": "[16]",
+      "note": "Original footnote 16. Though we are become dust, In thee, O Lord, our hope confides, That we shall live again clad In the flesh and skin that once covered us.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n49",
+      "anchor": "p19",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "orthodox",
+      "note": "Conformity to the accepted teaching of a tradition. Capitalised, it can refer to the Eastern Orthodox churches.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n50",
+      "anchor": "p19",
+      "placement": "inline",
+      "type": "context",
+      "quote": "[17]",
+      "note": "Original footnote 17. Libra de la Conversión de la Magdelena, part iv., chap. ix.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n51",
+      "anchor": "p20",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "sacrament",
+      "note": "A sacred rite understood as a visible means or sign of divine grace, such as baptism or the Eucharist.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n52",
+      "anchor": "p20",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "piety",
+      "note": "Devotion to God or dutiful loyalty to family.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n53",
+      "anchor": "p20",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Eucharist",
+      "note": "The Christian rite of bread and wine. Catholic teaching holds that Christ himself is present, giving the promise of life a bodily form.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n54",
+      "anchor": "p21",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "ex opere operato",
+      "note": "“By the deed performed.” The Catholic teaching grounds a sacrament’s efficacy in Christ’s action through the rite, independently of the minister’s personal holiness.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n55",
+      "anchor": "p21",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Teresa",
+      "note": "Teresa of Ávila, Spanish Carmelite mystic whose Interior Castle describes prayer as a journey through the rooms of a soul.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n56",
+      "anchor": "p21",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "Incarnation",
+      "note": "The Christian belief that the divine Word took human flesh in Jesus.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n57",
+      "anchor": "p21",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Juan de la Cruz",
+      "note": "John of the Cross, Spanish Carmelite poet and mystic who describes a dark night of purification on the way to divine union.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n58",
+      "anchor": "p21",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "accidents",
+      "note": "In scholastic philosophy, a feature a thing may gain or lose while remaining the same thing. In ordinary speech, a chance event.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n59",
+      "anchor": "p21",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "substantiality",
+      "note": "Existence as something in one’s own right, capable of bearing changing properties.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n60",
+      "anchor": "p21",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "immateriality",
+      "note": "The condition of having no physical substance, often claimed as a property of the soul.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n61",
+      "anchor": "p21",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "par excellence",
+      "note": "French for “above all others,” the outstanding example of its kind.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n62",
+      "anchor": "p22",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "immortalization",
+      "note": "Making something live on, either literally or in memory.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n63",
+      "anchor": "p22",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "justification",
+      "note": "In Christian theology, being made or declared right with God. Elsewhere it can mean giving adequate reasons.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n64",
+      "anchor": "p23",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "esthetic",
+      "note": "Concerned with beauty, art or the experience of perception.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n65",
+      "anchor": "p23",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "other-worldliness",
+      "note": "Directing one’s hopes and concern towards a life beyond the present world.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n66",
+      "anchor": "p23",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Jenseitigkeit",
+      "note": "German for otherworldliness, orientation towards what lies beyond this life.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n67",
+      "anchor": "p23",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Diesseitigkeit",
+      "note": "German for this-worldliness, concentration on life here and now.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n68",
+      "anchor": "p23",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Aufklärung",
+      "note": "The Enlightenment, the European intellectual movement that put inherited religious and political claims under rational scrutiny.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n69",
+      "anchor": "p24",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Ritschl",
+      "note": "Albrecht Ritschl, German Protestant theologian who emphasised the religious value of Christ’s work and the ethical life of the Christian community.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n70",
+      "anchor": "p25",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Melanchthon",
+      "note": "Philip Melanchthon, Luther’s collaborator and the principal author of the Augsburg Confession.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n71",
+      "anchor": "p25",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Loci Communes",
+      "note": "Common Topics, the title of Philip Melanchthon’s early systematic account of Lutheran theology.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n72",
+      "anchor": "p25",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "mysticism",
+      "note": "The pursuit or experience of immediate contact or union with divine reality.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n73",
+      "anchor": "p25",
+      "placement": "inline",
+      "type": "context",
+      "quote": "[18]",
+      "note": "Original footnote 18. In his exposition of Protestant dogma in Systematische christliche Religion, Berlin, 1909, one of the series entitled Die Kultur der Gegenwart, published by P. Hinneberg.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n74",
+      "anchor": "p25",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "grace of God",
+      "note": "In theology, freely given divine help or favour.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n75",
+      "anchor": "p26",
+      "placement": "inline",
+      "type": "context",
+      "quote": "[19]",
+      "note": "Original footnote 19. The common use of the expression música celestial to denote \"nonsense, something not worth listening to,\" lends it a satirical byplay which disappears in the English rendering.—J.E.C.F.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n76",
+      "anchor": "p27",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Luther",
+      "note": "Martin Luther, Protestant reformer who placed justification by faith at the centre of his challenge to late medieval Catholic teaching.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n77",
+      "anchor": "p27",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "recompense",
+      "note": "Repayment or compensation.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n78",
+      "anchor": "p27",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "monastic",
+      "note": "Relating to monks, nuns or life in a religious community.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n79",
+      "anchor": "p27",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "asceticism",
+      "note": "Discipline through renunciation of ordinary pleasures, often for a spiritual purpose.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n80",
+      "anchor": "p27",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "perpetuate",
+      "note": "Cause something to continue beyond the present.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n81",
+      "anchor": "p27",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "perpetuation",
+      "note": "Making something continue into the future, for instance through offspring, memory or personal survival.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n82",
+      "anchor": "p28",
+      "placement": "inline",
+      "type": "context",
+      "quote": "[20]",
+      "note": "Original footnote 20. It is not Thy promised heaven, my God, that moves me to love Thee. (Anonymous, sixteenth or seventeenth century. See Oxford Book of Spanish Verse, No. 106.)",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n83",
+      "anchor": "p30",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "heresy",
+      "note": "A belief rejected by a religious authority as contrary to its established doctrine.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n84",
+      "anchor": "p30",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "infallibility",
+      "note": "The claimed inability to err within a specified domain of teaching.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n85",
+      "anchor": "p32",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "rationalism",
+      "note": "An approach that gives reason authority to decide which claims can be accepted. Unamuno often asks what remains when this test is applied to religious hope.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n86",
+      "anchor": "p32",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "Modernism",
+      "note": "In a Catholic context, efforts to bring historical criticism and modern thought into the interpretation of doctrine and Scripture.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n87",
+      "anchor": "p32",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Darwin",
+      "note": "Charles Darwin’s natural selection explains how inherited differences that favour reproduction can accumulate across generations.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n88",
+      "anchor": "p32",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Pius IX",
+      "note": "Pope during the First Vatican Council of 1869–70, which defined papal infallibility under specific conditions for solemn teaching on faith or morals.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n89",
+      "anchor": "p33",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Loisy",
+      "note": "Alfred Loisy, French Catholic biblical scholar whose historical treatment of the development of Christianity brought him into conflict with church authorities.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n90",
+      "anchor": "p35",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "fideist",
+      "note": "Someone who gives faith priority over rational demonstration in religious matters.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n91",
+      "anchor": "p35",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "demonstrable",
+      "note": "Capable of being proved by argument or evidence.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n92",
+      "anchor": "p36",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "motiva credibilitatis",
+      "note": "Latin for reasons for credibility, signs offered to make accepting revelation reasonable.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n93",
+      "anchor": "p36",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "rationale obsequium",
+      "note": "Latin for reasonable service or worship, from the Latin rendering of Romans 12:1.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n94",
+      "anchor": "p36",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "fides præcedit rationem",
+      "note": "“Faith precedes reason.” The sequence starts with belief and then seeks to understand its object.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n95",
+      "anchor": "p36",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "per fidem ad intellectum",
+      "note": "Latin for “through faith to understanding.” Belief is taken as the beginning of inquiry.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n96",
+      "anchor": "p36",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "credo ut intelligam",
+      "note": "“I believe in order to understand.” A formula associated with Anselm, developing a theme from Augustine.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n97",
+      "anchor": "p36",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Tertullian",
+      "note": "Early Christian author from Carthage who insisted on the reality of Christ’s flesh and used paradox to defend the resurrection.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n98",
+      "anchor": "p36",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "et sepultus resurrexit",
+      "note": "“And buried, he rose again.” Tertullian pushes the paradox further by calling it certain because it is impossible.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n99",
+      "anchor": "p36",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "il faut s’abêtir",
+      "note": "Pascal’s provocative advice to become like a brute. He suggests letting repeated bodily practices train a mind that cannot will itself into belief.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n100",
+      "anchor": "p36",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Donoso",
+      "note": "Juan Donoso Cortés, Spanish Catholic political writer who argued that political problems ultimately rest on theology.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n101",
+      "anchor": "p37",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Quod apud multos",
+      "note": "“What is found to be the same among many is no mistake but a tradition.” Tertullian appeals to agreement among communities as evidence of transmission.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n102",
+      "anchor": "p37",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "certitude",
+      "note": "A state of complete confidence that something is true.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n103",
+      "anchor": "p37",
+      "placement": "inline",
+      "type": "context",
+      "quote": "[21]",
+      "note": "Original footnote 21. Essai sur l'indifférence en matière de religion, part iii., chap. i.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n104",
+      "anchor": "p37",
+      "placement": "inline",
+      "type": "context",
+      "quote": "[22]",
+      "note": "Original footnote 22. Les Soirées de Saint-Pétersbourg, 10th entretien.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n105",
+      "anchor": "p38",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "ancilla theologiæ",
+      "note": "“Handmaid of theology.” Philosophy is assigned the task of serving conclusions supplied by faith.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n106",
+      "anchor": "p38",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "Scholasticism",
+      "note": "The medieval school tradition of examining questions through definitions, objections, authorities and reasoned replies.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n107",
+      "anchor": "p38",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "architectonic",
+      "note": "Concerned with arranging separate parts of knowledge into an organised whole.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n108",
+      "anchor": "p38",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "mechanism",
+      "note": "Explaining events by the interaction of parts under laws, without having to attribute purposes to those parts.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n109",
+      "anchor": "p38",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "transubstantiation",
+      "note": "Catholic teaching that the substance of bread and wine becomes Christ’s body and blood while their sensible appearances remain.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n110",
+      "anchor": "p39",
+      "placement": "inline",
+      "type": "context",
+      "quote": "[23]",
+      "note": "Original footnote 23. The allusion is to the traditional story of the coalheaver whom the devil sought to convince of the irrationality of belief in the Trinity. The coalheaver took the cloak that he was wearing and folded it in three folds. \"Here are three folds,\" he said, \"and the cloak though threefold is yet one.\" And the devil departed baffled.—J.E.C.F.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n111",
+      "anchor": "p40",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "positivism",
+      "note": "A programme that restricts knowledge to observable phenomena and their regular relations, setting questions about ultimate causes aside.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n112",
+      "anchor": "p40",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Duns Scotus",
+      "note": "Medieval Franciscan philosopher who gave special attention to the principle that makes this individual distinct from every other member of its kind.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n113",
+      "anchor": "p40",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "voluntarist",
+      "note": "A view that gives the will or desire priority in explaining action, knowledge or reality.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n114",
+      "anchor": "p40",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "inscrutable",
+      "note": "Beyond discovery or understanding.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n115",
+      "anchor": "p40",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "anathema",
+      "note": "A solemn condemnation or something treated as utterly unacceptable.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n116",
+      "anchor": "p40",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "sophistry",
+      "note": "Reasoning that looks persuasive while concealing a logical flaw.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n117",
+      "anchor": "p40",
+      "placement": "inline",
+      "type": "context",
+      "quote": "[24]",
+      "note": "Original footnote 24. Joseph Pohle, \"Christlich Katolische Dogmatik,\" in Systematische Christliche Religion, Berlin, 1909. Die Kultur der Gegenwart series.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n118",
+      "anchor": "p41",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "personality",
+      "note": "Often the quality of being a distinct, conscious self with a history of one’s own. It can carry more weight here than temperament or charm.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n119",
+      "anchor": "p41",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "Trinity",
+      "note": "The Christian doctrine of one God in three persons, Father, Son and Holy Spirit.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n120",
+      "anchor": "p41",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "polytheism",
+      "note": "Belief in many gods.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n121",
+      "anchor": "p41",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "loc. cit",
+      "note": "Short for loco citato, “in the place already cited.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n122",
+      "anchor": "p41",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "dialectic",
+      "note": "A method of reasoning or arguing through opposing ideas.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n123",
+      "anchor": "p42",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Channing",
+      "note": "William Ellery Channing, American Unitarian minister who challenged the traditional doctrine of the Trinity.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n124",
+      "anchor": "p42",
+      "placement": "inline",
+      "type": "context",
+      "quote": "[25]",
+      "note": "Original footnote 25. \"Objections to Unitarian Christianity Considered,\" 1816, in The Complete Works of William Ellery Channing, D.D., London, 1884.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n125",
+      "anchor": "p42",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "scepticism",
+      "note": "Withholding assent because the evidence or argument seems insufficient. It can leave both affirmation and denial in doubt.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n126",
+      "anchor": "p43",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "the will",
+      "note": "When used as a philosophical noun, the power or impulse to desire, choose and act.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n127",
+      "anchor": "p43",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "imperious",
+      "note": "Expecting immediate obedience.",
+      "confidence": "certain",
+      "spoiler": false
+    }
+  ],
+  "commentary": {}
+}

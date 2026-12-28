@@ -1,0 +1,1356 @@
+{
+  "chapter": "14.json",
+  "annotations": [
+    {
+      "id": "n1",
+      "anchor": "p5",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "rampart",
+      "note": "A raised defensive wall or bank around a fort.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n2",
+      "anchor": "p5",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Counter-Reformation",
+      "note": "The Catholic renewal and response to Protestant reform, especially associated with the Council of Trent and the Jesuits.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n3",
+      "anchor": "p7",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "materialism",
+      "note": "The view that physical reality is fundamental and mental life depends on it.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n4",
+      "anchor": "p7",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "vulgarization",
+      "note": "Making an idea widely accessible, sometimes by oversimplifying it.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n5",
+      "anchor": "p8",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "pessimism",
+      "note": "The expectation of a bad outcome, or the philosophical judgment that suffering outweighs the good in existence.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n6",
+      "anchor": "p9",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "rationalism",
+      "note": "An approach that gives reason authority to decide which claims can be accepted. Unamuno often asks what remains when this test is applied to religious hope.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n7",
+      "anchor": "p9",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Kulturkampf",
+      "note": "The struggle over the influence of the Catholic Church in the German Empire under Bismarck. The word literally means culture struggle.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n8",
+      "anchor": "p9",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "finality",
+      "note": "In philosophical usage here, a purpose towards which things are directed. Spanish finalidad means aim or end.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n9",
+      "anchor": "p9",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "maladie du siècle",
+      "note": "French for the sickness of the age, a Romantic sense of disillusionment and spiritual restlessness.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n10",
+      "anchor": "p11",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Marlowe",
+      "note": "Christopher Marlowe’s Doctor Faustus dramatises the scholar’s bargain with the devil well before Goethe’s Faust.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n11",
+      "anchor": "p11",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Solamen miseris",
+      "note": "“It is a comfort to the miserable to have companions in suffering.” The Latin maxim invites the question of whether sharing grief really relieves it.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n12",
+      "anchor": "p11",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Helen",
+      "note": "Helen of Troy, whose beauty draws Faust towards the classical world. In Marlowe she appears near the end of the scholar’s allotted time.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n13",
+      "anchor": "p13",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Faust",
+      "note": "The scholar who makes a pact with the devil in search of experience beyond books. Unamuno sets this northern European seeker beside Spain’s Don Quixote.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n14",
+      "anchor": "p13",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "ingenuous",
+      "note": "Open and innocent, without guile.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n15",
+      "anchor": "p13",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Euphorion",
+      "note": "In Part Two of Goethe’s Faust, the child of Faust and Helen embodies the meeting of modern striving and classical beauty.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n16",
+      "anchor": "p17",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "metaphysical",
+      "note": "Concerned with the basic nature of existence and reality.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n17",
+      "anchor": "p17",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "vide",
+      "note": "Latin for see or consult, directing the reader to another passage.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n18",
+      "anchor": "p17",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "hence",
+      "note": "From here, or as a result.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n19",
+      "anchor": "p18",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Socinians",
+      "note": "Early modern Christians who rejected the traditional Trinity and emphasised reason in interpreting Scripture.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n20",
+      "anchor": "p18",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Erasmus",
+      "note": "Desiderius Erasmus, Christian humanist who defended a measure of human freedom in a famous dispute with Luther.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n21",
+      "anchor": "p18",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Bruno",
+      "note": "Giordano Bruno, former Dominican friar and philosopher of an infinite universe, burned in Rome in 1600 after a heresy trial.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n22",
+      "anchor": "p18",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Campanella",
+      "note": "Tommaso Campanella, Dominican thinker and author of The City of the Sun, imprisoned for many years after a conspiracy against Spanish rule in Calabria.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n23",
+      "anchor": "p18",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "orthodoxy",
+      "note": "Conformity to the accepted teaching of a tradition. Capitalised, it can refer to the Eastern Orthodox churches.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n24",
+      "anchor": "p19",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "treatise",
+      "note": "A sustained written examination of a single subject.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n25",
+      "anchor": "p19",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "caprice",
+      "note": "A sudden whim or unexplained change of mind.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n26",
+      "anchor": "p19",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Eppur si muove",
+      "note": "“And yet it moves.” A legendary remark attributed to Galileo after his recantation. Its force comes from the independence of truth from official decrees.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n27",
+      "anchor": "p20",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "betake",
+      "note": "Go or make one’s way.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n28",
+      "anchor": "p22",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "demi-mondaine",
+      "note": "French for a woman of the demi-monde, on the fringe of respectable society. Applied to philosophy it is a deliberately provocative insult.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n29",
+      "anchor": "p23",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Ecclesiastes",
+      "note": "Biblical wisdom book whose speaker considers how quickly death erases the apparent difference between worldly success and failure.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n30",
+      "anchor": "p24",
+      "placement": "inline",
+      "type": "context",
+      "quote": "[59]",
+      "note": "Original footnote 59. \"Que tal?\" o \"como va?\" y es aquella que responde: \"se vive!\"",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n31",
+      "anchor": "p25",
+      "placement": "inline",
+      "type": "context",
+      "quote": "[60]",
+      "note": "Original footnote 60. Whenever I consider that I needs must die, I stretch my cloak upon the ground and am not surfeited with sleeping.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n32",
+      "anchor": "p28",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "La Pata de la Raposa",
+      "note": "The Fox’s Paw, a novel by Ramón Pérez de Ayala. His image of a fox in a trap introduces a comparison between ways to face mortality.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n33",
+      "anchor": "p28",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "trap",
+      "note": "The prospect of death is the snare. The trapped fox represents a spirit ingenious enough to find a way of acting even under that constraint.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n34",
+      "anchor": "p29",
+      "placement": "inline",
+      "type": "context",
+      "quote": "[61]",
+      "note": "Original footnote 61. No es consuelo de desdichas—es otra desdicha aparte—querer a quien las padece—persuadir que no son tales (Gustos y diogustos no son niés que imaginatión, Act I., Scene 4).",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n35",
+      "anchor": "p30",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "paradoxical",
+      "note": "Apparently contradicting itself.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n36",
+      "anchor": "p30",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "retract",
+      "note": "Withdraw a statement.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n37",
+      "anchor": "p33",
+      "placement": "inline",
+      "type": "context",
+      "quote": "[62]",
+      "note": "Original footnote 62. Don Quijote, part i., chap, i.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n38",
+      "anchor": "p34",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Tacitus",
+      "note": "Roman historian whose descriptions of Jews and early Christians give an outsider’s view of faiths later central to European thought.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n39",
+      "anchor": "p36",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "phenomenon",
+      "note": "Something as it appears or is experienced. Phenomena is the plural.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n40",
+      "anchor": "p36",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Loyola",
+      "note": "Ignatius of Loyola, founder of the Jesuits. His Spiritual Exercises train the will through disciplined acts of attention and imagination.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n41",
+      "anchor": "p36",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Council of Trent",
+      "note": "The Catholic council that met in stages between 1545 and 1563, defining doctrine and reforming church life in response to the Protestant Reformation.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n42",
+      "anchor": "p36",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "Paganism",
+      "note": "A broad historical Christian label for religions outside the biblical tradition, especially those of Greece and Rome.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n43",
+      "anchor": "p36",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "obstinacy",
+      "note": "Stubborn refusal to change one’s mind.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n44",
+      "anchor": "p38",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "rogues",
+      "note": "Dishonest or mischievous people.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n45",
+      "anchor": "p38",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "vanity",
+      "note": "Excessive concern with how others admire or value one.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n46",
+      "anchor": "p39",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "score of",
+      "note": "A group of twenty.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n47",
+      "anchor": "p40",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Amor y Pedagogia",
+      "note": "Love and Pedagogy, Unamuno’s satire about an attempt to produce a genius by managing a child’s education scientifically.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n48",
+      "anchor": "p41",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "vociferation",
+      "note": "Loud or insistent outcry.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n49",
+      "anchor": "p41",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "prudence",
+      "note": "Careful judgment about what is wise or safe to do.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n50",
+      "anchor": "p41",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "synteresis",
+      "note": "An older form of synderesis, the supposed natural grasp of basic moral principles.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n51",
+      "anchor": "p41",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "blasphemy",
+      "note": "Speech regarded as showing contempt for God or what is sacred.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n52",
+      "anchor": "p41",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Sancho",
+      "note": "The knight’s practical squire, who hopes for a governorship. Years beside his master gradually change what he is willing to believe.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n53",
+      "anchor": "p42",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "erudite",
+      "note": "Learned, informed by extensive reading.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n54",
+      "anchor": "p43",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "concrete",
+      "note": "An actual individual or situation with particular features, as distinct from a general category obtained by ignoring those features.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n55",
+      "anchor": "p43",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Hegel",
+      "note": "G. W. F. Hegel tries to comprehend historical change through the development of reason. Unamuno tests a system’s claims against one mortal life.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n56",
+      "anchor": "p43",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Subida al Monte Carmelo",
+      "note": "The Ascent of Mount Carmel, John of the Cross’s account of the soul’s purification on the way to union with God.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n57",
+      "anchor": "p43",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "intuition",
+      "note": "A direct apprehension of something without a chain of inference. Its precise sense varies with the philosopher being discussed.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n58",
+      "anchor": "p43",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Weltanschauung",
+      "note": "A German term for an overall view of the world. Lebensansicht means a view of life.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n59",
+      "anchor": "p43",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "positivist",
+      "note": "A programme that restricts knowledge to observable phenomena and their regular relations, setting questions about ultimate causes aside.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n60",
+      "anchor": "p43",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "materialist",
+      "note": "A thinker who explains reality through matter and physical causes.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n61",
+      "anchor": "p45",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "scholasticism",
+      "note": "The medieval school tradition of examining questions through definitions, objections, authorities and reasoned replies.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n62",
+      "anchor": "p45",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Hume",
+      "note": "David Hume, Scottish empiricist. Looking inward, he reports finding particular perceptions rather than a separate, continuously visible self.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n63",
+      "anchor": "p45",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Vorstellung",
+      "note": "German for representation, what is presented to the mind. It can mean the world as experienced by a subject.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n64",
+      "anchor": "p46",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "idola fori",
+      "note": "Bacon’s idols of the marketplace, errors that arise when shared language misleads thought.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n65",
+      "anchor": "p46",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "reine Erfahrung",
+      "note": "German for pure experience, considered before further interpretation is added.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n66",
+      "anchor": "p47",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "philology",
+      "note": "Historical study of language through written texts, including the development and relationships of words.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n67",
+      "anchor": "p47",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "irrational",
+      "note": "Sometimes contrary to reason, sometimes arising from a source such as hunger or love that comes before reasoning.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n68",
+      "anchor": "p47",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "incommensurable",
+      "note": "Having no common measure by which the two things can be compared.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n69",
+      "anchor": "p49",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "innate",
+      "note": "Present from birth.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n70",
+      "anchor": "p49",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "normative",
+      "note": "Concerned with what ought to be or what standard should govern conduct.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n71",
+      "anchor": "p49",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "Nominalism",
+      "note": "The view that general terms such as humanity name individual things collectively without requiring a separate universal entity.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n72",
+      "anchor": "p49",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "flatus vocis",
+      "note": "“A puff of voice.” A polemical way of saying that a universal term is a sound with no independently existing thing behind it.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n73",
+      "anchor": "p50",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "La Chartreuse de Parme",
+      "note": "Stendhal’s The Charterhouse of Parma. Its young hero Fabrice passes through the battle of Waterloo with little idea of the whole event.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n74",
+      "anchor": "p50",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "profound",
+      "note": "Very deep or far-reaching.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n75",
+      "anchor": "p50",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "thereupon",
+      "note": "Immediately after that.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n76",
+      "anchor": "p52",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Aben Tofail",
+      "note": "Ibn Tufayl, Andalusian philosopher. His Hayy ibn Yaqzan imagines a child growing up in isolation and discovering truths through observation and reflection.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n77",
+      "anchor": "p52",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Homo sum, ergo cogito",
+      "note": "“I am human, therefore I think.” The continuation, cogito ut sim, means “I think in order to be.” The formula rewrites Descartes in terms of survival.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n78",
+      "anchor": "p52",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Unamuno",
+      "note": "Miguel de Unamuno, Spanish philosopher, novelist and poet. His essays repeatedly return to the question of what death means for the particular person asking about it.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n79",
+      "anchor": "p53",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "individuality",
+      "note": "What marks one being off from others. Unamuno sometimes contrasts the boundary of an individual with the relations that enrich a personality.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n80",
+      "anchor": "p53",
+      "placement": "inline",
+      "type": "context",
+      "quote": "[63]",
+      "note": "Original footnote 63. Preface.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n81",
+      "anchor": "p53",
+      "placement": "inline",
+      "type": "context",
+      "quote": "[64]",
+      "note": "Original footnote 64. El individualismo español, in vol. clxxi., March 1, 1903.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n82",
+      "anchor": "p55",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "metaphysics",
+      "note": "Inquiry into the basic nature of reality, including what it means to exist and whether the mind can exist apart from a body.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n83",
+      "anchor": "p56",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "idealism",
+      "note": "In metaphysics, a view that gives mind or ideas a fundamental role in reality or our knowledge of it.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n84",
+      "anchor": "p56",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "empirical",
+      "note": "Based on what can be observed or experienced.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n85",
+      "anchor": "p56",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Vives",
+      "note": "Juan Luis Vives, Valencian Renaissance humanist whose work ranges from education to the study of the soul.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n86",
+      "anchor": "p57",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Tertullian",
+      "note": "Early Christian author from Carthage who insisted on the reality of Christ’s flesh and used paradox to defend the resurrection.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n87",
+      "anchor": "p58",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "abstract",
+      "note": "Considered apart from the particular people or things in which a quality occurs.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n88",
+      "anchor": "p58",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "St. John",
+      "note": "In references to the fourth Gospel, John is the traditional name of the evangelist whose opening identifies the divine Word with God.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n89",
+      "anchor": "p60",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "peasants",
+      "note": "A member of the rural farming population. In imperial Russia the word also described a legal social estate with particular obligations.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n90",
+      "anchor": "p60",
+      "placement": "inline",
+      "type": "context",
+      "quote": "[65]",
+      "note": "Original footnote 65. See El ingenioso hidalgo Don Quijote de la Mancha, part ii., chap. lviii., and the corresponding chapter in my Vida de Don Quijote y Sancho.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n91",
+      "anchor": "p61",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Marcus Aurelius",
+      "note": "Roman emperor and Stoic author of the Meditations, private exercises in accepting change and death.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n92",
+      "anchor": "p62",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "sceptic",
+      "note": "Someone inclined to question accepted beliefs.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n93",
+      "anchor": "p64",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "plight",
+      "note": "Condition, often a difficult one. As a verb, to pledge.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n94",
+      "anchor": "p64",
+      "placement": "inline",
+      "type": "context",
+      "quote": "[66]",
+      "note": "Original footnote 66. In an article which was to have been published on the occasion of the ultimatum, and of which the original is in the possession of the Conde do Ameal. This fragment appeared in the Portuguese review, A Aguía (No. 3), March, 1912.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n95",
+      "anchor": "p66",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "recapitulation",
+      "note": "Summing up or gathering many separate elements into a single whole.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n96",
+      "anchor": "p66",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "endeavoured",
+      "note": "Tried or made an effort.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n97",
+      "anchor": "p67",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "volitional",
+      "note": "An act of willing or choosing. Volitional means arising from the will.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n98",
+      "anchor": "p67",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "teleological",
+      "note": "An explanation in terms of ends or purposes. It asks what something is for.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n99",
+      "anchor": "p68",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "hedonic",
+      "note": "Connected with pleasure or its pursuit.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n100",
+      "anchor": "p69",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "virtù",
+      "note": "In Machiavelli, the capacity to act effectively in changing circumstances. Its relation to conventional moral virtue is complicated.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n101",
+      "anchor": "p70",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "transcendental",
+      "note": "In Kant, concerned with what makes experience or knowledge possible in the first place.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n102",
+      "anchor": "p70",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "hedonistic",
+      "note": "A view that gives pleasure or the avoidance of suffering a central place in the good life.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n103",
+      "anchor": "p71",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "vital",
+      "note": "In this argument often means belonging to life and its needs. A vital reason can be a motive for living even when it supplies no logical proof.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n104",
+      "anchor": "p72",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "inevitable",
+      "note": "Certain to happen, impossible to avoid.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n105",
+      "anchor": "p72",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "antinomies",
+      "note": "A conflict between apparently compelling arguments that lead to opposite conclusions.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n106",
+      "anchor": "p74",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "irreducible",
+      "note": "Unable to be explained completely in terms of something simpler.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n107",
+      "anchor": "p74",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Kultur",
+      "note": "German for culture. Unamuno often gives the capitalised word the force of an ideal demanding allegiance.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n108",
+      "anchor": "p77",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "perforce",
+      "note": "Out of necessity.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n109",
+      "anchor": "p79",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "affirmation",
+      "note": "A positive assertion or an act of saying yes to something.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n110",
+      "anchor": "p79",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "agnosticism",
+      "note": "The position that a question, especially God’s existence, is unknown or cannot be settled by human knowledge.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n111",
+      "anchor": "p80",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "apparential",
+      "note": "A quality of existing as an appearance, or of being present only as something perceived.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n112",
+      "anchor": "p80",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "pious",
+      "note": "Devout or showing religious reverence.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n113",
+      "anchor": "p83",
+      "placement": "inline",
+      "type": "context",
+      "quote": "[67]",
+      "note": "Original footnote 67. An allusion to the phrase in Calderón's La Vida es Sueño, \"Que delito cometí contra vosotros naciendo?\"—J.E.C.F.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n114",
+      "anchor": "p83",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Felix culpa",
+      "note": "“Happy fault.” The Easter proclamation calls Adam’s fall fortunate because it brought such a redeemer.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n115",
+      "anchor": "p85",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "siesta, camarilla, guerrilla",
+      "note": "A midday rest, a small circle of political insiders and a little war. The words illustrate how Spanish expressions travelled into other languages.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n116",
+      "anchor": "p85",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Elegir al enemigo",
+      "note": "Spanish for “to choose one’s enemy.” The choice of what to struggle against helps define the person who struggles.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n117",
+      "anchor": "p85",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "begets",
+      "note": "Gives rise to.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n118",
+      "anchor": "p85",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Spero quia absurdum",
+      "note": "“I hope because it is absurd.” Unamuno changes the familiar paradox about belief into a declaration of hope.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n119",
+      "anchor": "p87",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Sansón Carrasco",
+      "note": "The learned neighbour who enters Don Quixote’s fantasy as a rival knight in an effort to force him back home.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n120",
+      "anchor": "p90",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Dulcinea",
+      "note": "Don Quixote’s ideal lady. He gives the name to a village woman and dedicates his exploits to the person he imagines her to be.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n121",
+      "anchor": "p92",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "temporal",
+      "note": "Belonging to time or to worldly life, in contrast with what is eternal.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n122",
+      "anchor": "p92",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Margutte",
+      "note": "The irreverent giant in Luigi Pulci’s Morgante dies laughing at a monkey struggling with his boots.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n123",
+      "anchor": "p94",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Clavileño",
+      "note": "The wooden horse on which the blindfolded Don Quixote and Sancho believe they are flying. A duke and duchess supply the wind and heat of the imaginary journey.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n124",
+      "anchor": "p94",
+      "placement": "inline",
+      "type": "context",
+      "quote": "[68]",
+      "note": "Original footnote 68. The wooden horse upon which Don Quixote imagined that he and Sancho had been carried in the air. See Don Quijote, part ii., chaps. 40 and 41.—J.E.C.F.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n125",
+      "anchor": "p95",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "reconciliation",
+      "note": "Restoring harmony between people or bringing opposed things into agreement.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n126",
+      "anchor": "p96",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "inmost",
+      "note": "Deepest and most private.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n127",
+      "anchor": "p96",
+      "placement": "inline",
+      "type": "context",
+      "quote": "[69]",
+      "note": "Original footnote 69. Don Quijote, part ii., chap. 26.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n128",
+      "anchor": "p98",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "affectation",
+      "note": "A manner deliberately put on to make an impression.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n129",
+      "anchor": "p100",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Bergson",
+      "note": "Henri Bergson, French philosopher who distinguished time as lived from time measured as a series of equal units.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n130",
+      "anchor": "p100",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "mundus vult decipi",
+      "note": "Latin for “the world wants to be deceived.”",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n131",
+      "anchor": "p100",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "n’être pas dupe",
+      "note": "French for “not to be taken in.” Unamuno questions whether fear of being fooled can itself become a limitation.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n132",
+      "anchor": "p102",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "sentimentalism",
+      "note": "Giving feeling a privileged place in judgment. Used critically of someone thought to indulge in emotion.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n133",
+      "anchor": "p102",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "rationalize",
+      "note": "Make something fit an account acceptable to reason.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n134",
+      "anchor": "p102",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Giordano",
+      "note": "Bruno’s Italian work On the Heroic Frenzies describes an ardent pursuit of truth and beauty. That fervour is the basis for comparison with the knight.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n135",
+      "anchor": "p105",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "regenerationism",
+      "note": "In Spain, a movement to diagnose and remedy national decline, especially after the loss of most remaining overseas colonies in 1898.",
+      "confidence": "certain",
+      "spoiler": false
+    }
+  ],
+  "commentary": {}
+}

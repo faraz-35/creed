@@ -1,0 +1,697 @@
+{
+  "chapter": "04.json",
+  "annotations": [
+    {
+      "id": "n1",
+      "anchor": "p3",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "tragedy of Paradise",
+      "note": "In Genesis 2–3 two different trees stand in Eden. The humans eat from the tree of knowledge and lose access to the tree of life. Unamuno reads that separation as the beginning of his problem.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n2",
+      "anchor": "p3",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "Therein",
+      "note": "In that place, thing or argument.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n3",
+      "anchor": "p3",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Jahwé",
+      "note": "One rendering of the personal name of the God of Israel, represented in Hebrew by four consonants, YHWH.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n4",
+      "anchor": "p3",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "prudence",
+      "note": "Careful judgment about what is wise or safe to do.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n5",
+      "anchor": "p3",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "consummation",
+      "note": "Completion or fulfilment, the point at which a process reaches its end.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n6",
+      "anchor": "p3",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "Redemption",
+      "note": "Release from the power of sin or death. The older image is buying back someone held captive.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n7",
+      "anchor": "p4",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Genesis",
+      "note": "The opening book of the Hebrew Bible. The story of Eden brings knowledge, disobedience, mortality and the tree of life into the same scene.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n8",
+      "anchor": "p6",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "cerebration",
+      "note": "The activity of the brain, especially thinking.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n9",
+      "anchor": "p9",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Pantes anthrôpoi",
+      "note": "“All human beings by nature desire to know.” Aristotle’s opening line in the Metaphysics gives Unamuno a motive to investigate.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n10",
+      "anchor": "p10",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "paradoxical",
+      "note": "Apparently contradicting itself.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n11",
+      "anchor": "p11",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "apparential",
+      "note": "A quality of existing as an appearance, or of being present only as something perceived.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n12",
+      "anchor": "p13",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "superfluous",
+      "note": "More than is needed.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n13",
+      "anchor": "p13",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "de luxe",
+      "note": "French for “of luxury.” The expression asks whether knowing for its own sake is a surplus pleasure once immediate needs are met.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n14",
+      "anchor": "p13",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "innate",
+      "note": "Present from birth.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n15",
+      "anchor": "p16",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "self-preservation",
+      "note": "The impulse to remain alive as this individual.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n16",
+      "anchor": "p18",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "abstraction",
+      "note": "An idea formed by considering a common feature apart from the individual things that possess it.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n17",
+      "anchor": "p18",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "perpetuation",
+      "note": "Making something continue into the future, for instance through offspring, memory or personal survival.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n18",
+      "anchor": "p20",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "Hence",
+      "note": "From here, or as a result.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n19",
+      "anchor": "p21",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "instinct of perpetuation",
+      "note": "The drive to carry life beyond one individual, first through reproduction and then through wider forms of continuity.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n20",
+      "anchor": "p21",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "perpetuate",
+      "note": "Cause something to continue beyond the present.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n21",
+      "anchor": "p23",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "arbitrary",
+      "note": "Determined by individual will or whim without a consistent rule.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n22",
+      "anchor": "p24",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Balfour",
+      "note": "Arthur James Balfour, British statesman and author of The Foundations of Belief. He questions whether ethical convictions can survive the disappearance of the beliefs that sustained them.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n23",
+      "anchor": "p24",
+      "placement": "page",
+      "type": "context",
+      "quote": "[10]",
+      "note": "Original footnote 10. The Foundations of Belief, being Notes Introductory to the Study of Theology, by the Right Hon. Arthur James Balfour London, 1895: \"So it is with those persons who claim to show by their example that naturalism is practically consistent with the maintenance of ethical ideals with which naturalism has no natural affinity. Their spiritual life is parasitic: it is sheltered by convictions which belong, not to them, but to the society of which they form a part; it is nourished by processes in which they take no share. And when those convictions decay, and those processes come to an end, the alien life which they have maintained can scarce be expected to outlast them\" (Chap. iv.).",
+      "confidence": "certain",
+      "spoiler": false,
+      "title": "Balfour on the inheritance of belief"
+    },
+    {
+      "id": "n24",
+      "anchor": "p24",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "nutriment",
+      "note": "Nourishment.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n25",
+      "anchor": "p25",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "capriciously",
+      "note": "On sudden impulse, unpredictably.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n26",
+      "anchor": "p25",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "caprice",
+      "note": "A sudden whim or unexplained change of mind.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n27",
+      "anchor": "p28",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "disinterested",
+      "note": "Free of a personal stake in the outcome.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n28",
+      "anchor": "p31",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "annihilation",
+      "note": "Complete extinction of the self. Literally a reduction to nothing.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n29",
+      "anchor": "p31",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Stirner",
+      "note": "Max Stirner, author of The Ego and Its Own, who resists the subordination of the unique person to abstractions such as humanity.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n30",
+      "anchor": "p33",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Primum vivere",
+      "note": "“First live, then philosophise.” The order raises the question of what living creatures needed knowledge for in the first place.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n31",
+      "anchor": "p33",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Socrates",
+      "note": "The Athenian philosopher sentenced to death in 399 BCE. In Plato’s Phaedo his last discussion concerns the fate of the soul.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n32",
+      "anchor": "p33",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Memorabilia",
+      "note": "Xenophon’s recollections of Socrates, particularly concerned with how his teaching helped people live.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n33",
+      "anchor": "p33",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "wiles",
+      "note": "Cunning tricks.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n34",
+      "anchor": "p33",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "sunthêratês",
+      "note": "A fellow hunter. The Greek image makes inquiry something people pursue together.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n35",
+      "anchor": "p34",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "metaphysics",
+      "note": "Inquiry into the basic nature of reality, including what it means to exist and whether the mind can exist apart from a body.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n36",
+      "anchor": "p34",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "Metaphysical",
+      "note": "Concerned with the basic nature of existence and reality.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n37",
+      "anchor": "p34",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Hodgson",
+      "note": "Shadworth Hollway Hodgson, English philosopher and author of Time and Space. Unamuno opens the book to test a claim about why people philosophise.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n38",
+      "anchor": "p36",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "inevitable",
+      "note": "Certain to happen, impossible to avoid.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n39",
+      "anchor": "p36",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "whence",
+      "note": "From where, or from which source.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n40",
+      "anchor": "p38",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "more geometrico",
+      "note": "In the geometrical manner, proceeding from definitions and axioms to proofs as Spinoza does in the Ethics.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n41",
+      "anchor": "p38",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "resignation",
+      "note": "Acceptance of something painful or unavoidable.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n42",
+      "anchor": "p39",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "Whither",
+      "note": "To what place.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n43",
+      "anchor": "p39",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "environs",
+      "note": "The surrounding district.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n44",
+      "anchor": "p39",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Cicero",
+      "note": "Roman writer who presented rival philosophical positions through dialogues, including debates about the gods and the soul’s survival.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n45",
+      "anchor": "p40",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Clement of Alexandria",
+      "note": "An early Christian author who regarded Greek philosophy as a preparation for Christian teaching.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n46",
+      "anchor": "p40",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Stromata",
+      "note": "The title of Clement of Alexandria’s miscellaneous writings means patchworks. Clement tries to bring Greek learning into Christian faith.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n47",
+      "anchor": "p40",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "aver",
+      "note": "Assert as true.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n48",
+      "anchor": "p40",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "contemplation",
+      "note": "Sustained attention to a truth or object, especially as an alternative to practical action.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n49",
+      "anchor": "p42",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "The Ancient Sage",
+      "note": "A late poem by Alfred Tennyson in which an older voice responds to a younger man’s doubts about belief and death.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n50",
+      "anchor": "p43",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "canst",
+      "note": "Can, with thou.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n51",
+      "anchor": "p43",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "nay",
+      "note": "No, or a way of introducing a stronger statement.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n52",
+      "anchor": "p43",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "thee",
+      "note": "You, as the object of a verb or preposition.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n53",
+      "anchor": "p43",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "thyself",
+      "note": "Yourself, addressed to one person.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n54",
+      "anchor": "p44",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "anti-rational",
+      "note": "Actively opposed to the conclusions or demands of reason.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n55",
+      "anchor": "p45",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Descartes",
+      "note": "René Descartes makes the certainty of his own thinking a starting point for philosophy. Unamuno keeps returning to the living person who carries out that experiment.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n56",
+      "anchor": "p45",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Discourse of Method",
+      "note": "Descartes’s account of setting aside uncertain opinions and searching for a starting point he cannot doubt.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n57",
+      "anchor": "p45",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "methodical doubt",
+      "note": "Descartes deliberately suspends acceptance of anything he can imagine doubting. Even a person following this method has to go on living and making practical decisions.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n58",
+      "anchor": "p46",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Le bon sens",
+      "note": "“Good sense is the best distributed thing in the world.” Descartes jokes that everyone thinks they have enough of it.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n59",
+      "anchor": "p46",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "eloquence",
+      "note": "Persuasive or moving speech.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n60",
+      "anchor": "p46",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "gagner le ciel",
+      "note": "French for “to gain heaven.” Unamuno listens for the religious wish behind the method of doubt.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n61",
+      "anchor": "p46",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "thither",
+      "note": "Towards that place.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n62",
+      "anchor": "p46",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "sojourn",
+      "note": "A temporary stay.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n63",
+      "anchor": "p46",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "poêle",
+      "note": "French for a stove, here the stove-heated room in which Descartes recalls being alone with his thoughts.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n64",
+      "anchor": "p47",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "cogito ergo sum",
+      "note": "“I think, therefore I am.” Even doubting that I exist is an act of thinking that requires me to exist.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n65",
+      "anchor": "p47",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "ego cogito",
+      "note": "“I think.” Adding the pronoun ego makes the speaker emphatic, since the verb cogito already contains the first person.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n66",
+      "anchor": "p47",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "wedlock",
+      "note": "Marriage.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n67",
+      "anchor": "p48",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "sum, ergo cogito",
+      "note": "“I am, therefore I think.” The reversal puts the life of the person before the argument that establishes existence.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n68",
+      "anchor": "p48",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "imperishable",
+      "note": "Incapable of being destroyed or passing away.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n69",
+      "anchor": "p50",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "renunciation",
+      "note": "A deliberate giving up of a claim or pleasure.",
+      "confidence": "certain",
+      "spoiler": false
+    }
+  ],
+  "commentary": {}
+}
