@@ -1,3 +1,5 @@
+import { useEffect } from "react";
+import Offline from "./Offline";
 import { DanteMap } from "./Dante";
 import { Journey } from "./Javid";
 import { hasGuide } from "./Guide";
@@ -16,6 +18,7 @@ export default function Home({
   manifest: Manifest;
   annIndex: Set<string>;
 }) {
+  useEffect(() => { window.scrollTo(0, 0); }, [book]);
   const saved = loadProgress(book);
   const resume = saved ? flat.find((c) => c.file === saved.file) : null;
   const begin = book === "asrar" ? flat[1] : flat[0];
@@ -38,6 +41,7 @@ export default function Home({
           </blockquote>
         )}
 
+        <Offline key={book} book={book} />
         <div className="home-actions">
           {resume && (
             <a

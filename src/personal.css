@@ -1,0 +1,43 @@
+::highlight(saved) { background-color: color-mix(in srgb, #e8b347 36%, transparent); }
+.saved-open.icon-btn {width:auto; padding:0 8px; color:var(--accent); white-space:nowrap}
+.download,.saved-head,.notebook small,.save-bar,.notebook button,.notebook a {
+  font: 500 14px/1.5 system-ui,sans-serif;
+}
+.download {color:var(--text-dim); margin:-12px 0 28px}
+.download button,.notebook button:not(.primary),.notebook a,.save-bar button {color:var(--accent);padding:8px}
+.save-bar,.notebook {
+  background:var(--bg-overlay);color:var(--text);border:1px solid var(--hairline);
+  box-shadow:var(--shadow);border-radius:18px;
+}
+.save-bar {
+  position:fixed; bottom:calc(24px + env(safe-area-inset-bottom));left:50%;transform:translateX(-50%);
+  z-index:85;display:flex;align-items:center;padding:8px 12px;white-space:nowrap;
+}
+.save-bar button:hover,.notebook button:hover {background:var(--accent-dim);border-radius:8px}
+.notebook {margin:auto;padding:22px;width:min(95vw,580px);max-height:85svh;overscroll-behavior:contain}
+.notebook::backdrop {background:#0008;backdrop-filter:blur(3px)}
+.saved-head {display:flex;align-items:center;justify-content:space-between}
+.saved-head h2 {font:500 31px "Source Serif 4",serif}
+.saved-head button {font-size:24px!important}
+.notebook article {margin-top:18px;border-top:1px solid var(--hairline);padding-top:18px}
+.notebook blockquote {margin:14px 0; padding-inline-start:14px;border-inline-start:2px solid var(--accent);white-space:pre-wrap;overflow-wrap:anywhere;max-height:32svh;overflow:auto}
+.notebook p,.notebook small {color:var(--text-dim);white-space:pre-wrap;overflow-wrap:anywhere}
+.notebook input,.notebook textarea {
+  width:100%;background:var(--bg);border:1px solid var(--hairline);color:var(--text);border-radius:10px;
+  padding:12px;font:16px/1.55 system-ui,sans-serif; margin:14px 0;
+}
+.library .home-inner {width:100%; max-width:760px}
+.library-book {background:var(--bg-elev);padding:22px 26px}
+.library-book-title {font-size:clamp(23px,4vw,31px)}
+.library-book-meta {color:var(--text-dim)}
+.recent-books {text-align:left;margin-top:30px;border-block:1px solid var(--hairline);padding:20px 0}
+.recent-books a {display:flex;justify-content:space-between;align-items:center;padding-top:12px;font-size:19px}
+.offline-tag,.recent-books span,.recent-books a:hover {color:var(--accent)}
+@media(max-width:600px){
+ .top-bar{padding:0 10px}
+ .top-right{gap:0}
+ .top-left{gap:5px}
+ .library-book{padding:18px}
+ .top-right .icon-btn[title="Shortcuts (?)"]{display:none}
+ .saved-open.icon-btn{font-size:12px;padding:0 5px}
+}

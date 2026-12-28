@@ -203,7 +203,7 @@ export default function Reader({
   // reading keys
   useEffect(() => {
     const onKey = (e: KeyboardEvent) => {
-      if (e.metaKey || e.ctrlKey || e.altKey) return;
+      if (document.querySelector("dialog[open]") || e.metaKey || e.ctrlKey || e.altKey) return;
       if (e.key === "j")
         window.scrollBy({
           top: window.innerHeight * 0.7,
@@ -259,7 +259,7 @@ export default function Reader({
       const t = (e.target as HTMLElement).closest(
         ".ann-inline, .ann-page-link, .ann-vocab"
       );
-      if (!t) return;
+      if (!t || window.getSelection()?.toString()) return;
       const id = t.getAttribute("data-aid");
       const a = ann.annotations.find((x) => x.id === id);
       if (!a) return;

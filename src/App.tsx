@@ -6,6 +6,7 @@ import Home from "./Home";
 import Reader from "./Reader";
 import Toc from "./Toc";
 import Help from "./Help";
+import Saved from "./Saved";
 import Search from "./Search";
 
 type Theme = "dark" | "paper";
@@ -14,7 +15,7 @@ const APP_TITLE = "creed — annotated reading editions";
 
 export function loadProgress(
   book: string
-): { file: string; pct: number } | null {
+): { file: string; pct: number; updated?:number } | null {
   try {
     const raw = localStorage.getItem(`creed.last.${book}`);
     return raw ? JSON.parse(raw) : null;
@@ -27,7 +28,7 @@ export function saveProgress(book: string, file: string, pct: number) {
   try {
     localStorage.setItem(
       `creed.last.${book}`,
-      JSON.stringify({ file, pct })
+      JSON.stringify({ file, pct, updated: Date.now() })
     );
   } catch {
     /* private mode */
@@ -108,7 +109,7 @@ export default function App() {
 
   useEffect(() => {
     const onKey = (e: KeyboardEvent) => {
-      if (e.metaKey || e.ctrlKey || e.altKey) return;
+      if (document.querySelector("dialog[open]") || e.metaKey || e.ctrlKey || e.altKey) return;
       if (e.target instanceof HTMLElement && e.target.matches("input, select, textarea, [contenteditable]")) return;
       if (e.key === "/" && !searchOpen) {
         e.preventDefault();
@@ -164,6 +165,7 @@ export default function App() {
           )}
         </div>
         <div className="top-right">
+          <Saved key={route} book={bookId} file={currentFile} catalog={catalog} />
           <a className="icon-btn" href="#/search" title="Search all books (/)" aria-label="Search all books">
             <svg width="17" height="17" viewBox="0 0 20 20" fill="none" stroke="currentColor" strokeWidth="1.6" aria-hidden="true">
               <circle cx="8" cy="8" r="5.8" />

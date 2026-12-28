@@ -1,4 +1,4 @@
-import { memo, useState } from "react";
+import { memo, useEffect, useState } from "react";
 import type { ChapterDoc, ChapterMeta } from "./types";
 import "./javid.css";
 
@@ -71,6 +71,16 @@ export function JavidText({ doc, book }: { doc: ChapterDoc; book: "javid" | "asr
     if (location.hash.includes("at=")) return location.hash.includes("note=") ? 0 : 1;
     return Math.max(0, modes.indexOf(saved ?? ""));
   });
+  useEffect(() => {
+    function reveal() {
+      const at = new URLSearchParams(location.hash.split("?")[1]).get("at");
+      if (!at) return;
+      setMode(current => current === 2 || current === 3 || at.startsWith("en-") ? 1 : current);
+      requestAnimationFrame(()=>document.querySelector('[data-pid="'+CSS.escape(at)+'"]')?.scrollIntoView({block:"center"}));
+    }
+    window.addEventListener("hashchange",reveal);
+    return ()=>window.removeEventListener("hashchange",reveal);
+  },[]);
   return (
     <div className="javid" data-mode={mode}>
       <div className="languages" role="group" aria-label="Reading languages">
@@ -86,7 +96,7 @@ export function JavidText({ doc, book }: { doc: ChapterDoc; book: "javid" | "asr
           {doc.paragraphs.map((p, i) => (
             <div key={p.id} className="couplet">
               <Couplet id={p.id} html={p.html} />
-              {(mode === 1 || mode === 3) && <div className="javid-english">
+              {(mode === 1 || mode === 3) && <div className="javid-english" data-pid={"en-" + p.id}>
                 {doc.english![i].split(" | ").map((line, j) => <div key={j}>{line}</div>)}
               </div>}
             </div>
