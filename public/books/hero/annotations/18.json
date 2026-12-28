@@ -1,0 +1,456 @@
+{
+  "chapter": "18.json",
+  "annotations": [
+    {
+      "id": "n1",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Werner",
+      "note": "The doctor’s surname sounds German to Russian ears. Pechorin promptly plays with the idea that a surname can tell you a person’s nationality.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n2",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Ivanov",
+      "note": "A very common Russian surname derived from Ivan. Pechorin’s German acquaintance with this name reverses the assumption made about Werner.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n3",
+      "anchor": "p2",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "sceptic",
+      "note": "Someone inclined to question accepted beliefs.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n4",
+      "anchor": "p2",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "materialist",
+      "note": "A thinker who explains reality through matter and physical causes.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n5",
+      "anchor": "p2",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "anatomist",
+      "note": "Someone who studies the structure of the body.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n6",
+      "anchor": "p2",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "beneficence",
+      "note": "Kindness expressed through actions.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n7",
+      "anchor": "p2",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "magnanimity",
+      "note": "Generosity towards someone in a weaker position.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n8",
+      "anchor": "p2",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "epigrams",
+      "note": "Short witty sayings with a pointed ending.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n9",
+      "anchor": "p2",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "endeavoured",
+      "note": "Tried or made an effort.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n10",
+      "anchor": "p3",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Endymions",
+      "note": "Endymion was a beautiful youth loved by the moon goddess Selene. The playful plural means a whole class of exceptionally handsome young men.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n11",
+      "anchor": "p4",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "as was the case with Byron",
+      "note": "Byron had a disability affecting his foot and walked with a limp. Pechorin borrows a famous poet’s physical trait for his portrait of Werner.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n12",
+      "anchor": "p4",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "cranium",
+      "note": "The skull, especially the part enclosing the brain.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n13",
+      "anchor": "p4",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "phrenologist",
+      "note": "A practitioner of the discredited theory that the shape of the skull reveals a person’s character and mental faculties.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n14",
+      "anchor": "p4",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "intertexture",
+      "note": "Intricate weaving together.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n15",
+      "anchor": "p4",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "propensities",
+      "note": "Natural inclinations or tendencies.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n16",
+      "anchor": "p4",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "sinewy",
+      "note": "Lean and muscular.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n17",
+      "anchor": "p4",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "frock-coat",
+      "note": "A fitted formal coat with skirts reaching nearly to the knee.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n18",
+      "anchor": "p4",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "cravat",
+      "note": "A cloth tied round the neck, an ancestor of the modern tie.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n19",
+      "anchor": "p4",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "waistcoat",
+      "note": "A sleeveless garment buttoned over a shirt beneath a coat.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n20",
+      "anchor": "p4",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Mephistopheles",
+      "note": "The devil in the Faust story, especially familiar through Goethe’s drama. Werner enjoys the suggestion of diabolical intelligence.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n21",
+      "anchor": "p4",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "vanity",
+      "note": "Excessive concern with how others admire or value one.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n22",
+      "anchor": "p4",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "wearisome",
+      "note": "Tiring or tedious.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n23",
+      "anchor": "p5",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "metaphysical",
+      "note": "Concerned with the basic nature of existence and reality.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n24",
+      "anchor": "p10",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "throwing dust in his eyes",
+      "note": "Deliberately misleading someone. The two friends enjoy catching another speaker trying to impress them.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n25",
+      "anchor": "p10",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Cicero",
+      "note": "In On Divination Cicero repeats Cato’s joke about how one diviner can meet another without laughing. The friends credit each other with seeing through the same performance.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n26",
+      "anchor": "p10",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Roman augurs",
+      "note": "Officials who interpreted divine signs, especially the behaviour of birds. Cato’s joke originally concerns another group of diviners, the haruspices.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n27",
+      "anchor": "p12",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "ad infinitum",
+      "note": "Latin for “without end.” They could keep arguing forever.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n28",
+      "anchor": "p12",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "expedient",
+      "note": "A practical means of achieving an immediate aim, or convenient for that purpose.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n29",
+      "anchor": "p29",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "denouement",
+      "note": "The unravelling of a plot at its conclusion.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n30",
+      "anchor": "p30",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "presentiment",
+      "note": "A feeling that something is about to happen, often something bad.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n31",
+      "anchor": "p38",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "disavow",
+      "note": "Deny knowledge of or responsibility for.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n32",
+      "anchor": "p39",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "rheumatism",
+      "note": "An older broad name for painful conditions of the joints and muscles.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n33",
+      "anchor": "p39",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "tumblers",
+      "note": "A flat-bottomed drinking glass without a stem.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n34",
+      "anchor": "p39",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "sulphurous",
+      "note": "Containing sulphur compounds, often with a strong smell.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n35",
+      "anchor": "p39",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "attainments",
+      "note": "Acquired skills or accomplishments.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n36",
+      "anchor": "p39",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Byron in English",
+      "note": "Reading a fashionable poet in the original required an education beyond the French common in aristocratic households.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n37",
+      "anchor": "p39",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "erudition",
+      "note": "Extensive learning.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n38",
+      "anchor": "p45",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "aide-de-camp",
+      "note": "An officer serving as a senior commander’s personal assistant.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n39",
+      "anchor": "p45",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "guardsman",
+      "note": "A member of an elite Guards regiment.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n40",
+      "anchor": "p45",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "consumptive",
+      "note": "A person with consumption, the old name for tuberculosis.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n41",
+      "anchor": "p52",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "hither",
+      "note": "Towards this place.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n42",
+      "anchor": "p53",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "vying",
+      "note": "Competing.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n43",
+      "anchor": "p53",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Dragoon",
+      "note": "A cavalry soldier. Dragoons originally rode to battle and fought on foot. By this time they commonly fought mounted as well.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n44",
+      "anchor": "p53",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "vexation",
+      "note": "Irritation or annoyance.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n45",
+      "anchor": "p53",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "indifference",
+      "note": "Lack of interest or concern.",
+      "confidence": "certain",
+      "spoiler": false
+    }
+  ],
+  "commentary": {}
+}

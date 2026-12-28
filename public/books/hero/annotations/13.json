@@ -1,0 +1,636 @@
+{
+  "chapter": "13.json",
+  "annotations": [
+    {
+      "id": "n1",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "gorges",
+      "note": "Deep narrow valleys with steep sides.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n2",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Darial",
+      "note": "The narrow gorge through which the Terek and the military road run towards Vladikavkaz.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n3",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Kazbek",
+      "note": "The post station in the settlement now called Stepantsminda in Georgia. It shares its older name with the nearby mountain.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n4",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Lars",
+      "note": "A post station in the Terek gorge on the road north.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n5",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Vladikavkaz",
+      "note": "A fortress at the northern entrance to the mountain route. Its Russian name expresses the ambition to command the Caucasus.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n6",
+      "anchor": "p3",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Adventure",
+      "note": "A play on the Russian word okaziya, an opportunity for travel or dispatch. Travellers wait for a military escort and then leave together.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n7",
+      "anchor": "p3",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Ekaterinograd",
+      "note": "A settlement on the northern military line from which the escort travels to Vladikavkaz.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n8",
+      "anchor": "p3",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "misadventure",
+      "note": "An unfortunate incident.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n9",
+      "anchor": "p3",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "convoy",
+      "note": "A group travelling together under military protection.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n10",
+      "anchor": "p3",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "infantry",
+      "note": "Troops who fight on foot.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n11",
+      "anchor": "p4",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "puckered",
+      "note": "Drawn together in little wrinkles.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n12",
+      "anchor": "p5",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "culinary",
+      "note": "Concerned with preparing food.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n13",
+      "anchor": "p5",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "basted",
+      "note": "Poured liquid over roasting meat to keep it moist.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n14",
+      "anchor": "p5",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Kakhetian",
+      "note": "From Kakheti, eastern Georgia’s wine-growing region.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n15",
+      "anchor": "p5",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "straggling",
+      "note": "Spread out irregularly.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n16",
+      "anchor": "p5",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Mount Kazbek",
+      "note": "A glacier-covered volcanic summit on the border of Georgia and Russia. The snowy peak supplies the white ceremonial headdress in the comparison.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n17",
+      "anchor": "p6",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Hungarian jacket",
+      "note": "A short fitted coat in a style associated with Hungarian hussars, often decorated with braid.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n18",
+      "anchor": "p6",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "manservant",
+      "note": "A male personal or household servant.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n19",
+      "anchor": "p6",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "indolent",
+      "note": "Habitually idle or slow to exert oneself.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n20",
+      "anchor": "p6",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Figaro",
+      "note": "The resourceful servant in Beaumarchais’s comedies and operas by Mozart and Rossini. The comparison suggests a valet who can manage his master.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n21",
+      "anchor": "p8",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "insolent",
+      "note": "Rudely disrespectful.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n22",
+      "anchor": "p8",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "cravat",
+      "note": "A cloth tied round the neck, an ancestor of the modern tie.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n23",
+      "anchor": "p12",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "portmanteau",
+      "note": "A travelling case, usually of leather and opening into two halves. Portmanteaux is the plural.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n24",
+      "anchor": "p22",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "intimated",
+      "note": "Hinted or made known indirectly.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n25",
+      "anchor": "p23",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "ruble",
+      "note": "The Russian monetary unit, divided into a hundred copecks.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n26",
+      "anchor": "p24",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "scornful",
+      "note": "Showing contempt.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n27",
+      "anchor": "p26",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "samovar",
+      "note": "A Russian metal urn that heats water for tea.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n28",
+      "anchor": "p34",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "disquietude",
+      "note": "An uneasy feeling of worry.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n29",
+      "anchor": "p34",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "mortified",
+      "note": "Deeply embarrassed or wounded in pride.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n30",
+      "anchor": "p36",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "stove-seat",
+      "note": "A ledge on a masonry stove, broad enough for sitting or resting and warmed by the fire inside.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n31",
+      "anchor": "p40",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "Commandant",
+      "note": "The officer in charge of a fort or military post.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n32",
+      "anchor": "p41",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "suppleness",
+      "note": "Flexibility or ease of movement.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n33",
+      "anchor": "p43",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "despatched",
+      "note": "Sent off, often on an errand or with a message.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n34",
+      "anchor": "p45",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "demoralising",
+      "note": "Weakening discipline or moral resolve.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n35",
+      "anchor": "p45",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "tempests",
+      "note": "Violent storms.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n36",
+      "anchor": "p45",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "fastened",
+      "note": "Secured or fixed in place.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n37",
+      "anchor": "p45",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Balzac",
+      "note": "Honoré de Balzac, author of A Woman of Thirty. The French novelist’s portraits of fashionable women supply an unexpected model for an officer slumped in a chair.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n38",
+      "anchor": "p45",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "coquettes",
+      "note": "Women who deliberately flirt to gain admirers.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n39",
+      "anchor": "p45",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "downy",
+      "note": "Soft as fine feathers.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n40",
+      "anchor": "p45",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "a sign of breeding",
+      "note": "The traveller treats physical features as clues to ancestry. His comparison borrows the language of judging a thoroughbred horse.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n41",
+      "anchor": "p46",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "disposition",
+      "note": "A person’s usual temperament.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n42",
+      "anchor": "p46",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "phosphorescent",
+      "note": "Giving off a faint, eerie glow.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n43",
+      "anchor": "p46",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "fervid",
+      "note": "Intensely passionate.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n44",
+      "anchor": "p46",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "indiscreet",
+      "note": "Careless about what ought to be kept private.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n45",
+      "anchor": "p47",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "nolens volens",
+      "note": "Latin for “unwilling or willing,” meaning whether one likes it or not.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n46",
+      "anchor": "p47",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "countenance",
+      "note": "Facial expression or appearance.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n47",
+      "anchor": "p52",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "descried",
+      "note": "Caught sight of at a distance.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n48",
+      "anchor": "p52",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "petrified",
+      "note": "Turned to stone, figuratively frozen with shock.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n49",
+      "anchor": "p54",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "thou",
+      "note": "You, addressed to one person.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n50",
+      "anchor": "p55",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Persia",
+      "note": "The historical English name for Iran. The route takes Pechorin farther south beyond the Caucasus.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n51",
+      "anchor": "p64",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Petersburg",
+      "note": "St Petersburg, then the imperial capital and a centre of fashionable society.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n52",
+      "anchor": "p69",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "reins",
+      "note": "Straps running from a horse’s bridle to the rider’s hands.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n53",
+      "anchor": "p75",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "flinty",
+      "note": "Hard or sharp like flint.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n54",
+      "anchor": "p76",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "endeavouring",
+      "note": "Tried or made an effort.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n55",
+      "anchor": "p76",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "indifference",
+      "note": "Lack of interest or concern.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n56",
+      "anchor": "p76",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "vexation",
+      "note": "Irritation or annoyance.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n57",
+      "anchor": "p76",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "haughty",
+      "note": "Behaving as if superior to others.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n58",
+      "anchor": "p85",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "rummage",
+      "note": "Search by turning things over.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n59",
+      "anchor": "p85",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "contemptuously",
+      "note": "With scorn.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n60",
+      "anchor": "p100",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "reproaches",
+      "note": "Blame or a sign of disappointment in someone.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n61",
+      "anchor": "p102",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "obstinate",
+      "note": "Stubborn.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n62",
+      "anchor": "p102",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "cantankerous",
+      "note": "Bad-tempered and inclined to quarrel.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n63",
+      "anchor": "p102",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "evanescent",
+      "note": "Fading almost as soon as it appears.",
+      "confidence": "certain",
+      "spoiler": false
+    }
+  ],
+  "commentary": {}
+}

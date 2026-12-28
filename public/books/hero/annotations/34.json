@@ -1,0 +1,416 @@
+{
+  "chapter": "34.json",
+  "annotations": [
+    {
+      "id": "n1",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "sauntering",
+      "note": "Walking at a leisurely pace.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n2",
+      "anchor": "p5",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "waylay",
+      "note": "Intercept someone unexpectedly.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n3",
+      "anchor": "p7",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "blank cartridge",
+      "note": "A charge intended to make a report without firing a bullet. The original prank depended on both parties facing the same conditions.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n4",
+      "anchor": "p7",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "Thereupon",
+      "note": "Immediately after that.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n5",
+      "anchor": "p8",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "incredulity",
+      "note": "Unwillingness to believe something.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n6",
+      "anchor": "p9",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "word of honour",
+      "note": "An officer publicly stakes his standing as a gentleman on the truth of the statement. A false accusation can provoke a formal challenge.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n7",
+      "anchor": "p13",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "calumny",
+      "note": "A false accusation intended to damage someone’s reputation.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n8",
+      "anchor": "p13",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "baseness",
+      "note": "Morally dishonourable conduct.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n9",
+      "anchor": "p15",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "retract",
+      "note": "Withdraw a statement.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n10",
+      "anchor": "p15",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "indifference",
+      "note": "Lack of interest or concern.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n11",
+      "anchor": "p15",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "Bethink",
+      "note": "Pause to consider or remember.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n12",
+      "anchor": "p16",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "vanity",
+      "note": "Excessive concern with how others admire or value one.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n13",
+      "anchor": "p16",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "dragoons",
+      "note": "Cavalry soldiers.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n14",
+      "anchor": "p17",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "menaces",
+      "note": "Threats.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n15",
+      "anchor": "p20",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "his second",
+      "note": "A duellist’s representative. Seconds convey demands, try to settle the quarrel and agree on the conditions if the duel proceeds.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n16",
+      "anchor": "p23",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "stooping",
+      "note": "Bending the upper body forward.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n17",
+      "anchor": "p25",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "countenance",
+      "note": "Facial expression or appearance.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n18",
+      "anchor": "p26",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "adieu",
+      "note": "French for farewell.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n19",
+      "anchor": "p29",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "scoundrel",
+      "note": "A dishonest or contemptible person.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n20",
+      "anchor": "p29",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "Ingrate",
+      "note": "An ungrateful person.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n21",
+      "anchor": "p31",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "jest",
+      "note": "A joke or something said playfully.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n22",
+      "anchor": "p34",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "ante-room",
+      "note": "A waiting room outside a more private room.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n23",
+      "anchor": "p34",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "goloshes",
+      "note": "Waterproof overshoes, also spelled galoshes.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n24",
+      "anchor": "p36",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "versts",
+      "note": "A Russian measure of distance, about 1.07 km or two thirds of a mile.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n25",
+      "anchor": "p36",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "thither",
+      "note": "Towards that place.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n26",
+      "anchor": "p36",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "magnanimous",
+      "note": "Generous towards an opponent when one has power over them.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n27",
+      "anchor": "p42",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "manservant",
+      "note": "A male personal or household servant.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n28",
+      "anchor": "p42",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "bade",
+      "note": "Told or ordered.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n29",
+      "anchor": "p43",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "wiles",
+      "note": "Cunning tricks.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n30",
+      "anchor": "p43",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "pallid",
+      "note": "Unusually pale.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n31",
+      "anchor": "p44",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "caprices",
+      "note": "Sudden changes of mood or desire.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n32",
+      "anchor": "p46",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "involuntarily",
+      "note": "Without consciously deciding to.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n33",
+      "anchor": "p46",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "allurements",
+      "note": "Attractions that tempt someone.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n34",
+      "anchor": "p46",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "inane",
+      "note": "Empty of sense.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n35",
+      "anchor": "p46",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "ignoble",
+      "note": "Unworthy or dishonourable.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n36",
+      "anchor": "p46",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "sate",
+      "note": "Satisfy an appetite completely.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n37",
+      "anchor": "p46",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "sumptuous",
+      "note": "Lavish and costly.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n38",
+      "anchor": "p46",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "viands",
+      "note": "Dishes of food.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n39",
+      "anchor": "p46",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "assuaged",
+      "note": "Soothed or relieved.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n40",
+      "anchor": "p47",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "epithets",
+      "note": "Descriptive words applied to someone, often insults.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n41",
+      "anchor": "p47",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "vexatious",
+      "note": "Irritating or troublesome.",
+      "confidence": "certain",
+      "spoiler": false
+    }
+  ],
+  "commentary": {}
+}

@@ -1,0 +1,816 @@
+{
+  "chapter": "17.json",
+  "annotations": [
+    {
+      "id": "n1",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Pyatigorsk",
+      "note": "A mineral spa in the northern Caucasus. Its Russian name means five mountains, echoing the Turkic name of nearby Beshtau.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n2",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Mashuk",
+      "note": "The mountain above Pyatigorsk whose slopes supply mineral springs. Lermontov himself died in a duel near its foot in 1841.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n3",
+      "anchor": "p2",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "bestrews",
+      "note": "Scatters over the surface.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n4",
+      "anchor": "p2",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Beshtau",
+      "note": "From Turkic words for five and mountain. Its five summits give Pechorin a landmark west of his window.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n5",
+      "anchor": "p2",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "last cloud of a dispersed storm",
+      "note": "The opening image of Pushkin’s lyric The Cloud. Pechorin borrows the shape of a solitary cloud left behind after a storm.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n6",
+      "anchor": "p2",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "throng",
+      "note": "A crowd, or gathered in a crowd.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n7",
+      "anchor": "p2",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "Yonder",
+      "note": "Over there, within sight.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n8",
+      "anchor": "p2",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Elbruz",
+      "note": "Elbrus, the double-summited peak of the western Caucasus, the highest mountain in the range.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n9",
+      "anchor": "p3",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Elizaveta spring",
+      "note": "The Elizabeth spring at Pyatigorsk. Patients came to drink measured amounts of mineral water on a doctor’s advice.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n10",
+      "anchor": "p4",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "steppes",
+      "note": "An extensive grassland with few trees.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n11",
+      "anchor": "p4",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "threadbare",
+      "note": "Worn thin by use, also stale from repetition.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n12",
+      "anchor": "p4",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "frock-coats",
+      "note": "A fitted formal coat with skirts reaching nearly to the knee.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n13",
+      "anchor": "p4",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "exquisite",
+      "note": "Exceptionally delicate or beautiful, sometimes intensely felt.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n14",
+      "anchor": "p4",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Petersburg cut",
+      "note": "The tailoring of a coat could identify its wearer with the fashionable capital even at a distance.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n15",
+      "anchor": "p4",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "epaulettes",
+      "note": "Ornamental shoulder pieces on a uniform, often indicating rank.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n16",
+      "anchor": "p4",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "indignation",
+      "note": "Anger at something perceived as wrong or insulting.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n17",
+      "anchor": "p5",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "waters",
+      "note": "A spa and the society gathered there for the season. Drinking mineral water in public gave visitors a daily opportunity to meet.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n18",
+      "anchor": "p5",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "fervid",
+      "note": "Intensely passionate.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n19",
+      "anchor": "p5",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "forage-cap",
+      "note": "A soft military cap for everyday wear in place of formal headgear.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n20",
+      "anchor": "p5",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "adorers",
+      "note": "Admirers, especially devoted suitors.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n21",
+      "anchor": "p5",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "amiability",
+      "note": "Pleasantness and friendliness.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n22",
+      "anchor": "p7",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "dandies",
+      "note": "Men who make a show of fashionable dress.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n23",
+      "anchor": "p7",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "wicker-sheathed",
+      "note": "Covered with woven twigs to protect the glass.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n24",
+      "anchor": "p7",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "sulphurous",
+      "note": "Containing sulphur compounds, often with a strong smell.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n25",
+      "anchor": "p7",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "academical",
+      "note": "Like the carefully arranged poses of figures in an art academy.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n26",
+      "anchor": "p7",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "ruffs",
+      "note": "Stiff pleated collars around the neck.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n27",
+      "anchor": "p7",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "capitals",
+      "note": "Moscow and St Petersburg. Both had elite social circles, though the imperial court was in Petersburg.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n28",
+      "anchor": "p8",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "tumbler",
+      "note": "A flat-bottomed drinking glass without a stem.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n29",
+      "anchor": "p8",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Aeolian Harp",
+      "note": "A pavilion on Mashuk once fitted with instruments played by the wind. The name comes from Aeolus, keeper of the winds in Greek myth.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n30",
+      "anchor": "p8",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "scrofula",
+      "note": "An old name for a disease causing swollen glands in the neck, commonly associated with tuberculosis.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n31",
+      "anchor": "p12",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "cadet",
+      "note": "Grushnitski serves in the ranks while hoping for an officer’s commission. His position leaves room for strangers to invent a more dramatic history.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n32",
+      "anchor": "p12",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "foppery",
+      "note": "Excessive concern with fashionable clothes and manners.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n33",
+      "anchor": "p12",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "soldier’s cross of St. George",
+      "note": "An imperial Russian award for bravery among the lower ranks. The distinction is genuine even when Pechorin mocks the way its owner displays it.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n34",
+      "anchor": "p12",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "swarthy",
+      "note": "Dark in complexion.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n35",
+      "anchor": "p12",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "affectedly",
+      "note": "In a deliberately artificial manner.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n36",
+      "anchor": "p12",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "insensate",
+      "note": "Unfeeling or foolishly unreasonable.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n37",
+      "anchor": "p12",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "declamation",
+      "note": "Dramatic recitation or grand public speaking.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n38",
+      "anchor": "p12",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "tirade",
+      "note": "A long, heated speech.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n39",
+      "anchor": "p12",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "harangue",
+      "note": "A long and forceful address.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n40",
+      "anchor": "p13",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "epigrams",
+      "note": "Short witty sayings with a pointed ending.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n41",
+      "anchor": "p13",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "foibles",
+      "note": "Small weaknesses or eccentricities of character.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n42",
+      "anchor": "p13",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "endeavoured",
+      "note": "Tried or made an effort.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n43",
+      "anchor": "p13",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "Hence",
+      "note": "From here, or as a result.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n44",
+      "anchor": "p13",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "sabre",
+      "note": "A sword with a curved blade, especially a cavalry weapon.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n45",
+      "anchor": "p14",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "reciprocate",
+      "note": "Return a feeling or gesture.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n46",
+      "anchor": "p15",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "thou",
+      "note": "You, addressed to one person.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n47",
+      "anchor": "p16",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "regiment",
+      "note": "A permanent military formation made up of smaller units.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n48",
+      "anchor": "p19",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "prosaic",
+      "note": "Ordinary, lacking romance or poetry.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n49",
+      "anchor": "p19",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "invalids",
+      "note": "People in poor health, here visitors taking a cure.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n50",
+      "anchor": "p19",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "whist",
+      "note": "A trick-taking game played by four people in fixed partnerships. Much of its appeal lies in inferring what the other players hold.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n51",
+      "anchor": "p19",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Princess Ligovski",
+      "note": "The mother. The translation uses Princess for both the older woman and her unmarried daughter. Russian distinguishes knyaginya from knyazhna.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n52",
+      "anchor": "p19",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "renunciation",
+      "note": "A deliberate giving up of a claim or pleasure.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n53",
+      "anchor": "p20",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "slender",
+      "note": "Slight or slim.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n54",
+      "anchor": "p20",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "superfluous",
+      "note": "More than is needed.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n55",
+      "anchor": "p20",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "kerchief",
+      "note": "A square of cloth worn about the head or neck.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n56",
+      "anchor": "p20",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "supple",
+      "note": "Flexible and graceful.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n57",
+      "anchor": "p20",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "Puce",
+      "note": "A dark reddish or purplish brown.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n58",
+      "anchor": "p20",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "infallibly",
+      "note": "Without fail.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n59",
+      "anchor": "p20",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "wafted",
+      "note": "Carried lightly through the air.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n60",
+      "anchor": "p21",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "English manner",
+      "note": "Mary is the fashionable English form of Maria. Choosing it signals the family’s international tastes.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n61",
+      "anchor": "p23",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "haughty",
+      "note": "Behaving as if superior to others.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n62",
+      "anchor": "p24",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "officiously",
+      "note": "Intrusively eager to help or interfere.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n63",
+      "anchor": "p25",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Raevich",
+      "note": "The Moscow dandy whom Grushnitski identifies by his conspicuous accessories. A dandy cultivates his appearance as a social accomplishment.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n64",
+      "anchor": "p25",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "waistcoat",
+      "note": "A sleeveless garment buttoned over a shirt beneath a coat.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n65",
+      "anchor": "p25",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Robinson Crusoe",
+      "note": "The stranded hero of Daniel Defoe’s novel. The beard and enormous stick recall familiar pictures of Crusoe equipped for life on his island.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n66",
+      "anchor": "p30",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Mon cher, je hais les hommes",
+      "note": "“My dear fellow, I hate men to avoid despising them, for otherwise life would be too disgusting a farce.” Grushnitski delivers his maxim in French.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n67",
+      "anchor": "p31",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "orator",
+      "note": "A skilled public speaker.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n68",
+      "anchor": "p34",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "je meprise les femmes",
+      "note": "“I despise women to avoid loving them, for otherwise life would be too ridiculous a melodrama.” Pechorin copies the structure of his rival’s French.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n69",
+      "anchor": "p35",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "dramatis personae",
+      "note": "Latin for the characters in a play. Pechorin arranges the people around the spring as though describing a stage.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n70",
+      "anchor": "p36",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "artifices",
+      "note": "Clever tricks intended to produce an effect.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n71",
+      "anchor": "p36",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "countenance",
+      "note": "Facial expression or appearance.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n72",
+      "anchor": "p38",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "ineffable",
+      "note": "Too great to put into words.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n73",
+      "anchor": "p38",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "decorous",
+      "note": "Proper according to social convention.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n74",
+      "anchor": "p38",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "Presently",
+      "note": "Shortly, in a little while.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n75",
+      "anchor": "p38",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "adieu",
+      "note": "French for farewell.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n76",
+      "anchor": "p46",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "innate",
+      "note": "Present from birth.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n77",
+      "anchor": "p46",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "flaccid",
+      "note": "Limp, lacking firmness.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n78",
+      "anchor": "p46",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "phlegmatic",
+      "note": "Calm and slow to show feeling, from the old theory that phlegm determined temperament.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n79",
+      "anchor": "p46",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "impassioned",
+      "note": "Full of strong emotion.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n80",
+      "anchor": "p47",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "lorgnette",
+      "note": "Spectacles or small viewing glasses held up by a handle, allowing the user to inspect people conspicuously.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n81",
+      "anchor": "p47",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "insolent",
+      "note": "Rudely disrespectful.",
+      "confidence": "certain",
+      "spoiler": false
+    }
+  ],
+  "commentary": {}
+}

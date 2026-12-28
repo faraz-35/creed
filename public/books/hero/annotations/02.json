@@ -1,0 +1,646 @@
+{
+  "chapter": "02.json",
+  "annotations": [
+    {
+      "id": "n1",
+      "anchor": "p2",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "travelling post",
+      "note": "Changing horses at government post stations along the route. Even a traveller with his own carriage depended on the horses available at each stop.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n2",
+      "anchor": "p2",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Tiflis",
+      "note": "Today’s Tbilisi, capital of Georgia. The road north crosses the main Caucasus range into Russia.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n3",
+      "anchor": "p3",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "portmanteau",
+      "note": "A travelling case, usually of leather and opening into two halves. Portmanteaux is the plural.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n4",
+      "anchor": "p3",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Georgia",
+      "note": "The country south of the Caucasus. By the period of the story the Russian Empire had annexed the Georgian kingdoms.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n5",
+      "anchor": "p4",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Koishaur Valley",
+      "note": "The valley on the southern approach to the high pass of the Georgian Military Road. The long climb explains why the drivers bargain over extra animals.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n6",
+      "anchor": "p4",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Ossete",
+      "note": "An Ossetian, a member of a people living on both sides of the central Caucasus. Ossetian belongs to the Iranian family of languages.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n7",
+      "anchor": "p4",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "indefatigably",
+      "note": "With tireless energy.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n8",
+      "anchor": "p4",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "zealously",
+      "note": "With great enthusiasm.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n9",
+      "anchor": "p5",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "Yonder",
+      "note": "Over there, within sight.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n10",
+      "anchor": "p5",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Aragva",
+      "note": "The Aragvi river system in Georgia. The road follows the river upstream before crossing to the Terek side of the mountains.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n11",
+      "anchor": "p6",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "dukhan",
+      "note": "A roadside shop or tavern where travellers could find food and shelter.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n12",
+      "anchor": "p6",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "score of",
+      "note": "A group of twenty.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n13",
+      "anchor": "p6",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "mountaineers",
+      "note": "People who live in the mountains.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n14",
+      "anchor": "p6",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "halted",
+      "note": "Stopped temporarily.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n15",
+      "anchor": "p6",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "oxen",
+      "note": "Adult cattle trained to pull loads.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n16",
+      "anchor": "p6",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "accursed",
+      "note": "Cursed, or intensely disliked.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n17",
+      "anchor": "p8",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Kabardian",
+      "note": "From Kabarda in the northern Caucasus. Kabardians are an eastern branch of the Circassian peoples.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n18",
+      "anchor": "p8",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Circassian",
+      "note": "A name for the Adyghe peoples of the northwest Caucasus. Russian travellers also used the word loosely for regional styles of dress and equipment.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n19",
+      "anchor": "p8",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "epaulettes",
+      "note": "Ornamental shoulder pieces on a uniform, often indicating rank.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n20",
+      "anchor": "p8",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "swarthiness",
+      "note": "Darkness of complexion.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n21",
+      "anchor": "p8",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Transcaucasian",
+      "note": "South of the main range, viewed from Russia. The prefix means across or beyond.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n22",
+      "anchor": "p11",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Stavropol",
+      "note": "A Russian garrison town north of the Caucasus, on the routes linking the frontier forts.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n23",
+      "anchor": "p12",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Government things",
+      "note": "Stores belonging to the imperial administration or army. The captain is travelling on official business.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n24",
+      "anchor": "p15",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Caucasus",
+      "note": "The mountains between the Black and Caspian seas. Russia’s long campaign to impose control here is the reason for the forts, escorts and constant military traffic.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n25",
+      "anchor": "p19",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Asiatics",
+      "note": "A broad imperial label the speakers use for very different peoples. The judgments attached to it belong to the Russian travellers.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n26",
+      "anchor": "p19",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "extorting",
+      "note": "Getting money by threats or pressure.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n27",
+      "anchor": "p19",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "rogues",
+      "note": "Dishonest or mischievous people.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n28",
+      "anchor": "p21",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Aleksei Petrovich",
+      "note": "General Aleksei Petrovich Ermolov, commander in the Caucasus from 1816 to 1827. The veteran uses his first name and patronymic as if everyone would know him.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n29",
+      "anchor": "p21",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "sub-lieutenant",
+      "note": "A junior officer immediately below a lieutenant.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n30",
+      "anchor": "p21",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "the Line",
+      "note": "The Caucasian Line, a chain of forts and Cossack settlements along the imperial frontier. Units stationed there were numbered.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n31",
+      "anchor": "p23",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "battalion",
+      "note": "A military unit made up of several companies.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n32",
+      "anchor": "p25",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "billows",
+      "note": "Large rolling waves or masses, as of cloud or smoke.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n33",
+      "anchor": "p25",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "gorges",
+      "note": "Deep narrow valleys with steep sides.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n34",
+      "anchor": "p25",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "clamorously",
+      "note": "With loud insistent cries.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n35",
+      "anchor": "p25",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "staff-captain",
+      "note": "A Russian army rank between lieutenant and captain. The rank alone tells us little about how many years he has served.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n36",
+      "anchor": "p25",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "menacingly",
+      "note": "In a threatening way.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n37",
+      "anchor": "p26",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Tartars",
+      "note": "An older English spelling of Tatars. In this setting Russians often applied the term broadly to Turkic-speaking Muslims.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n38",
+      "anchor": "p27",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "verst",
+      "note": "A Russian measure of distance, about 1.07 km or two thirds of a mile.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n39",
+      "anchor": "p27",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "furrows",
+      "note": "Long narrow grooves like those cut by a plough.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n40",
+      "anchor": "p27",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "jutted",
+      "note": "Projected sharply outwards.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n41",
+      "anchor": "p27",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "post-horses",
+      "note": "Horses supplied at stations for the next stage of a journey.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n42",
+      "anchor": "p27",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Russian bell",
+      "note": "A little bell hung from the harness arch of a post team. Its sound announced a carriage on the road before it came into view.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n43",
+      "anchor": "p31",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Mount Gut",
+      "note": "A height on the military road near Gudauri. The captain reads the cloud forming on it as a warning of bad weather.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n44",
+      "anchor": "p36",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "vexation",
+      "note": "Irritation or annoyance.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n45",
+      "anchor": "p36",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Mount Krestov",
+      "note": "Cross Mountain on the high pass of the Georgian Military Road. The Russian word krest means cross.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n46",
+      "anchor": "p38",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "tumbler",
+      "note": "A flat-bottomed drinking glass without a stem.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n47",
+      "anchor": "p38",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "solace",
+      "note": "Comfort in hardship or loneliness.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n48",
+      "anchor": "p39",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "groped",
+      "note": "Felt about with the hands, unable to see clearly.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n49",
+      "anchor": "p39",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "grimed",
+      "note": "Coated with dirt or soot.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n50",
+      "anchor": "p39",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "lank",
+      "note": "Thin and drooping.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n51",
+      "anchor": "p39",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "tatters",
+      "note": "Torn strips of cloth.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n52",
+      "anchor": "p40",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "torpor",
+      "note": "A state of sluggish inactivity.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n53",
+      "anchor": "p41",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Chechenes",
+      "note": "Chechens, an Indigenous people of the northeast Caucasus. Their language is closely related to Ingush.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n54",
+      "anchor": "p41",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "ragamuffins",
+      "note": "People in dirty, ragged clothing.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n55",
+      "anchor": "p43",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "quartered",
+      "note": "Lodged in a particular place during military service.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n56",
+      "anchor": "p43",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Kamennyi Brod",
+      "note": "The Russian name means stone ford, a shallow river crossing with a stony bed.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n57",
+      "anchor": "p45",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "rampart",
+      "note": "A raised defensive wall or bank around a fort.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n58",
+      "anchor": "p45",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "lasso",
+      "note": "A rope with a sliding loop for catching animals.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n59",
+      "anchor": "p49",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "yarn",
+      "note": "A long, entertaining tale, or to tell such stories.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n60",
+      "anchor": "p49",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "loquacious",
+      "note": "Unusually talkative.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n61",
+      "anchor": "p49",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "involuntarily",
+      "note": "Without consciously deciding to.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n62",
+      "anchor": "p53",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "within an ace",
+      "note": "Very close to doing something.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n63",
+      "anchor": "p53",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "court-martialled",
+      "note": "Tried by a military court.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n64",
+      "anchor": "p55",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "buza",
+      "note": "A fermented grain drink. Its strength and ingredients varied locally.",
+      "confidence": "certain",
+      "spoiler": false
+    }
+  ],
+  "commentary": {}
+}

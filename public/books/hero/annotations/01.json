@@ -1,0 +1,66 @@
+{
+  "chapter": "01.json",
+  "annotations": [
+    {
+      "id": "n1",
+      "anchor": "p2",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Byron",
+      "note": "Lord Byron, the English Romantic poet. His Childe Harold wanders through Europe already tired of its pleasures.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n2",
+      "anchor": "p2",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Byronic",
+      "note": "The Byronic hero is proud, isolated and restless. Part of his attraction lies in the suspicion that he has a past he refuses to explain.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n3",
+      "anchor": "p3",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Translators",
+      "note": "J. H. Wisdom and Marr Murray speak here. Two more introductions come from different voices, the traveller who edits the diary and Lermontov himself.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n4",
+      "anchor": "p3",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "especial",
+      "note": "Particular or exceptional.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n5",
+      "anchor": "p3",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Poet-novelist",
+      "note": "Mikhail Lermontov wrote lyric and narrative poetry as well as fiction. He also served as an officer in the Caucasus.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n6",
+      "anchor": "p3",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "imbued",
+      "note": "Filled with a feeling or quality.",
+      "confidence": "certain",
+      "spoiler": false
+    }
+  ],
+  "commentary": {}
+}

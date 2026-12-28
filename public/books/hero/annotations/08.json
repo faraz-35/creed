@@ -1,0 +1,556 @@
+{
+  "chapter": "08.json",
+  "annotations": [
+    {
+      "id": "n1",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "resplendence",
+      "note": "Dazzling brightness or splendour.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n2",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "suffused",
+      "note": "Spread through or over, especially with light or colour.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n3",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "illumining",
+      "note": "Lighting up.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n4",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "chasms",
+      "note": "Deep gaps in the ground.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n5",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "eddying",
+      "note": "Swirling around in small currents.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n6",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "thither",
+      "note": "Towards that place.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n7",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "furrows",
+      "note": "Long narrow grooves like those cut by a plough.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n8",
+      "anchor": "p2",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "hoar",
+      "note": "White or grey, as with frost or age.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n9",
+      "anchor": "p2",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "jades",
+      "note": "Tired or worn-out horses.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n10",
+      "anchor": "p2",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "tortuous",
+      "note": "Winding through many bends.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n11",
+      "anchor": "p2",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "rarefied",
+      "note": "Thin, with less air in a given volume at high altitude.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n12",
+      "anchor": "p2",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "withal",
+      "note": "As well, at the same time.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n13",
+      "anchor": "p2",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "rapturous",
+      "note": "Filled with intense delight.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n14",
+      "anchor": "p2",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "involuntarily",
+      "note": "Without consciously deciding to.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n15",
+      "anchor": "p2",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "ravines",
+      "note": "Deep narrow valleys cut by running water.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n16",
+      "anchor": "p8",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "defiles",
+      "note": "Narrow passages through mountains.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n17",
+      "anchor": "p8",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "thickets",
+      "note": "Dense patches of shrubs or small trees.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n18",
+      "anchor": "p10",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "drags",
+      "note": "Devices that brake a carriage by slowing its wheels on a steep descent.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n19",
+      "anchor": "p10",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "reins",
+      "note": "Straps running from a horse’s bridle to the rider’s hands.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n20",
+      "anchor": "p10",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "precipice",
+      "note": "A dangerously steep cliff.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n21",
+      "anchor": "p10",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "courier",
+      "note": "A messenger carrying letters or orders.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n22",
+      "anchor": "p10",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "rickety",
+      "note": "Poorly supported and liable to collapse.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n23",
+      "anchor": "p10",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Yaroslavl",
+      "note": "A city on the Volga northeast of Moscow, far from this pass. The two drivers have grown up in very different landscapes.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n24",
+      "anchor": "p10",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "heedless",
+      "note": "Paying no attention to danger or advice.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n25",
+      "anchor": "p10",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "compatriot",
+      "note": "A person from the same country.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n26",
+      "anchor": "p10",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "portmanteau",
+      "note": "A travelling case, usually of leather and opening into two halves. Portmanteaux is the plural.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n27",
+      "anchor": "p13",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "erudite",
+      "note": "Deeply learned, here with a touch of mockery.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n28",
+      "anchor": "p13",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Gamba",
+      "note": "Jacques-François Gamba, a French traveller and consul whose published account described this crossing. The narrator enjoys correcting a printed authority.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n29",
+      "anchor": "p13",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "le mont St. Christophe",
+      "note": "French for Mount Saint Christopher. Christopher is traditionally the patron saint of travellers.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n30",
+      "anchor": "p14",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "cherta",
+      "note": "Russian for a line or boundary. The traveller offers a geographical explanation for a name that sounds diabolical.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n31",
+      "anchor": "p14",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "chort",
+      "note": "Russian for devil. The joke depends on two similar-sounding words that suggest very different histories of the valley.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n32",
+      "anchor": "p14",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Saratov",
+      "note": "A city and province on the Volga. Together with Tambov it brings the Russian interior into a description of the high Caucasus.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n33",
+      "anchor": "p14",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Tambov",
+      "note": "A provincial centre southeast of Moscow. Naming familiar places back home deliberately takes the grandeur out of the mountain scene.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n34",
+      "anchor": "p15",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "imperceptible",
+      "note": "Too slight to notice.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n35",
+      "anchor": "p15",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "squall",
+      "note": "A sudden brief burst of powerful wind.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n36",
+      "anchor": "p15",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "versts",
+      "note": "A Russian measure of distance, about 1.07 km or two thirds of a mile.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n37",
+      "anchor": "p15",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Nightingale the Robber",
+      "note": "In Russian heroic songs the outlaw Solovei can flatten trees and kill with his whistle. The hero Ilya Muromets finally overpowers him.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n38",
+      "anchor": "p15",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "billows",
+      "note": "Large rolling waves or masses, as of cloud or smoke.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n39",
+      "anchor": "p16",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Peter the First",
+      "note": "Peter the Great. His campaign against Persia in 1722 took him along the Caspian coast. The traveller challenges a local story by comparing routes.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n40",
+      "anchor": "p16",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Daghestan",
+      "note": "Dagestan, on the eastern side of the Caucasus by the Caspian, far from the central pass.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n41",
+      "anchor": "p16",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "General Ermolov",
+      "note": "The same Aleksei Petrovich mentioned earlier. An inscription lets the traveller date the cross to a much more recent commander.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n42",
+      "anchor": "p17",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Kobi",
+      "note": "A village on the northern descent from Cross Pass, in the upper Terek valley.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n43",
+      "anchor": "p17",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "plashy",
+      "note": "Wet and full of puddles.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n44",
+      "anchor": "p18",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "O Exile",
+      "note": "The traveller speaks to the wind as if it were a homesick traveller confined between the mountains and longing for the open steppe.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n45",
+      "anchor": "p18",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "thy",
+      "note": "Your, addressed to one person.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n46",
+      "anchor": "p18",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "steppes",
+      "note": "An extensive grassland with few trees.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n47",
+      "anchor": "p18",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "mayest",
+      "note": "May, when addressing one person as thou.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n48",
+      "anchor": "p19",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "cleft",
+      "note": "A narrow split in rock or earth.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n49",
+      "anchor": "p19",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Baidara",
+      "note": "A mountain stream on the descent. A rise in the water can cut off the post road.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n50",
+      "anchor": "p20",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "belaboured",
+      "note": "Struck repeatedly.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n51",
+      "anchor": "p20",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "obstinately",
+      "note": "Stubbornly.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n52",
+      "anchor": "p20",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "eloquence",
+      "note": "Persuasive or moving speech.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n53",
+      "anchor": "p21",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "yonder",
+      "note": "Over there, within sight.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n54",
+      "anchor": "p22",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "extorting",
+      "note": "Getting money by threats or pressure.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n55",
+      "anchor": "p25",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "alacrity",
+      "note": "Cheerful readiness to act.",
+      "confidence": "certain",
+      "spoiler": false
+    }
+  ],
+  "commentary": {}
+}

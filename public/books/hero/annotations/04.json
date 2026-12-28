@@ -1,0 +1,646 @@
+{
+  "chapter": "04.json",
+  "annotations": [
+    {
+      "id": "n1",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "versts",
+      "note": "A Russian measure of distance, about 1.07 km or two thirds of a mile.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n2",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "‘friendly’ prince",
+      "note": "Friendly is a political classification. The local noble is on good terms with the Russian garrison, a status that determines how the officers visit him.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n3",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "ducat",
+      "note": "A gold coin. A single coin is a substantial inducement for a boy.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n4",
+      "anchor": "p2",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Azamat",
+      "note": "The prince’s teenage son. As the staff-captain tells it, he already has access to both the family home and the Russian fort.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n5",
+      "anchor": "p6",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "sundry",
+      "note": "Various, several different.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n6",
+      "anchor": "p8",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Mullah",
+      "note": "A Muslim religious teacher or leader, here officiating at the marriage.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n7",
+      "anchor": "p8",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Koran",
+      "note": "The Qur’an, Islam’s sacred scripture. The older English spelling reflects the translation’s date.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n8",
+      "anchor": "p8",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "ragamuffin",
+      "note": "People in dirty, ragged clothing.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n9",
+      "anchor": "p8",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "bedaubed",
+      "note": "Smeared or covered with colour.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n10",
+      "anchor": "p8",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "bestriding",
+      "note": "Sitting or standing with a leg on either side.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n11",
+      "anchor": "p8",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "grimacing",
+      "note": "Twisting the face into a strange expression.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n12",
+      "anchor": "p8",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "buffooning",
+      "note": "Clowning to entertain others.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n13",
+      "anchor": "p8",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "worshipful",
+      "note": "Worthy of respect, sometimes used mockingly.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n14",
+      "anchor": "p8",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "greybeard",
+      "note": "An old man.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n15",
+      "anchor": "p8",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "balalaika",
+      "note": "A Russian plucked string instrument, usually with a triangular body. The comparison gives a Russian listener a familiar sound.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n16",
+      "anchor": "p10",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "tunics",
+      "note": "Long fitted upper garments.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n17",
+      "anchor": "p10",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "garnished",
+      "note": "Decorated or trimmed.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n18",
+      "anchor": "p15",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Bela",
+      "note": "The bride’s younger sister. The wedding puts the visitors in her company while attention is officially on another daughter.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n19",
+      "anchor": "p16",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "slender",
+      "note": "Slight or slim.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n20",
+      "anchor": "p16",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "chamois",
+      "note": "A sure-footed mountain animal related to goats and antelopes.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n21",
+      "anchor": "p16",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Kazbich",
+      "note": "A local horseman who moves between the Russian fort and territory outside its control. The officers know him through trade.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n22",
+      "anchor": "p16",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "knavery",
+      "note": "Dishonest trickery.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n23",
+      "anchor": "p16",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "haggle",
+      "note": "Bargain over the price.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n24",
+      "anchor": "p16",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Kuban",
+      "note": "A major river flowing west to the Sea of Azov. Crossing it could mean passing beyond the Russian military line.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n25",
+      "anchor": "p16",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Abreks",
+      "note": "An abrek was an outlaw or raider in the Caucasus. The term could carry admiration for independence as well as fear of violence.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n26",
+      "anchor": "p16",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "visage",
+      "note": "Face or facial appearance.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n27",
+      "anchor": "p16",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "wizened",
+      "note": "Shrunken and wrinkled.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n28",
+      "anchor": "p16",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Kabardia",
+      "note": "Kabarda, a historic Circassian region north of the central Caucasus, renowned for its horses.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n29",
+      "anchor": "p16",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "tether",
+      "note": "A rope or chain keeping an animal in one place.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n30",
+      "anchor": "p17",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "sullen",
+      "note": "Gloomy and silently resentful.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n31",
+      "anchor": "p18",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "gorges",
+      "note": "Deep narrow valleys with steep sides.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n32",
+      "anchor": "p19",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "fodder",
+      "note": "Feed for livestock.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n33",
+      "anchor": "p19",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Yakshi tkhe chok yakshi",
+      "note": "Roughly, “Good, very good.” The mixed sounds are the officer’s attempt at local speech. Compare Turkish çok iyi and Azerbaijani çox yaxşı.",
+      "confidence": "likely",
+      "spoiler": false
+    },
+    {
+      "id": "n34",
+      "anchor": "p22",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "eavesdropper",
+      "note": "Someone secretly listening to others.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n35",
+      "anchor": "p23",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "mares",
+      "note": "Adult female horses.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n36",
+      "anchor": "p23",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "galloper",
+      "note": "A swift riding horse.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n37",
+      "anchor": "p25",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Cossacks",
+      "note": "Members of frontier communities who owed military service to the empire and often served as mounted patrols.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n38",
+      "anchor": "p25",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "giaours",
+      "note": "An old rendering of a derogatory term for non-Muslims, here applied to the Christian pursuers.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n39",
+      "anchor": "p25",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Allah",
+      "note": "Arabic for God, also used in the languages of many Muslim peoples of the Caucasus.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n40",
+      "anchor": "p25",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "boughs",
+      "note": "Large branches.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n41",
+      "anchor": "p25",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Prophet",
+      "note": "Muhammad. In a Muslim oath the title alone identifies him.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n42",
+      "anchor": "p25",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "bridle",
+      "note": "The headgear and reins used to control a horse.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n43",
+      "anchor": "p25",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Karagyoz",
+      "note": "The horse’s name means black eye in Turkic languages. Compare Turkish kara göz.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n44",
+      "anchor": "p25",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "lasso",
+      "note": "A rope with a sliding loop for catching animals.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n45",
+      "anchor": "p26",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "jaded",
+      "note": "Worn out from exertion.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n46",
+      "anchor": "p26",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "steppe",
+      "note": "An extensive grassland with few trees.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n47",
+      "anchor": "p26",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Wallah",
+      "note": "Arabic wa-llāh, “by God.” The speaker swears to the truth of the story.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n48",
+      "anchor": "p29",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Yok",
+      "note": "Turkic for “no” or “there is none.” Here it is a flat refusal.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n49",
+      "anchor": "p30",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "ingratiate",
+      "note": "Win someone’s favour by trying to please them.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n50",
+      "anchor": "p30",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "sabre",
+      "note": "A sword with a curved blade, especially a cavalry weapon.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n51",
+      "anchor": "p30",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Gurda",
+      "note": "A prized kind of Caucasian sabre blade. The name serves as a guarantee of workmanship in Azamat’s sales pitch.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n52",
+      "anchor": "p32",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "distended",
+      "note": "Stretched wide or swollen.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n53",
+      "anchor": "p32",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "flints",
+      "note": "Pieces of hard stone used to strike sparks.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n54",
+      "anchor": "p32",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "disdain",
+      "note": "A feeling that something is beneath one’s dignity.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n55",
+      "anchor": "p33",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "wrung",
+      "note": "Twisted or squeezed tightly.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n56",
+      "anchor": "p35",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Padishah",
+      "note": "A Persian title for a sovereign, here the Ottoman sultan. Azamat claims that even the sultan could never have married a woman as beautiful as Bela.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n57",
+      "anchor": "p35",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "yonder",
+      "note": "Over there, within sight.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n58",
+      "anchor": "p37",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "mettlesome",
+      "note": "Spirited and full of energy.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n59",
+      "anchor": "p37",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "steed",
+      "note": "A riding horse, in elevated language.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n60",
+      "anchor": "p38",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "entreated",
+      "note": "Begged earnestly.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n61",
+      "anchor": "p38",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "coaxed",
+      "note": "Persuaded with gentle words.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n62",
+      "anchor": "p40",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "wattle",
+      "note": "A fence or wall woven from flexible branches.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n63",
+      "anchor": "p42",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "bridled",
+      "note": "Fitted a horse with its bridle.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n64",
+      "anchor": "p42",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "brandishing",
+      "note": "Waving a weapon threateningly.",
+      "confidence": "certain",
+      "spoiler": false
+    }
+  ],
+  "commentary": {}
+}

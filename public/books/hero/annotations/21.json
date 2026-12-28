@@ -1,0 +1,346 @@
+{
+  "chapter": "21.json",
+  "annotations": [
+    {
+      "id": "n1",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "saloon",
+      "note": "A large public reception or assembly room.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n2",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "malevolence",
+      "note": "A wish to cause harm.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n3",
+      "anchor": "p2",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "polonaise",
+      "note": "A stately Polish processional dance in triple time, often used to open a ball. Couples parade where everyone can see them.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n4",
+      "anchor": "p3",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "farthingale",
+      "note": "A framework worn beneath a skirt to hold it out wide.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n5",
+      "anchor": "p3",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "taffeta",
+      "note": "A crisp smooth fabric, traditionally made from silk.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n6",
+      "anchor": "p3",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "dragoons",
+      "note": "Cavalry soldiers.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n7",
+      "anchor": "p4",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "lorgnette",
+      "note": "Spectacles or small viewing glasses held up by a handle, allowing the user to inspect people conspicuously.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n8",
+      "anchor": "p4",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "C’est impayable",
+      "note": "Literally “It’s priceless!” Here the French conveys mocking disbelief at someone’s pretensions.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n9",
+      "anchor": "p7",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "indifference",
+      "note": "Lack of interest or concern.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n10",
+      "anchor": "p7",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "voluptuous",
+      "note": "Full of sensual pleasure.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n11",
+      "anchor": "p7",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "supple",
+      "note": "Flexible and graceful.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n12",
+      "anchor": "p8",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "waltzes",
+      "note": "Couples turn together in a close hold. The waltz lets a man and woman speak privately in full view of the room.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n13",
+      "anchor": "p8",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "merci, monsieur",
+      "note": "French for “Thank you, sir.” Even a strained encounter calls for the prescribed courtesy.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n14",
+      "anchor": "p10",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "insolent",
+      "note": "Rudely disrespectful.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n15",
+      "anchor": "p11",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "countenance",
+      "note": "Facial expression or appearance.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n16",
+      "anchor": "p17",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "vexation",
+      "note": "Irritation or annoyance.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n17",
+      "anchor": "p17",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "spurn",
+      "note": "Reject with contempt.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n18",
+      "anchor": "p17",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "penitent",
+      "note": "Sorry for having done wrong.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n19",
+      "anchor": "p19",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Permettez",
+      "note": "French for “Allow me.” The speaker begins with the conventional politeness of a ballroom invitation.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n20",
+      "anchor": "p19",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "engage you for the mazurka",
+      "note": "Ask for a promise to dance that particular dance. An earlier engagement gives a woman a socially acceptable reason to decline another invitation.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n21",
+      "anchor": "p20",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "beseeching",
+      "note": "Beg earnestly.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n22",
+      "anchor": "p20",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "cavaliers",
+      "note": "Male escorts or dance partners.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n23",
+      "anchor": "p20",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "aide-de-camp",
+      "note": "An officer serving as a senior commander’s personal assistant.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n24",
+      "anchor": "p22",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "indignation",
+      "note": "Anger at something perceived as wrong or insulting.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n25",
+      "anchor": "p24",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "abashed",
+      "note": "Embarrassed or disconcerted.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n26",
+      "anchor": "p27",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "unseemly",
+      "note": "Improper or indecorous.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n27",
+      "anchor": "p27",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "drawingroom",
+      "note": "The room in which a household receives guests.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n28",
+      "anchor": "p29",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "quadrilles",
+      "note": "Dances in which four couples arranged in a square follow a sequence of figures and change partners.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n29",
+      "anchor": "p31",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "pretensions",
+      "note": "Claims to importance or distinction.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n30",
+      "anchor": "p31",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "vivacious",
+      "note": "Lively and animated.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n31",
+      "anchor": "p33",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "throng",
+      "note": "A crowd, or gathered in a crowd.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n32",
+      "anchor": "p33",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "adorers",
+      "note": "Admirers, especially devoted suitors.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n33",
+      "anchor": "p36",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "endeavouring",
+      "note": "Tried or made an effort.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n34",
+      "anchor": "p48",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "Thereupon",
+      "note": "Immediately after that.",
+      "confidence": "certain",
+      "spoiler": false
+    }
+  ],
+  "commentary": {}
+}

@@ -1,0 +1,596 @@
+{
+  "chapter": "16.json",
+  "annotations": [
+    {
+      "id": "n1",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "left flank",
+      "note": "The eastern sector of the Caucasian military line, towards the Terek and Dagestan. The directions follow an army facing south.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n2",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "battalion",
+      "note": "A military unit made up of several companies.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n3",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "infantry",
+      "note": "Troops who fight on foot.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n4",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "quarters",
+      "note": "Rooms assigned to someone, especially a soldier.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n5",
+      "anchor": "p2",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Boston",
+      "note": "A trick-taking card game related to whist. Its name refers to the American city.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n6",
+      "anchor": "p2",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Mussulman",
+      "note": "An older English word for Muslim. The officers are discussing their understanding of Islamic teaching about fate.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n7",
+      "anchor": "p2",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "votaries",
+      "note": "Devoted followers of a belief or practice.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n8",
+      "anchor": "p5",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Register",
+      "note": "An imagined heavenly record of the hour of death. The sceptic asks for an eyewitness to something believed to exist beyond human sight.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n9",
+      "anchor": "p5",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "predestination",
+      "note": "The belief that events have been settled in advance by divine will.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n10",
+      "anchor": "p6",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Servia",
+      "note": "An older spelling of Serbia. Vulich is identified as a Serb serving in the Russian army.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n11",
+      "anchor": "p7",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Vulich",
+      "note": "The officer’s South Slavic surname would now often be written Vulić. The final sound is rendered ch in this translation.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n12",
+      "anchor": "p7",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "swarthy",
+      "note": "Dark in complexion.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n13",
+      "anchor": "p9",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "obstinacy",
+      "note": "Stubborn refusal to change one’s mind.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n14",
+      "anchor": "p9",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "keeping the bank",
+      "note": "Acting as the dealer whose money covers the bets placed by the other players.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n15",
+      "anchor": "p10",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "va banque",
+      "note": "French gambling expression for staking the full amount held by the bank. Vulich is willing to risk everything on one turn.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n16",
+      "anchor": "p12",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "cordon",
+      "note": "A line of troops guarding or enclosing an area.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n17",
+      "anchor": "p12",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "fusillade",
+      "note": "A rapid burst of gunfire.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n18",
+      "anchor": "p13",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "skirmishers",
+      "note": "Soldiers spread out ahead of the main body of troops.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n19",
+      "anchor": "p13",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "dislodge",
+      "note": "Drive out of a position.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n20",
+      "anchor": "p13",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "score of",
+      "note": "A group of twenty.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n21",
+      "anchor": "p18",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "jest",
+      "note": "A joke or something said playfully.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n22",
+      "anchor": "p20",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "ducats",
+      "note": "Gold coins. Pechorin makes a question about free will into a wager with a substantial stake.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n23",
+      "anchor": "p23",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "calibres",
+      "note": "Sizes of gun barrels measured by their internal diameter.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n24",
+      "anchor": "p23",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "cocked",
+      "note": "Drew back the firing mechanism ready to fire.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n25",
+      "anchor": "p27",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "scrutinising",
+      "note": "Examining closely.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n26",
+      "anchor": "p27",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "pallid",
+      "note": "Unusually pale.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n27",
+      "anchor": "p27",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "countenance",
+      "note": "Facial expression or appearance.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n28",
+      "anchor": "p27",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "corroborated",
+      "note": "Supported by additional evidence.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n29",
+      "anchor": "p36",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "rubles",
+      "note": "The Russian monetary unit, divided into a hundred copecks.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n30",
+      "anchor": "p41",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "muzzle",
+      "note": "The open end of a gun barrel.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n31",
+      "anchor": "p42",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "petrified",
+      "note": "Turned to stone, figuratively frozen with shock.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n32",
+      "anchor": "p47",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "forage-cap",
+      "note": "A soft military cap for everyday wear in place of formal headgear.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n33",
+      "anchor": "p51",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "shtoss",
+      "note": "A banking card game popular in imperial Russia. Players bet on cards as the banker deals. Compare the decisive game in Pushkin’s The Queen of Spades.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n34",
+      "anchor": "p57",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "egoist",
+      "note": "A person preoccupied with their own interests.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n35",
+      "anchor": "p58",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "byways",
+      "note": "Little-used side roads.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n36",
+      "anchor": "p58",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "conflagration",
+      "note": "A large destructive fire.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n37",
+      "anchor": "p58",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "wiseacres",
+      "note": "People who think themselves cleverer than they are.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n38",
+      "anchor": "p58",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "wayfarer",
+      "note": "A traveller, especially on foot.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n39",
+      "anchor": "p59",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "wearisome",
+      "note": "Tiring or tedious.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n40",
+      "anchor": "p60",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "involuntarily",
+      "note": "Without consciously deciding to.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n41",
+      "anchor": "p60",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "inanimate",
+      "note": "Without life.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n42",
+      "anchor": "p60",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "sabre",
+      "note": "A sword with a curved blade, especially a cavalry weapon.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n43",
+      "anchor": "p61",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "scoundrel",
+      "note": "A dishonest or contemptible person.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n44",
+      "anchor": "p61",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "chikhir",
+      "note": "Young local wine, especially associated with the Terek Cossacks.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n45",
+      "anchor": "p63",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "underofficer",
+      "note": "A noncommissioned officer, a soldier promoted to command duties below the commissioned ranks.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n46",
+      "anchor": "p63",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "disposition",
+      "note": "A person’s usual temperament.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n47",
+      "anchor": "p67",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "fastened",
+      "note": "Secured or fixed in place.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n48",
+      "anchor": "p82",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "cleft",
+      "note": "A narrow split in rock or earth.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n49",
+      "anchor": "p85",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "thither",
+      "note": "Towards that place.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n50",
+      "anchor": "p88",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "chink",
+      "note": "A narrow crack or opening.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n51",
+      "anchor": "p93",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "menacingly",
+      "note": "In a threatening way.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n52",
+      "anchor": "p101",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "epaulettes",
+      "note": "Ornamental shoulder pieces on a uniform, often indicating rank.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n53",
+      "anchor": "p101",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "elapsed",
+      "note": "Passed, of time.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n54",
+      "anchor": "p101",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "escort",
+      "note": "An armed guard accompanying travellers.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n55",
+      "anchor": "p103",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "fatalist",
+      "note": "Someone who believes that the outcome is already fixed, whatever choices one makes.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n56",
+      "anchor": "p106",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "miss fire",
+      "note": "Fail to discharge when the trigger is pulled. The veteran offers an ordinary mechanical explanation for what the others saw as a test of destiny.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n57",
+      "anchor": "p106",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "carbines",
+      "note": "Short rifles, often carried by mounted troops.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n58",
+      "anchor": "p109",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "metaphysical",
+      "note": "Concerned with the basic nature of existence and reality.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n59",
+      "anchor": "p109",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "disputations",
+      "note": "Formal arguments or debates.",
+      "confidence": "certain",
+      "spoiler": false
+    }
+  ],
+  "commentary": {}
+}

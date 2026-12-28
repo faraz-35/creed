@@ -1,0 +1,676 @@
+{
+  "chapter": "19.json",
+  "annotations": [
+    {
+      "id": "n1",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "epigrams",
+      "note": "Short witty sayings with a pointed ending.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n2",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "caustic",
+      "note": "Sharply cutting or sarcastic.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n3",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "adorers",
+      "note": "Admirers, especially devoted suitors.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n4",
+      "anchor": "p2",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Chelakhov’s shop",
+      "note": "A local shop where visitors bid for luxury goods. A purchase here can become a conspicuous public insult.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n5",
+      "anchor": "p2",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Persian rug",
+      "note": "A woven carpet from Iran, a luxury furnishing. Its value as a trophy depends on who else wanted it.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n6",
+      "anchor": "p2",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "niggardly",
+      "note": "Ungenerous, stingy.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n7",
+      "anchor": "p2",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "boudoir",
+      "note": "A woman’s private sitting room.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n8",
+      "anchor": "p2",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "rubles",
+      "note": "The Russian monetary unit, divided into a hundred copecks.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n9",
+      "anchor": "p3",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "fastidious",
+      "note": "Difficult to please because of very particular tastes.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n10",
+      "anchor": "p8",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "epaulettes",
+      "note": "Ornamental shoulder pieces on a uniform, often indicating rank.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n11",
+      "anchor": "p14",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "vanity",
+      "note": "Excessive concern with how others admire or value one.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n12",
+      "anchor": "p14",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "Thou",
+      "note": "You, addressed to one person.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n13",
+      "anchor": "p14",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Archimedes",
+      "note": "The Greek mathematician is said to have claimed he could move the earth with a lever and somewhere to stand. Pechorin thinks vanity gives him comparable leverage.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n14",
+      "anchor": "p15",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "jesting",
+      "note": "Joking or teasing.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n15",
+      "anchor": "p17",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "pretensions",
+      "note": "Claims to importance or distinction.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n16",
+      "anchor": "p22",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Platonic",
+      "note": "Love understood as spiritual or intellectual rather than physical, a later use of ideas about love in Plato’s Symposium.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n17",
+      "anchor": "p22",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "matrimony",
+      "note": "Marriage.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n18",
+      "anchor": "p22",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "irrevocably",
+      "note": "In a way that cannot be undone.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n19",
+      "anchor": "p22",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "requite",
+      "note": "Returning a feeling or repaying an action.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n20",
+      "anchor": "p23",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "smote",
+      "note": "Struck forcefully, sometimes with a sudden feeling.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n21",
+      "anchor": "p24",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "heretofore",
+      "note": "Before now.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n22",
+      "anchor": "p24",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "tumbler",
+      "note": "A flat-bottomed drinking glass without a stem.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n23",
+      "anchor": "p24",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "confidant",
+      "note": "A person trusted with private matters.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n24",
+      "anchor": "p25",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "brushwood",
+      "note": "Low shrubs and fallen branches.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n25",
+      "anchor": "p25",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "grotto",
+      "note": "A small cave, sometimes made into a scenic retreat.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n26",
+      "anchor": "p27",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Vera",
+      "note": "A Russian given name that also means faith. She and Pechorin already have a shared history when the diary brings them together.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n27",
+      "anchor": "p27",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "involuntarily",
+      "note": "Without consciously deciding to.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n28",
+      "anchor": "p30",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "reproach",
+      "note": "Blame or a sign of disappointment in someone.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n29",
+      "anchor": "p42",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "countenance",
+      "note": "Facial expression or appearance.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n30",
+      "anchor": "p43",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "naught",
+      "note": "Nothing.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n31",
+      "anchor": "p46",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "blent",
+      "note": "Blended or mingled.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n32",
+      "anchor": "p46",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "fervent",
+      "note": "Intensely felt.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n33",
+      "anchor": "p48",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "rheumatism",
+      "note": "An older broad name for painful conditions of the joints and muscles.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n34",
+      "anchor": "p48",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "scoff",
+      "note": "Speak mockingly.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n35",
+      "anchor": "p51",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "endeavouring",
+      "note": "Tried or made an effort.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n36",
+      "anchor": "p53",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "vanquish",
+      "note": "Defeat or overcome.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n37",
+      "anchor": "p54",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "fievre lente",
+      "note": "French fièvre lente, literally slow fever. An old description of a lingering, wasting illness, sometimes associated with consumption.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n38",
+      "anchor": "p55",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "perchance",
+      "note": "Perhaps, by chance.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n39",
+      "anchor": "p55",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "inviolable",
+      "note": "To be kept absolutely safe from violation.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n40",
+      "anchor": "p56",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "salutary",
+      "note": "Beneficial, even if unpleasant.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n41",
+      "anchor": "p56",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "tempests",
+      "note": "Violent storms.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n42",
+      "anchor": "p56",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "supple",
+      "note": "Flexible and graceful.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n43",
+      "anchor": "p56",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "slender",
+      "note": "Slight or slim.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n44",
+      "anchor": "p57",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "steppe",
+      "note": "An extensive grassland with few trees.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n45",
+      "anchor": "p57",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "hearkening",
+      "note": "Listening closely.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n46",
+      "anchor": "p58",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "garb",
+      "note": "Clothing, particularly of a distinctive kind.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n47",
+      "anchor": "p59",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "jaded",
+      "note": "Worn out from exertion.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n48",
+      "anchor": "p59",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "en piquenique",
+      "note": "French for going on a picnic. The fashionable excursion brings the whole company out on horseback.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n49",
+      "anchor": "p59",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "ravines",
+      "note": "Deep narrow valleys cut by running water.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n50",
+      "anchor": "p59",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Zmeiny, Zhelezny and Lysy",
+      "note": "Snake, Iron and Bald mountains. The Russian names describe the landmarks surrounding the spa towns.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n51",
+      "anchor": "p59",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "halted",
+      "note": "Stopped temporarily.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n52",
+      "anchor": "p59",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "cavalcade",
+      "note": "A company of people riding together.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n53",
+      "anchor": "p59",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "cavaliers",
+      "note": "Male escorts or dance partners.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n54",
+      "anchor": "p59",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Nizhegorodian",
+      "note": "From Nizhny Novgorod on the Volga. The joke mixes a Caucasian riding style with one from the Russian interior.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n55",
+      "anchor": "p60",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "sabre",
+      "note": "A sword with a curved blade, especially a cavalry weapon.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n56",
+      "anchor": "p61",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "bridle",
+      "note": "The headgear and reins used to control a horse.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n57",
+      "anchor": "p68",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Mon Dieu, un circassien",
+      "note": "French for “My God, a Circassian!” Mary mistakes the approaching rider because of his clothes.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n58",
+      "anchor": "p69",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "undeceive",
+      "note": "Free someone from a mistaken belief.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n59",
+      "anchor": "p70",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Ne craignez rien",
+      "note": "“Have no fear, madam, I am no more dangerous than your escort.” Pechorin answers in the French of her social circle.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n60",
+      "anchor": "p71",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "insolent",
+      "note": "Rudely disrespectful.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n61",
+      "anchor": "p72",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "sentries",
+      "note": "Soldiers on guard.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n62",
+      "anchor": "p72",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Nagai",
+      "note": "Nogai, a Turkic-speaking people of the steppe north of the Caucasus.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n63",
+      "anchor": "p72",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "plaintive",
+      "note": "Sounding mournful.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n64",
+      "anchor": "p72",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "burden of a Tartar song",
+      "note": "Burden here is the repeated refrain of a song. It carries to the listener along with the noise of the wagon.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n65",
+      "anchor": "p73",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "reverie",
+      "note": "Dreamy absorption in one’s thoughts.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n66",
+      "anchor": "p82",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "insolence",
+      "note": "Insulting lack of respect.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n67",
+      "anchor": "p82",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "impudent",
+      "note": "Boldly rude.",
+      "confidence": "certain",
+      "spoiler": false
+    }
+  ],
+  "commentary": {}
+}

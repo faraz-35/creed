@@ -1,0 +1,776 @@
+{
+  "chapter": "15.json",
+  "annotations": [
+    {
+      "id": "n1",
+      "anchor": "p1",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "TAMAN",
+      "note": "A port on the eastern side of the Kerch Strait, across the water from Crimea. The narrow crossing connects the Black Sea with the Sea of Azov.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n2",
+      "anchor": "p2",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "troika",
+      "note": "Three horses harnessed abreast to draw a Russian carriage or sledge.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n3",
+      "anchor": "p2",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "sentry",
+      "note": "A soldier on watch.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n4",
+      "anchor": "p2",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Cossack from the Black Sea",
+      "note": "The Black Sea Cossack Host was a military community settled along the Kuban. Host here means an organised body of Cossacks.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n5",
+      "anchor": "p2",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "headborough",
+      "note": "The local headman, responsible here for finding lodgings.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n6",
+      "anchor": "p2",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "official quarters",
+      "note": "An officer travelling on government orders could ask local officials to find lodging for him, even in a private dwelling.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n7",
+      "anchor": "p3",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "scoundrel",
+      "note": "A dishonest or contemptible person.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n8",
+      "anchor": "p5",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "signification",
+      "note": "Meaning or significance.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n9",
+      "anchor": "p5",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "peregrination",
+      "note": "A journey from place to place.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n10",
+      "anchor": "p5",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "byways",
+      "note": "Little-used side roads.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n11",
+      "anchor": "p6",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "thatched",
+      "note": "Roofed with straw or reeds.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n12",
+      "anchor": "p6",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "hovel",
+      "note": "A small, poorly built dwelling.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n13",
+      "anchor": "p6",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "askew",
+      "note": "Crooked, tilted to one side.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n14",
+      "anchor": "p6",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "precipitously",
+      "note": "Very steeply or suddenly.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n15",
+      "anchor": "p6",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "incessant",
+      "note": "Continuing without interruption.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n16",
+      "anchor": "p6",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "plashed",
+      "note": "Splashed or made a gentle splashing sound.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n17",
+      "anchor": "p7",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Gelenjik",
+      "note": "Gelendzhik, a Russian military post on the Black Sea coast southeast of Taman. Pechorin needs onward passage by sea.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n18",
+      "anchor": "p8",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "soldier-servant",
+      "note": "An enlisted man assigned as an officer’s personal attendant, also called a batman.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n19",
+      "anchor": "p8",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "portmanteau",
+      "note": "A travelling case, usually of leather and opening into two halves. Portmanteaux is the plural.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n20",
+      "anchor": "p16",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "wafted",
+      "note": "Carried lightly through the air.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n21",
+      "anchor": "p18",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "endeavoured",
+      "note": "Tried or made an effort.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n22",
+      "anchor": "p18",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "cataracts",
+      "note": "Cloudy areas in the lenses of the eyes that can impair sight.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n23",
+      "anchor": "p26",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Crimean Tartar",
+      "note": "A Crimean Tatar, a member of the Turkic-speaking people indigenous to Crimea. The older translation spells Tatar with an extra r.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n24",
+      "anchor": "p26",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Kerch",
+      "note": "A port on the Crimean shore opposite Taman. Small boats could cross the strait away from the official landing places.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n25",
+      "anchor": "p27",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "ikon",
+      "note": "An icon, a sacred image. An Orthodox household often kept icons in a prominent corner of the room.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n26",
+      "anchor": "p27",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "sabre",
+      "note": "A sword with a curved blade, especially a cavalry weapon.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n27",
+      "anchor": "p28",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "earthen",
+      "note": "Made of clay or soil.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n28",
+      "anchor": "p28",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "moonshine",
+      "note": "Moonlight.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n29",
+      "anchor": "p28",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "girded",
+      "note": "Fastened or wrapped around the body.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n30",
+      "anchor": "p30",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "overcast",
+      "note": "Covered with cloud.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n31",
+      "anchor": "p30",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "declivity",
+      "note": "A downward slope.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n32",
+      "anchor": "p30",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "straightway",
+      "note": "Immediately.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n33",
+      "anchor": "p31",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Yanko",
+      "note": "A familiar form of Ivan or Yan. The name belongs to the boatman whom the people on shore expect at night.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n34",
+      "anchor": "p33",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "rejoined",
+      "note": "Answered, often promptly.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n35",
+      "anchor": "p37",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Little Russian",
+      "note": "An imperial name for Ukrainian lands. Little Russian in this translation usually means Ukrainian, particularly when describing speech or song.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n36",
+      "anchor": "p38",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "coastguards",
+      "note": "The patrols watching for illicit landings explain why the boatman’s route and the weather matter so much.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n37",
+      "anchor": "p42",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "versts",
+      "note": "A Russian measure of distance, about 1.07 km or two thirds of a mile.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n38",
+      "anchor": "p43",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "adroitly",
+      "note": "With skill and dexterity.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n39",
+      "anchor": "p45",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "betook",
+      "note": "Made one’s way somewhere.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n40",
+      "anchor": "p45",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Phanagoriya",
+      "note": "Phanagoria, the name of an ancient Greek city on the Taman peninsula and of a later Russian fort in the area.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n41",
+      "anchor": "p45",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "Commandant",
+      "note": "The officer in charge of a fort or military post.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n42",
+      "anchor": "p46",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "lading",
+      "note": "Cargo, or the act of loading it.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n43",
+      "anchor": "p48",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "sulky",
+      "note": "Silently resentful.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n44",
+      "anchor": "p48",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "wrathful",
+      "note": "Very angry.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n45",
+      "anchor": "p48",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "countenance",
+      "note": "Facial expression or appearance.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n46",
+      "anchor": "p62",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "Hark",
+      "note": "Listen.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n47",
+      "anchor": "p65",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "plaintive",
+      "note": "Sounding mournful.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n48",
+      "anchor": "p65",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "nymph",
+      "note": "A female nature spirit in classical mythology.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n49",
+      "anchor": "p67",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "yonder",
+      "note": "Over there, within sight.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n50",
+      "anchor": "p68",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "barque",
+      "note": "A sailing vessel, here a poetic word for a boat.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n51",
+      "anchor": "p70",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "obeisance",
+      "note": "A respectful bow.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n52",
+      "anchor": "p70",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "Thou",
+      "note": "You, addressed to one person.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n53",
+      "anchor": "p72",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "Involuntarily",
+      "note": "Without consciously deciding to.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n54",
+      "anchor": "p72",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "Thereupon",
+      "note": "Immediately after that.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n55",
+      "anchor": "p72",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Undine",
+      "note": "A water spirit, especially familiar through Friedrich de la Motte Fouqué’s tale Undine. Pechorin gives the unnamed girl a literary identity.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n56",
+      "anchor": "p73",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "prepossessions",
+      "note": "Impressions or preferences formed in advance.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n57",
+      "anchor": "p74",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "suppleness",
+      "note": "Flexibility or ease of movement.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n58",
+      "anchor": "p74",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "disdain",
+      "note": "A feeling that something is beneath one’s dignity.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n59",
+      "anchor": "p74",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "predilections",
+      "note": "Strong personal preferences.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n60",
+      "anchor": "p74",
+      "placement": "inline",
+      "type": "allusion",
+      "quote": "Goethe’s Mignon",
+      "note": "A mysterious young singer and performer in Wilhelm Meister’s Apprenticeship. Her songs hint at a past she cannot readily tell. Pechorin thinks he recognises her type.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n61",
+      "anchor": "p74",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "enigmatical",
+      "note": "Mysterious or puzzling.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n62",
+      "anchor": "p74",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "gambols",
+      "note": "Skip or leap about playfully.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n63",
+      "anchor": "p91",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "retailed",
+      "note": "Told in detail, as of a story.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n64",
+      "anchor": "p93",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "demeanour",
+      "note": "Outward behaviour or manner.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n65",
+      "anchor": "p95",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "tumbler",
+      "note": "A flat-bottomed drinking glass without a stem.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n66",
+      "anchor": "p96",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "despotically",
+      "note": "As if holding absolute power.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n67",
+      "anchor": "p96",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "evinced",
+      "note": "Showed or made evident.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n68",
+      "anchor": "p96",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "pallor",
+      "note": "Unusual paleness.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n69",
+      "anchor": "p96",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "prosaic",
+      "note": "Ordinary, lacking romance or poetry.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n70",
+      "anchor": "p106",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "kerchief",
+      "note": "A square of cloth worn about the head or neck.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n71",
+      "anchor": "p106",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "supple",
+      "note": "Flexible and graceful.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n72",
+      "anchor": "p108",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "moored",
+      "note": "Secured a boat to keep it in place.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n73",
+      "anchor": "p113",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "fathoms",
+      "note": "Units of six feet each, about 1.83 metres.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n74",
+      "anchor": "p118",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "tresses",
+      "note": "Long locks of hair.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n75",
+      "anchor": "p120",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "mariner",
+      "note": "Sailor.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n76",
+      "anchor": "p137",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "quietude",
+      "note": "Calm and stillness.",
+      "confidence": "certain",
+      "spoiler": false
+    },
+    {
+      "id": "n77",
+      "anchor": "p140",
+      "placement": "inline",
+      "type": "vocab",
+      "quote": "post-horses",
+      "note": "Horses supplied at stations for the next stage of a journey.",
+      "confidence": "certain",
+      "spoiler": false
+    }
+  ],
+  "commentary": {}
+}

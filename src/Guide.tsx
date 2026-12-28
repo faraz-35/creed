@@ -5,6 +5,20 @@ import "./guide.css";
 
 type Link = (file: string, label: string) => ReactNode;
 const guides: Record<string, (link: Link) => ReactNode> = {
+  hero: (link) => <>
+    <p>By the time Pechorin speaks for himself, you’ve already heard a long story about him, seen him through a stranger’s eyes and watched him keep an old friend waiting. Each account gives you a different reason to trust the person telling it.</p>
+    <h2>Keep track of who says “I”</h2>
+    <p>In {link("02", "Bela")}, a travelling officer gets caught in bad weather on the road north from Tiflis. He persuades an older officer, Maksim Maksimych, to tell him a story. When the voice inside the quotation marks says “I,” it usually belongs to Maksim. Each return to the road brings you back to the traveller.</p>
+    <p>In {link("13", "Maksim Maksimych")}, the traveller finally gets a good look at Pechorin. Notice how quickly he goes from describing a pair of eyes to guessing what sort of life lies behind them.</p>
+    <p>The {link("14", "foreword to the diary")} is the handover. The traveller explains how he got the papers and what he chose to publish. From here on, Pechorin has the pen.</p>
+    <h2>Read in the order on the page</h2>
+    <p>This translation puts {link("15", "Taman")}, a night adventure on the coast, and {link("16", "The Fatalist")}, a wager over whether anyone can choose the hour of death, before {link("17", "Princess Mary")}. The diary takes you back to an earlier part of Pechorin’s life. The dates help you follow his summer at the mineral springs. Watch for the sudden change of scene in {link("35", "Chapter XIX")}.</p>
+    <h2>Two princesses, one surname</h2>
+    <p>Princess Ligovski is the mother. Princess Mary is her daughter. The English translation gives them the same title where Russian uses two. Grushnitski is the young man in the soldier’s cloak, Werner is the doctor, and Vera knows Pechorin from an earlier chapter of his life.</p>
+    <p>Save {link("39", "Lermontov’s own preface")} for the end. After so many people have offered a portrait of Pechorin, the novelist finally has his say about the word “hero.”</p>
+    <h2>Text and notes</h2>
+    <p>Translated by J. H. Wisdom and Marr Murray. Tap the marked phrases for word meanings, translations and references. <a href="https://www.gutenberg.org/ebooks/913">English text</a> · <a href="https://feb-web.ru/feb/lermont/texts/selected/gnv/gnv-219-.htm?cmd=2">Russian edition notes</a></p>
+  </>,
   paradise: (link) => <>
     <p>Milton starts with Satan waking up in Hell. The war is already over. You’ll hear how it began much later, when an angel sits down to a meal with Adam and Eve.</p>
     <h2>Follow the sentence</h2>
